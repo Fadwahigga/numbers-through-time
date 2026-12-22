@@ -13,7 +13,7 @@ Every video is one JSON file in `videos/`. The pipeline renders and uploads it o
 It prints the top 10 every decade, every change of first place, every pass inside the top 10, and when each country entered. Only claim what it shows, or what you computed from `data/<indicator>.json` with the same filters. Round honestly ("about", "almost", "more than"), and say "by the World Bank's count" when the data differs from a figure most viewers know (for example India passing China: World Bank 2021, UN 2023).
 
 Look at the facts output for artifacts before writing. Leave a period or a country out when its numbers are not real, and say so in `source`. Known ones:
-- No Soviet Union series anywhere; Russia starts in 1988 or later. Say so when Russia would matter.
+- No Soviet Union series anywhere; Russia starts in 1988 or later. Say so when Russia would matter. Watch Russia's first year: some series file the whole Soviet total under Russia for one year (air passengers 1991). Remove such a point with `"drop": [["RUS", 1991]]`.
 - Official exchange rates make some countries look huge or tiny in some years: Iraq around 1990, Myanmar 2003 to 2005, Poland in the 1960s and 1970s military data, Venezuela after 2015. Start later or `exclude` them.
 - A series whose latest year has far fewer countries than the year before (check the facts header) ends one year earlier.
 - Money is in US dollars of each year (`unit` usd): never say "grew" for a fall in a currency, and say "in dollars" when a change is a currency effect.
@@ -42,7 +42,7 @@ Look at the facts output for artifacts before writing. Leave a period or a count
 - `title`: "Name, first to last". The part before the comma is the on-screen title; keep it under about 40 characters.
 - `subtitle`: what one bar measures, short (under about 45 characters).
 - `unit`: usd, usd_small (per person), people, percent, years, count, tons, mt_co2, km2, density.
-- Filters: `countries` (ISO3 list), `region` (World Bank region, e.g. "Sub-Saharan Africa", "Latin America & Caribbean", "East Asia & Pacific", "Europe & Central Asia", "South Asia"), `exclude`, `min_population` (for per-person and percent series, use 20000000 for world lists, smaller for regions).
+- Filters: `drop` ([ISO3, year] pairs, for single bad points), `countries` (ISO3 list), `region` (World Bank region, e.g. "Sub-Saharan Africa", "Latin America & Caribbean", "East Asia & Pacific", "Europe & Central Asia", "South Asia"), `exclude`, `min_population` (for per-person and percent series, use 20000000 for world lists, smaller for regions).
 - `source`: "Source: World Bank (<code>)" plus any caveat. Long lists of countries go in the YouTube description, not here.
 
 ## Lines
