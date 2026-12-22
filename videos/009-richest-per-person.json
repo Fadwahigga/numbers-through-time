@@ -1,0 +1,58 @@
+{
+  "slug": "009-richest-per-person",
+  "format": "short",
+  "title": "The Richest Countries Per Person, 1960 to 2025",
+  "subtitle": "GDP per person in US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries with more than 20 million people. Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among countries with more than twenty million people, the average American produced about three thousand dollars a year, more than twice anyone else."
+    },
+    {
+      "year": 1974,
+      "text": "Canada briefly took the lead in 1976."
+    },
+    {
+      "year": 1985,
+      "text": "Then, in 1987, Japan moved to the top, and it swapped first place with the United States until 2001."
+    },
+    {
+      "year": 2005,
+      "text": "After 2007, Britain and then Australia each had a turn at the top."
+    },
+    {
+      "year": 2015,
+      "text": "Since 2016, the United States has led every year."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, it is at about ninety thousand dollars per person, far ahead of Australia at about sixty five thousand."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-28T15:00:00Z",
+  "youtube": {
+    "title": "The Richest Countries Per Person, 1960 to 2025 #shorts",
+    "description": "The richest large countries per person from 1960 to 2025, for countries with more than 20 million people.\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "richest countries",
+      "GDP per capita",
+      "income",
+      "United States",
+      "Japan",
+      "Australia",
+      "bar chart race"
+    ]
+  }
+}

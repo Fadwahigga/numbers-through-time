@@ -10,7 +10,7 @@ Uses the same filters as render_race.py (min_population) and the same country na
 import json
 import sys
 
-from render_race import fmt, load, population_filter
+from render_race import fmt, keep_countries, load, population_filter
 
 
 def main():
@@ -18,6 +18,7 @@ def main():
     top = int(sys.argv[2]) if len(sys.argv) > 2 else cfg["top_n"]
     unit = cfg.get("unit", "usd")
     names, values = load(cfg["indicator"])
+    values = keep_countries(cfg, values)
     big = population_filter(cfg)
     first, last = cfg["first_year"], cfg["last_year"]
 

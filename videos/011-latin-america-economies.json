@@ -1,0 +1,62 @@
+{
+  "slug": "011-latin-america-economies",
+  "format": "short",
+  "title": "The Biggest Economies in Latin America, 1960 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Brazil and Argentina had the biggest economies in Latin America, almost the same size."
+    },
+    {
+      "year": 1963,
+      "text": "They swapped first place several times in the 1960s."
+    },
+    {
+      "year": 1978,
+      "text": "From 1967 Brazil led, until Mexico briefly passed it in 1981."
+    },
+    {
+      "year": 1992,
+      "text": "Brazil and Mexico then traded the top spot through the 1990s and early 2000s."
+    },
+    {
+      "year": 2006,
+      "text": "Since 2006, Brazil has stayed first."
+    },
+    {
+      "year": 2012,
+      "text": "Venezuela, fourth in 2010, has since fallen to twelfth."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil is at about two point three trillion dollars, and Mexico about one point eight trillion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-29T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in Latin America, 1960 to 2025 #shorts",
+    "description": "The biggest economies in Latin America and the Caribbean from 1960 to 2025.\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD). Not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America economy",
+      "Brazil economy",
+      "Mexico economy",
+      "Argentina",
+      "Venezuela",
+      "GDP",
+      "bar chart race"
+    ]
+  }
+}

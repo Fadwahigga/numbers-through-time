@@ -1,0 +1,73 @@
+{
+  "slug": "005-middle-east-economies",
+  "format": "short",
+  "title": "The Biggest Economies in the Middle East, 2000 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 2000,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. The 15 countries shown are listed in the description",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Turkey had the biggest economy in the Middle East, at about two hundred and seventy five billion dollars."
+    },
+    {
+      "year": 2002,
+      "text": "Saudi Arabia was second, and Israel third."
+    },
+    {
+      "year": 2006,
+      "text": "Over the next ten years, Turkey and Saudi Arabia both nearly tripled."
+    },
+    {
+      "year": 2016,
+      "text": "In 2018, Saudi Arabia took first place."
+    },
+    {
+      "year": 2022,
+      "text": "But Turkey came back, and passed Saudi Arabia again in 2024."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Turkey is first at about one point six trillion dollars, and Israel and the United Arab Emirates are almost tied for third."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-26T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in the Middle East, 2000 to 2025 #shorts",
+    "description": "The biggest economies in the Middle East from 2000 to 2025: Turkey and Saudi Arabia's race for first place.\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD). Not adjusted for inflation. Countries shown: Bahrain, Egypt, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Oman, Qatar, Saudi Arabia, Syria, Turkey, UAE, Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East economy",
+      "Saudi Arabia economy",
+      "Turkey economy",
+      "UAE economy",
+      "GDP",
+      "bar chart race"
+    ]
+  }
+}

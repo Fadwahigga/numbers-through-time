@@ -80,6 +80,7 @@ jobs:
           while read -r cfg; do
             slug=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["slug"])' "$cfg")
             echo "::group::$slug"
+            python scripts/check_videos.py "$cfg"
             python scripts/fetch_data.py "$cfg"
             python scripts/make_voice.py "$cfg"
             python scripts/render_race.py "$cfg"

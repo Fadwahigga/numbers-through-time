@@ -1,0 +1,65 @@
+{
+  "slug": "002-most-populated",
+  "format": "short",
+  "title": "The Most Populated Countries, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "source": "Source: World Bank (SP.POP.TOTL).",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China was home to about six hundred and seventy million people, and India to about four hundred and forty million."
+    },
+    {
+      "year": 1962,
+      "text": "The United States came third, followed by Russia and Japan."
+    },
+    {
+      "year": 1975,
+      "text": "Indonesia passed Japan in 1963, and Russia in 1976."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, Brazil moved past Russia."
+    },
+    {
+      "year": 2007,
+      "text": "Pakistan passed Brazil in 2009, and Nigeria did the same ten years later."
+    },
+    {
+      "year": 2019,
+      "text": "Then, by the World Bank's count, India passed China in 2021 to become the most populated country on Earth."
+    },
+    {
+      "year": 2025,
+      "text": "Today, India has about one point four six billion people, and China about one point four one billion."
+    },
+    {
+      "year": null,
+      "text": "In 1960, the world had about three billion people. Now it has more than eight billion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-24T21:00:00Z",
+  "youtube": {
+    "title": "The Most Populated Countries, 1960 to 2025 #shorts",
+    "description": "How the world's most populated countries changed from 1960 to 2025, and when India passed China.\n\nData: World Bank, total population (SP.POP.TOTL).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "most populated countries",
+      "population",
+      "India population",
+      "China population",
+      "world population",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

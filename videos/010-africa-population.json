@@ -1,0 +1,111 @@
+{
+  "slug": "010-africa-population",
+  "format": "short",
+  "title": "The Most Populated Countries in Africa, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL).",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Nigeria had about forty five million people, more than any other country in Africa."
+    },
+    {
+      "year": 1963,
+      "text": "Egypt and Ethiopia were next."
+    },
+    {
+      "year": 1994,
+      "text": "In 1996, DR Congo passed South Africa."
+    },
+    {
+      "year": 2007,
+      "text": "And in 2009, Ethiopia passed Egypt to become Africa's second most populated country."
+    },
+    {
+      "year": 2018,
+      "text": "Tanzania passed South Africa in 2020."
+    },
+    {
+      "year": 2025,
+      "text": "Today, Nigeria has about two hundred and thirty eight million people, more than five times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-28T21:00:00Z",
+  "youtube": {
+    "title": "The Most Populated Countries in Africa, 1960 to 2025 #shorts",
+    "description": "The most populated countries in Africa from 1960 to 2025.\n\nData: World Bank, total population (SP.POP.TOTL).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa population",
+      "Nigeria population",
+      "Ethiopia",
+      "Egypt",
+      "population growth",
+      "bar chart race"
+    ]
+  }
+}

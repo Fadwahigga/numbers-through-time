@@ -1,0 +1,57 @@
+{
+  "slug": "004-life-expectancy",
+  "format": "short",
+  "title": "The Longest Lives, 1960 to 2024",
+  "subtitle": "Life expectancy at birth, in years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among countries with more than twenty million people, the longest lives were in the United Kingdom, at about seventy one years."
+    },
+    {
+      "year": 1965,
+      "text": "Canada took the lead in 1966."
+    },
+    {
+      "year": 1971,
+      "text": "Then, in 1972, Japan moved to the top, and it has stayed there ever since."
+    },
+    {
+      "year": 1988,
+      "text": "Southern Europe stayed close behind, with Italy and Spain near the top."
+    },
+    {
+      "year": 2003,
+      "text": "Among today's top ten, South Korea made the biggest jump, from about fifty four years in 1960 to almost eighty four."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, a baby born in Japan can expect to live about eighty four years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-25T21:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives, 1960 to 2024 #shorts",
+    "description": "Which large countries have the longest lives? Life expectancy at birth from 1960 to 2024, for countries with more than 20 million people.\n\nData: World Bank, life expectancy at birth (SP.DYN.LE00.IN).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "longest life",
+      "Japan life expectancy",
+      "health",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

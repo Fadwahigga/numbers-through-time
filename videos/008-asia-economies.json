@@ -1,0 +1,80 @@
+{
+  "slug": "008-asia-economies",
+  "format": "short",
+  "title": "The Biggest Economies in Asia, 1960 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Middle East not included. Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China had the biggest economy in Asia, just ahead of Japan and India."
+    },
+    {
+      "year": 1962,
+      "text": "A year later, Japan took the lead, and kept it for almost fifty years."
+    },
+    {
+      "year": 1988,
+      "text": "By 1990, Japan's economy was more than twice the size of every other economy on this chart combined."
+    },
+    {
+      "year": 2007,
+      "text": "Then, in 2010, China passed Japan."
+    },
+    {
+      "year": 2013,
+      "text": "Since then, China has pulled far ahead, while Japan's economy, measured in dollars, has shrunk from its peak in 2012."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China is at about nineteen and a half trillion dollars, and India is closing in on Japan for second place."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-27T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in Asia, 1960 to 2025 #shorts",
+    "description": "The biggest economies in Asia from 1960 to 2025: Japan's long lead and China's climb.\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD). Not adjusted for inflation. Middle East not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Asia economy",
+      "China economy",
+      "Japan economy",
+      "India economy",
+      "GDP",
+      "bar chart race"
+    ]
+  }
+}

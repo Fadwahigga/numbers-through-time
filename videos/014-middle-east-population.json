@@ -1,0 +1,69 @@
+{
+  "slug": "014-middle-east-population",
+  "format": "short",
+  "title": "Middle East Population, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL). The 15 countries shown are listed in the description",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Turkey and Egypt were the most populated countries in the Middle East, with about twenty eight and twenty seven million people."
+    },
+    {
+      "year": 1984,
+      "text": "In 1985, Egypt took first place, and two years later Iran passed Turkey too."
+    },
+    {
+      "year": 1998,
+      "text": "Saudi Arabia grew about fifteen times over, from two and a half million people in 1960 to about thirty seven million today."
+    },
+    {
+      "year": 2012,
+      "text": "The United Arab Emirates grew more than eighty times over, to about eleven and a half million."
+    },
+    {
+      "year": 2025,
+      "text": "Today, Egypt has about one hundred and eighteen million people, more than Iran or Turkey."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-30T21:00:00Z",
+  "youtube": {
+    "title": "Middle East Population, 1960 to 2025 #shorts",
+    "description": "The most populated countries in the Middle East from 1960 to 2025.\n\nData: World Bank, total population (SP.POP.TOTL). Countries shown: Bahrain, Egypt, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Oman, Qatar, Saudi Arabia, Syria, Turkey, UAE, Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East population",
+      "Egypt population",
+      "Iran",
+      "Turkey",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

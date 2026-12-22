@@ -7,7 +7,9 @@ Writes out/<slug>/<slug>.mp4.
 
 Config keys used here: "format" short (1080x1920, the default) or long (1920x1080); "unit" usd
 (the default), usd_small, people, percent or years; optional "min_population" to leave out countries
-below that population in a year (needs data/SP.POP.TOTL.json, which fetch_data.py then downloads).
+below that population in a year (needs data/SP.POP.TOTL.json, which fetch_data.py then downloads);
+optional "region" (a World Bank region name, e.g. "Sub-Saharan Africa") or "countries" (ISO3 codes)
+to show only those countries; optional "exclude" (ISO3 codes) to leave countries out.
 
 Timing: voice lines play one after another with GAP seconds between them. A line with a "year"
 starts when the race reaches that year; the race speed between those anchors is linear.
@@ -37,6 +39,7 @@ LAYOUTS = {
 }
 LEAD, GAP, TAIL = 0.8, 0.35, 1.8
 SMOOTH = 0.3  # how fast bars move to a new rank each frame
+TIE = 0.002  # values closer than this share of the leader's value count as tied
 
 BG = "#101216"
 TEXT = "#f2f1ec"
@@ -52,6 +55,10 @@ SHORT = {
     "Russian Federation": "Russia", "Korea, Rep.": "South Korea", "Iran, Islamic Rep.": "Iran",
     "Egypt, Arab Rep.": "Egypt", "Turkiye": "Turkey", "Venezuela, RB": "Venezuela",
     "Hong Kong SAR, China": "Hong Kong", "Viet Nam": "Vietnam", "Slovak Republic": "Slovakia",
+    "Congo, Dem. Rep.": "DR Congo", "Congo, Rep.": "Congo", "Yemen, Rep.": "Yemen",
+    "Syrian Arab Republic": "Syria", "Lao PDR": "Laos",
+    "Korea, Dem. People's Rep.": "North Korea", "Kyrgyz Republic": "Kyrgyzstan", "Gambia, The": "Gambia",
+    "Cote d'Ivoire": "Ivory Coast", "Czechia": "Czech Republic", "United Arab Emirates": "UAE",
 }
 
 for f in os.listdir("fonts"):
@@ -82,6 +89,21 @@ def fmt(v, unit):
     if unit == "years":
         return f"{v:.1f}"
     raise SystemExit(f"unknown unit {unit!r}")
+
+
+def keep_countries(cfg, values):
+    """values limited to the config's region or country list, minus its exclude list."""
+    values = {c: v for c, v in values.items() if c not in set(cfg.get("exclude", []))}
+    if cfg.get("countries"):
+        keep = set(cfg["countries"])
+    elif cfg.get("region"):
+        regions = {c["id"]: c["region"]["value"].strip() for c in json.load(open("data/countries.json"))[1]}
+        keep = {c for c, r in regions.items() if r == cfg["region"]}
+        if not keep:
+            raise SystemExit(f"no countries in region {cfg['region']!r}")
+    else:
+        return values
+    return {c: v for c, v in values.items() if c in keep}
 
 
 def population_filter(cfg):
@@ -130,6 +152,7 @@ def main():
     rate, durations = meta["rate"], meta["durations"]
     starts, anchors, total = timeline(cfg, durations)
     names, values = load(cfg["indicator"])
+    values = keep_countries(cfg, values)
     unit, big = cfg.get("unit", "usd"), population_filter(cfg)
     L = LAYOUTS[cfg.get("format", "short")]
     W, H = L["size"]
@@ -144,7 +167,7 @@ def main():
 
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=BG)
     ax = fig.add_axes(L["axes"], facecolor=BG)
-    color_of, pos, xmax = {}, {}, None
+    color_of, pos, xmax, prev_rank = {}, {}, None, {}
     video = f"out/{slug}/{slug}.mp4"
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}",
@@ -158,7 +181,11 @@ def main():
         y = min(max(year_at(t, anchors), cfg["first_year"]), cfg["last_year"])
         cur = {c: v for c in values if (v := value_at(values[c], y)) is not None
                and (big is None or c in big.get(int(y), ()))}
-        order = sorted(cur, key=lambda c: -cur[c])
+        # two countries swap only when the gap is more than TIE of the leader's value, so near-equal
+        # values do not flicker back and forth; ties keep the previous order
+        step = max(cur.values()) * TIE
+        order = sorted(cur, key=lambda c: (-round(cur[c] / step), prev_rank.get(c, n + 1)))
+        prev_rank = {c: i for i, c in enumerate(order)}
         target = {c: i for i, c in enumerate(order[: n + 1])}
         for c in list(pos):
             if c not in target:
@@ -191,15 +218,10 @@ def main():
                         fontsize=L["value"], weight="semibold", color=TEXT)
 
         fig.texts.clear()
-        head, _, years = cfg["title"].partition(",")
-        tx, ty, ts, tw = L["title"]
-        fig.text(tx, ty, wrap(head, tw), fontsize=ts, weight="bold", color=TEXT, va="top", linespacing=1.15)
-        fig.text(*L["years"][:2], years.strip(), fontsize=L["years"][2], weight="semibold", color=MUTED, va="top")
-        fig.text(*L["subtitle"][:2], cfg["subtitle"], fontsize=L["subtitle"][2], color=MUTED, va="top")
-        sx, sy, ss, sw = L["source"]
-        fig.text(sx, sy, wrap(cfg["source"], sw), fontsize=ss, color=MUTED, va="top", linespacing=1.4)
-        fig.text(*L["year"][:2], f"{int(y)}", fontsize=L["year"][2], weight="bold", color=TEXT, alpha=0.22,
-                 ha="right", va="bottom")
+        header(fig, cfg, L, H)
+        # the year sits behind the bars so it never covers a label
+        ax.text(0.995, 0.01, f"{int(y)}", transform=ax.transAxes, fontsize=L["year"][2], weight="bold",
+                color=TEXT, alpha=0.22, ha="right", va="bottom", zorder=0)
         cy, cs, cw = L["caption"][1], L["caption"][2], L["caption"][3]
         for i, s in enumerate(starts):
             if s <= t < s + durations[i] + GAP:
@@ -213,6 +235,28 @@ def main():
     ff.stdin.close()
     ff.wait()
     print(f"wrote {video} ({total:.1f}s)")
+
+
+def header(fig, cfg, L, H):
+    """Title, years, subtitle and source stacked from the top, each placed under the one before, so
+    a long title pushes the rest down instead of overlapping it. Fails when the stack would reach
+    the chart, so an overlong title is caught at render time, not by a viewer."""
+    head, _, years = cfg["title"].partition(",")
+    x, y, size, width = L["title"]
+    parts = [(wrap(head, width), size, "bold", TEXT, 1.15),
+             (years.strip(), L["years"][2], "semibold", MUTED, 1.15),
+             (cfg["subtitle"], L["subtitle"][2], "normal", MUTED, 1.15),
+             (wrap(cfg["source"], L["source"][3]), L["source"][2], "normal", MUTED, 1.4)]
+    for text, size, weight, color, spacing in parts:
+        if not text:
+            continue
+        fig.text(x, y, text, fontsize=size, weight=weight, color=color, va="top", linespacing=spacing)
+        lines = text.count("\n") + 1
+        y -= (size * 100 / 72) * (1 + (lines - 1) * spacing * 1.2 + 0.35) / H
+    chart_top = L["axes"][1] + L["axes"][3]
+    if y < chart_top:
+        raise SystemExit(f"header reaches the chart ({y:.3f} < {chart_top:.3f}): shorten the title, subtitle "
+                         "or source")
 
 
 def wrap(text, width):

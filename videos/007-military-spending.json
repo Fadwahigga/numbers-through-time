@@ -1,0 +1,60 @@
+{
+  "slug": "007-military-spending",
+  "format": "short",
+  "title": "The Biggest Military Budgets, 1995 to 2025",
+  "subtitle": "Military spending in US dollars of each year",
+  "indicator": "MS.MIL.XPND.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "exclude": [
+    "MMR"
+  ],
+  "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar left out (official exchange rate far from the market rate)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, the United States spent about three hundred billion dollars on its military, about six times more than anyone else."
+    },
+    {
+      "year": 1998,
+      "text": "Japan, France, Germany and the United Kingdom followed."
+    },
+    {
+      "year": 2004,
+      "text": "China passed Japan in 2006, and has been second every year since 2008."
+    },
+    {
+      "year": 2019,
+      "text": "After 2021, Russia's spending nearly tripled, from about sixty six billion to about one hundred and ninety billion dollars."
+    },
+    {
+      "year": 2022,
+      "text": "Ukraine's went from about seven billion to more than eighty billion."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the United States spends about nine hundred and fifty billion dollars, more than the next six countries combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-27T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Military Budgets, 1995 to 2025 #shorts",
+    "description": "The world's biggest military budgets from 1995 to 2025.\n\nData: World Bank, military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar is left out because its figures use an official exchange rate far from the market rate.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending",
+      "defense budget",
+      "US military",
+      "China military",
+      "Russia",
+      "SIPRI",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "013-europe-economies",
+  "format": "short",
+  "title": "The Biggest Economies in Europe, 1960 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Turkey not included. Russia appears from 1988",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Germany had the biggest economy in Europe, at about eighty five billion dollars, ahead of Britain and France."
+    },
+    {
+      "year": 1968,
+      "text": "Germany has stayed first every single year since."
+    },
+    {
+      "year": 1990,
+      "text": "Britain and France swapped second place several times."
+    },
+    {
+      "year": 2008,
+      "text": "Poland entered the top ten in 2008."
+    },
+    {
+      "year": 2011,
+      "text": "Russia passed Italy in 2012, fell back, and in 2025 is just ahead of it again."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Germany is at about five point one trillion dollars, and Poland at about one trillion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-30T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in Europe, 1960 to 2025 #shorts",
+    "description": "The biggest economies in Europe from 1960 to 2025.\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD). Not adjusted for inflation. Turkey not included; the World Bank has no series for the Soviet Union, so Russia appears from 1988.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe economy",
+      "Germany economy",
+      "UK economy",
+      "France economy",
+      "Poland",
+      "GDP",
+      "bar chart race"
+    ]
+  }
+}

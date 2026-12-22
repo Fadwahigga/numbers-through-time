@@ -1,0 +1,116 @@
+{
+  "slug": "003-africa-economies",
+  "format": "short",
+  "title": "The Biggest Economies in Africa, 1960 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, South Africa had the biggest economy in Africa, at about nine billion dollars."
+    },
+    {
+      "year": 1962,
+      "text": "Egypt and Nigeria were next, at about four billion each."
+    },
+    {
+      "year": 1979,
+      "text": "Then oil changed the race. In 1981, Nigeria took first place for the first time."
+    },
+    {
+      "year": 1990,
+      "text": "For more than forty years, South Africa and Nigeria kept swapping the top spot."
+    },
+    {
+      "year": 2012,
+      "text": "Nigeria led most years after 2012, and in 2019 its economy reached about six hundred and seventy billion dollars."
+    },
+    {
+      "year": 2021,
+      "text": "But its currency then lost much of its value, and in dollars the economy shrank by more than half."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, South Africa is first again, at about four hundred and fifty billion dollars, ahead of Egypt and Nigeria."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-25T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in Africa, 1960 to 2025 #shorts",
+    "description": "The biggest economies in Africa from 1960 to 2025: South Africa and Nigeria's long fight for first place.\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD). Not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa economy",
+      "biggest economies in Africa",
+      "Nigeria economy",
+      "South Africa economy",
+      "Egypt economy",
+      "GDP",
+      "bar chart race"
+    ]
+  }
+}

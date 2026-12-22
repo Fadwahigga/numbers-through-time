@@ -1,0 +1,57 @@
+{
+  "slug": "006-internet-users",
+  "format": "short",
+  "title": "Who Got Online First, 1995 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, the internet was new. Even in the United States, fewer than one in ten people used it."
+    },
+    {
+      "year": 1997,
+      "text": "Canada took the lead in 1999, and South Korea in 2003."
+    },
+    {
+      "year": 2007,
+      "text": "In 2009, the United Kingdom moved to the top."
+    },
+    {
+      "year": 2015,
+      "text": "South Korea came back to first place in 2017."
+    },
+    {
+      "year": 2019,
+      "text": "Then, in 2020, Saudi Arabia took the lead."
+    },
+    {
+      "year": 2024,
+      "text": "By 2024, almost everyone in Saudi Arabia, Malaysia and South Korea was online."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-26T21:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First, 1995 to 2024 #shorts",
+    "description": "Which large countries got online first? The share of people using the internet from 1995 to 2024, for countries with more than 20 million people.\n\nData: World Bank, individuals using the internet (IT.NET.USER.ZS).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users",
+      "internet history",
+      "South Korea internet",
+      "Saudi Arabia",
+      "technology",
+      "bar chart race"
+    ]
+  }
+}

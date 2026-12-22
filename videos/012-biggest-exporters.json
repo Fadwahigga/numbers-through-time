@@ -1,0 +1,56 @@
+{
+  "slug": "012-biggest-exporters",
+  "format": "short",
+  "title": "The Biggest Exporters, 1970 to 2024",
+  "subtitle": "Exports of goods and services, in US dollars",
+  "indicator": "NE.EXP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States sold the most to the rest of the world, about sixty billion dollars in goods and services."
+    },
+    {
+      "year": 1973,
+      "text": "Germany was second, ahead of Britain, France and Japan."
+    },
+    {
+      "year": 1995,
+      "text": "China entered the top ten in 1997."
+    },
+    {
+      "year": 2007,
+      "text": "In 2009, it passed Germany."
+    },
+    {
+      "year": 2011,
+      "text": "And in 2013, it passed the United States. Since 2017, China has been first every year."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China exports about three point eight trillion dollars a year, about six hundred billion more than the United States."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-29T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Exporters, 1970 to 2024 #shorts",
+    "description": "The world's biggest exporters from 1970 to 2024, and when China took first place.\n\nData: World Bank, exports of goods and services in current US dollars (NE.EXP.GNFS.CD). Not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest exporters",
+      "exports",
+      "trade",
+      "China exports",
+      "Germany",
+      "bar chart race"
+    ]
+  }
+}
