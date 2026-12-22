@@ -1,0 +1,6367 @@
+{
+ "indicators": {
+  "gdp": {
+   "code": "NY.GDP.MKTP.CD",
+   "unit": "usd",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Economies"
+  },
+  "gdppc": {
+   "code": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Richest Countries Per Person"
+  },
+  "pop": {
+   "code": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Most Populated Countries"
+  },
+  "urban": {
+   "code": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Urban Populations"
+  },
+  "urbanpct": {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Most Urbanized Countries"
+  },
+  "old": {
+   "code": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Oldest Populations"
+  },
+  "life": {
+   "code": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Longest Lives"
+  },
+  "exports": {
+   "code": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Exporters"
+  },
+  "imports": {
+   "code": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Importers"
+  },
+  "reserves": {
+   "code": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Reserves"
+  },
+  "manuf": {
+   "code": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Manufacturers"
+  },
+  "agri": {
+   "code": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Farm Economies"
+  },
+  "remit": {
+   "code": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Most Money Sent Home"
+  },
+  "tourists": {
+   "code": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "per_person_or_share": false,
+   "phrase": "Most Visited Countries"
+  },
+  "tourmoney": {
+   "code": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "per_person_or_share": false,
+   "phrase": "Biggest Tourism Earners"
+  },
+  "power": {
+   "code": "EG.ELC.ACCS.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Access to Electricity"
+  },
+  "co2": {
+   "code": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest CO2 Emitters"
+  },
+  "forest": {
+   "code": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Most Forest"
+  },
+  "mobile": {
+   "code": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Most Mobile Phones"
+  },
+  "internet": {
+   "code": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Who Got Online First"
+  },
+  "broadband": {
+   "code": "IT.NET.BBND",
+   "unit": "count",
+   "first_year": 2002,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Most Broadband Connections"
+  },
+  "patents": {
+   "code": "IP.PAT.RESD",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Most Patent Applications"
+  },
+  "science": {
+   "code": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "per_person_or_share": false,
+   "phrase": "Most Science Papers"
+  },
+  "air": {
+   "code": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "per_person_or_share": false,
+   "phrase": "Most Air Passengers"
+  },
+  "army": {
+   "code": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "per_person_or_share": false,
+   "phrase": "Biggest Armed Forces"
+  },
+  "military": {
+   "code": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Military Budgets"
+  },
+  "grain": {
+   "code": "AG.PRD.CREL.MT",
+   "unit": "tons",
+   "first_year": 1961,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Grain Producers"
+  },
+  "labor": {
+   "code": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Workforces"
+  },
+  "density": {
+   "code": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Most Crowded Countries"
+  }
+ },
+ "scope_names": {
+  "world": "the World",
+  "africa": "Africa",
+  "asia": "Asia",
+  "europe": "Europe",
+  "latam": "Latin America",
+  "mideast": "the Middle East",
+  "gulf": "the Gulf",
+  "seasia": "Southeast Asia",
+  "southasia": "South Asia"
+ },
+ "shorts": [
+  {
+   "slug": "015-urban-world",
+   "format": "short",
+   "topic": "The Biggest Urban Populations",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2026-12-31T15:00:00Z"
+  },
+  {
+   "slug": "016-urbanpct-world",
+   "format": "short",
+   "topic": "The Most Urbanized Countries",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2026-12-31T21:00:00Z",
+   "min_population": 20000000
+  },
+  {
+   "slug": "017-old-world",
+   "format": "short",
+   "topic": "The Oldest Populations",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-01T15:00:00Z",
+   "min_population": 20000000
+  },
+  {
+   "slug": "018-imports-world",
+   "format": "short",
+   "topic": "The Biggest Importers",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-01-01T21:00:00Z"
+  },
+  {
+   "slug": "019-reserves-world",
+   "format": "short",
+   "topic": "The Biggest Reserves",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-02T15:00:00Z"
+  },
+  {
+   "slug": "020-manuf-world",
+   "format": "short",
+   "topic": "The Biggest Manufacturers",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-02T21:00:00Z"
+  },
+  {
+   "slug": "021-agri-world",
+   "format": "short",
+   "topic": "The Biggest Farm Economies",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-03T15:00:00Z"
+  },
+  {
+   "slug": "022-remit-world",
+   "format": "short",
+   "topic": "The Most Money Sent Home",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-03T21:00:00Z"
+  },
+  {
+   "slug": "023-tourists-world",
+   "format": "short",
+   "topic": "The Most Visited Countries",
+   "indicator": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "world",
+   "publish_at": "2027-01-04T15:00:00Z"
+  },
+  {
+   "slug": "024-tourmoney-world",
+   "format": "short",
+   "topic": "The Biggest Tourism Earners",
+   "indicator": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "world",
+   "publish_at": "2027-01-04T21:00:00Z"
+  },
+  {
+   "slug": "025-co2-world",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-01-05T15:00:00Z"
+  },
+  {
+   "slug": "026-forest-world",
+   "format": "short",
+   "topic": "The Most Forest",
+   "indicator": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-05T21:00:00Z"
+  },
+  {
+   "slug": "027-mobile-world",
+   "format": "short",
+   "topic": "The Most Mobile Phones",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-06T15:00:00Z"
+  },
+  {
+   "slug": "028-broadband-world",
+   "format": "short",
+   "topic": "The Most Broadband Connections",
+   "indicator": "IT.NET.BBND",
+   "unit": "count",
+   "first_year": 2002,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-06T21:00:00Z"
+  },
+  {
+   "slug": "029-patents-world",
+   "format": "short",
+   "topic": "The Most Patent Applications",
+   "indicator": "IP.PAT.RESD",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-01-07T15:00:00Z"
+  },
+  {
+   "slug": "030-science-world",
+   "format": "short",
+   "topic": "The Most Science Papers",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-01-07T21:00:00Z"
+  },
+  {
+   "slug": "031-air-world",
+   "format": "short",
+   "topic": "The Most Air Passengers",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-01-08T15:00:00Z"
+  },
+  {
+   "slug": "032-army-world",
+   "format": "short",
+   "topic": "The Biggest Armed Forces",
+   "indicator": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "scope": "world",
+   "publish_at": "2027-01-08T21:00:00Z"
+  },
+  {
+   "slug": "033-grain-world",
+   "format": "short",
+   "topic": "The Biggest Grain Producers",
+   "indicator": "AG.PRD.CREL.MT",
+   "unit": "tons",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-01-09T15:00:00Z"
+  },
+  {
+   "slug": "034-labor-world",
+   "format": "short",
+   "topic": "The Biggest Workforces",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-01-09T21:00:00Z"
+  },
+  {
+   "slug": "035-density-world",
+   "format": "short",
+   "topic": "The Most Crowded Countries",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-01-10T15:00:00Z",
+   "min_population": 20000000
+  },
+  {
+   "slug": "036-gdppc-asia",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in Asia",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-10T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "037-pop-asia",
+   "format": "short",
+   "topic": "The Most Populated Countries in Asia",
+   "indicator": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-11T15:00:00Z"
+  },
+  {
+   "slug": "038-urban-asia",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in Asia",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-11T21:00:00Z"
+  },
+  {
+   "slug": "039-urbanpct-asia",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in Asia",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-12T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "040-old-asia",
+   "format": "short",
+   "topic": "The Oldest Populations in Asia",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-12T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "041-life-asia",
+   "format": "short",
+   "topic": "The Longest Lives in Asia",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-13T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "042-exports-asia",
+   "format": "short",
+   "topic": "The Biggest Exporters in Asia",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-13T21:00:00Z"
+  },
+  {
+   "slug": "043-imports-asia",
+   "format": "short",
+   "topic": "The Biggest Importers in Asia",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-14T15:00:00Z"
+  },
+  {
+   "slug": "044-reserves-asia",
+   "format": "short",
+   "topic": "The Biggest Reserves in Asia",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-14T21:00:00Z"
+  },
+  {
+   "slug": "045-manuf-asia",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in Asia",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-15T15:00:00Z"
+  },
+  {
+   "slug": "046-agri-asia",
+   "format": "short",
+   "topic": "The Biggest Farm Economies in Asia",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-15T21:00:00Z"
+  },
+  {
+   "slug": "047-remit-asia",
+   "format": "short",
+   "topic": "The Most Money Sent Home in Asia",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-16T15:00:00Z"
+  },
+  {
+   "slug": "048-tourists-asia",
+   "format": "short",
+   "topic": "The Most Visited Countries in Asia",
+   "indicator": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "asia",
+   "publish_at": "2027-01-16T21:00:00Z"
+  },
+  {
+   "slug": "049-tourmoney-asia",
+   "format": "short",
+   "topic": "The Biggest Tourism Earners in Asia",
+   "indicator": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "asia",
+   "publish_at": "2027-01-17T15:00:00Z"
+  },
+  {
+   "slug": "050-power-asia",
+   "format": "short",
+   "topic": "The Access to Electricity in Asia",
+   "indicator": "EG.ELC.ACCS.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-17T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "051-co2-asia",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in Asia",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-18T15:00:00Z"
+  },
+  {
+   "slug": "052-forest-asia",
+   "format": "short",
+   "topic": "The Most Forest in Asia",
+   "indicator": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-18T21:00:00Z"
+  },
+  {
+   "slug": "053-mobile-asia",
+   "format": "short",
+   "topic": "The Most Mobile Phones in Asia",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-19T15:00:00Z"
+  },
+  {
+   "slug": "054-internet-asia",
+   "format": "short",
+   "topic": "The Who Got Online First in Asia",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-19T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "055-broadband-asia",
+   "format": "short",
+   "topic": "The Most Broadband Connections in Asia",
+   "indicator": "IT.NET.BBND",
+   "unit": "count",
+   "first_year": 2002,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-20T15:00:00Z"
+  },
+  {
+   "slug": "056-patents-asia",
+   "format": "short",
+   "topic": "The Most Patent Applications in Asia",
+   "indicator": "IP.PAT.RESD",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-20T21:00:00Z"
+  },
+  {
+   "slug": "057-science-asia",
+   "format": "short",
+   "topic": "The Most Science Papers in Asia",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-01-21T15:00:00Z"
+  },
+  {
+   "slug": "058-air-asia",
+   "format": "short",
+   "topic": "The Most Air Passengers in Asia",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-01-21T21:00:00Z"
+  },
+  {
+   "slug": "059-army-asia",
+   "format": "short",
+   "topic": "The Biggest Armed Forces in Asia",
+   "indicator": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "scope": "asia",
+   "publish_at": "2027-01-22T15:00:00Z"
+  },
+  {
+   "slug": "060-military-asia",
+   "format": "short",
+   "topic": "The Biggest Military Budgets in Asia",
+   "indicator": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-22T21:00:00Z"
+  },
+  {
+   "slug": "061-grain-asia",
+   "format": "short",
+   "topic": "The Biggest Grain Producers in Asia",
+   "indicator": "AG.PRD.CREL.MT",
+   "unit": "tons",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-23T15:00:00Z"
+  },
+  {
+   "slug": "062-labor-asia",
+   "format": "short",
+   "topic": "The Biggest Workforces in Asia",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-01-23T21:00:00Z"
+  },
+  {
+   "slug": "063-density-asia",
+   "format": "short",
+   "topic": "The Most Crowded Countries in Asia",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-01-24T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "064-gdppc-africa",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in Africa",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-24T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "065-urban-africa",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in Africa",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-25T15:00:00Z"
+  },
+  {
+   "slug": "066-urbanpct-africa",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in Africa",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-25T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "067-old-africa",
+   "format": "short",
+   "topic": "The Oldest Populations in Africa",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-26T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "068-life-africa",
+   "format": "short",
+   "topic": "The Longest Lives in Africa",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-01-26T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "069-exports-africa",
+   "format": "short",
+   "topic": "The Biggest Exporters in Africa",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-01-27T15:00:00Z"
+  },
+  {
+   "slug": "070-imports-africa",
+   "format": "short",
+   "topic": "The Biggest Importers in Africa",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-01-27T21:00:00Z"
+  },
+  {
+   "slug": "071-reserves-africa",
+   "format": "short",
+   "topic": "The Biggest Reserves in Africa",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-28T15:00:00Z"
+  },
+  {
+   "slug": "072-manuf-africa",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in Africa",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-28T21:00:00Z"
+  },
+  {
+   "slug": "073-agri-africa",
+   "format": "short",
+   "topic": "The Biggest Farm Economies in Africa",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-29T15:00:00Z"
+  },
+  {
+   "slug": "074-remit-africa",
+   "format": "short",
+   "topic": "The Most Money Sent Home in Africa",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-29T21:00:00Z"
+  },
+  {
+   "slug": "075-power-africa",
+   "format": "short",
+   "topic": "The Access to Electricity in Africa",
+   "indicator": "EG.ELC.ACCS.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-01-30T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "076-co2-africa",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in Africa",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-01-30T21:00:00Z"
+  },
+  {
+   "slug": "077-forest-africa",
+   "format": "short",
+   "topic": "The Most Forest in Africa",
+   "indicator": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-31T15:00:00Z"
+  },
+  {
+   "slug": "078-mobile-africa",
+   "format": "short",
+   "topic": "The Most Mobile Phones in Africa",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-01-31T21:00:00Z"
+  },
+  {
+   "slug": "079-internet-africa",
+   "format": "short",
+   "topic": "The Who Got Online First in Africa",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-01T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "080-science-africa",
+   "format": "short",
+   "topic": "The Most Science Papers in Africa",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-02-01T21:00:00Z"
+  },
+  {
+   "slug": "081-air-africa",
+   "format": "short",
+   "topic": "The Most Air Passengers in Africa",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-02-02T15:00:00Z"
+  },
+  {
+   "slug": "082-army-africa",
+   "format": "short",
+   "topic": "The Biggest Armed Forces in Africa",
+   "indicator": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "scope": "africa",
+   "publish_at": "2027-02-02T21:00:00Z"
+  },
+  {
+   "slug": "083-military-africa",
+   "format": "short",
+   "topic": "The Biggest Military Budgets in Africa",
+   "indicator": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-02-03T15:00:00Z"
+  },
+  {
+   "slug": "084-grain-africa",
+   "format": "short",
+   "topic": "The Biggest Grain Producers in Africa",
+   "indicator": "AG.PRD.CREL.MT",
+   "unit": "tons",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-03T21:00:00Z"
+  },
+  {
+   "slug": "085-labor-africa",
+   "format": "short",
+   "topic": "The Biggest Workforces in Africa",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-02-04T15:00:00Z"
+  },
+  {
+   "slug": "086-density-africa",
+   "format": "short",
+   "topic": "The Most Crowded Countries in Africa",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-04T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "087-gdppc-europe",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in Europe",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-05T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "088-pop-europe",
+   "format": "short",
+   "topic": "The Most Populated Countries in Europe",
+   "indicator": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-05T21:00:00Z"
+  },
+  {
+   "slug": "089-urban-europe",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in Europe",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-06T15:00:00Z"
+  },
+  {
+   "slug": "090-urbanpct-europe",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in Europe",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-06T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "091-old-europe",
+   "format": "short",
+   "topic": "The Oldest Populations in Europe",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-07T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "092-life-europe",
+   "format": "short",
+   "topic": "The Longest Lives in Europe",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-07T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "093-exports-europe",
+   "format": "short",
+   "topic": "The Biggest Exporters in Europe",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-08T15:00:00Z"
+  },
+  {
+   "slug": "094-imports-europe",
+   "format": "short",
+   "topic": "The Biggest Importers in Europe",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-08T21:00:00Z"
+  },
+  {
+   "slug": "095-reserves-europe",
+   "format": "short",
+   "topic": "The Biggest Reserves in Europe",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-09T15:00:00Z"
+  },
+  {
+   "slug": "096-manuf-europe",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in Europe",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-09T21:00:00Z"
+  },
+  {
+   "slug": "097-agri-europe",
+   "format": "short",
+   "topic": "The Biggest Farm Economies in Europe",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-10T15:00:00Z"
+  },
+  {
+   "slug": "098-tourists-europe",
+   "format": "short",
+   "topic": "The Most Visited Countries in Europe",
+   "indicator": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "europe",
+   "publish_at": "2027-02-10T21:00:00Z"
+  },
+  {
+   "slug": "099-tourmoney-europe",
+   "format": "short",
+   "topic": "The Biggest Tourism Earners in Europe",
+   "indicator": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "europe",
+   "publish_at": "2027-02-11T15:00:00Z"
+  },
+  {
+   "slug": "100-co2-europe",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in Europe",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-11T21:00:00Z"
+  },
+  {
+   "slug": "101-forest-europe",
+   "format": "short",
+   "topic": "The Most Forest in Europe",
+   "indicator": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-12T15:00:00Z"
+  },
+  {
+   "slug": "102-mobile-europe",
+   "format": "short",
+   "topic": "The Most Mobile Phones in Europe",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-12T21:00:00Z"
+  },
+  {
+   "slug": "103-internet-europe",
+   "format": "short",
+   "topic": "The Who Got Online First in Europe",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-13T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "104-broadband-europe",
+   "format": "short",
+   "topic": "The Most Broadband Connections in Europe",
+   "indicator": "IT.NET.BBND",
+   "unit": "count",
+   "first_year": 2002,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-13T21:00:00Z"
+  },
+  {
+   "slug": "105-patents-europe",
+   "format": "short",
+   "topic": "The Most Patent Applications in Europe",
+   "indicator": "IP.PAT.RESD",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-14T15:00:00Z"
+  },
+  {
+   "slug": "106-science-europe",
+   "format": "short",
+   "topic": "The Most Science Papers in Europe",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-02-14T21:00:00Z"
+  },
+  {
+   "slug": "107-air-europe",
+   "format": "short",
+   "topic": "The Most Air Passengers in Europe",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-02-15T15:00:00Z"
+  },
+  {
+   "slug": "108-army-europe",
+   "format": "short",
+   "topic": "The Biggest Armed Forces in Europe",
+   "indicator": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "scope": "europe",
+   "publish_at": "2027-02-15T21:00:00Z"
+  },
+  {
+   "slug": "109-military-europe",
+   "format": "short",
+   "topic": "The Biggest Military Budgets in Europe",
+   "indicator": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-16T15:00:00Z"
+  },
+  {
+   "slug": "110-grain-europe",
+   "format": "short",
+   "topic": "The Biggest Grain Producers in Europe",
+   "indicator": "AG.PRD.CREL.MT",
+   "unit": "tons",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-16T21:00:00Z"
+  },
+  {
+   "slug": "111-labor-europe",
+   "format": "short",
+   "topic": "The Biggest Workforces in Europe",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-17T15:00:00Z"
+  },
+  {
+   "slug": "112-density-europe",
+   "format": "short",
+   "topic": "The Most Crowded Countries in Europe",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-17T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "113-gdppc-latam",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in Latin America",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-18T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "114-pop-latam",
+   "format": "short",
+   "topic": "The Most Populated Countries in Latin America",
+   "indicator": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-18T21:00:00Z"
+  },
+  {
+   "slug": "115-urban-latam",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in Latin America",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-19T15:00:00Z"
+  },
+  {
+   "slug": "116-urbanpct-latam",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in Latin America",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-19T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "117-old-latam",
+   "format": "short",
+   "topic": "The Oldest Populations in Latin America",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-20T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "118-life-latam",
+   "format": "short",
+   "topic": "The Longest Lives in Latin America",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-20T21:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "119-exports-latam",
+   "format": "short",
+   "topic": "The Biggest Exporters in Latin America",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-21T15:00:00Z"
+  },
+  {
+   "slug": "120-imports-latam",
+   "format": "short",
+   "topic": "The Biggest Importers in Latin America",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-21T21:00:00Z"
+  },
+  {
+   "slug": "121-reserves-latam",
+   "format": "short",
+   "topic": "The Biggest Reserves in Latin America",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-22T15:00:00Z"
+  },
+  {
+   "slug": "122-manuf-latam",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in Latin America",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-22T21:00:00Z"
+  },
+  {
+   "slug": "123-agri-latam",
+   "format": "short",
+   "topic": "The Biggest Farm Economies in Latin America",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-23T15:00:00Z"
+  },
+  {
+   "slug": "124-remit-latam",
+   "format": "short",
+   "topic": "The Most Money Sent Home in Latin America",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-23T21:00:00Z"
+  },
+  {
+   "slug": "125-tourists-latam",
+   "format": "short",
+   "topic": "The Most Visited Countries in Latin America",
+   "indicator": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "latam",
+   "publish_at": "2027-02-24T15:00:00Z"
+  },
+  {
+   "slug": "126-tourmoney-latam",
+   "format": "short",
+   "topic": "The Biggest Tourism Earners in Latin America",
+   "indicator": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "latam",
+   "publish_at": "2027-02-24T21:00:00Z"
+  },
+  {
+   "slug": "127-power-latam",
+   "format": "short",
+   "topic": "The Access to Electricity in Latin America",
+   "indicator": "EG.ELC.ACCS.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-25T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "128-co2-latam",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in Latin America",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-25T21:00:00Z"
+  },
+  {
+   "slug": "129-forest-latam",
+   "format": "short",
+   "topic": "The Most Forest in Latin America",
+   "indicator": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-26T15:00:00Z"
+  },
+  {
+   "slug": "130-mobile-latam",
+   "format": "short",
+   "topic": "The Most Mobile Phones in Latin America",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-26T21:00:00Z"
+  },
+  {
+   "slug": "131-internet-latam",
+   "format": "short",
+   "topic": "The Who Got Online First in Latin America",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-27T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "132-broadband-latam",
+   "format": "short",
+   "topic": "The Most Broadband Connections in Latin America",
+   "indicator": "IT.NET.BBND",
+   "unit": "count",
+   "first_year": 2002,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-27T21:00:00Z"
+  },
+  {
+   "slug": "133-science-latam",
+   "format": "short",
+   "topic": "The Most Science Papers in Latin America",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-02-28T15:00:00Z"
+  },
+  {
+   "slug": "134-air-latam",
+   "format": "short",
+   "topic": "The Most Air Passengers in Latin America",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-02-28T21:00:00Z"
+  },
+  {
+   "slug": "135-army-latam",
+   "format": "short",
+   "topic": "The Biggest Armed Forces in Latin America",
+   "indicator": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "scope": "latam",
+   "publish_at": "2027-03-01T15:00:00Z"
+  },
+  {
+   "slug": "136-military-latam",
+   "format": "short",
+   "topic": "The Biggest Military Budgets in Latin America",
+   "indicator": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-03-01T21:00:00Z"
+  },
+  {
+   "slug": "137-grain-latam",
+   "format": "short",
+   "topic": "The Biggest Grain Producers in Latin America",
+   "indicator": "AG.PRD.CREL.MT",
+   "unit": "tons",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-03-02T15:00:00Z"
+  },
+  {
+   "slug": "138-labor-latam",
+   "format": "short",
+   "topic": "The Biggest Workforces in Latin America",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-03-02T21:00:00Z"
+  },
+  {
+   "slug": "139-density-latam",
+   "format": "short",
+   "topic": "The Most Crowded Countries in Latin America",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-03-03T15:00:00Z",
+   "min_population": 5000000
+  },
+  {
+   "slug": "140-gdppc-mideast",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in the Middle East",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-03T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "141-urban-mideast",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in the Middle East",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-04T15:00:00Z"
+  },
+  {
+   "slug": "142-urbanpct-mideast",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in the Middle East",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-04T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "143-old-mideast",
+   "format": "short",
+   "topic": "The Oldest Populations in the Middle East",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-05T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "144-life-mideast",
+   "format": "short",
+   "topic": "The Longest Lives in the Middle East",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-05T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "145-exports-mideast",
+   "format": "short",
+   "topic": "The Biggest Exporters in the Middle East",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-06T15:00:00Z"
+  },
+  {
+   "slug": "146-imports-mideast",
+   "format": "short",
+   "topic": "The Biggest Importers in the Middle East",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-06T21:00:00Z"
+  },
+  {
+   "slug": "147-reserves-mideast",
+   "format": "short",
+   "topic": "The Biggest Reserves in the Middle East",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-07T15:00:00Z"
+  },
+  {
+   "slug": "148-manuf-mideast",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in the Middle East",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-07T21:00:00Z"
+  },
+  {
+   "slug": "149-agri-mideast",
+   "format": "short",
+   "topic": "The Biggest Farm Economies in the Middle East",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-08T15:00:00Z"
+  },
+  {
+   "slug": "150-remit-mideast",
+   "format": "short",
+   "topic": "The Most Money Sent Home in the Middle East",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-08T21:00:00Z"
+  },
+  {
+   "slug": "151-tourists-mideast",
+   "format": "short",
+   "topic": "The Most Visited Countries in the Middle East",
+   "indicator": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "mideast",
+   "publish_at": "2027-03-09T15:00:00Z"
+  },
+  {
+   "slug": "152-tourmoney-mideast",
+   "format": "short",
+   "topic": "The Biggest Tourism Earners in the Middle East",
+   "indicator": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "mideast",
+   "publish_at": "2027-03-09T21:00:00Z"
+  },
+  {
+   "slug": "153-power-mideast",
+   "format": "short",
+   "topic": "The Access to Electricity in the Middle East",
+   "indicator": "EG.ELC.ACCS.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-10T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "154-co2-mideast",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in the Middle East",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-10T21:00:00Z"
+  },
+  {
+   "slug": "155-mobile-mideast",
+   "format": "short",
+   "topic": "The Most Mobile Phones in the Middle East",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-11T15:00:00Z"
+  },
+  {
+   "slug": "156-internet-mideast",
+   "format": "short",
+   "topic": "The Who Got Online First in the Middle East",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-11T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "157-broadband-mideast",
+   "format": "short",
+   "topic": "The Most Broadband Connections in the Middle East",
+   "indicator": "IT.NET.BBND",
+   "unit": "count",
+   "first_year": 2002,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-12T15:00:00Z"
+  },
+  {
+   "slug": "158-science-mideast",
+   "format": "short",
+   "topic": "The Most Science Papers in the Middle East",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-03-12T21:00:00Z"
+  },
+  {
+   "slug": "159-air-mideast",
+   "format": "short",
+   "topic": "The Most Air Passengers in the Middle East",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-03-13T15:00:00Z"
+  },
+  {
+   "slug": "160-army-mideast",
+   "format": "short",
+   "topic": "The Biggest Armed Forces in the Middle East",
+   "indicator": "MS.MIL.TOTL.P1",
+   "unit": "count",
+   "first_year": 1985,
+   "last_year": 2020,
+   "scope": "mideast",
+   "publish_at": "2027-03-13T21:00:00Z"
+  },
+  {
+   "slug": "161-military-mideast",
+   "format": "short",
+   "topic": "The Biggest Military Budgets in the Middle East",
+   "indicator": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-14T15:00:00Z"
+  },
+  {
+   "slug": "162-labor-mideast",
+   "format": "short",
+   "topic": "The Biggest Workforces in the Middle East",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-14T21:00:00Z"
+  },
+  {
+   "slug": "163-density-mideast",
+   "format": "short",
+   "topic": "The Most Crowded Countries in the Middle East",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-15T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "164-gdp-gulf",
+   "format": "short",
+   "topic": "The Biggest Economies in the Gulf",
+   "indicator": "NY.GDP.MKTP.CD",
+   "unit": "usd",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-15T21:00:00Z"
+  },
+  {
+   "slug": "165-gdppc-gulf",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in the Gulf",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-16T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "166-pop-gulf",
+   "format": "short",
+   "topic": "The Most Populated Countries in the Gulf",
+   "indicator": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-16T21:00:00Z"
+  },
+  {
+   "slug": "167-urban-gulf",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in the Gulf",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-17T15:00:00Z"
+  },
+  {
+   "slug": "168-urbanpct-gulf",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in the Gulf",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-17T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "169-old-gulf",
+   "format": "short",
+   "topic": "The Oldest Populations in the Gulf",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-18T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "170-life-gulf",
+   "format": "short",
+   "topic": "The Longest Lives in the Gulf",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-18T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "171-exports-gulf",
+   "format": "short",
+   "topic": "The Biggest Exporters in the Gulf",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-19T15:00:00Z"
+  },
+  {
+   "slug": "172-imports-gulf",
+   "format": "short",
+   "topic": "The Biggest Importers in the Gulf",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-19T21:00:00Z"
+  },
+  {
+   "slug": "173-reserves-gulf",
+   "format": "short",
+   "topic": "The Biggest Reserves in the Gulf",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-20T15:00:00Z"
+  },
+  {
+   "slug": "174-manuf-gulf",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in the Gulf",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-20T21:00:00Z"
+  },
+  {
+   "slug": "175-co2-gulf",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in the Gulf",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-21T15:00:00Z"
+  },
+  {
+   "slug": "176-mobile-gulf",
+   "format": "short",
+   "topic": "The Most Mobile Phones in the Gulf",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-21T21:00:00Z"
+  },
+  {
+   "slug": "177-internet-gulf",
+   "format": "short",
+   "topic": "The Who Got Online First in the Gulf",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
+   "first_year": 1995,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-22T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "178-air-gulf",
+   "format": "short",
+   "topic": "The Most Air Passengers in the Gulf",
+   "indicator": "IS.AIR.PSGR",
+   "unit": "count",
+   "first_year": 1970,
+   "last_year": 2023,
+   "scope": "gulf",
+   "publish_at": "2027-03-22T21:00:00Z"
+  },
+  {
+   "slug": "179-military-gulf",
+   "format": "short",
+   "topic": "The Biggest Military Budgets in the Gulf",
+   "indicator": "MS.MIL.XPND.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-23T15:00:00Z"
+  },
+  {
+   "slug": "180-labor-gulf",
+   "format": "short",
+   "topic": "The Biggest Workforces in the Gulf",
+   "indicator": "SL.TLF.TOTL.IN",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-23T21:00:00Z"
+  },
+  {
+   "slug": "181-density-gulf",
+   "format": "short",
+   "topic": "The Most Crowded Countries in the Gulf",
+   "indicator": "EN.POP.DNST",
+   "unit": "density",
+   "first_year": 1961,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-24T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "182-gdp-seasia",
+   "format": "short",
+   "topic": "The Biggest Economies in Southeast Asia",
+   "indicator": "NY.GDP.MKTP.CD",
+   "unit": "usd",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-24T21:00:00Z"
+  },
+  {
+   "slug": "183-gdppc-seasia",
+   "format": "short",
+   "topic": "The Richest Countries Per Person in Southeast Asia",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-25T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "184-pop-seasia",
+   "format": "short",
+   "topic": "The Most Populated Countries in Southeast Asia",
+   "indicator": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-25T21:00:00Z"
+  },
+  {
+   "slug": "185-urban-seasia",
+   "format": "short",
+   "topic": "The Biggest Urban Populations in Southeast Asia",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-26T15:00:00Z"
+  },
+  {
+   "slug": "186-urbanpct-seasia",
+   "format": "short",
+   "topic": "The Most Urbanized Countries in Southeast Asia",
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-26T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "187-old-seasia",
+   "format": "short",
+   "topic": "The Oldest Populations in Southeast Asia",
+   "indicator": "SP.POP.65UP.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-27T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "188-life-seasia",
+   "format": "short",
+   "topic": "The Longest Lives in Southeast Asia",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-27T21:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "189-exports-seasia",
+   "format": "short",
+   "topic": "The Biggest Exporters in Southeast Asia",
+   "indicator": "NE.EXP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-28T15:00:00Z"
+  },
+  {
+   "slug": "190-imports-seasia",
+   "format": "short",
+   "topic": "The Biggest Importers in Southeast Asia",
+   "indicator": "NE.IMP.GNFS.CD",
+   "unit": "usd",
+   "first_year": 1974,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-28T21:00:00Z"
+  },
+  {
+   "slug": "191-reserves-seasia",
+   "format": "short",
+   "topic": "The Biggest Reserves in Southeast Asia",
+   "indicator": "FI.RES.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-29T15:00:00Z"
+  },
+  {
+   "slug": "192-manuf-seasia",
+   "format": "short",
+   "topic": "The Biggest Manufacturers in Southeast Asia",
+   "indicator": "NV.IND.MANF.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-29T21:00:00Z"
+  },
+  {
+   "slug": "193-agri-seasia",
+   "format": "short",
+   "topic": "The Biggest Farm Economies in Southeast Asia",
+   "indicator": "NV.AGR.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-30T15:00:00Z"
+  },
+  {
+   "slug": "194-remit-seasia",
+   "format": "short",
+   "topic": "The Most Money Sent Home in Southeast Asia",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-30T21:00:00Z"
+  },
+  {
+   "slug": "195-tourists-seasia",
+   "format": "short",
+   "topic": "The Most Visited Countries in Southeast Asia",
+   "indicator": "ST.INT.ARVL",
+   "unit": "count",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "seasia",
+   "publish_at": "2027-03-31T15:00:00Z"
+  },
+  {
+   "slug": "196-tourmoney-seasia",
+   "format": "short",
+   "topic": "The Biggest Tourism Earners in Southeast Asia",
+   "indicator": "ST.INT.RCPT.CD",
+   "unit": "usd",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "seasia",
+   "publish_at": "2027-03-31T21:00:00Z"
+  },
+  {
+   "slug": "197-power-seasia",
+   "format": "short",
+   "topic": "The Access to Electricity in Southeast Asia",
+   "indicator": "EG.ELC.ACCS.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-04-01T15:00:00Z",
+   "min_population": 1000000
+  },
+  {
+   "slug": "198-co2-seasia",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters in Southeast Asia",
+   "indicator": "EN.GHG.CO2.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-04-01T21:00:00Z"
+  },
+  {
+   "slug": "199-forest-seasia",
+   "format": "short",
+   "topic": "The Most Forest in Southeast Asia",
+   "indicator": "AG.LND.FRST.K2",
+   "unit": "km2",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-04-02T15:00:00Z"
+  },
+  {
+   "slug": "200-mobile-seasia",
+   "format": "short",
+   "topic": "The Most Mobile Phones in Southeast Asia",
+   "indicator": "IT.CEL.SETS",
+   "unit": "count",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-04-02T21:00:00Z"
+  }
+ ],
+ "longs": [
+  {
+   "slug": "L001",
+   "format": "long",
+   "publish_at": "2026-12-26T14:00:00Z",
+   "theme": "Biggest Economies: around the world",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "gdp",
+     "asia"
+    ],
+    [
+     "gdp",
+     "africa"
+    ],
+    [
+     "gdp",
+     "europe"
+    ],
+    [
+     "gdp",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L002",
+   "format": "long",
+   "publish_at": "2027-01-02T14:00:00Z",
+   "theme": "Most Populated Countries: around the world",
+   "chapters": [
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "pop",
+     "asia"
+    ],
+    [
+     "pop",
+     "africa"
+    ],
+    [
+     "pop",
+     "europe"
+    ],
+    [
+     "pop",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L003",
+   "format": "long",
+   "publish_at": "2027-01-09T14:00:00Z",
+   "theme": "Longest Lives: around the world",
+   "chapters": [
+    [
+     "life",
+     "world"
+    ],
+    [
+     "life",
+     "asia"
+    ],
+    [
+     "life",
+     "africa"
+    ],
+    [
+     "life",
+     "europe"
+    ],
+    [
+     "life",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L004",
+   "format": "long",
+   "publish_at": "2027-01-16T14:00:00Z",
+   "theme": "Biggest Exporters: around the world",
+   "chapters": [
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "exports",
+     "asia"
+    ],
+    [
+     "exports",
+     "africa"
+    ],
+    [
+     "exports",
+     "europe"
+    ],
+    [
+     "exports",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L005",
+   "format": "long",
+   "publish_at": "2027-01-23T14:00:00Z",
+   "theme": "Biggest Military Budgets: around the world",
+   "chapters": [
+    [
+     "military",
+     "world"
+    ],
+    [
+     "military",
+     "asia"
+    ],
+    [
+     "military",
+     "africa"
+    ],
+    [
+     "military",
+     "europe"
+    ],
+    [
+     "military",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L006",
+   "format": "long",
+   "publish_at": "2027-01-30T14:00:00Z",
+   "theme": "Biggest CO2 Emitters: around the world",
+   "chapters": [
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "co2",
+     "asia"
+    ],
+    [
+     "co2",
+     "africa"
+    ],
+    [
+     "co2",
+     "europe"
+    ],
+    [
+     "co2",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L007",
+   "format": "long",
+   "publish_at": "2027-02-06T14:00:00Z",
+   "theme": "Who Got Online First: around the world",
+   "chapters": [
+    [
+     "internet",
+     "world"
+    ],
+    [
+     "internet",
+     "asia"
+    ],
+    [
+     "internet",
+     "africa"
+    ],
+    [
+     "internet",
+     "europe"
+    ],
+    [
+     "internet",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L008",
+   "format": "long",
+   "publish_at": "2027-02-13T14:00:00Z",
+   "theme": "Richest Countries Per Person: around the world",
+   "chapters": [
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "gdppc",
+     "asia"
+    ],
+    [
+     "gdppc",
+     "africa"
+    ],
+    [
+     "gdppc",
+     "europe"
+    ],
+    [
+     "gdppc",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L009",
+   "format": "long",
+   "publish_at": "2027-02-20T14:00:00Z",
+   "theme": "Biggest Urban Populations: around the world",
+   "chapters": [
+    [
+     "urban",
+     "world"
+    ],
+    [
+     "urban",
+     "asia"
+    ],
+    [
+     "urban",
+     "africa"
+    ],
+    [
+     "urban",
+     "europe"
+    ],
+    [
+     "urban",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L010",
+   "format": "long",
+   "publish_at": "2027-02-27T14:00:00Z",
+   "theme": "Oldest Populations: around the world",
+   "chapters": [
+    [
+     "old",
+     "world"
+    ],
+    [
+     "old",
+     "asia"
+    ],
+    [
+     "old",
+     "africa"
+    ],
+    [
+     "old",
+     "europe"
+    ],
+    [
+     "old",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L011",
+   "format": "long",
+   "publish_at": "2027-03-06T14:00:00Z",
+   "theme": "Biggest Manufacturers: around the world",
+   "chapters": [
+    [
+     "manuf",
+     "world"
+    ],
+    [
+     "manuf",
+     "asia"
+    ],
+    [
+     "manuf",
+     "africa"
+    ],
+    [
+     "manuf",
+     "europe"
+    ],
+    [
+     "manuf",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L012",
+   "format": "long",
+   "publish_at": "2027-03-13T14:00:00Z",
+   "theme": "Most Mobile Phones: around the world",
+   "chapters": [
+    [
+     "mobile",
+     "world"
+    ],
+    [
+     "mobile",
+     "asia"
+    ],
+    [
+     "mobile",
+     "africa"
+    ],
+    [
+     "mobile",
+     "europe"
+    ],
+    [
+     "mobile",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L013",
+   "format": "long",
+   "publish_at": "2027-03-20T14:00:00Z",
+   "theme": "Most Air Passengers: around the world",
+   "chapters": [
+    [
+     "air",
+     "world"
+    ],
+    [
+     "air",
+     "asia"
+    ],
+    [
+     "air",
+     "africa"
+    ],
+    [
+     "air",
+     "europe"
+    ],
+    [
+     "air",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L014",
+   "format": "long",
+   "publish_at": "2027-03-27T14:00:00Z",
+   "theme": "Most Money Sent Home: around the world",
+   "chapters": [
+    [
+     "remit",
+     "world"
+    ],
+    [
+     "remit",
+     "asia"
+    ],
+    [
+     "remit",
+     "africa"
+    ],
+    [
+     "remit",
+     "latam"
+    ],
+    [
+     "remit",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L015",
+   "format": "long",
+   "publish_at": "2027-04-03T14:00:00Z",
+   "theme": "Biggest Grain Producers: around the world",
+   "chapters": [
+    [
+     "grain",
+     "world"
+    ],
+    [
+     "grain",
+     "asia"
+    ],
+    [
+     "grain",
+     "africa"
+    ],
+    [
+     "grain",
+     "europe"
+    ],
+    [
+     "grain",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L016",
+   "format": "long",
+   "publish_at": "2027-04-10T14:00:00Z",
+   "theme": "Biggest Reserves: around the world",
+   "chapters": [
+    [
+     "reserves",
+     "world"
+    ],
+    [
+     "reserves",
+     "asia"
+    ],
+    [
+     "reserves",
+     "africa"
+    ],
+    [
+     "reserves",
+     "europe"
+    ],
+    [
+     "reserves",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L017",
+   "format": "long",
+   "publish_at": "2027-04-17T14:00:00Z",
+   "theme": "Biggest Importers: around the world",
+   "chapters": [
+    [
+     "imports",
+     "world"
+    ],
+    [
+     "imports",
+     "asia"
+    ],
+    [
+     "imports",
+     "africa"
+    ],
+    [
+     "imports",
+     "europe"
+    ],
+    [
+     "imports",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L018",
+   "format": "long",
+   "publish_at": "2027-04-24T14:00:00Z",
+   "theme": "Biggest Workforces: around the world",
+   "chapters": [
+    [
+     "labor",
+     "world"
+    ],
+    [
+     "labor",
+     "asia"
+    ],
+    [
+     "labor",
+     "africa"
+    ],
+    [
+     "labor",
+     "europe"
+    ],
+    [
+     "labor",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L019",
+   "format": "long",
+   "publish_at": "2027-05-01T14:00:00Z",
+   "theme": "Biggest Farm Economies: around the world",
+   "chapters": [
+    [
+     "agri",
+     "world"
+    ],
+    [
+     "agri",
+     "asia"
+    ],
+    [
+     "agri",
+     "africa"
+    ],
+    [
+     "agri",
+     "europe"
+    ],
+    [
+     "agri",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L020",
+   "format": "long",
+   "publish_at": "2027-05-08T14:00:00Z",
+   "theme": "Most Visited Countries: around the world",
+   "chapters": [
+    [
+     "tourists",
+     "world"
+    ],
+    [
+     "tourists",
+     "asia"
+    ],
+    [
+     "tourists",
+     "europe"
+    ],
+    [
+     "tourists",
+     "latam"
+    ],
+    [
+     "tourists",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L021",
+   "format": "long",
+   "publish_at": "2027-05-15T14:00:00Z",
+   "theme": "Africa in data",
+   "chapters": [
+    [
+     "gdp",
+     "africa"
+    ],
+    [
+     "pop",
+     "africa"
+    ],
+    [
+     "life",
+     "africa"
+    ],
+    [
+     "internet",
+     "africa"
+    ],
+    [
+     "co2",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L022",
+   "format": "long",
+   "publish_at": "2027-05-22T14:00:00Z",
+   "theme": "Africa in data",
+   "chapters": [
+    [
+     "exports",
+     "africa"
+    ],
+    [
+     "manuf",
+     "africa"
+    ],
+    [
+     "urban",
+     "africa"
+    ],
+    [
+     "mobile",
+     "africa"
+    ],
+    [
+     "military",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L023",
+   "format": "long",
+   "publish_at": "2027-05-29T14:00:00Z",
+   "theme": "Africa in data",
+   "chapters": [
+    [
+     "gdppc",
+     "africa"
+    ],
+    [
+     "old",
+     "africa"
+    ],
+    [
+     "air",
+     "africa"
+    ],
+    [
+     "grain",
+     "africa"
+    ],
+    [
+     "reserves",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L024",
+   "format": "long",
+   "publish_at": "2027-06-05T14:00:00Z",
+   "theme": "Asia in data",
+   "chapters": [
+    [
+     "gdp",
+     "asia"
+    ],
+    [
+     "pop",
+     "asia"
+    ],
+    [
+     "life",
+     "asia"
+    ],
+    [
+     "internet",
+     "asia"
+    ],
+    [
+     "co2",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L025",
+   "format": "long",
+   "publish_at": "2027-06-12T14:00:00Z",
+   "theme": "Asia in data",
+   "chapters": [
+    [
+     "exports",
+     "asia"
+    ],
+    [
+     "manuf",
+     "asia"
+    ],
+    [
+     "urban",
+     "asia"
+    ],
+    [
+     "mobile",
+     "asia"
+    ],
+    [
+     "military",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L026",
+   "format": "long",
+   "publish_at": "2027-06-19T14:00:00Z",
+   "theme": "Asia in data",
+   "chapters": [
+    [
+     "gdppc",
+     "asia"
+    ],
+    [
+     "old",
+     "asia"
+    ],
+    [
+     "air",
+     "asia"
+    ],
+    [
+     "grain",
+     "asia"
+    ],
+    [
+     "reserves",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L027",
+   "format": "long",
+   "publish_at": "2027-06-26T14:00:00Z",
+   "theme": "Europe in data",
+   "chapters": [
+    [
+     "gdp",
+     "europe"
+    ],
+    [
+     "pop",
+     "europe"
+    ],
+    [
+     "life",
+     "europe"
+    ],
+    [
+     "internet",
+     "europe"
+    ],
+    [
+     "co2",
+     "europe"
+    ]
+   ]
+  },
+  {
+   "slug": "L028",
+   "format": "long",
+   "publish_at": "2027-07-03T14:00:00Z",
+   "theme": "Europe in data",
+   "chapters": [
+    [
+     "exports",
+     "europe"
+    ],
+    [
+     "manuf",
+     "europe"
+    ],
+    [
+     "urban",
+     "europe"
+    ],
+    [
+     "mobile",
+     "europe"
+    ],
+    [
+     "military",
+     "europe"
+    ]
+   ]
+  },
+  {
+   "slug": "L029",
+   "format": "long",
+   "publish_at": "2027-07-10T14:00:00Z",
+   "theme": "Europe in data",
+   "chapters": [
+    [
+     "gdppc",
+     "europe"
+    ],
+    [
+     "old",
+     "europe"
+    ],
+    [
+     "air",
+     "europe"
+    ],
+    [
+     "grain",
+     "europe"
+    ],
+    [
+     "reserves",
+     "europe"
+    ]
+   ]
+  },
+  {
+   "slug": "L030",
+   "format": "long",
+   "publish_at": "2027-07-17T14:00:00Z",
+   "theme": "Latin America in data",
+   "chapters": [
+    [
+     "gdp",
+     "latam"
+    ],
+    [
+     "pop",
+     "latam"
+    ],
+    [
+     "life",
+     "latam"
+    ],
+    [
+     "internet",
+     "latam"
+    ],
+    [
+     "co2",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L031",
+   "format": "long",
+   "publish_at": "2027-07-24T14:00:00Z",
+   "theme": "Latin America in data",
+   "chapters": [
+    [
+     "exports",
+     "latam"
+    ],
+    [
+     "manuf",
+     "latam"
+    ],
+    [
+     "urban",
+     "latam"
+    ],
+    [
+     "mobile",
+     "latam"
+    ],
+    [
+     "military",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L032",
+   "format": "long",
+   "publish_at": "2027-07-31T14:00:00Z",
+   "theme": "Latin America in data",
+   "chapters": [
+    [
+     "gdppc",
+     "latam"
+    ],
+    [
+     "old",
+     "latam"
+    ],
+    [
+     "air",
+     "latam"
+    ],
+    [
+     "grain",
+     "latam"
+    ],
+    [
+     "reserves",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L033",
+   "format": "long",
+   "publish_at": "2027-08-07T14:00:00Z",
+   "theme": "The Middle East in data",
+   "chapters": [
+    [
+     "gdp",
+     "mideast"
+    ],
+    [
+     "pop",
+     "mideast"
+    ],
+    [
+     "life",
+     "mideast"
+    ],
+    [
+     "internet",
+     "mideast"
+    ],
+    [
+     "co2",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L034",
+   "format": "long",
+   "publish_at": "2027-08-14T14:00:00Z",
+   "theme": "The Middle East in data",
+   "chapters": [
+    [
+     "exports",
+     "mideast"
+    ],
+    [
+     "manuf",
+     "mideast"
+    ],
+    [
+     "urban",
+     "mideast"
+    ],
+    [
+     "mobile",
+     "mideast"
+    ],
+    [
+     "military",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L035",
+   "format": "long",
+   "publish_at": "2027-08-21T14:00:00Z",
+   "theme": "The Middle East in data",
+   "chapters": [
+    [
+     "gdppc",
+     "mideast"
+    ],
+    [
+     "old",
+     "mideast"
+    ],
+    [
+     "air",
+     "mideast"
+    ],
+    [
+     "reserves",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L036",
+   "format": "long",
+   "publish_at": "2027-08-28T14:00:00Z",
+   "theme": "The Gulf in data",
+   "chapters": [
+    [
+     "gdp",
+     "gulf"
+    ],
+    [
+     "pop",
+     "gulf"
+    ],
+    [
+     "life",
+     "gulf"
+    ],
+    [
+     "internet",
+     "gulf"
+    ],
+    [
+     "co2",
+     "gulf"
+    ]
+   ]
+  },
+  {
+   "slug": "L037",
+   "format": "long",
+   "publish_at": "2027-09-04T14:00:00Z",
+   "theme": "The Gulf in data",
+   "chapters": [
+    [
+     "exports",
+     "gulf"
+    ],
+    [
+     "manuf",
+     "gulf"
+    ],
+    [
+     "urban",
+     "gulf"
+    ],
+    [
+     "mobile",
+     "gulf"
+    ],
+    [
+     "military",
+     "gulf"
+    ]
+   ]
+  },
+  {
+   "slug": "L038",
+   "format": "long",
+   "publish_at": "2027-09-11T14:00:00Z",
+   "theme": "The Gulf in data",
+   "chapters": [
+    [
+     "gdppc",
+     "gulf"
+    ],
+    [
+     "old",
+     "gulf"
+    ],
+    [
+     "air",
+     "gulf"
+    ],
+    [
+     "reserves",
+     "gulf"
+    ]
+   ]
+  },
+  {
+   "slug": "L039",
+   "format": "long",
+   "publish_at": "2027-09-18T14:00:00Z",
+   "theme": "Southeast Asia in data",
+   "chapters": [
+    [
+     "gdp",
+     "seasia"
+    ],
+    [
+     "pop",
+     "seasia"
+    ],
+    [
+     "life",
+     "seasia"
+    ],
+    [
+     "internet",
+     "seasia"
+    ],
+    [
+     "co2",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L040",
+   "format": "long",
+   "publish_at": "2027-09-25T14:00:00Z",
+   "theme": "Southeast Asia in data",
+   "chapters": [
+    [
+     "exports",
+     "seasia"
+    ],
+    [
+     "manuf",
+     "seasia"
+    ],
+    [
+     "urban",
+     "seasia"
+    ],
+    [
+     "mobile",
+     "seasia"
+    ],
+    [
+     "military",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L041",
+   "format": "long",
+   "publish_at": "2027-10-02T14:00:00Z",
+   "theme": "Southeast Asia in data",
+   "chapters": [
+    [
+     "gdppc",
+     "seasia"
+    ],
+    [
+     "old",
+     "seasia"
+    ],
+    [
+     "air",
+     "seasia"
+    ],
+    [
+     "grain",
+     "seasia"
+    ],
+    [
+     "reserves",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L042",
+   "format": "long",
+   "publish_at": "2027-10-09T14:00:00Z",
+   "theme": "South Asia in data",
+   "chapters": [
+    [
+     "gdp",
+     "southasia"
+    ],
+    [
+     "pop",
+     "southasia"
+    ],
+    [
+     "life",
+     "southasia"
+    ],
+    [
+     "internet",
+     "southasia"
+    ],
+    [
+     "co2",
+     "southasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L043",
+   "format": "long",
+   "publish_at": "2027-10-16T14:00:00Z",
+   "theme": "South Asia in data",
+   "chapters": [
+    [
+     "exports",
+     "southasia"
+    ],
+    [
+     "manuf",
+     "southasia"
+    ],
+    [
+     "urban",
+     "southasia"
+    ],
+    [
+     "mobile",
+     "southasia"
+    ],
+    [
+     "military",
+     "southasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L044",
+   "format": "long",
+   "publish_at": "2027-10-23T14:00:00Z",
+   "theme": "South Asia in data",
+   "chapters": [
+    [
+     "gdppc",
+     "southasia"
+    ],
+    [
+     "old",
+     "southasia"
+    ],
+    [
+     "air",
+     "southasia"
+    ],
+    [
+     "grain",
+     "southasia"
+    ],
+    [
+     "reserves",
+     "southasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L045",
+   "format": "long",
+   "publish_at": "2027-10-30T14:00:00Z",
+   "theme": "focus:CHN",
+   "focus_country": "CHN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L046",
+   "format": "long",
+   "publish_at": "2027-11-06T14:00:00Z",
+   "theme": "focus:IND",
+   "focus_country": "IND",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L047",
+   "format": "long",
+   "publish_at": "2027-11-13T14:00:00Z",
+   "theme": "focus:USA",
+   "focus_country": "USA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L048",
+   "format": "long",
+   "publish_at": "2027-11-20T14:00:00Z",
+   "theme": "focus:JPN",
+   "focus_country": "JPN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L049",
+   "format": "long",
+   "publish_at": "2027-11-27T14:00:00Z",
+   "theme": "focus:DEU",
+   "focus_country": "DEU",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L050",
+   "format": "long",
+   "publish_at": "2027-12-04T14:00:00Z",
+   "theme": "focus:GBR",
+   "focus_country": "GBR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L051",
+   "format": "long",
+   "publish_at": "2027-12-11T14:00:00Z",
+   "theme": "focus:FRA",
+   "focus_country": "FRA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L052",
+   "format": "long",
+   "publish_at": "2027-12-18T14:00:00Z",
+   "theme": "focus:BRA",
+   "focus_country": "BRA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L053",
+   "format": "long",
+   "publish_at": "2027-12-25T14:00:00Z",
+   "theme": "focus:NGA",
+   "focus_country": "NGA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L054",
+   "format": "long",
+   "publish_at": "2028-01-01T14:00:00Z",
+   "theme": "focus:SAU",
+   "focus_country": "SAU",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L055",
+   "format": "long",
+   "publish_at": "2028-01-08T14:00:00Z",
+   "theme": "focus:TUR",
+   "focus_country": "TUR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L056",
+   "format": "long",
+   "publish_at": "2028-01-15T14:00:00Z",
+   "theme": "focus:EGY",
+   "focus_country": "EGY",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L057",
+   "format": "long",
+   "publish_at": "2028-01-22T14:00:00Z",
+   "theme": "focus:IDN",
+   "focus_country": "IDN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L058",
+   "format": "long",
+   "publish_at": "2028-01-29T14:00:00Z",
+   "theme": "focus:KOR",
+   "focus_country": "KOR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L059",
+   "format": "long",
+   "publish_at": "2028-02-05T14:00:00Z",
+   "theme": "focus:RUS",
+   "focus_country": "RUS",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L060",
+   "format": "long",
+   "publish_at": "2028-02-12T14:00:00Z",
+   "theme": "focus:MEX",
+   "focus_country": "MEX",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L061",
+   "format": "long",
+   "publish_at": "2028-02-19T14:00:00Z",
+   "theme": "focus:PAK",
+   "focus_country": "PAK",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L062",
+   "format": "long",
+   "publish_at": "2028-02-26T14:00:00Z",
+   "theme": "focus:BGD",
+   "focus_country": "BGD",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L063",
+   "format": "long",
+   "publish_at": "2028-03-04T14:00:00Z",
+   "theme": "focus:ETH",
+   "focus_country": "ETH",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L064",
+   "format": "long",
+   "publish_at": "2028-03-11T14:00:00Z",
+   "theme": "focus:ZAF",
+   "focus_country": "ZAF",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L065",
+   "format": "long",
+   "publish_at": "2028-03-18T14:00:00Z",
+   "theme": "focus:IRN",
+   "focus_country": "IRN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L066",
+   "format": "long",
+   "publish_at": "2028-03-25T14:00:00Z",
+   "theme": "focus:VNM",
+   "focus_country": "VNM",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L067",
+   "format": "long",
+   "publish_at": "2028-04-01T14:00:00Z",
+   "theme": "focus:ARE",
+   "focus_country": "ARE",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L068",
+   "format": "long",
+   "publish_at": "2028-04-08T14:00:00Z",
+   "theme": "focus:ITA",
+   "focus_country": "ITA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L069",
+   "format": "long",
+   "publish_at": "2028-04-15T14:00:00Z",
+   "theme": "focus:ESP",
+   "focus_country": "ESP",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L070",
+   "format": "long",
+   "publish_at": "2028-04-22T14:00:00Z",
+   "theme": "focus:CAN",
+   "focus_country": "CAN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L071",
+   "format": "long",
+   "publish_at": "2028-04-29T14:00:00Z",
+   "theme": "focus:AUS",
+   "focus_country": "AUS",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L072",
+   "format": "long",
+   "publish_at": "2028-05-06T14:00:00Z",
+   "theme": "focus:ARG",
+   "focus_country": "ARG",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L073",
+   "format": "long",
+   "publish_at": "2028-05-13T14:00:00Z",
+   "theme": "focus:POL",
+   "focus_country": "POL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L074",
+   "format": "long",
+   "publish_at": "2028-05-20T14:00:00Z",
+   "theme": "focus:PHL",
+   "focus_country": "PHL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L075",
+   "format": "long",
+   "publish_at": "2028-05-27T14:00:00Z",
+   "theme": "focus:THA",
+   "focus_country": "THA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L076",
+   "format": "long",
+   "publish_at": "2028-06-03T14:00:00Z",
+   "theme": "focus:MYS",
+   "focus_country": "MYS",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L077",
+   "format": "long",
+   "publish_at": "2028-06-10T14:00:00Z",
+   "theme": "focus:KEN",
+   "focus_country": "KEN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L078",
+   "format": "long",
+   "publish_at": "2028-06-17T14:00:00Z",
+   "theme": "focus:DZA",
+   "focus_country": "DZA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L079",
+   "format": "long",
+   "publish_at": "2028-06-24T14:00:00Z",
+   "theme": "focus:MAR",
+   "focus_country": "MAR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L080",
+   "format": "long",
+   "publish_at": "2028-07-01T14:00:00Z",
+   "theme": "focus:QAT",
+   "focus_country": "QAT",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L081",
+   "format": "long",
+   "publish_at": "2028-07-08T14:00:00Z",
+   "theme": "focus:ISR",
+   "focus_country": "ISR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L082",
+   "format": "long",
+   "publish_at": "2028-07-15T14:00:00Z",
+   "theme": "focus:IRQ",
+   "focus_country": "IRQ",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L083",
+   "format": "long",
+   "publish_at": "2028-07-22T14:00:00Z",
+   "theme": "focus:CHL",
+   "focus_country": "CHL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L084",
+   "format": "long",
+   "publish_at": "2028-07-29T14:00:00Z",
+   "theme": "focus:COL",
+   "focus_country": "COL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L085",
+   "format": "long",
+   "publish_at": "2028-08-05T14:00:00Z",
+   "theme": "era:1960-1990",
+   "era": [
+    1960,
+    1990
+   ],
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "military",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L086",
+   "format": "long",
+   "publish_at": "2028-08-12T14:00:00Z",
+   "theme": "era:1960-1990",
+   "era": [
+    1960,
+    1990
+   ],
+   "chapters": [
+    [
+     "life",
+     "world"
+    ],
+    [
+     "urban",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "mobile",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L087",
+   "format": "long",
+   "publish_at": "2028-08-19T14:00:00Z",
+   "theme": "era:1990-2010",
+   "era": [
+    1990,
+    2010
+   ],
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "military",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L088",
+   "format": "long",
+   "publish_at": "2028-08-26T14:00:00Z",
+   "theme": "era:1990-2010",
+   "era": [
+    1990,
+    2010
+   ],
+   "chapters": [
+    [
+     "life",
+     "world"
+    ],
+    [
+     "urban",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "mobile",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L089",
+   "format": "long",
+   "publish_at": "2028-09-02T14:00:00Z",
+   "theme": "era:2010-2025",
+   "era": [
+    2010,
+    2025
+   ],
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "exports",
+     "world"
+    ],
+    [
+     "military",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L090",
+   "format": "long",
+   "publish_at": "2028-09-09T14:00:00Z",
+   "theme": "era:2010-2025",
+   "era": [
+    2010,
+    2025
+   ],
+   "chapters": [
+    [
+     "life",
+     "world"
+    ],
+    [
+     "urban",
+     "world"
+    ],
+    [
+     "co2",
+     "world"
+    ],
+    [
+     "mobile",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L091",
+   "format": "long",
+   "publish_at": "2028-09-16T14:00:00Z",
+   "theme": "Biggest Economies: the regions",
+   "chapters": [
+    [
+     "gdp",
+     "gulf"
+    ],
+    [
+     "gdp",
+     "seasia"
+    ],
+    [
+     "gdp",
+     "southasia"
+    ],
+    [
+     "gdp",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L092",
+   "format": "long",
+   "publish_at": "2028-09-23T14:00:00Z",
+   "theme": "Most Populated Countries: the regions",
+   "chapters": [
+    [
+     "pop",
+     "gulf"
+    ],
+    [
+     "pop",
+     "seasia"
+    ],
+    [
+     "pop",
+     "southasia"
+    ],
+    [
+     "pop",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L093",
+   "format": "long",
+   "publish_at": "2028-09-30T14:00:00Z",
+   "theme": "Biggest Exporters: the regions",
+   "chapters": [
+    [
+     "exports",
+     "gulf"
+    ],
+    [
+     "exports",
+     "seasia"
+    ],
+    [
+     "exports",
+     "southasia"
+    ],
+    [
+     "exports",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L094",
+   "format": "long",
+   "publish_at": "2028-10-07T14:00:00Z",
+   "theme": "Biggest CO2 Emitters: the regions",
+   "chapters": [
+    [
+     "co2",
+     "gulf"
+    ],
+    [
+     "co2",
+     "seasia"
+    ],
+    [
+     "co2",
+     "southasia"
+    ],
+    [
+     "co2",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L095",
+   "format": "long",
+   "publish_at": "2028-10-14T14:00:00Z",
+   "theme": "Biggest Military Budgets: the regions",
+   "chapters": [
+    [
+     "military",
+     "gulf"
+    ],
+    [
+     "military",
+     "seasia"
+    ],
+    [
+     "military",
+     "southasia"
+    ],
+    [
+     "military",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L096",
+   "format": "long",
+   "publish_at": "2028-10-21T14:00:00Z",
+   "theme": "Richest Countries Per Person: the regions",
+   "chapters": [
+    [
+     "gdppc",
+     "gulf"
+    ],
+    [
+     "gdppc",
+     "seasia"
+    ],
+    [
+     "gdppc",
+     "southasia"
+    ],
+    [
+     "gdppc",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L097",
+   "format": "long",
+   "publish_at": "2028-10-28T14:00:00Z",
+   "theme": "Who Got Online First: the regions",
+   "chapters": [
+    [
+     "internet",
+     "gulf"
+    ],
+    [
+     "internet",
+     "seasia"
+    ],
+    [
+     "internet",
+     "southasia"
+    ],
+    [
+     "internet",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L098",
+   "format": "long",
+   "publish_at": "2028-11-04T14:00:00Z",
+   "theme": "Biggest Manufacturers: the regions",
+   "chapters": [
+    [
+     "manuf",
+     "gulf"
+    ],
+    [
+     "manuf",
+     "seasia"
+    ],
+    [
+     "manuf",
+     "southasia"
+    ],
+    [
+     "manuf",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L099",
+   "format": "long",
+   "publish_at": "2028-11-11T14:00:00Z",
+   "theme": "Biggest Urban Populations: the regions",
+   "chapters": [
+    [
+     "urban",
+     "gulf"
+    ],
+    [
+     "urban",
+     "seasia"
+    ],
+    [
+     "urban",
+     "southasia"
+    ],
+    [
+     "urban",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L100",
+   "format": "long",
+   "publish_at": "2028-11-18T14:00:00Z",
+   "theme": "Most Air Passengers: the regions",
+   "chapters": [
+    [
+     "air",
+     "gulf"
+    ],
+    [
+     "air",
+     "seasia"
+    ],
+    [
+     "air",
+     "southasia"
+    ],
+    [
+     "air",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L101",
+   "format": "long",
+   "publish_at": "2028-11-25T14:00:00Z",
+   "theme": "focus:NLD",
+   "focus_country": "NLD",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L102",
+   "format": "long",
+   "publish_at": "2028-12-02T14:00:00Z",
+   "theme": "focus:CHE",
+   "focus_country": "CHE",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L103",
+   "format": "long",
+   "publish_at": "2028-12-09T14:00:00Z",
+   "theme": "focus:SWE",
+   "focus_country": "SWE",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L104",
+   "format": "long",
+   "publish_at": "2028-12-16T14:00:00Z",
+   "theme": "focus:NOR",
+   "focus_country": "NOR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L105",
+   "format": "long",
+   "publish_at": "2028-12-23T14:00:00Z",
+   "theme": "focus:BEL",
+   "focus_country": "BEL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L106",
+   "format": "long",
+   "publish_at": "2028-12-30T14:00:00Z",
+   "theme": "focus:AUT",
+   "focus_country": "AUT",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L107",
+   "format": "long",
+   "publish_at": "2029-01-06T14:00:00Z",
+   "theme": "focus:IRL",
+   "focus_country": "IRL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L108",
+   "format": "long",
+   "publish_at": "2029-01-13T14:00:00Z",
+   "theme": "focus:PRT",
+   "focus_country": "PRT",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L109",
+   "format": "long",
+   "publish_at": "2029-01-20T14:00:00Z",
+   "theme": "focus:GRC",
+   "focus_country": "GRC",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L110",
+   "format": "long",
+   "publish_at": "2029-01-27T14:00:00Z",
+   "theme": "focus:UKR",
+   "focus_country": "UKR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L111",
+   "format": "long",
+   "publish_at": "2029-02-03T14:00:00Z",
+   "theme": "focus:KAZ",
+   "focus_country": "KAZ",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L112",
+   "format": "long",
+   "publish_at": "2029-02-10T14:00:00Z",
+   "theme": "focus:UZB",
+   "focus_country": "UZB",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L113",
+   "format": "long",
+   "publish_at": "2029-02-17T14:00:00Z",
+   "theme": "focus:LKA",
+   "focus_country": "LKA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L114",
+   "format": "long",
+   "publish_at": "2029-02-24T14:00:00Z",
+   "theme": "focus:NPL",
+   "focus_country": "NPL",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L115",
+   "format": "long",
+   "publish_at": "2029-03-03T14:00:00Z",
+   "theme": "focus:MMR",
+   "focus_country": "MMR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L116",
+   "format": "long",
+   "publish_at": "2029-03-10T14:00:00Z",
+   "theme": "focus:KHM",
+   "focus_country": "KHM",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L117",
+   "format": "long",
+   "publish_at": "2029-03-17T14:00:00Z",
+   "theme": "focus:PER",
+   "focus_country": "PER",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L118",
+   "format": "long",
+   "publish_at": "2029-03-24T14:00:00Z",
+   "theme": "focus:VEN",
+   "focus_country": "VEN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L119",
+   "format": "long",
+   "publish_at": "2029-03-31T14:00:00Z",
+   "theme": "focus:ECU",
+   "focus_country": "ECU",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L120",
+   "format": "long",
+   "publish_at": "2029-04-07T14:00:00Z",
+   "theme": "focus:GHA",
+   "focus_country": "GHA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L121",
+   "format": "long",
+   "publish_at": "2029-04-14T14:00:00Z",
+   "theme": "focus:TZA",
+   "focus_country": "TZA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L122",
+   "format": "long",
+   "publish_at": "2029-04-21T14:00:00Z",
+   "theme": "focus:UGA",
+   "focus_country": "UGA",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L123",
+   "format": "long",
+   "publish_at": "2029-04-28T14:00:00Z",
+   "theme": "focus:AGO",
+   "focus_country": "AGO",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L124",
+   "format": "long",
+   "publish_at": "2029-05-05T14:00:00Z",
+   "theme": "focus:SDN",
+   "focus_country": "SDN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L125",
+   "format": "long",
+   "publish_at": "2029-05-12T14:00:00Z",
+   "theme": "focus:KWT",
+   "focus_country": "KWT",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L126",
+   "format": "long",
+   "publish_at": "2029-05-19T14:00:00Z",
+   "theme": "focus:OMN",
+   "focus_country": "OMN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L127",
+   "format": "long",
+   "publish_at": "2029-05-26T14:00:00Z",
+   "theme": "focus:JOR",
+   "focus_country": "JOR",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L128",
+   "format": "long",
+   "publish_at": "2029-06-02T14:00:00Z",
+   "theme": "focus:LBN",
+   "focus_country": "LBN",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L129",
+   "format": "long",
+   "publish_at": "2029-06-09T14:00:00Z",
+   "theme": "focus:SGP",
+   "focus_country": "SGP",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L130",
+   "format": "long",
+   "publish_at": "2029-06-16T14:00:00Z",
+   "theme": "focus:HKG",
+   "focus_country": "HKG",
+   "chapters": [
+    [
+     "gdp",
+     "world"
+    ],
+    [
+     "pop",
+     "world"
+    ],
+    [
+     "gdppc",
+     "world"
+    ],
+    [
+     "life",
+     "world"
+    ]
+   ]
+  },
+  {
+   "slug": "L131",
+   "format": "long",
+   "publish_at": "2029-06-23T14:00:00Z",
+   "theme": "versus:asia:africa",
+   "chapters": [
+    [
+     "gdp",
+     "asia"
+    ],
+    [
+     "gdp",
+     "africa"
+    ],
+    [
+     "pop",
+     "asia"
+    ],
+    [
+     "pop",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L132",
+   "format": "long",
+   "publish_at": "2029-06-30T14:00:00Z",
+   "theme": "versus:asia:africa",
+   "chapters": [
+    [
+     "exports",
+     "asia"
+    ],
+    [
+     "exports",
+     "africa"
+    ],
+    [
+     "co2",
+     "asia"
+    ],
+    [
+     "co2",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L133",
+   "format": "long",
+   "publish_at": "2029-07-07T14:00:00Z",
+   "theme": "versus:europe:asia",
+   "chapters": [
+    [
+     "gdp",
+     "europe"
+    ],
+    [
+     "gdp",
+     "asia"
+    ],
+    [
+     "pop",
+     "europe"
+    ],
+    [
+     "pop",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L134",
+   "format": "long",
+   "publish_at": "2029-07-14T14:00:00Z",
+   "theme": "versus:europe:asia",
+   "chapters": [
+    [
+     "exports",
+     "europe"
+    ],
+    [
+     "exports",
+     "asia"
+    ],
+    [
+     "co2",
+     "europe"
+    ],
+    [
+     "co2",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L135",
+   "format": "long",
+   "publish_at": "2029-07-21T14:00:00Z",
+   "theme": "versus:latam:africa",
+   "chapters": [
+    [
+     "gdp",
+     "latam"
+    ],
+    [
+     "gdp",
+     "africa"
+    ],
+    [
+     "pop",
+     "latam"
+    ],
+    [
+     "pop",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L136",
+   "format": "long",
+   "publish_at": "2029-07-28T14:00:00Z",
+   "theme": "versus:latam:africa",
+   "chapters": [
+    [
+     "exports",
+     "latam"
+    ],
+    [
+     "exports",
+     "africa"
+    ],
+    [
+     "co2",
+     "latam"
+    ],
+    [
+     "co2",
+     "africa"
+    ]
+   ]
+  },
+  {
+   "slug": "L137",
+   "format": "long",
+   "publish_at": "2029-08-04T14:00:00Z",
+   "theme": "versus:mideast:asia",
+   "chapters": [
+    [
+     "gdp",
+     "mideast"
+    ],
+    [
+     "gdp",
+     "asia"
+    ],
+    [
+     "pop",
+     "mideast"
+    ],
+    [
+     "pop",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L138",
+   "format": "long",
+   "publish_at": "2029-08-11T14:00:00Z",
+   "theme": "versus:mideast:asia",
+   "chapters": [
+    [
+     "exports",
+     "mideast"
+    ],
+    [
+     "exports",
+     "asia"
+    ],
+    [
+     "co2",
+     "mideast"
+    ],
+    [
+     "co2",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L139",
+   "format": "long",
+   "publish_at": "2029-08-18T14:00:00Z",
+   "theme": "versus:europe:latam",
+   "chapters": [
+    [
+     "gdp",
+     "europe"
+    ],
+    [
+     "gdp",
+     "latam"
+    ],
+    [
+     "pop",
+     "europe"
+    ],
+    [
+     "pop",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L140",
+   "format": "long",
+   "publish_at": "2029-08-25T14:00:00Z",
+   "theme": "versus:europe:latam",
+   "chapters": [
+    [
+     "exports",
+     "europe"
+    ],
+    [
+     "exports",
+     "latam"
+    ],
+    [
+     "co2",
+     "europe"
+    ],
+    [
+     "co2",
+     "latam"
+    ]
+   ]
+  },
+  {
+   "slug": "L141",
+   "format": "long",
+   "publish_at": "2029-09-01T14:00:00Z",
+   "theme": "versus:gulf:seasia",
+   "chapters": [
+    [
+     "gdp",
+     "gulf"
+    ],
+    [
+     "gdp",
+     "seasia"
+    ],
+    [
+     "pop",
+     "gulf"
+    ],
+    [
+     "pop",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L142",
+   "format": "long",
+   "publish_at": "2029-09-08T14:00:00Z",
+   "theme": "versus:gulf:seasia",
+   "chapters": [
+    [
+     "exports",
+     "gulf"
+    ],
+    [
+     "exports",
+     "seasia"
+    ],
+    [
+     "co2",
+     "gulf"
+    ],
+    [
+     "co2",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L143",
+   "format": "long",
+   "publish_at": "2029-09-15T14:00:00Z",
+   "theme": "versus:southasia:seasia",
+   "chapters": [
+    [
+     "gdp",
+     "southasia"
+    ],
+    [
+     "gdp",
+     "seasia"
+    ],
+    [
+     "pop",
+     "southasia"
+    ],
+    [
+     "pop",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L144",
+   "format": "long",
+   "publish_at": "2029-09-22T14:00:00Z",
+   "theme": "versus:southasia:seasia",
+   "chapters": [
+    [
+     "exports",
+     "southasia"
+    ],
+    [
+     "exports",
+     "seasia"
+    ],
+    [
+     "co2",
+     "southasia"
+    ],
+    [
+     "co2",
+     "seasia"
+    ]
+   ]
+  },
+  {
+   "slug": "L145",
+   "format": "long",
+   "publish_at": "2029-09-29T14:00:00Z",
+   "theme": "versus:africa:mideast",
+   "chapters": [
+    [
+     "gdp",
+     "africa"
+    ],
+    [
+     "gdp",
+     "mideast"
+    ],
+    [
+     "pop",
+     "africa"
+    ],
+    [
+     "pop",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L146",
+   "format": "long",
+   "publish_at": "2029-10-06T14:00:00Z",
+   "theme": "versus:africa:mideast",
+   "chapters": [
+    [
+     "exports",
+     "africa"
+    ],
+    [
+     "exports",
+     "mideast"
+    ],
+    [
+     "co2",
+     "africa"
+    ],
+    [
+     "co2",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L147",
+   "format": "long",
+   "publish_at": "2029-10-13T14:00:00Z",
+   "theme": "versus:europe:mideast",
+   "chapters": [
+    [
+     "gdp",
+     "europe"
+    ],
+    [
+     "gdp",
+     "mideast"
+    ],
+    [
+     "pop",
+     "europe"
+    ],
+    [
+     "pop",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L148",
+   "format": "long",
+   "publish_at": "2029-10-20T14:00:00Z",
+   "theme": "versus:europe:mideast",
+   "chapters": [
+    [
+     "exports",
+     "europe"
+    ],
+    [
+     "exports",
+     "mideast"
+    ],
+    [
+     "co2",
+     "europe"
+    ],
+    [
+     "co2",
+     "mideast"
+    ]
+   ]
+  },
+  {
+   "slug": "L149",
+   "format": "long",
+   "publish_at": "2029-10-27T14:00:00Z",
+   "theme": "versus:latam:asia",
+   "chapters": [
+    [
+     "gdp",
+     "latam"
+    ],
+    [
+     "gdp",
+     "asia"
+    ],
+    [
+     "pop",
+     "latam"
+    ],
+    [
+     "pop",
+     "asia"
+    ]
+   ]
+  },
+  {
+   "slug": "L150",
+   "format": "long",
+   "publish_at": "2029-11-03T14:00:00Z",
+   "theme": "versus:latam:asia",
+   "chapters": [
+    [
+     "exports",
+     "latam"
+    ],
+    [
+     "exports",
+     "asia"
+    ],
+    [
+     "co2",
+     "latam"
+    ],
+    [
+     "co2",
+     "asia"
+    ]
+   ]
+  }
+ ]
+}
