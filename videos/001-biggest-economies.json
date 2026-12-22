@@ -9,15 +9,63 @@
   "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No data for the Soviet Union; Russia appears from 1988",
   "voice": "af_heart",
   "lines": [
-    {"year": 1960, "text": "In 1960, the United States had the biggest economy in the world, worth about five hundred and forty billion dollars."},
-    {"year": 1963, "text": "Germany, Britain, France and China followed."},
-    {"year": 1968, "text": "Then Japan took off. By 1972 it was number two, and it held that place for almost forty years."},
-    {"year": 1980, "text": "China, meanwhile, had fallen to twelfth place by 1980."},
-    {"year": 1992, "text": "Then came one of the biggest climbs in modern history."},
-    {"year": 2005, "text": "China passed Germany in 2007, and Japan in 2010, to become the second largest economy on Earth."},
-    {"year": 2019, "text": "In 2022, India passed the United Kingdom."},
-    {"year": 2025, "text": "And in 2025, the United States is still on top, at almost thirty one trillion dollars."},
-    {"year": null, "text": "These ten countries alone make up about two thirds of the world economy."},
-    {"year": null, "text": "Follow for more of the world, in numbers."}
-  ]
+    {
+      "year": 1960,
+      "text": "In 1960, the United States had the biggest economy in the world, worth about five hundred and forty billion dollars."
+    },
+    {
+      "year": 1963,
+      "text": "Germany, Britain, France and China followed."
+    },
+    {
+      "year": 1968,
+      "text": "Then Japan took off. By 1972 it was number two, and it held that place for almost forty years."
+    },
+    {
+      "year": 1980,
+      "text": "China, meanwhile, had fallen to twelfth place by 1980."
+    },
+    {
+      "year": 1992,
+      "text": "Then came one of the biggest climbs in modern history."
+    },
+    {
+      "year": 2005,
+      "text": "China passed Germany in 2007, and Japan in 2010, to become the second largest economy on Earth."
+    },
+    {
+      "year": 2019,
+      "text": "In 2022, India passed the United Kingdom."
+    },
+    {
+      "year": 2025,
+      "text": "And in 2025, the United States is still on top, at almost thirty one trillion dollars."
+    },
+    {
+      "year": null,
+      "text": "These ten countries alone make up about two thirds of the world economy."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "format": "short",
+  "unit": "usd",
+  "youtube": {
+    "title": "The Biggest Economies in the World, 1960 to 2025 #shorts",
+    "description": "How the world's ten biggest economies changed from 1960 to 2025, from Japan's rise to China's climb to number two.\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD). Not adjusted for inflation. The World Bank has no series for the Soviet Union; Russia appears from 1988.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.\n\n#data #economy #gdp",
+    "tags": [
+      "biggest economies",
+      "GDP",
+      "GDP ranking",
+      "world economy",
+      "bar chart race",
+      "China economy",
+      "Japan economy",
+      "data visualization",
+      "World Bank"
+    ]
+  },
+  "publish_at": "2026-12-24T15:00:00Z"
 }

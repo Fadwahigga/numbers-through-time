@@ -21,4 +21,12 @@ uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requi
 
 Or run the "Render video" workflow in GitHub Actions; the MP4 is kept as a run artifact.
 
+## Publishing
+
+- Each video is one config in `videos/`. A config with `publish_at` (UTC, e.g. `2026-12-24T15:00:00Z`) is queued; without it, it is a draft.
+- The **Publish** workflow runs daily at 05:17 UTC, renders every queued video due within 40 hours and uploads it as a scheduled video, so YouTube publishes it at that minute. Uploads are listed in `state/uploaded.txt`.
+- `scripts/upload_youtube.py` refuses to upload unless the key belongs to the Numbers Through Time channel.
+- Schedule: Shorts at 15:00 and 21:00 UTC every day, a long video (`"format": "long"`) every Saturday.
+- Before writing a script: `.venv/bin/python scripts/facts.py videos/<slug>.json` prints the leaders, passes and entries the voice lines may claim.
+
 Never commit the client JSON file or the refresh token. This repo is public.

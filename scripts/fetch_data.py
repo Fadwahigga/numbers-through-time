@@ -28,6 +28,9 @@ def main():
     get(f"{API}/country/all/indicator/{cfg['indicator']}?format=json&per_page=20000&date={years}",
         f"data/{cfg['indicator']}.json")
     get(f"{API}/country?format=json&per_page=400", "data/countries.json")
+    if cfg.get("min_population") and cfg["indicator"] != "SP.POP.TOTL":
+        get(f"{API}/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000&date={years}",
+            "data/SP.POP.TOTL.json")
 
 
 if __name__ == "__main__":

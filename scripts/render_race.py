@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Render a vertical (1080x1920) bar chart race with the voice lines from make_voice.py.
+"""Render a bar chart race with the voice lines from make_voice.py.
 
 Usage: render_race.py videos/001-biggest-economies.json
 Needs data/<indicator>.json and data/countries.json (World Bank API), out/<slug>/voice/ and ffmpeg.
 Writes out/<slug>/<slug>.mp4.
+
+Config keys used here: "format" short (1080x1920, the default) or long (1920x1080); "unit" usd
+(the default), usd_small, people, percent or years; optional "min_population" to leave out countries
+below that population in a year (needs data/SP.POP.TOTL.json, which fetch_data.py then downloads).
 
 Timing: voice lines play one after another with GAP seconds between them. A line with a "year"
 starts when the race reaches that year; the race speed between those anchors is linear.
@@ -21,7 +25,16 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
-W, H, FPS = 1080, 1920, 30
+FPS = 30
+LAYOUTS = {
+    # axes box, bar label size, title/years/subtitle/source (x, y, size), year label, caption (y, width, size)
+    "short": dict(size=(1080, 1920), axes=[0.07, 0.345, 0.86, 0.385], label=30, value=28,
+                  title=(0.07, 0.95, 56, 24), years=(0.07, 0.848, 40), subtitle=(0.07, 0.812, 26),
+                  source=(0.07, 0.785, 17, 78), year=(0.93, 0.35, 150), caption=(0.5, 0.325, 36, 34)),
+    "long": dict(size=(1920, 1080), axes=[0.05, 0.16, 0.74, 0.62], label=21, value=20,
+                 title=(0.05, 0.94, 40, 60), years=(0.05, 0.878, 28), subtitle=(0.05, 0.838, 20),
+                 source=(0.05, 0.806, 13, 150), year=(0.95, 0.17, 120), caption=(0.5, 0.115, 28, 70)),
+}
 LEAD, GAP, TAIL = 0.8, 0.35, 1.8
 SMOOTH = 0.3  # how fast bars move to a new rank each frame
 
@@ -57,8 +70,31 @@ def load(indicator):
     return names, values
 
 
-def money(v):
-    return f"${v / 1e12:.1f}T" if v >= 1e12 else f"${v / 1e9:,.0f}B"
+def fmt(v, unit):
+    if unit == "usd":
+        return f"${v / 1e12:.1f}T" if v >= 1e12 else f"${v / 1e9:,.0f}B" if v >= 1e9 else f"${v / 1e6:,.0f}M"
+    if unit == "usd_small":
+        return f"${v:,.0f}"
+    if unit == "people":
+        return f"{v / 1e9:.2f}B" if v >= 1e9 else f"{v / 1e6:,.0f}M" if v >= 1e6 else f"{v / 1e3:,.0f}K"
+    if unit == "percent":
+        return f"{v:.0f}%"
+    if unit == "years":
+        return f"{v:.1f}"
+    raise SystemExit(f"unknown unit {unit!r}")
+
+
+def population_filter(cfg):
+    """Year -> set of countries big enough to show, or None when the config sets no minimum."""
+    if not cfg.get("min_population"):
+        return None
+    _, pop = load("SP.POP.TOTL")
+    keep = {}
+    for c, series in pop.items():
+        for y, v in series.items():
+            if v >= cfg["min_population"]:
+                keep.setdefault(y, set()).add(c)
+    return keep
 
 
 def timeline(cfg, durations):
@@ -94,6 +130,9 @@ def main():
     rate, durations = meta["rate"], meta["durations"]
     starts, anchors, total = timeline(cfg, durations)
     names, values = load(cfg["indicator"])
+    unit, big = cfg.get("unit", "usd"), population_filter(cfg)
+    L = LAYOUTS[cfg.get("format", "short")]
+    W, H = L["size"]
 
     # audio track: every line placed at its start time
     audio = np.zeros(int(total * rate) + rate, dtype=np.float32)
@@ -104,7 +143,7 @@ def main():
     sf.write(f"out/{slug}/audio.wav", audio, rate)
 
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=BG)
-    ax = fig.add_axes([0.07, 0.345, 0.86, 0.385], facecolor=BG)
+    ax = fig.add_axes(L["axes"], facecolor=BG)
     color_of, pos, xmax = {}, {}, None
     video = f"out/{slug}/{slug}.mp4"
     ff = subprocess.Popen(
@@ -117,7 +156,8 @@ def main():
     for f in range(frames):
         t = f / FPS
         y = min(max(year_at(t, anchors), cfg["first_year"]), cfg["last_year"])
-        cur = {c: v for c in values if (v := value_at(values[c], y)) is not None}
+        cur = {c: v for c in values if (v := value_at(values[c], y)) is not None
+               and (big is None or c in big.get(int(y), ()))}
         order = sorted(cur, key=lambda c: -cur[c])
         target = {c: i for i, c in enumerate(order[: n + 1])}
         for c in list(pos):
@@ -142,24 +182,28 @@ def main():
             v = cur[c]
             ax.barh(p, v, height=0.78, color=col)
             if v > xmax * 0.38:  # name inside the bar, value after it
-                ax.text(xmax * 0.012, p, names[c], va="center", ha="left", fontsize=30, weight="bold", color=BG)
-                ax.text(v + xmax * 0.012, p, money(v), va="center", ha="left", fontsize=28, weight="semibold",
-                        color=TEXT)
-            else:  # short bar: name and value both after it
-                ax.text(v + xmax * 0.012, p, f"{names[c]}  {money(v)}", va="center", ha="left", fontsize=28,
+                ax.text(xmax * 0.012, p, names[c], va="center", ha="left", fontsize=L["label"], weight="bold",
+                        color=BG)
+                ax.text(v + xmax * 0.012, p, fmt(v, unit), va="center", ha="left", fontsize=L["value"],
                         weight="semibold", color=TEXT)
+            else:  # short bar: name and value both after it
+                ax.text(v + xmax * 0.012, p, f"{names[c]}  {fmt(v, unit)}", va="center", ha="left",
+                        fontsize=L["value"], weight="semibold", color=TEXT)
 
         fig.texts.clear()
         head, _, years = cfg["title"].partition(",")
-        fig.text(0.07, 0.95, wrap(head, 24), fontsize=56, weight="bold", color=TEXT, va="top", linespacing=1.15)
-        fig.text(0.07, 0.848, years.strip(), fontsize=40, weight="semibold", color=MUTED, va="top")
-        fig.text(0.07, 0.812, cfg["subtitle"], fontsize=26, color=MUTED, va="top")
-        fig.text(0.07, 0.785, wrap(cfg["source"], 78), fontsize=17, color=MUTED, va="top", linespacing=1.4)
-        fig.text(0.93, 0.35, f"{int(y)}", fontsize=150, weight="bold", color=TEXT, alpha=0.22,
+        tx, ty, ts, tw = L["title"]
+        fig.text(tx, ty, wrap(head, tw), fontsize=ts, weight="bold", color=TEXT, va="top", linespacing=1.15)
+        fig.text(*L["years"][:2], years.strip(), fontsize=L["years"][2], weight="semibold", color=MUTED, va="top")
+        fig.text(*L["subtitle"][:2], cfg["subtitle"], fontsize=L["subtitle"][2], color=MUTED, va="top")
+        sx, sy, ss, sw = L["source"]
+        fig.text(sx, sy, wrap(cfg["source"], sw), fontsize=ss, color=MUTED, va="top", linespacing=1.4)
+        fig.text(*L["year"][:2], f"{int(y)}", fontsize=L["year"][2], weight="bold", color=TEXT, alpha=0.22,
                  ha="right", va="bottom")
+        cy, cs, cw = L["caption"][1], L["caption"][2], L["caption"][3]
         for i, s in enumerate(starts):
             if s <= t < s + durations[i] + GAP:
-                fig.text(0.5, 0.325, wrap(cfg["lines"][i]["text"], 34), fontsize=36, weight="semibold",
+                fig.text(L["caption"][0], cy, wrap(cfg["lines"][i]["text"], cw), fontsize=cs, weight="semibold",
                          color=TEXT, ha="center", va="top", linespacing=1.35)
 
         fig.canvas.draw()

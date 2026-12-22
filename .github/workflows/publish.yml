@@ -1,0 +1,103 @@
+name: Publish
+
+# Once a day: render every video whose publish_at is within the next 40 hours and upload it as a
+# scheduled video, so YouTube itself publishes it at the exact minute. Late or missed runs are
+# covered by the window; a publish_at already past uploads public at once.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: Upload videos due within this many hours
+        default: "40"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find due videos
+        id: due
+        env:
+          HOURS: ${{ inputs.hours }}
+        run: |
+          python3 scripts/due.py "${HOURS:-40}" > due.txt
+          echo "Due:"; cat due.txt
+          echo "count=$(grep -c . due.txt || true)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.count != '0'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system packages (cached)
+        if: steps.due.outputs.count != '0'
+        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82
+        with:
+          packages: ffmpeg
+          version: 1.0
+
+      - name: Install Python packages
+        if: steps.due.outputs.count != '0'
+        run: pip install -r requirements.txt
+
+      - name: Kokoro model files (cached)
+        if: steps.due.outputs.count != '0'
+        id: models
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download Kokoro model files
+        if: steps.due.outputs.count != '0' && steps.models.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          curl -sSfL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
+          curl -sSfL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+
+      - name: Render and upload
+        if: steps.due.outputs.count != '0'
+        id: upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          while read -r cfg; do
+            slug=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["slug"])' "$cfg")
+            echo "::group::$slug"
+            python scripts/fetch_data.py "$cfg"
+            python scripts/make_voice.py "$cfg"
+            python scripts/render_race.py "$cfg"
+            python scripts/upload_youtube.py "$cfg" "out/$slug/$slug.mp4"
+            echo "::endgroup::"
+            if grep -q '^refused=true' "$GITHUB_OUTPUT" 2>/dev/null; then
+              echo "Upload limit reached; the rest waits for the next run."
+              break
+            fi
+          done < due.txt
+
+      - name: Commit the upload list
+        if: always() && steps.due.outputs.count != '0'
+        run: |
+          git add state/uploaded.txt 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record uploads"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 10; done
+          exit 1
