@@ -1,0 +1,6 @@
+out/
+__pycache__/
+.playwright-mcp/
+# OAuth client file: never commit it
+client_secret*.json
+*client-secret*.json
