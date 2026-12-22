@@ -2,7 +2,9 @@
 """Download the World Bank data a video config needs into data/.
 
 Usage: fetch_data.py videos/001-biggest-economies.json
-Writes data/<indicator>.json and data/countries.json (World Bank API v2, free, no key).
+Writes data/<indicator>.json and data/countries.json (World Bank API v2, free, no key), for every
+indicator the config or its segments use. Always the full 1960 to 2026 range, so two videos (or two
+chapters) using the same indicator never overwrite each other's years.
 """
 import json
 import os
@@ -21,16 +23,19 @@ def get(url, path):
     print(f"{path}: {len(body[1])} rows")
 
 
+YEARS = "1960:2026"
+
+
 def main():
     cfg = json.load(open(sys.argv[1]))
     os.makedirs("data", exist_ok=True)
-    years = f"{cfg['first_year']}:{cfg['last_year']}"
-    get(f"{API}/country/all/indicator/{cfg['indicator']}?format=json&per_page=20000&date={years}",
-        f"data/{cfg['indicator']}.json")
+    races = cfg.get("segments") or [cfg]
+    indicators = {r.get("indicator", cfg.get("indicator")) for r in races}
+    if any(r.get("min_population", cfg.get("min_population")) for r in races):
+        indicators.add("SP.POP.TOTL")
+    for ind in sorted(indicators):
+        get(f"{API}/country/all/indicator/{ind}?format=json&per_page=20000&date={YEARS}", f"data/{ind}.json")
     get(f"{API}/country?format=json&per_page=400", "data/countries.json")
-    if cfg.get("min_population") and cfg["indicator"] != "SP.POP.TOTL":
-        get(f"{API}/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000&date={years}",
-            "data/SP.POP.TOTL.json")
 
 
 if __name__ == "__main__":

@@ -18,12 +18,28 @@ REQUIRED = ["slug", "title", "subtitle", "indicator", "first_year", "last_year",
 
 
 def check(path, slots):
-    c = json.load(open(path, encoding="utf-8"))
-    errors = [f"missing {k}" for k in REQUIRED if k not in c]
+    top = json.load(open(path, encoding="utf-8"))
+    errors = []
+    if not path.endswith(f"{top.get('slug')}.json"):
+        errors.append("file name does not match slug")
+    for c in R.parts(top):
+        errors += [f"{c['slug']}: {e}" if top.get("segments") else e for e in check_race(c)]
+    yt = top.get("youtube") or {}
+    if not yt.get("title") or len(yt["title"]) > 100:
+        errors.append("youtube.title missing or over 100 characters")
+    if "—" in json.dumps(top, ensure_ascii=False):
+        errors.append("contains an em dash")
+    if top.get("publish_at"):
+        if top["publish_at"] in slots:
+            errors.append(f"publish_at {top['publish_at']} also used by {slots[top['publish_at']]}")
+        slots[top["publish_at"]] = top["slug"]
+    return errors
+
+
+def check_race(c):
+    errors = [f"missing {k}" for k in REQUIRED if k not in c and k != "youtube"]
     if errors:
         return errors
-    if not path.endswith(f"{c['slug']}.json"):
-        errors.append("file name does not match slug")
     if "," not in c["title"]:
         errors.append("title needs ', <years>' after the name")
     L = R.LAYOUTS[c.get("format", "short")]
@@ -40,15 +56,6 @@ def check(path, slots):
         errors.append("voice line years must go up")
     if years and not c["first_year"] <= years[-1] <= c["last_year"]:
         errors.append("a voice line year is outside first_year to last_year")
-    yt = c["youtube"]
-    if not yt.get("title") or len(yt["title"]) > 100:
-        errors.append("youtube.title missing or over 100 characters")
-    if "—" in json.dumps(c, ensure_ascii=False):
-        errors.append("contains an em dash")
-    if c.get("publish_at"):
-        if c["publish_at"] in slots:
-            errors.append(f"publish_at {c['publish_at']} also used by {slots[c['publish_at']]}")
-        slots[c["publish_at"]] = c["slug"]
     return errors
 
 

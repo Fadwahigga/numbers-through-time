@@ -6,13 +6,19 @@ Needs data/<indicator>.json and data/countries.json (World Bank API), out/<slug>
 Writes out/<slug>/<slug>.mp4.
 
 Config keys used here: "format" short (1080x1920, the default) or long (1920x1080); "unit" usd
-(the default), usd_small, people, percent or years; optional "min_population" to leave out countries
+(the default), usd_small, people, percent, years, count, tons, mt_co2 (data in million tonnes), km2
+or density; optional "min_population" to leave out countries
 below that population in a year (needs data/SP.POP.TOTL.json, which fetch_data.py then downloads);
 optional "region" (a World Bank region name, e.g. "Sub-Saharan Africa") or "countries" (ISO3 codes)
 to show only those countries; optional "exclude" (ISO3 codes) to leave countries out.
 
+Chapters: a config with "segments" (a list of partial configs) renders each segment as its own race,
+with every key it does not set taken from the top level, and joins them into one video. Each segment
+needs at least title, subtitle, indicator, first_year, last_year, source and lines.
+
 Timing: voice lines play one after another with GAP seconds between them. A line with a "year"
-starts when the race reaches that year; the race speed between those anchors is linear.
+starts when the race reaches that year; the race speed between those anchors is linear. The first
+line's year is held until that line ends, so the opening sentence describes what is on screen.
 """
 import json
 import os
@@ -33,7 +39,7 @@ LAYOUTS = {
     "short": dict(size=(1080, 1920), axes=[0.07, 0.345, 0.86, 0.385], label=30, value=28,
                   title=(0.07, 0.95, 56, 24), years=(0.07, 0.848, 40), subtitle=(0.07, 0.812, 26),
                   source=(0.07, 0.785, 17, 78), year=(0.93, 0.35, 150), caption=(0.5, 0.325, 36, 34)),
-    "long": dict(size=(1920, 1080), axes=[0.05, 0.16, 0.74, 0.62], label=21, value=20,
+    "long": dict(size=(1920, 1080), axes=[0.05, 0.15, 0.74, 0.59], label=21, value=20,
                  title=(0.05, 0.94, 40, 60), years=(0.05, 0.878, 28), subtitle=(0.05, 0.838, 20),
                  source=(0.05, 0.806, 13, 150), year=(0.95, 0.17, 120), caption=(0.5, 0.115, 28, 70)),
 }
@@ -88,6 +94,17 @@ def fmt(v, unit):
         return f"{v:.0f}%"
     if unit == "years":
         return f"{v:.1f}"
+    if unit == "count":
+        return (f"{v / 1e9:.2f}B" if v >= 1e9 else f"{v / 1e6:,.0f}M" if v >= 1e7 else f"{v / 1e6:.1f}M" if v >= 1e6
+                else f"{v / 1e3:,.0f}K" if v >= 1e3 else f"{v:,.0f}")
+    if unit == "tons":
+        return f"{v / 1e6:,.0f}M t" if v >= 1e6 else f"{v / 1e3:,.0f}K t"
+    if unit == "mt_co2":
+        return f"{v / 1e3:.1f}B t" if v >= 1e3 else f"{v:,.0f}M t"
+    if unit == "km2":
+        return f"{v / 1e6:.2f}M km²" if v >= 1e6 else f"{v / 1e3:,.0f}K km²"
+    if unit == "density":
+        return f"{v:,.0f}/km²"
     raise SystemExit(f"unknown unit {unit!r}")
 
 
@@ -123,10 +140,12 @@ def timeline(cfg, durations):
     """Start time of each line, and (time, year) anchors for the race."""
     starts, t = [], LEAD
     anchors = []
-    for line, d in zip(cfg["lines"], durations):
+    for i, (line, d) in enumerate(zip(cfg["lines"], durations)):
         starts.append(t)
         if line["year"] is not None:
             anchors.append((t, line["year"]))
+            if i == 0:  # hold the starting year while the first line describes it
+                anchors.append((t + d, line["year"]))
         t += d + GAP
     return starts, anchors, t - GAP + TAIL
 
@@ -144,8 +163,31 @@ def value_at(series, y):
     return a + (b - a) * (y - y0)
 
 
+def parts(cfg):
+    """The races a config renders: itself, or one merged config per segment."""
+    if not cfg.get("segments"):
+        return [cfg]
+    base = {k: v for k, v in cfg.items() if k not in ("segments", "youtube", "publish_at")}
+    return [{**base, **seg, "slug": f"{cfg['slug']}-c{i + 1}"} for i, seg in enumerate(cfg["segments"])]
+
+
 def main():
     cfg = json.load(open(sys.argv[1]))
+    races = parts(cfg)
+    for race in races:
+        render(race)
+    if len(races) > 1:
+        os.makedirs(f"out/{cfg['slug']}", exist_ok=True)
+        listing = f"out/{cfg['slug']}/parts.txt"
+        with open(listing, "w") as f:
+            f.writelines(f"file '../{r['slug']}/{r['slug']}.mp4'\n" for r in races)
+        video = f"out/{cfg['slug']}/{cfg['slug']}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing,
+                        "-c", "copy", video], check=True)
+        print(f"wrote {video} ({len(races)} chapters)")
+
+
+def render(cfg):
     slug, n = cfg["slug"], cfg["top_n"]
     voice = f"out/{slug}/voice"
     meta = json.load(open(f"{voice}/lines.json"))
