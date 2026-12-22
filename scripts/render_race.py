@@ -10,7 +10,8 @@ Config keys used here: "format" short (1080x1920, the default) or long (1920x108
 or density; optional "min_population" to leave out countries
 below that population in a year (needs data/SP.POP.TOTL.json, which fetch_data.py then downloads);
 optional "region" (a World Bank region name, e.g. "Sub-Saharan Africa") or "countries" (ISO3 codes)
-to show only those countries; optional "exclude" (ISO3 codes) to leave countries out.
+to show only those countries; optional "exclude" (ISO3 codes) to leave countries out; optional
+"drop" ([ISO3, year] pairs) to remove single data points that are not what they claim to be.
 
 Chapters: a config with "segments" (a list of partial configs) renders each segment as its own race,
 with every key it does not set taken from the top level, and joins them into one video. Each segment
@@ -111,6 +112,8 @@ def fmt(v, unit):
 def keep_countries(cfg, values):
     """values limited to the config's region or country list, minus its exclude list."""
     values = {c: v for c, v in values.items() if c not in set(cfg.get("exclude", []))}
+    for c, y in cfg.get("drop", []):  # single bad data points, e.g. a Soviet total filed under Russia
+        values.get(c, {}).pop(y, None)
     if cfg.get("countries"):
         keep = set(cfg["countries"])
     elif cfg.get("region"):

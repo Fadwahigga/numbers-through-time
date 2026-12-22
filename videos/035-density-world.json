@@ -1,0 +1,67 @@
+{
+  "slug": "035-density-world",
+  "format": "short",
+  "title": "The Most Crowded Countries, 1961 to 2024",
+  "subtitle": "People per square kilometer of land",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (EN.POP.DNST). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, among countries with more than twenty million people, Bangladesh was the most crowded, with about four hundred and ten people per square kilometer."
+    },
+    {
+      "year": 1978,
+      "text": "India passed Germany in 1979 and the United Kingdom in 1981."
+    },
+    {
+      "year": 1997,
+      "text": "In 1999, India passed Japan for third place."
+    },
+    {
+      "year": 2002,
+      "text": "Sri Lanka joined the list in 2004, when its population passed twenty million, and went straight to fifth."
+    },
+    {
+      "year": 2010,
+      "text": "Europe slipped down the list. By 2024, only the United Kingdom is left in the top ten."
+    },
+    {
+      "year": 2019,
+      "text": "In 2021, Nigeria became the first African country in the top ten."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Bangladesh has more than one thousand three hundred people per square kilometer, about two and a half times South Korea."
+    },
+    {
+      "year": null,
+      "text": "That is more than three times as crowded as Bangladesh was in 1961."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-10T15:00:00Z",
+  "youtube": {
+    "title": "The Most Crowded Countries, 1961 to 2024 #shorts",
+    "description": "Which large countries are the most crowded? People per square kilometer of land from 1961 to 2024, for countries with more than 20 million people.\n\nData: World Bank, population density, people per square kilometer of land area (EN.POP.DNST). Countries join the list in the year their population passes 20 million.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "most crowded countries",
+      "Bangladesh",
+      "people per square kilometer",
+      "India population",
+      "demographics",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

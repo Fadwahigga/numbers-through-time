@@ -1,0 +1,62 @@
+{
+  "slug": "027-mobile-world",
+  "format": "short",
+  "title": "The Most Mobile Phones, 1990 to 2023",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "source": "Source: World Bank (IT.CEL.SETS). Ends in 2023: later years are missing many countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the United States had about five million mobile phone subscriptions, more than the next nine countries put together."
+    },
+    {
+      "year": 1992,
+      "text": "Then China arrived. It entered the top ten in 1993."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, China passed the United States, with about one hundred and forty five million subscriptions."
+    },
+    {
+      "year": 2006,
+      "text": "India grew even faster, and in 2008 it took second place, with about three hundred and fifty million."
+    },
+    {
+      "year": 2012,
+      "text": "After that, Indonesia and the United States traded third place several times."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China has about one point eight billion subscriptions, and India almost one point two billion."
+    },
+    {
+      "year": null,
+      "text": "Since 2017, China has had more mobile subscriptions than people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-06T15:00:00Z",
+  "youtube": {
+    "title": "The Most Mobile Phones, 1990 to 2023 #shorts",
+    "description": "Which countries have the most mobile phone subscriptions? From 1990 to 2023: the United States' early lead, then China and India.\n\nData: World Bank, mobile cellular subscriptions (IT.CEL.SETS). One person can have more than one subscription. The video ends in 2023 because later years are missing many countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions",
+      "cell phones by country",
+      "China mobile",
+      "India mobile",
+      "telecom",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "030-science-world",
+  "format": "short",
+  "title": "The Most Science Papers, 1996 to 2023",
+  "subtitle": "Science and technical journal articles",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, the United States published the most science and technical articles, about three hundred and thirteen thousand, more than three times Japan."
+    },
+    {
+      "year": 1997,
+      "text": "China was ninth, with about thirty four thousand. Then it began to climb."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, China passed Japan for second place."
+    },
+    {
+      "year": 2006,
+      "text": "India joined the top ten in 2007, and by 2017 it was third."
+    },
+    {
+      "year": 2015,
+      "text": "In 2017, China passed the United States, with about four hundred and sixty four thousand articles."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China published about nine hundred and thirty thousand, more than twice the United States."
+    },
+    {
+      "year": null,
+      "text": "That is almost twenty eight times what China published in 1996."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-07T21:00:00Z",
+  "youtube": {
+    "title": "The Most Science Papers, 1996 to 2023 #shorts",
+    "description": "Which countries publish the most science papers? From 1996 to 2023: the United States' long lead, China's rise to first, and India's climb to third.\n\nData: World Bank, scientific and technical journal articles (IP.JRN.ARTC.SC). Articles in physics, biology, chemistry, mathematics, clinical medicine, engineering and earth and space sciences, counted by the authors' countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "science",
+      "research papers",
+      "scientific articles",
+      "China science",
+      "India science",
+      "academic publishing",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

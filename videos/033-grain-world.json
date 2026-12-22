@@ -1,0 +1,62 @@
+{
+  "slug": "033-grain-world",
+  "format": "short",
+  "title": "The Biggest Grain Producers, 1961 to 2024",
+  "subtitle": "Cereal production, tons per year",
+  "indicator": "AG.PRD.CREL.MT",
+  "unit": "tons",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (AG.PRD.CREL.MT). No Soviet Union; Russia from 1992",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, the United States grew the most grain, about one hundred and sixty four million tons. China and India came next."
+    },
+    {
+      "year": 1968,
+      "text": "From 1970, China and the United States swapped first place again and again."
+    },
+    {
+      "year": 1985,
+      "text": "Since 1986, China has stayed in first place."
+    },
+    {
+      "year": 1990,
+      "text": "The data has no Soviet Union. Russia appears in 1992, in fourth place."
+    },
+    {
+      "year": 2021,
+      "text": "Brazil kept rising, and in 2023 it passed Russia for fourth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China grew about six hundred and fifty million tons of grain, ahead of the United States and India."
+    },
+    {
+      "year": null,
+      "text": "That is about six times China's harvest in 1961."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-09T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Grain Producers, 1961 to 2024 #shorts",
+    "description": "Which countries grow the most grain? Cereal production from 1961 to 2024: the United States and China trading first place, then China's lead.\n\nData: World Bank, cereal production in metric tons (AG.PRD.CREL.MT). Includes wheat, rice, maize, barley, oats, rye, millet, sorghum and other grains. There is no Soviet Union series; Russia starts in 1992.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "grain",
+      "cereal production",
+      "wheat rice maize",
+      "agriculture",
+      "China agriculture",
+      "food production",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

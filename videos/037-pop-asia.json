@@ -1,0 +1,86 @@
+{
+  "slug": "037-pop-asia",
+  "format": "short",
+  "title": "The Most Populated Countries in Asia, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL). Middle East not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China had the most people in Asia, about six hundred and sixty seven million. India was second, with about four hundred and thirty six million."
+    },
+    {
+      "year": 1962,
+      "text": "Japan was third, until Indonesia passed it in 1963."
+    },
+    {
+      "year": 1990,
+      "text": "Japan kept slipping. Pakistan passed it in 1993, and Bangladesh in 1997."
+    },
+    {
+      "year": 2010,
+      "text": "Japan's population peaked in 2010, at about one hundred and twenty eight million, and has fallen every year since."
+    },
+    {
+      "year": 2019,
+      "text": "In 2021, by the World Bank's count, India passed China."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India has about one point four six billion people, and China about one point four one billion."
+    },
+    {
+      "year": null,
+      "text": "Pakistan has more than five times as many people as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-11T15:00:00Z",
+  "youtube": {
+    "title": "The Most Populated Countries in Asia, 1960 to 2025 #shorts",
+    "description": "The most populated countries in Asia from 1960 to 2025: China and India far ahead, and India taking first place.\n\nData: World Bank, population, total (SP.POP.TOTL). By the World Bank's count India passed China in 2021; the United Nations puts it in 2023. Middle East not included. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population",
+      "Asia population",
+      "India population",
+      "China population",
+      "Pakistan population",
+      "Japan population",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

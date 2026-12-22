@@ -1,0 +1,68 @@
+{
+  "slug": "031-air-world",
+  "format": "short",
+  "title": "The Most Air Passengers, 1970 to 2023",
+  "subtitle": "Passengers flown by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 1970,
+  "last_year": 2023,
+  "top_n": 10,
+  "source": "Source: World Bank (IS.AIR.PSGR). Counted by airline's home country. No Soviet Union; Russia from 1992",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, United States airlines carried about one hundred and sixty three million passengers, about ten times as many as Japan or the United Kingdom."
+    },
+    {
+      "year": 1989,
+      "text": "The data has no Soviet Union. Russian airlines appear from 1992."
+    },
+    {
+      "year": 1999,
+      "text": "China rose instead. It passed the United Kingdom in 2001 and Japan in 2004, for second place."
+    },
+    {
+      "year": 2005,
+      "text": "Ireland entered the top ten in 2005. Passengers count for the country where each airline is registered."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, as travel collapsed, China was first for one year, with about four hundred and seventeen million."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the United States is back on top, with about nine hundred and forty million, ahead of China and Ireland."
+    },
+    {
+      "year": null,
+      "text": "United States airlines now carry almost six times as many passengers as in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-08T15:00:00Z",
+  "youtube": {
+    "title": "The Most Air Passengers, 1970 to 2023 #shorts",
+    "description": "Which countries' airlines carry the most passengers? From 1970 to 2023: the United States' long lead, China's rise, and the 2020 collapse.\n\nData: World Bank, air transport, passengers carried (IS.AIR.PSGR). Domestic and international passengers of airlines registered in each country, so a large airline based in a small country counts for that country. There is no Soviet Union series; Russia starts in 1991.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air travel",
+      "airline passengers",
+      "aviation",
+      "flights by country",
+      "China aviation",
+      "Ireland airlines",
+      "bar chart race",
+      "data visualization"
+    ]
+  },
+  "drop": [
+    [
+      "RUS",
+      1991
+    ]
+  ]
+}

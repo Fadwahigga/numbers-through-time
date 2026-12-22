@@ -1,0 +1,86 @@
+{
+  "slug": "038-urban-asia",
+  "format": "short",
+  "title": "The Biggest Urban Populations in Asia, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL). Middle East not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China had the most people living in cities and towns in Asia, about one hundred and thirty two million. India and Japan came next."
+    },
+    {
+      "year": 1973,
+      "text": "Bangladesh joined the top ten in 1975."
+    },
+    {
+      "year": 1988,
+      "text": "Between 1990 and 2010, China's urban population more than doubled, to about six hundred and sixty million."
+    },
+    {
+      "year": 2005,
+      "text": "In 2007, Indonesia passed Japan for third place."
+    },
+    {
+      "year": 2008,
+      "text": "Two years later, the Philippines passed Bangladesh and South Korea."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China has about nine hundred and thirty million people in cities and towns, and India about five hundred and twenty million."
+    },
+    {
+      "year": null,
+      "text": "China's cities and towns now hold about seven times as many people as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-11T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Urban Populations in Asia, 1960 to 2025 #shorts",
+    "description": "The biggest urban populations in Asia from 1960 to 2025: China far ahead, India second, and Indonesia passing Japan.\n\nData: World Bank, urban population (SP.URB.TOTL). Each country uses its own definition of urban. Middle East not included. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities",
+      "urbanization",
+      "Asia cities",
+      "China cities",
+      "India cities",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "029-patents-world",
+  "format": "short",
+  "title": "The Most Patent Applications, 1996 to 2024",
+  "subtitle": "Patent applications by residents",
+  "indicator": "IP.PAT.RESD",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (IP.PAT.RESD). Applications by residents only",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, Japan's residents filed the most patent applications, about three hundred and forty thousand, more than three times the United States."
+    },
+    {
+      "year": 2001,
+      "text": "China was eighth, with about twelve thousand. By 2003, it had passed Germany."
+    },
+    {
+      "year": 2008,
+      "text": "China passed the United States in 2009 and Japan in 2010, taking first place."
+    },
+    {
+      "year": 2010,
+      "text": "India joined the top ten in 2011."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, the United States passed Japan for second place."
+    },
+    {
+      "year": 2020,
+      "text": "In 2022, India passed Germany for fifth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China's residents filed about one point seven million applications, more than six times the United States."
+    },
+    {
+      "year": null,
+      "text": "That is more than one hundred and forty times what China filed in 1996."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-07T15:00:00Z",
+  "youtube": {
+    "title": "The Most Patent Applications, 1996 to 2024 #shorts",
+    "description": "Which countries file the most patent applications? From 1996 to 2024: Japan's lead, China's climb to first, and India's rise.\n\nData: World Bank, patent applications by residents (IP.PAT.RESD). Counts applications filed by a country's own residents, not patents granted.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "patents",
+      "patent applications",
+      "innovation",
+      "China patents",
+      "Japan patents",
+      "India patents",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

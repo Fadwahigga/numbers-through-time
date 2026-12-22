@@ -1,0 +1,66 @@
+{
+  "slug": "034-labor-world",
+  "format": "short",
+  "title": "The Biggest Workforces, 1990 to 2025",
+  "subtitle": "People in the labor force",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "source": "Source: World Bank (SL.TLF.TOTL.IN). Modeled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, China had the biggest workforce, about six hundred and forty million people, about twice the size of India's."
+    },
+    {
+      "year": 1994,
+      "text": "Germany dropped out of the top ten in 1998, as Pakistan moved in."
+    },
+    {
+      "year": 2003,
+      "text": "Nigeria moved up fast, passing Japan in 2005 and Russia in 2011."
+    },
+    {
+      "year": 2009,
+      "text": "Since 2011, China's workforce has hardly grown."
+    },
+    {
+      "year": 2018,
+      "text": "India's kept growing, and the gap between them has shrunk by more than half since 1990."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Nigeria passed Brazil for fifth place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China has almost seven hundred and seventy million workers, and India about six hundred and twenty million."
+    },
+    {
+      "year": null,
+      "text": "Together, that is almost one point four billion people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-09T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces, 1990 to 2025 #shorts",
+    "description": "Which countries have the biggest workforces? From 1990 to 2025: China's lead, India closing the gap, and Nigeria's rise.\n\nData: World Bank, labor force, total (SL.TLF.TOTL.IN). People aged 15 and older who work or are looking for work. These are modeled estimates, and the latest years are projections.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "labor force",
+      "workforce",
+      "workers by country",
+      "China workforce",
+      "India workforce",
+      "Nigeria",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

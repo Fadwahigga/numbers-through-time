@@ -1,0 +1,62 @@
+{
+  "slug": "032-army-world",
+  "format": "short",
+  "title": "The Biggest Armed Forces, 1989 to 2020",
+  "subtitle": "Armed forces personnel",
+  "indicator": "MS.MIL.TOTL.P1",
+  "unit": "count",
+  "first_year": 1989,
+  "last_year": 2020,
+  "top_n": 10,
+  "source": "Source: World Bank (MS.MIL.TOTL.P1). Starts in 1989: 1986 to 1988 are missing. No Soviet Union; Russia from 1992",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1989,
+      "text": "In 1989, China had the biggest armed forces, about three point nine million people. The United States was second, with about two point two million."
+    },
+    {
+      "year": 1991,
+      "text": "The data has no Soviet Union. Russia appears in 1992, in third place, with about one point nine million."
+    },
+    {
+      "year": 1993,
+      "text": "In 1995, India moved into second place, passing both Russia and the United States."
+    },
+    {
+      "year": 2000,
+      "text": "From 2000, China cut its forces by more than a million people."
+    },
+    {
+      "year": 2014,
+      "text": "In 2016, India passed China, with about three million."
+    },
+    {
+      "year": 2020,
+      "text": "In 2020, India is first with about three point one million, then China and North Korea, ahead of Russia and the United States."
+    },
+    {
+      "year": null,
+      "text": "The United States has more than a third fewer than in 1989."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-08T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Armed Forces, 1989 to 2020 #shorts",
+    "description": "Which countries have the biggest armed forces? From 1989 to 2020: China's long lead, and India taking first place in 2016.\n\nData: World Bank, armed forces personnel, total (MS.MIL.TOTL.P1). Active duty military, including paramilitary forces where they resemble regular units. The video starts in 1989 because 1986 to 1988 are missing, and ends in 2020, the last year of the series. There is no Soviet Union series; Russia starts in 1992.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "armed forces",
+      "biggest armies",
+      "military personnel",
+      "India military",
+      "China military",
+      "North Korea military",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

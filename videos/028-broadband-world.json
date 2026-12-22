@@ -1,0 +1,62 @@
+{
+  "slug": "028-broadband-world",
+  "format": "short",
+  "title": "The Most Broadband Connections, 2002 to 2023",
+  "subtitle": "Fixed broadband subscriptions",
+  "indicator": "IT.NET.BBND",
+  "unit": "count",
+  "first_year": 2002,
+  "last_year": 2023,
+  "top_n": 10,
+  "source": "Source: World Bank (IT.NET.BBND). Ends in 2023: later years are missing many countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, the United States had the most broadband connections, about twenty million. South Korea was second, with about ten million."
+    },
+    {
+      "year": 2003,
+      "text": "China moved up fast. It passed South Korea in 2003 and Japan in 2004."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, China took first place from the United States, with about eighty three million connections."
+    },
+    {
+      "year": 2010,
+      "text": "India entered the top ten in 2010, and in 2023 it passed Germany and Russia for fifth place."
+    },
+    {
+      "year": 2018,
+      "text": "South Korea, second in 2002, fell out of the top ten in 2020."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China has more than six hundred and thirty million connections, almost five times the United States."
+    },
+    {
+      "year": null,
+      "text": "That is more than the next twenty one countries combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-06T21:00:00Z",
+  "youtube": {
+    "title": "The Most Broadband Connections, 2002 to 2023 #shorts",
+    "description": "Which countries have the most fixed broadband connections? From 2002 to 2023: China's climb past the United States, and India's rise.\n\nData: World Bank, fixed broadband subscriptions (IT.NET.BBND). Home and business lines, not mobile data. The video ends in 2023 because later years are missing many countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "broadband",
+      "internet connections",
+      "fixed broadband",
+      "China internet",
+      "India internet",
+      "South Korea broadband",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
