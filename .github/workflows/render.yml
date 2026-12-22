@@ -1,0 +1,66 @@
+name: Render video
+
+# Renders one video from its config and keeps the MP4 as a run artifact. No upload yet.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Video config
+        default: videos/001-biggest-economies.json
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  VIDEO: ${{ inputs.video }}
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system packages (cached)
+        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82
+        with:
+          packages: ffmpeg
+          version: 1.0
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Kokoro model files (cached)
+        id: models
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download Kokoro model files
+        if: steps.models.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          curl -sSfL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
+          curl -sSfL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+
+      - name: Fetch data
+        run: python scripts/fetch_data.py "$VIDEO"
+
+      - name: Voice
+        run: python scripts/make_voice.py "$VIDEO"
+
+      - name: Render
+        run: python scripts/render_race.py "$VIDEO"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/*/*.mp4
+          retention-days: 7

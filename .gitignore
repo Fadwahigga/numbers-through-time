@@ -4,3 +4,6 @@ __pycache__/
 # OAuth client file: never commit it
 client_secret*.json
 *client-secret*.json
+.venv/
+models/
+data/
