@@ -46,7 +46,7 @@ LAYOUTS = {
 }
 LEAD, GAP, TAIL = 0.8, 0.35, 1.8
 SMOOTH = 0.3  # how fast bars move to a new rank each frame
-TIE = 0.002  # values closer than this share of the leader's value count as tied
+TIE = 0.002  # neighbours closer than this share of their own value count as tied
 
 BG = "#101216"
 TEXT = "#f2f1ec"
@@ -226,10 +226,13 @@ def render(cfg):
         y = min(max(year_at(t, anchors), cfg["first_year"]), cfg["last_year"])
         cur = {c: v for c in values if (v := value_at(values[c], y)) is not None
                and (big is None or c in big.get(int(y), ()))}
-        # two countries swap only when the gap is more than TIE of the leader's value, so near-equal
-        # values do not flicker back and forth; ties keep the previous order
-        step = max(cur.values()) * TIE
-        order = sorted(cur, key=lambda c: (-round(cur[c] / step), prev_rank.get(c, n + 1)))
+        # neighbours whose values differ by less than TIE of their own size keep their previous order,
+        # so near-equal values do not flicker; any real gap, however small next to the leader, shows
+        order = sorted(cur, key=lambda c: -cur[c])
+        for i in range(len(order) - 1):
+            a, b = order[i], order[i + 1]
+            if prev_rank.get(b, n + 1) < prev_rank.get(a, n + 1) and cur[a] <= cur[b] * (1 + TIE):
+                order[i], order[i + 1] = b, a
         prev_rank = {c: i for i, c in enumerate(order)}
         target = {c: i for i, c in enumerate(order[: n + 1])}
         for c in list(pos):
