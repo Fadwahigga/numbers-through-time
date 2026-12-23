@@ -1,0 +1,363 @@
+{
+  "slug": "L159-mali",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-01T14:00:00Z",
+  "segments": [
+    {
+      "title": "Mali and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "ARM",
+        "BEN",
+        "BFA",
+        "BIH",
+        "HTI",
+        "MLI",
+        "MNG",
+        "PNG",
+        "SLV",
+        "TTO",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates)",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Mali in four races: the size of its economy, income per person, population and life expectancy. In each race, Mali runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Mali's economy was about three and a half billion dollars, eighth of these twelve. El Salvador led, with more than three times as much."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000. In the 1990s, the dollar figures of several of these countries swing sharply with their exchange rates, Mali's among them."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Mali's economy grew by about seventeen percent in dollars, and it passed Albania and Zambia, for sixth."
+        },
+        {
+          "year": 2005,
+          "text": "From 2001 to 2008, it grew by more than a tenth every year in dollars. But Zambia and Papua New Guinea grew faster, and by 2008 Mali was ninth."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, Mali's economy still grew by about six percent in dollars, and it passed Benin, Papua New Guinea and Armenia in a single year, for sixth."
+        },
+        {
+          "year": 2010,
+          "text": "Mali was sixth every year from 2009 to 2019, eleven years in a row."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the year conflict began in northern Mali, its economy shrank by about four percent in dollars, but no country passed it."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the CFA franc fell with the euro, it shrank by about nine percent in dollars, and it still held sixth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Mali's economy grew by about one percent, while nine of the others shrank. It passed Bosnia and Herzegovina and Zambia, for fourth, its best place on this chart."
+        },
+        {
+          "year": 2021,
+          "text": "Bosnia and Herzegovina moved back ahead in 2021, and Zambia in 2022, when Mali's figure dipped by two percent."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mali passed Trinidad and Tobago and Zambia, while Albania moved ahead. Mali was fifth, at about twenty six point eight billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mali's economy grew by about twelve percent, but Haiti's and Zambia's grew faster, and both moved ahead. Mali is seventh, at about thirty billion dollars, about eight and a half times its 2000 figure."
+        },
+        {
+          "year": null,
+          "text": "El Salvador leads, at about thirty six point seven billion. Mongolia, last in 2000, grew more than twenty two times in dollars, the most here."
+        },
+        {
+          "year": null,
+          "text": "And Mali was ahead of Burkina Faso, its neighbour, every year on this chart. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Mali's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BFA",
+        "GNB",
+        "LSO",
+        "MLI",
+        "NGA",
+        "RWA",
+        "SDN",
+        "TCD",
+        "TGO",
+        "TLS",
+        "TZA",
+        "UGA"
+      ],
+      "drop": [
+        [
+          "SDN",
+          2024
+        ],
+        [
+          "SDN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000. No Sudan after 2023. Uganda revised up from 2009, Nigeria from 2019",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Mali's income per person was about three hundred dollars, eighth of these twelve. Nigeria was first, with about one point eight times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: ten in Africa, from Nigeria and Togo to Burkina Faso and Chad, and Timor-Leste."
+        },
+        {
+          "year": 2001,
+          "text": "Mali passed Guinea-Bissau in 2001 and Tanzania in 2003. In 2004, it passed Timor-Leste, for fifth, at about four hundred and ninety five dollars."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Chad passed Mali, after its figure almost doubled in a single year."
+        },
+        {
+          "year": 2007,
+          "text": "From 2001 to 2008, Mali's figure rose every year, by a tenth or more in all but one, and it reached about seven hundred and seventy dollars in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Togo and Uganda traded places with Mali in 2008 and 2009, and Timor-Leste passed it in 2010, when Mali was seventh."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, its figure jumped by almost eighteen percent, and Mali passed Uganda, for sixth. In 2012, it fell by about seven percent."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the CFA franc fell with the euro, Mali's figure dropped by more than a tenth in dollars, and it was eighth, its lowest place since 2000."
+        },
+        {
+          "year": 2016,
+          "text": "It climbed back: past Chad and Uganda in 2016, and Sudan in 2018, for fifth. Mali was fifth for three years."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Lesotho moved ahead, and in 2022, as Mali's figure fell by about five percent, Sudan and Rwanda did too. Mali was eighth again."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it passed Lesotho and Sudan. Sudan's bar stops after that year, as its dollar figures for 2024 and 2025 jump during the fighting there and could not be checked."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mali passed Rwanda, and Nigeria, whose figure about halved in dollars. Mali was fourth, its best place on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria and Uganda moved back ahead, by less than thirty dollars each. Mali's income per person is about one thousand two hundred dollars, sixth of eleven."
+        },
+        {
+          "year": null,
+          "text": "That is almost four times its 2000 figure in dollars. Chad, last in 2000, grew more than six times, the most here."
+        },
+        {
+          "year": null,
+          "text": "Mali was never higher than fourth or lower than eighth on this chart. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Mali's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "BFA",
+        "CMR",
+        "LKA",
+        "MLI",
+        "MWI",
+        "NER",
+        "NPL",
+        "PRK",
+        "SYR",
+        "VEN",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Mali had about five point four million people, sixth of these twelve. North Korea led, with more than twice as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Cameroon and Nepal to Sri Lanka and Zambia."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Mali grew by only about one and a half percent a year, the slowest of the twelve."
+        },
+        {
+          "year": 1968,
+          "text": "Cameroon passed it in 1968, and Syria in 1970. Mali was eighth for nineteen years."
+        },
+        {
+          "year": 1980,
+          "text": "Its growth picked up, to more than two percent a year by 1980. But Malawi passed it in 1989, and Burkina Faso in 1991."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Mali passed Malawi back, and its population passed ten million, almost twice its 1960 figure."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Niger, last here in 1960, passed Mali, and Mali was tenth for sixteen years, from 2001 to 2016."
+        },
+        {
+          "year": 2005,
+          "text": "Its growth kept rising. From 2001 to 2011, Mali grew by more than three percent every year, its fastest on this chart."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Syria, and in 2018 Burkina Faso, for eighth, as its population passed twenty million."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it passed Sri Lanka, for seventh, and held that place for three years."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Syria, growing by more than four percent a year, passed it."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mali has about twenty five point two million people, eighth of twelve, more than four and a half times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "It now grows by about three percent a year, third fastest here, after Syria and Niger."
+        },
+        {
+          "year": null,
+          "text": "Cameroon, just behind Mali in 1960, now leads, with about thirty million. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Mali's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BEN",
+        "BFA",
+        "CIV",
+        "COD",
+        "GIN",
+        "LBR",
+        "MLI",
+        "NER",
+        "SLE",
+        "SOM",
+        "TGO",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Mali could expect about thirty and a half years, the lowest of these twelve. Zimbabwe led, at about fifty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, from Zimbabwe and Togo to Somalia."
+        },
+        {
+          "year": 1961,
+          "text": "Mali was last every year until 1975, sixteen years in a row, though its figure rose by about six years over that time."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, it passed Niger. From 1976 to 1983, its figure rose by about three quarters of a year every year."
+        },
+        {
+          "year": 1985,
+          "text": "It passed Sierra Leone in 1985, and Liberia in 1986. By 1990, a baby born in Mali could expect about forty six and a half years."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Mali passed Burkina Faso and Somalia, and in 2002 Ivory Coast, for sixth, its best place on this chart."
+        },
+        {
+          "year": 2007,
+          "text": "Then its gains slowed, and the others caught up. Niger passed it in 2007, Burkina Faso in 2008, and Ivory Coast in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Zimbabwe passed it in 2014, and Sierra Leone in 2018. Since 2018, Mali has been eleventh, ahead of only Somalia."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Mali can expect about sixty point seven years, eleventh of twelve. Zimbabwe leads again, at about sixty three point one."
+        },
+        {
+          "year": null,
+          "text": "All twelve but Somalia are now within less than two and a half years of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Mali has gained about thirty years, the most here. Zimbabwe gained less than ten."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Mali stayed within a few places of where it started: seventh in the economy, sixth in income per person and eighth in people. In life expectancy, it moved from last to eleventh, with the biggest gain here."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Mali vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Mali in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Mali runs against the eleven countries closest to it on that measure today. How it held the middle of the pack in money, gained about thirty years of life expectancy, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Mali with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because exchange rates distort several countries in dollars in the 1990s. Sudan's 2024 and 2025 figures (sharp rises during the fighting there, unchecked) are left out. Uganda's series moves to revised, larger figures in 2009, Nigeria's in 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Mali",
+      "Mali economy",
+      "Mali GDP",
+      "Mali GDP per capita",
+      "Mali population",
+      "Mali life expectancy",
+      "Sahel",
+      "West Africa",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

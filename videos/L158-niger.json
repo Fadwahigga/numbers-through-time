@@ -1,0 +1,391 @@
+{
+  "slug": "L158-niger",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-28T14:00:00Z",
+  "segments": [
+    {
+      "title": "Niger and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BWA",
+        "GAB",
+        "JAM",
+        "KGZ",
+        "LAO",
+        "MDA",
+        "MDG",
+        "MKD",
+        "MOZ",
+        "NER",
+        "NIC",
+        "TCD"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (exchange rates)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Niger in four races: the size of its economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Niger on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Niger's economy was about two point three billion dollars, eighth of these twelve. Jamaica led, with almost three times as much."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1995. In 1994, the CFA franc, Niger's currency, lost half its value against the French franc, and Niger's economy fell by more than a third in dollars."
+        },
+        {
+          "year": 1996,
+          "text": "Niger was eighth every year from 1995 to 2003, nine years in a row, and its economy stayed under three and a half billion dollars."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Chad, last here in 1995, passed it. Chad began exporting oil in 2003, and its economy grew more than six times in dollars from 2002 to 2008."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Niger's economy grew by more than a quarter in dollars, to about seven point three billion, but it stayed ninth."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Laos passed it, and Niger was tenth in seven of the next eight years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the dollar strengthened against the euro, to which the CFA franc is tied, Niger's economy shrank by about eleven percent in dollars."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Niger passed North Macedonia, by about fifty million dollars, but North Macedonia moved back ahead in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Niger's economy grew by about ten percent in dollars, the most here, while eight of the others shrank. It passed Madagascar, North Macedonia and Nicaragua in a single year, for seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Nicaragua moved back ahead, by about a hundred million dollars, but Niger passed Laos, whose economy fell by almost a fifth in dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Niger's economy grew by about sixteen percent in dollars, and it passed Nicaragua and Botswana, for fifth, its best place on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kyrgyzstan and Nicaragua moved ahead. Niger's economy is about twenty one point two billion dollars, seventh of twelve, about nine times its 1995 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Gabon leads, at about twenty three point eight billion, and all twelve are within about five and a half billion dollars of each other."
+        },
+        {
+          "year": null,
+          "text": "Chad grew the most here, almost fifteen times. Jamaica, first in 1995, grew the least, about three and a half times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Niger's Income Per Person, 2002 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2002,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "COD",
+        "ETH",
+        "GMB",
+        "LBR",
+        "MDG",
+        "MOZ",
+        "MWI",
+        "NER",
+        "SLE",
+        "SOM",
+        "TCD"
+      ],
+      "drop": [
+        [
+          "SOM",
+          2002
+        ],
+        [
+          "SOM",
+          2003
+        ],
+        [
+          "SOM",
+          2004
+        ],
+        [
+          "SOM",
+          2005
+        ],
+        [
+          "SOM",
+          2006
+        ],
+        [
+          "SOM",
+          2007
+        ],
+        [
+          "SOM",
+          2008
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2002 (Malawi's figure doubles that year). Somalia from 2009",
+      "lines": [
+        {
+          "year": 2002,
+          "text": "In 2002, Niger's income per person was about two hundred and twenty five dollars, eighth of the eleven with figures. Malawi led, at about four hundred and thirty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all of them in Africa, from Chad and Ethiopia to Madagascar and Malawi."
+        },
+        {
+          "year": null,
+          "text": "Malawi's figure doubles from 2001 to 2002, so this race starts in 2002. Somalia's bar starts in 2009, the year its figure halves."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Chad passed Niger. In 2005, with its new oil exports, Chad's figure almost doubled, and it led this chart for seventeen years, from 2005 to 2021."
+        },
+        {
+          "year": 2005,
+          "text": "Niger passed Liberia in 2005, for seventh. In 2008, its figure grew by more than a fifth, to about four hundred and seventy five dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its figure dipped by about three percent, but Niger passed Madagascar, for seventh. Liberia moved ahead in 2010, and Niger was eighth for three years."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed the Central African Republic, whose figure fell by about a third that year, and Malawi, for sixth, its best place on this chart."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the CFA franc fell with the euro, Niger's figure dropped by about a seventh in dollars, and three countries passed it. Niger was tenth, its lowest place here."
+        },
+        {
+          "year": 2016,
+          "text": "It bounced back in 2016, passing DR Congo, Malawi and Mozambique, for seventh, and held that place for three years."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, its figure fell by about six percent, and Malawi and Somalia moved ahead, Somalia by about three dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Niger's figure rose by about six percent, and it passed Somalia back, for eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it grew by about an eighth, to about seven hundred and thirty dollars, and Niger passed DR Congo, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "DR Congo moved back ahead in 2025. Niger's income per person is about seven hundred and sixty dollars, eighth of twelve, almost three and a half times its 2002 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Chad leads, at about one thousand and twenty. Ethiopia, last in 2002, grew about eight and a half times, the most here, and is now third."
+        },
+        {
+          "year": null,
+          "text": "Niger was never higher than sixth or lower than tenth on this chart. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Niger's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "BFA",
+        "CIV",
+        "CMR",
+        "MDG",
+        "MLI",
+        "NER",
+        "NPL",
+        "PER",
+        "PRK",
+        "SYR",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Niger had about three and a half million people, last of these twelve. North Korea led, with more than three times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Peru and Madagascar to Syria, Mali and Burkina Faso."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, Niger grew by close to three percent a year, and it stayed last."
+        },
+        {
+          "year": 1980,
+          "text": "Its growth passed three percent a year in 1980, and it has stayed above three percent every year since."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Niger passed ten million people, almost three times its 1960 figure. It was still last, as it had been every year since 1960."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, after forty one years in last place, Niger passed Mali."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it passed Burkina Faso, by about a hundred thousand people, for tenth."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, its growth peaked, at almost three point nine percent a year. From 1999 to 2018, Niger grew faster than every other country here in all but two years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Syria, for ninth, and in 2016 its population passed twenty million."
+        },
+        {
+          "year": 2024,
+          "text": "Niger was ninth for nine years. In 2024, it passed North Korea, first here in 1960, and in 2025 Australia."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Niger has about twenty seven point nine million people, seventh of twelve, almost eight times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Peru leads, with about thirty four and a half million. Only Ivory Coast has grown more here since 1960, almost nine times."
+        },
+        {
+          "year": null,
+          "text": "Niger still grows by about three and a third percent a year, faster than any country here but Syria. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Niger's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BEN",
+        "BFA",
+        "CIV",
+        "COD",
+        "GIN",
+        "LBR",
+        "MLI",
+        "MOZ",
+        "NER",
+        "SLE",
+        "TGO",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Niger could expect about thirty six years, ninth of these twelve. Zimbabwe led, at about fifty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, eight of them in West Africa, like Niger."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Niger's figure barely moved, and from 1965 to 1971 it fell slightly, to about thirty five and a quarter years."
+        },
+        {
+          "year": 1976,
+          "text": "Mali passed it in 1976, and Niger was last, its lowest place on this chart, in fourteen of the next seventeen years."
+        },
+        {
+          "year": 1990,
+          "text": "Then it began a long climb. From 1990 to 2012, Niger's figure rose by more than sixteen years, more than any country here but Liberia."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, it passed Sierra Leone and Liberia, and in 1998 Zimbabwe."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, it passed Ivory Coast and Mozambique, for eighth, and in 2005 Burkina Faso."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, it passed DR Congo and Mali, and in 2008 Guinea, for fourth, at almost fifty six years."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it passed Togo, for third, its best place on this chart, at about fifty eight years."
+        },
+        {
+          "year": 2014,
+          "text": "Then its gains slowed to less than two fifths of a year a year, and six countries passed it from 2014 to 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure fell by about half a year, and in 2022 Niger was eleventh, ahead of only Mali."
+        },
+        {
+          "year": 2023,
+          "text": "It recovered quickly, gaining more than three quarters of a year in both 2022 and 2023. In 2023, it passed Burkina Faso, Benin and Guinea, for eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Niger can expect about sixty one point four years, eighth of twelve. Mozambique leads, at about sixty three point eight."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Niger has gained about twenty five years. Only Mali and Sierra Leone, the two lowest in 1960, gained more."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Niger climbed from last to seventh in people, and moved up one place in each of the others: to seventh in the economy, eighth in income per person and eighth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Niger vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Niger in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Niger runs against the eleven countries closest to it on that measure today. How it climbed from last to seventh in population, gained about twenty five years of life expectancy, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Niger with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1995 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2002 to 2025, in US dollars of each year, not adjusted for inflation; GDP starts after the 1994 CFA franc devaluation and the first years of several new currencies; income per person starts in 2002, as Malawi's figure doubles that year, and Somalia's starts in 2009, the year its figure halves. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Niger",
+      "Niger economy",
+      "Niger GDP",
+      "Niger GDP per capita",
+      "Niger population",
+      "Niger life expectancy",
+      "Sahel",
+      "West Africa",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

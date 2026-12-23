@@ -1,0 +1,405 @@
+{
+  "slug": "L157-cameroon",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-24T14:00:00Z",
+  "segments": [
+    {
+      "title": "Cameroon and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BHR",
+        "BOL",
+        "CMR",
+        "JOR",
+        "KHM",
+        "LVA",
+        "PRY",
+        "SDN",
+        "TKM",
+        "TUN",
+        "UGA",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ],
+        [
+          "SDN",
+          2024
+        ],
+        [
+          "SDN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995. No Zimbabwe 2017, no Sudan after 2023. Bolivia at its official rate",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Cameroon in four races: the size of its economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Cameroon on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Cameroon's economy was about ten point nine billion dollars, third of these twelve. Tunisia led, at about eighteen billion, and Sudan was second."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1995. In 1994, the CFA franc, Cameroon's currency, lost half its value against the French franc, and Cameroon's economy fell by about forty five percent in dollars."
+        },
+        {
+          "year": 1996,
+          "text": "Cameroon passed Sudan in 1996, for second. The two swapped places four times by 2000, and from then until 2006 Cameroon was third every year."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002 to 2004, as the euro, to which the CFA franc is tied, rose against the dollar, Cameroon's economy grew by more than seventy percent in dollars."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Latvia passed it. Cameroon moved back ahead in 2009, when Latvia's economy shrank by about a quarter in dollars."
+        },
+        {
+          "year": 2010,
+          "text": "Then Cameroon slipped. Jordan passed it in 2010, Paraguay in 2011, and Turkmenistan and Bahrain in 2012, when it was seventh."
+        },
+        {
+          "year": 2014,
+          "text": "It passed Bahrain back in 2014, for sixth, at about thirty six billion dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the dollar strengthened, Cameroon's economy shrank by more than a tenth in dollars, and Bolivia, Bahrain and Uganda passed it. It was ninth, its lowest place on this chart."
+        },
+        {
+          "year": 2016,
+          "text": "Then it climbed back: past Turkmenistan and Uganda in 2016, and past Bahrain and Sudan in 2018, for fifth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Cameroon's economy grew by almost three percent in dollars, one of only four here to grow, and it passed Bahrain, for fourth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it dipped by about one and a half percent in dollars, and Sudan, Bahrain and Uganda moved ahead. Cameroon was seventh."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it grew by about a tenth and passed four countries in a single year, Uganda, Tunisia, Bahrain and Sudan, for third, at about forty nine billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Sudan's bar stops after 2023: its dollar figures for 2024 and 2025 rise sharply during the fighting there and could not be checked."
+        },
+        {
+          "year": 2024,
+          "text": "Uganda moved back ahead in 2024, by about six hundred million dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Cameroon's economy is about fifty nine billion dollars, fourth of eleven, about five and a half times its 1995 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Bolivia is first, at about sixty five billion, but counted at its fixed official exchange rate. Uganda and Jordan are less than three billion dollars ahead of Cameroon."
+        },
+        {
+          "year": null,
+          "text": "Tunisia, first in 1995 with two thirds more than Cameroon, is now about two billion dollars behind it. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Cameroon's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BEN",
+        "BGD",
+        "CMR",
+        "COG",
+        "KEN",
+        "LAO",
+        "MMR",
+        "MRT",
+        "NPL",
+        "PAK",
+        "SEN",
+        "TJK"
+      ],
+      "drop": [
+        [
+          "MMR",
+          2003
+        ],
+        [
+          "MMR",
+          2004
+        ],
+        [
+          "MMR",
+          2005
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000. No Myanmar 2003 to 2005 (exchange rate). Bangladesh's new series from 2016",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Cameroon's income per person was about seven hundred and ten dollars, second of these twelve. Congo led, at about one thousand and twenty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: six in Asia, from Pakistan to Laos, and five in Africa."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 2000, as several of their earlier dollar figures use official exchange rates. Myanmar's figures for 2003 to 2005 are left out for the same reason."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Cameroon's figure passed one thousand dollars, about one point six times its 2000 level."
+        },
+        {
+          "year": 2006,
+          "text": "Mauritania passed it in 2006. Cameroon moved back ahead for a single year in 2009, when Mauritania's figure fell by more than a tenth."
+        },
+        {
+          "year": 2010,
+          "text": "Mauritania passed it again in 2010, and Laos in 2012. Cameroon was fourth."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Senegal passed it, by about thirty seven dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the dollar strengthened, Cameroon's figure fell by about a seventh in dollars, and Kenya moved ahead."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Bangladesh passed it too, in the first year of its revised, larger series, and Cameroon was seventh."
+        },
+        {
+          "year": 2017,
+          "text": "Pakistan moved ahead in 2017, by about twenty three dollars, and Cameroon passed it back in 2018. From 2018 to 2025, Cameroon was seventh every year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure barely moved, while Congo's fell by about a fifth."
+        },
+        {
+          "year": 2023,
+          "text": "From 2023 to 2025, Cameroon's figure grew every year, by almost a quarter in all."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Cameroon's income per person is about one thousand nine hundred and eighty dollars, seventh of twelve, and only about nineteen dollars ahead of Benin."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh leads, at about two thousand six hundred. In 2000, it had little more than half of Cameroon's figure."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Cameroon's figure has grown about two point eight times in dollars. Only Pakistan and Congo grew less. Tajikistan, last in 2000, grew almost twelve times."
+        },
+        {
+          "year": null,
+          "text": "Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Cameroon's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "CIV",
+        "CMR",
+        "GHA",
+        "MDG",
+        "MLI",
+        "NER",
+        "NPL",
+        "PER",
+        "PRK",
+        "SYR",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Cameroon had about five point two million people, eighth of these twelve. North Korea led, with about eleven point seven million, more than twice as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: five more in Africa, three in Asia, Peru and Venezuela, and Australia."
+        },
+        {
+          "year": 1961,
+          "text": "Madagascar passed it in 1961. Cameroon passed Mali in 1968, and Syria passed Cameroon in 1972, and it was ninth again."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Ivory Coast, with about seven tenths of Cameroon's population in 1960, passed it too. Cameroon was tenth for thirty one years in a row, until 2013."
+        },
+        {
+          "year": 1984,
+          "text": "Through all those years, it kept growing. From 1984 to 2025, Cameroon grew by between about two and a half and three and a quarter percent every year."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, it passed twelve million people, more than twice its 1960 figure."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, as Syria's population fell, Cameroon passed it, for ninth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed Australia, and in 2020 North Korea, first here in 1960, for seventh."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it passed Venezuela, for sixth, and in 2025 Nepal, for fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Cameroon has about twenty nine point nine million people, fifth of twelve, almost six times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Ghana leads, with about thirty five million. Ivory Coast and Madagascar, third and fourth, are each about two point eight million ahead of Cameroon."
+        },
+        {
+          "year": null,
+          "text": "Only Ivory Coast and Niger have grown faster here since 1960. North Korea, Australia and Nepal, three of the four biggest in 1960, grew the least."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Cameroon's Life Expectancy, 1962 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1962,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "CMR",
+        "GNB",
+        "GNQ",
+        "HTI",
+        "KEN",
+        "MDG",
+        "MOZ",
+        "SWZ",
+        "TGO",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). From 1962 (Cameroon's figure jumps by more than seven years from 1961 to 1962)",
+      "lines": [
+        {
+          "year": 1962,
+          "text": "In 1962, a baby born in Cameroon could expect about forty two and a half years, ninth of these twelve. Zimbabwe led, at about fifty four and a half."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1962, as Cameroon's figure jumps by more than seven years from 1961 to 1962, far too much for a single year. Its rivals are all in Africa, except Haiti."
+        },
+        {
+          "year": 1963,
+          "text": "Through the 1960s, Cameroon's figure rose by about half a year or more every year, and it climbed from ninth to fifth by 1969."
+        },
+        {
+          "year": 1970,
+          "text": "In 1970, it passed Madagascar, for fourth, at about forty eight years, and held that place for seven years."
+        },
+        {
+          "year": 1974,
+          "text": "From 1974 to 1979, though, it rose by less than a quarter of a year each year. Togo passed it in 1977, and Cameroon was fifth for seventeen years."
+        },
+        {
+          "year": 1990,
+          "text": "From 1990 to 1998, its figure slipped every year, by about one and a third years in all."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Madagascar and Togo moved ahead, but Zimbabwe's figure was falling faster, and Cameroon passed it. In 1997, it passed Eswatini too."
+        },
+        {
+          "year": 2000,
+          "text": "Equatorial Guinea passed it in 2000, and Cameroon was sixth every year until 2009."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Angola, Burundi and Guinea-Bissau passed it in a single year. Cameroon was eighth in most years until 2019, though its figure rose by about half a year a year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its figure held steady while Kenya's and Guinea-Bissau's fell, and Cameroon was sixth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it fell by about half a year, and in 2022, when the others bounced back faster, Cameroon was tenth, its lowest place on this chart."
+        },
+        {
+          "year": 2023,
+          "text": "Then it rose by more than one and a quarter years in both 2022 and 2023, and in 2023 it jumped from tenth to sixth. In 2024, it passed Equatorial Guinea, for fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Cameroon can expect about sixty four years, fifth of twelve. Haiti leads, at about sixty five point one, and all twelve are within about two and a quarter years."
+        },
+        {
+          "year": null,
+          "text": "Since 1962, Cameroon has gained about twenty one and a third years. Only Angola, Guinea-Bissau and Mozambique gained more. Zimbabwe, first in 1962, gained less than nine."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Cameroon climbed from eighth to fifth in people and from ninth to fifth in life expectancy, while it slipped from third to fourth in the economy and from second to seventh in income per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Cameroon vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Cameroon in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Cameroon runs against the eleven countries closest to it on that measure today. How it fell from second to seventh in income per person, rose from eighth to fifth in population, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Cameroon with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1995 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start after the 1994 CFA franc devaluation and the years when official exchange rates distort several of these countries in dollars. Zimbabwe's 2017 GDP, Myanmar's 2003 to 2005 figures and Sudan's 2024 and 2025 figures (sharp rises during the fighting there, unchecked) are left out. Bolivia's recent figures use its fixed official exchange rate. Bangladesh's per person series moves to revised, larger figures in 2016. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1962 to 2024; it starts in 1962 because Cameroon's figure jumps by more than seven years from 1961 to 1962.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Cameroon",
+      "Cameroon economy",
+      "Cameroon GDP",
+      "Cameroon GDP per capita",
+      "Cameroon population",
+      "Cameroon life expectancy",
+      "Central Africa",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

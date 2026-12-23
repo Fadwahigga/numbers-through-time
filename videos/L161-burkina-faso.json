@@ -1,0 +1,375 @@
+{
+  "slug": "L161-burkina-faso",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-08T14:00:00Z",
+  "segments": [
+    {
+      "title": "Burkina Faso and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "ARM",
+        "BEN",
+        "BFA",
+        "GAB",
+        "HTI",
+        "MLI",
+        "MNG",
+        "MOZ",
+        "PNG",
+        "TTO",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates)",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Burkina Faso in four races: the size of its economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Burkina Faso on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Burkina Faso's economy was about three billion dollars, tenth of these twelve. Trinidad and Tobago led, with about two and three quarter times as much."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000, as the dollar figures of several of these countries swing sharply with their exchange rates in the 1990s."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Burkina Faso passed Papua New Guinea, for ninth, and held that place for five years."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, as the CFA franc rose with the euro, its economy grew by almost a third in dollars."
+        },
+        {
+          "year": 2006,
+          "text": "But others grew faster. Papua New Guinea moved back ahead in 2006, and Armenia in 2007, and Burkina Faso was eleventh, ahead of only Mongolia."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, its economy held steady in dollars, while Armenia's fell by about a quarter, and Burkina Faso passed it."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, it grew by almost a fifth in dollars, and in 2012 it passed Albania, for ninth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the CFA franc fell with the euro, it shrank by about fifteen percent in dollars, but it held ninth."
+        },
+        {
+          "year": 2016,
+          "text": "Then it climbed: past Mozambique in 2016, Haiti in 2019, and Gabon in 2020, for sixth, its best place on this chart."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Burkina Faso's economy grew by more than a tenth in dollars, the most of the twelve."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it shrank by about five and a half percent in dollars, and Gabon, Armenia, Albania and Mozambique passed it in a single year. Burkina Faso dropped from seventh to eleventh."
+        },
+        {
+          "year": 2024,
+          "text": "It grew by about fifteen percent in 2024, passing Mozambique and Gabon, and by almost a fifth in 2025, passing Trinidad and Tobago and Mongolia."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Burkina Faso's economy is about twenty seven point six billion dollars, eighth of twelve, more than nine times its 2000 figure. Only Mongolia, Armenia and Papua New Guinea grew more."
+        },
+        {
+          "year": null,
+          "text": "Papua New Guinea leads, at about thirty three billion. Trinidad and Tobago, first every year from 2000 to 2016, is now ninth."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Burkina Faso's economy was about five sixths the size of Mali's, its neighbour. Today it is more than nine tenths. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Burkina Faso's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BFA",
+        "GMB",
+        "GNB",
+        "LSO",
+        "MLI",
+        "NGA",
+        "RWA",
+        "SDN",
+        "TCD",
+        "TGO",
+        "TZA",
+        "UGA"
+      ],
+      "drop": [
+        [
+          "SDN",
+          2024
+        ],
+        [
+          "SDN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000. No Sudan after 2023. Uganda revised up from 2009, Nigeria from 2019",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Burkina Faso's income per person was about two hundred and fifty dollars, eleventh of these twelve, ahead of only Chad. Nigeria led, with more than twice as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, from Togo and Tanzania to Lesotho and Gambia."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, it passed Rwanda and Uganda, for ninth. In 2003, when its figure grew by more than a quarter in dollars, it passed Gambia, for eighth."
+        },
+        {
+          "year": 2004,
+          "text": "Gambia and Chad moved ahead in 2004, and for the next fifteen years Burkina Faso stayed between ninth and eleventh."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its figure grew by about a fifth, to about six hundred and twenty dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by more than a sixth in dollars, its biggest fall on this chart, and Rwanda and Guinea-Bissau passed it. Burkina Faso was eleventh for three years."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, it passed Rwanda and Sudan, for ninth. In 2020, during the pandemic, its figure grew by about eight percent, and it was eighth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure fell by almost eight percent in dollars, and four countries passed it in a single year. Burkina Faso was last, for the only time on this chart."
+        },
+        {
+          "year": 2023,
+          "text": "It passed Sudan back in 2023. That is Sudan's last year here: its dollar figures for 2024 and 2025 rise sharply during the fighting there and could not be checked."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Burkina Faso's figure grew by about an eighth, and it passed Chad and Gambia, for ninth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it grew by about seventeen percent, to about one thousand one hundred and fifty dollars, and passed Rwanda, Guinea-Bissau and Lesotho in a single year, for sixth, its best place on this chart."
+        },
+        {
+          "year": null,
+          "text": "That is more than four and a half times its 2000 figure in dollars. Only Chad and Uganda grew more here."
+        },
+        {
+          "year": null,
+          "text": "Togo leads, at about one thousand three hundred and eighty. Nigeria, first for twenty four years in a row, is now third, after its figure about halved in dollars in 2024."
+        },
+        {
+          "year": null,
+          "text": "Mali, next door, is about fifty dollars ahead of Burkina Faso. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Burkina Faso's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "BFA",
+        "KAZ",
+        "LKA",
+        "MLI",
+        "MWI",
+        "NER",
+        "PRK",
+        "SYR",
+        "TCD",
+        "VEN",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Burkina Faso had about four point eight million people, seventh of these twelve. North Korea led, with about eleven point seven million."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Venezuela and Australia to Kazakhstan and Chad."
+        },
+        {
+          "year": 1962,
+          "text": "Through the 1960s, it grew by less than two percent a year. Syria passed it in 1962, and Burkina Faso was eighth for twenty six years, until 1987."
+        },
+        {
+          "year": 1975,
+          "text": "From the mid 1970s, its growth sped up, to almost three percent a year by 1984."
+        },
+        {
+          "year": 1988,
+          "text": "Malawi passed it in 1988. But in 1991, Burkina Faso passed Mali, its neighbour, which had been ahead since 1960."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, its population passed ten million, and in 1995 it passed Malawi back, for seventh."
+        },
+        {
+          "year": 2004,
+          "text": "Its growth peaked in 2004 and 2005, at about three point two percent a year."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Niger, last here in 1960, passed it."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Kazakhstan, whose population shrank from 1993 to 1999, and in 2016 Syria, for sixth."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Mali moved back ahead, as Burkina Faso's growth slowed, and its population passed twenty million."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it passed Sri Lanka, for sixth again, but Syria moved back ahead in 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Burkina Faso has about twenty four point one million people, seventh of twelve, the same place as in 1960, and about five times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Its growth has slowed every year since 2012, to about two and a quarter percent, the slowest of the six African countries here."
+        },
+        {
+          "year": null,
+          "text": "Venezuela leads, with about twenty eight and a half million, and Mali is about one point one million ahead of Burkina Faso. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Burkina Faso's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BEN",
+        "BFA",
+        "CIV",
+        "COD",
+        "GIN",
+        "LBR",
+        "MLI",
+        "NER",
+        "SLE",
+        "SOM",
+        "TGO",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Burkina Faso could expect about thirty six years, tenth of these twelve. Zimbabwe led, with about seventeen and a half years more."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, five of them its neighbours: Mali, Niger, Benin, Togo and Ivory Coast."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, its figure rose by only about a third of a year each year."
+        },
+        {
+          "year": 1974,
+          "text": "From 1974 to 1980, it rose much faster, by about three quarters of a year each year, and Burkina Faso climbed to sixth by 1978."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, it passed Somalia, for fifth, at about forty eight and a half years."
+        },
+        {
+          "year": 1985,
+          "text": "Then its progress almost stopped. From 1984 to 1997, it gained only about one year in thirteen years."
+        },
+        {
+          "year": 1993,
+          "text": "Somalia and DR Congo moved ahead in 1993, and Guinea in 1995, and Burkina Faso slipped to eighth."
+        },
+        {
+          "year": 1998,
+          "text": "Its figure began rising again in 1998, but Mali passed it in 2001, and Niger in 2005, and Burkina Faso was eighth again."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it rose by more than four fifths of a year, its biggest gain since 1978, and Burkina Faso passed Mali back."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, it passed Guinea and DR Congo, for fifth."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Benin and Niger, for fourth, its best place on this chart. It was fourth again in 2018 and 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, its figure fell by about two fifths of a year, and by 2023, after Niger passed it, Burkina Faso was eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Burkina Faso can expect about sixty one point three years, eighth of twelve. Zimbabwe leads, about one point eight years ahead."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Burkina Faso has gained about twenty five and a quarter years, almost exactly as much as Niger."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Burkina Faso climbed from tenth to eighth in the economy, from eleventh to sixth in income per person, and from tenth to eighth in life expectancy. In people, it is seventh, where it started."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Burkina Faso vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Burkina Faso in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Burkina Faso runs against the eleven countries closest to it on that measure today. How it went from last to sixth in income per person in three years, how its life expectancy stalled for more than a decade, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Burkina Faso with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because exchange rates distort several countries in dollars in the 1990s. Sudan's 2024 and 2025 figures (sharp rises during the fighting there, unchecked) are left out. Uganda's series moves to revised, larger figures in 2009, Nigeria's in 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Burkina Faso",
+      "Burkina Faso economy",
+      "Burkina Faso GDP",
+      "Burkina Faso GDP per capita",
+      "Burkina Faso population",
+      "Burkina Faso life expectancy",
+      "Sahel",
+      "West Africa",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
