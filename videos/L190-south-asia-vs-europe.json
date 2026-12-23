@@ -1,0 +1,457 @@
+{
+  "slug": "L190-south-asia-vs-europe",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-18T14:00:00Z",
+  "segments": [
+    {
+      "title": "South Asia vs Europe: Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "BTN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDV",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars, not adjusted for inflation",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Here, South Asia and Europe share one race, four times over: economies, people, city dwellers and carbon emissions. To begin, economies at purchasing power, which takes local prices into account."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Germany led at about one point five trillion dollars. India was fourth, at about one trillion, behind Russia and Italy, and Pakistan was eleventh."
+        },
+        {
+          "year": null,
+          "text": "That left ten of the twelve places to Europe. Counting the countries with data, South Asia's economies came to about one point four trillion dollars, less than a sixth of Europe's nine point one trillion."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, France passed India. A year later, India passed France, Italy and Russia at once, and moved up to second place."
+        },
+        {
+          "year": 1997,
+          "text": "Poland and Pakistan swapped places three times: Poland moved ahead in 1997, Pakistan in 2003, and Poland again in 2009."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, India passed Germany for first place, at about two point seven trillion dollars. It has led every year since."
+        },
+        {
+          "year": 2006,
+          "text": "Russia passed the United Kingdom, France and Italy in 2006, for third place. It moved past Germany into second in 2013 for one year, and again in 2021."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Pakistan passed the Netherlands."
+        },
+        {
+          "year": 2011,
+          "text": "Bangladesh joined the top twelve in 2011, passing Switzerland. From then on, three of the twelve were South Asian."
+        },
+        {
+          "year": 2020,
+          "text": "Bangladesh passed the Netherlands in 2020, and Pakistan in 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India's economy is about seventeen point three trillion dollars, more than Russia and Germany together. Russia is second at about seven point two trillion, and Germany third at about six point four."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh is ninth, at about one point eight trillion, and Pakistan tenth, at about one point seven."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve are still European. But South Asia's economies now add up to about twenty one point four trillion dollars, almost half of Europe's forty four trillion."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Europe: Population, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "BTN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDV",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, India had about four hundred and thirty six million, more than three and a half times Russia, second at about one hundred and twenty million."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were European. Bangladesh, fifth with about fifty two million, and Pakistan, eighth with about forty six million, were the other South Asian countries."
+        },
+        {
+          "year": null,
+          "text": "Europe's thirty three countries together had about five hundred and ninety five million people, a little more than South Asia's five hundred and sixty million."
+        },
+        {
+          "year": 1961,
+          "text": "Bangladesh passed the United Kingdom in 1961. Pakistan passed France, Italy and the United Kingdom between 1963 and 1967."
+        },
+        {
+          "year": 1964,
+          "text": "In 1964, the eight South Asian countries passed Europe's thirty three in total population, at about six hundred and twenty million each."
+        },
+        {
+          "year": 1976,
+          "text": "Bangladesh passed Germany in 1976, and Pakistan did in 1979."
+        },
+        {
+          "year": 1987,
+          "text": "Pakistan passed Bangladesh in 1987."
+        },
+        {
+          "year": 1996,
+          "text": "Nepal joined the top twelve in 1996, in place of Romania."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Pakistan passed Russia for second place, and Bangladesh passed Russia in 2005."
+        },
+        {
+          "year": 2009,
+          "text": "Afghanistan replaced Nepal in the top twelve in 2009. It passed Poland in 2020, and Ukraine in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India has about one point four five billion people, Pakistan about two hundred and fifty one million and Bangladesh about one hundred and seventy four million."
+        },
+        {
+          "year": null,
+          "text": "Russia, fourth with about one hundred and forty four million, is the most populous country in Europe, as it has been every year."
+        },
+        {
+          "year": null,
+          "text": "Together, the South Asian countries have almost two billion people, more than two and a half times Europe's seven hundred and thirty million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, South Asia's population has grown about three and a half times, while Europe's has grown by just over a fifth."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Europe: City Dwellers, 1960 to 2024",
+      "subtitle": "People living in towns and cities",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "BTN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDV",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban areas its own way",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, the people who live in towns and cities. In 1960, India had about seventy eight million city dwellers, ahead of Russia at about sixty five million and Germany at about fifty five million."
+        },
+        {
+          "year": null,
+          "text": "Pakistan, tenth with about ten million, was the only other South Asian country in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Europe's towns and cities held about three hundred and forty five million people, more than three and a half times South Asia's ninety four million."
+        },
+        {
+          "year": 1977,
+          "text": "Bangladesh joined the top twelve in 1977. In 1960, it had fewer than three million city dwellers."
+        },
+        {
+          "year": 1985,
+          "text": "Pakistan passed Spain in 1985, then Ukraine, Italy, France and the United Kingdom by 1998."
+        },
+        {
+          "year": 2000,
+          "text": "Bangladesh passed Spain in 2000, and Ukraine in 2002."
+        },
+        {
+          "year": 2007,
+          "text": "Nepal joined the top twelve in 2007, making four South Asian countries there."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Pakistan passed Germany for third place, and Bangladesh passed Italy."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, South Asia's towns and cities passed Europe's in total, with about five hundred and thirty five million people each."
+        },
+        {
+          "year": 2023,
+          "text": "Bangladesh passed France in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India has about five hundred and thirteen million city dwellers, almost five times Russia's one hundred and eight million. Pakistan, third, is close behind Russia, and Bangladesh is sixth, just behind the United Kingdom."
+        },
+        {
+          "year": null,
+          "text": "Together, South Asia's towns and cities hold about seven hundred million people, and Europe's about five hundred and fifty million."
+        },
+        {
+          "year": null,
+          "text": "Even so, only about a third of Indians live in towns and cities, up from less than a fifth in 1960."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Europe: CO2 Emissions, 1990 to 2024",
+      "subtitle": "CO2 emissions per year, fuels and industry",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "BTN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDV",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Fuels and industry, no land use. No data for Serbia",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, total carbon dioxide from fuels and industry. In 1990, Russia emitted about two point four billion tonnes, more than twice Germany's one billion. Ukraine was third."
+        },
+        {
+          "year": null,
+          "text": "India, fourth at about six hundred million tonnes, was the only South Asian country in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Counting the countries with data, South Asia emitted about six hundred and ninety million tonnes, less than a tenth of Europe's seven point eight billion."
+        },
+        {
+          "year": 1992,
+          "text": "India passed Ukraine in 1992. In the former Soviet countries, emissions fell fast: by 1999, Russia's had dropped by almost a third, and Ukraine's by more than half."
+        },
+        {
+          "year": 1999,
+          "text": "India passed Germany in 1999, for second place."
+        },
+        {
+          "year": 2004,
+          "text": "Pakistan joined the top twelve in 2004."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, India passed Russia for first place, at about one point eight billion tonnes."
+        },
+        {
+          "year": 2014,
+          "text": "Pakistan passed the Netherlands in 2014, and Bangladesh joined the top twelve in 2019, the third South Asian country there."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Pakistan passed Spain and Ukraine, for eighth place. Spain moved back ahead the next year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Ukraine's emissions fell by almost two fifths, and Bangladesh and the Netherlands passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India emits almost three point two billion tonnes, more than five times Germany. Russia is second, at about two billion."
+        },
+        {
+          "year": null,
+          "text": "Europe's total has fallen by more than a third since 1990, to about five billion tonnes. South Asia's has grown about five times, to about three and a half billion, about seven tenths of Europe's."
+        },
+        {
+          "year": null,
+          "text": "Europe still holds most of the top twelve places in all four races, and about twice the economic output. But South Asia passed it in people in 1964 and in city dwellers in 2011, and India now leads every race here."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia vs Europe: Economies, Population, Cities and CO2 Emissions, 1960 to 2025",
+    "description": "South Asian and European countries in the same race: the biggest economies at purchasing power since 1990, the most people and the most city dwellers since 1960, and total carbon dioxide emissions since 1990. India passes Germany in economic size in 2003 and Russia in emissions in 2011, and South Asia passes Europe in people in 1964 and in city dwellers in 2011.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), urban population (SP.URB.TOTL, from UN estimates) and CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Europe means Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland. GDP at purchasing power is not adjusted for inflation; there is no data for Serbia before 1995 or Afghanistan outside 2000 to 2024, and regional totals count the countries with data. Population uses today's borders. Each country defines urban areas its own way. The CO2 data has no figures for Serbia.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "South Asia vs Europe",
+      "India vs Europe",
+      "India vs Germany",
+      "India vs Russia",
+      "Pakistan population",
+      "Bangladesh economy",
+      "urban population",
+      "GDP PPP",
+      "CO2 emissions by country",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "slug": "L183-southeast-asia-vs-europe",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-23T14:00:00Z",
+  "segments": [
+    {
+      "title": "Southeast Asia vs Europe: Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGR",
+        "BLR",
+        "BRN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KHM",
+        "LAO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MYS",
+        "NLD",
+        "NOR",
+        "PHL",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TLS",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars, not adjusted for inflation",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This video puts Southeast Asia and Europe in the same race, four times: economies, people, children and carbon emissions. We begin with economies at purchasing power, which allows for what money buys locally."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Germany led at about one point five trillion dollars, ahead of Russia and Italy. Indonesia, sixth at about five hundred and sixty billion, was the biggest Southeast Asian economy."
+        },
+        {
+          "year": null,
+          "text": "Ten of the top twelve were European, with Thailand tenth. Counting the countries with data, the Southeast Asian economies came to about one point three trillion dollars, about a seventh of Europe's nine point one trillion."
+        },
+        {
+          "year": 1992,
+          "text": "Russia fell from second place to sixth in the early 1990s, passed by Italy and France in 1992, the United Kingdom in 1993 and Indonesia in 1995."
+        },
+        {
+          "year": 1993,
+          "text": "Thailand passed the Netherlands and Ukraine in 1993, and Malaysia joined the top twelve in 1996."
+        },
+        {
+          "year": 1998,
+          "text": "Then came the Asian financial crisis. In 1998, Indonesia's figure fell by about an eighth, and the Netherlands passed Thailand."
+        },
+        {
+          "year": 2001,
+          "text": "Russia passed Indonesia back in 2001."
+        },
+        {
+          "year": 2004,
+          "text": "The Philippines joined the top twelve in 2004, making four Southeast Asian economies there."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Russia passed the United Kingdom, France and Italy in a single year, back to second place."
+        },
+        {
+          "year": 2011,
+          "text": "Indonesia passed Italy in 2011, for fifth place."
+        },
+        {
+          "year": 2013,
+          "text": "Russia moved into first place in 2013, for one year only."
+        },
+        {
+          "year": 2017,
+          "text": "Vietnam joined the top twelve in 2017, passing Malaysia. In 1990, it had been twenty fifth here. In 2020, it passed the Netherlands, while Poland passed Thailand."
+        },
+        {
+          "year": 2021,
+          "text": "Russia took first place again in 2021. That year, Indonesia passed the United Kingdom, and after the two traded places, Indonesia was third by 2023, ahead of the United Kingdom and France."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads at about seven point two trillion dollars, ahead of Germany at about six point four. Indonesia, third at about five trillion, is about nine times its 1990 figure."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are Southeast Asian: Indonesia, Thailand, Vietnam and Malaysia. Together, the Southeast Asian economies come to about thirteen point three trillion dollars, about three tenths of Europe's forty four trillion."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Europe: Population, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGR",
+        "BLR",
+        "BRN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KHM",
+        "LAO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MYS",
+        "NLD",
+        "NOR",
+        "PHL",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TLS",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Russia had about one hundred and twenty million, and Indonesia was second, with about eighty eight million. Germany was third."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were European, and four Southeast Asian: Indonesia, Vietnam, the Philippines and Thailand."
+        },
+        {
+          "year": null,
+          "text": "Europe's thirty three countries had about six hundred million people, almost three times Southeast Asia's two hundred and fifteen million."
+        },
+        {
+          "year": 1964,
+          "text": "The Philippines passed Spain and Poland in 1964, and Thailand passed both by 1967."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, Indonesia passed Russia for first place, at about one hundred and thirty five million, and it has led ever since."
+        },
+        {
+          "year": 1978,
+          "text": "Vietnam passed Ukraine in 1978, and then the United Kingdom, France and Italy in 1983 and 1984."
+        },
+        {
+          "year": 1986,
+          "text": "The Philippines passed Italy in 1986, and France and the United Kingdom in 1987."
+        },
+        {
+          "year": 1987,
+          "text": "Myanmar joined the top twelve in 1987, in place of Poland. That made five Southeast Asian countries and seven European ones, a split that has held ever since."
+        },
+        {
+          "year": 1993,
+          "text": "Thailand passed Italy in 1993, the United Kingdom in 1994 and France in 1996."
+        },
+        {
+          "year": 2002,
+          "text": "The Philippines passed Germany in 2002, and Vietnam did in 2007."
+        },
+        {
+          "year": 2006,
+          "text": "Myanmar passed Ukraine in 2006. Ukraine's population had peaked in 1993, at about fifty two million."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Indonesia has about two hundred and eighty three and a half million people, about twice Russia's one hundred and forty four million. The Philippines is third, and Vietnam fourth."
+        },
+        {
+          "year": null,
+          "text": "Together, the eleven Southeast Asian countries have about six hundred and ninety five million people, and the European ones about seven hundred and thirty million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Southeast Asia's population has grown more than three times, and Europe's by just over a fifth, so the two are now close."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Europe: Youngest, 1960 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGR",
+        "BLR",
+        "BRN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KHM",
+        "LAO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MYS",
+        "NLD",
+        "NOR",
+        "PHL",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TLS",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. All countries, including small ones",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, the young, measured as the share of each population under fifteen. In 1960, the Philippines led at about forty eight percent, ahead of Malaysia and Singapore, both near forty five."
+        },
+        {
+          "year": null,
+          "text": "Eleven of the top twelve were Southeast Asian. Iceland, twelfth at about thirty five percent, was the youngest in Europe."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty two percent of Southeast Asians were under fifteen, against about twenty seven percent of Europeans."
+        },
+        {
+          "year": 1974,
+          "text": "Ireland joined the top twelve in 1974. In 1977, it passed Singapore, where the share had fallen from about forty five percent to thirty in seventeen years."
+        },
+        {
+          "year": 1979,
+          "text": "Singapore dropped out in 1979, and Iceland came back, so two of the twelve were European: Ireland and Iceland."
+        },
+        {
+          "year": 1981,
+          "text": "Laos took first place in 1981, after the Philippines had led every year since 1960."
+        },
+        {
+          "year": 1991,
+          "text": "Cambodia led from 1991 to 1999, and Laos again from 2000 to 2002."
+        },
+        {
+          "year": 2003,
+          "text": "Timor-Leste took first place in 2003, and it has led every year since."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Ireland and Iceland both passed Thailand. In 1960, Thailand's share had been about forty four percent."
+        },
+        {
+          "year": 2015,
+          "text": "Thailand left the top twelve in 2015, and France took its place. From then on, three of the twelve were European."
+        },
+        {
+          "year": 2017,
+          "text": "The United Kingdom replaced France in 2017, and Russia replaced the United Kingdom in 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Timor-Leste leads at about thirty three percent, ahead of Laos and Cambodia, both near thirty. Ireland, tenth at about eighteen, is Europe's youngest."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia's average has fallen to about twenty three and a half percent, lower than Europe's was in 1960. Europe's is now about fifteen."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Europe: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGR",
+        "BLR",
+        "BRN",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KHM",
+        "LAO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MYS",
+        "NLD",
+        "NOR",
+        "PHL",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TLS",
+        "UKR",
+        "VNM"
+      ],
+      "min_population": 250000,
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. Countries with at least 250,000 people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, from fuels and industry. In 1990, Luxembourg led at about thirty one tonnes per person, ahead of Estonia at about twenty five and a half. Brunei was third, at about seventeen."
+        },
+        {
+          "year": null,
+          "text": "Brunei and Singapore were the only Southeast Asian countries in the top twelve. The other ten were European."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Europe averaged about eleven tonnes per person. Southeast Asia averaged just under one."
+        },
+        {
+          "year": 1992,
+          "text": "Brunei passed Estonia in 1992, as emissions in the former Soviet states fell steeply."
+        },
+        {
+          "year": 1997,
+          "text": "Brunei took first place from Luxembourg in 1997, at about twenty one tonnes. The two traded the lead until 2014."
+        },
+        {
+          "year": 2006,
+          "text": "Singapore dropped out from 2006 to 2009, leaving Brunei as Southeast Asia's only country in the top twelve."
+        },
+        {
+          "year": 2014,
+          "text": "From 2014, Brunei led every year, as Luxembourg's figure kept falling."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Russia passed Estonia, and in 2021 it passed Luxembourg for second place."
+        },
+        {
+          "year": 2022,
+          "text": "Malaysia joined the top twelve in 2022, passing Norway, Germany and Belgium in one year. By 2024, it was sixth, at about eight point three tonnes."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brunei leads at about twenty tonnes per person, ahead of Russia at fourteen and Luxembourg at about ten and a half. Singapore is fourth."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, Southeast Asia's average has more than tripled, to about three tonnes per person, while Europe's has fallen to about seven."
+        },
+        {
+          "year": null,
+          "text": "Europe still has the bigger economies and higher emissions per person. Southeast Asia now has almost as many people and far more children, and Indonesia has climbed to third place in economic size."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Southeast Asia vs Europe: Economies, Population, Children and CO2 Per Person, 1960 to 2025",
+    "description": "Southeast Asian and European countries in the same race: the biggest economies at purchasing power since 1990, the most people and the youngest populations since 1960, and carbon dioxide per person since 1990. Indonesia passes Russia in population in 1976 and climbs to third place in economic size, while Brunei and Luxembourg trade the lead in CO2 per person.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). Southeast Asia here means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Europe means Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland. GDP at purchasing power is not adjusted for inflation; Serbia has no data before 1995, and regional totals count the countries with data. Population uses today's borders. The children race includes every country; the CO2 race shows countries with at least 250,000 people, so that Brunei and Luxembourg are in from 1990. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Southeast Asia vs Europe",
+      "Indonesia vs Russia",
+      "Indonesia economy",
+      "Vietnam economy",
+      "Philippines population",
+      "Timor-Leste young population",
+      "GDP PPP",
+      "CO2 per person",
+      "Brunei CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "slug": "L186-gulf-vs-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-04T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs Africa: Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "KWT",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "SDN",
+          1990
+        ],
+        [
+          "SDN",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Sudan's 1990 and 1991 figures left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "The six Gulf countries against all of Africa, in one race: economies, how long people live, how many live in cities, and carbon emissions. First, economies at purchasing power, which adjusts for local prices."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Saudi Arabia led at about four hundred and ninety billion dollars, well ahead of Nigeria and South Africa, both near two hundred and seventy billion."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were Gulf economies: Saudi Arabia, the UAE, Kuwait and Oman. The other eight were African."
+        },
+        {
+          "year": null,
+          "text": "Counting the countries with data, the six Gulf economies came to about eight hundred billion dollars, about half of Africa's one point six trillion."
+        },
+        {
+          "year": 1991,
+          "text": "Kuwait's economy shrank by about two fifths in 1991, after the Gulf War, and it dropped out of the top twelve for a year."
+        },
+        {
+          "year": 1995,
+          "text": "Nigeria and South Africa traded second place in the 1990s. Egypt passed both in 2000, and from 2001 to 2019 Nigeria was second every year."
+        },
+        {
+          "year": 2006,
+          "text": "Qatar joined the top twelve in 2006, and by 2010 it was seventh, ahead of Morocco and Kuwait."
+        },
+        {
+          "year": 2011,
+          "text": "From 2011 to 2014, five of the top twelve were Gulf economies, the most in this race."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Saudi Arabia's figure dropped by about an eighth in two years. Oman left the top twelve in 2015, as Kenya and Ethiopia joined."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Saudi Arabia's figure fell by about a sixth, and Egypt and Nigeria both passed it. Egypt led for that one year."
+        },
+        {
+          "year": 2021,
+          "text": "Saudi Arabia took first place back in 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia leads at about two point seven trillion dollars, ahead of Egypt at about two point four and Nigeria at about two point three. Ethiopia, seventh, is about twenty five times its 1990 figure."
+        },
+        {
+          "year": null,
+          "text": "Only three Gulf economies are in the top twelve: Saudi Arabia, the UAE and Qatar. Together, the six add up to about four point seven trillion dollars, two fifths of Africa's eleven point eight trillion."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Africa: Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "KWT",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN), from UN estimates. All countries, including small ones",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, how long people live: life expectancy at birth. In 1960, Seychelles led at about sixty and a half years, just ahead of Kuwait at about fifty nine."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were Gulf countries: Kuwait, Qatar, the UAE and Bahrain. The other eight were African, including Mauritius, South Africa and Zimbabwe."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about forty five and a half years, and Africa about forty two."
+        },
+        {
+          "year": 1962,
+          "text": "Kuwait took first place in 1962, and it held it for almost four decades."
+        },
+        {
+          "year": 1976,
+          "text": "Saudi Arabia joined the top twelve in 1976, and Oman in 1981, so all six Gulf countries were there. In 1960, Oman had been fifty third of the fifty nine countries here, at about thirty five years."
+        },
+        {
+          "year": 1992,
+          "text": "Oman passed Mauritius in 1992, and by then five of the top six places were Gulf countries."
+        },
+        {
+          "year": 2000,
+          "text": "The UAE took first place in 2000, and led until 2016."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002, all six Gulf countries held the top six places, and they still do. Tunisia, seventh, was Africa's highest."
+        },
+        {
+          "year": 2017,
+          "text": "Qatar first led in 2017. Since then, Qatar, the UAE and Kuwait have traded first place."
+        },
+        {
+          "year": 2019,
+          "text": "During the pandemic, from 2019 to 2021, the Gulf average fell by about two years, and Africa's by well under one."
+        },
+        {
+          "year": 2023,
+          "text": "Kuwait moved back into first place in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, by the World Bank's count, Kuwait leads at about eighty four and a half years, ahead of the UAE and Qatar. Tunisia, seventh at about seventy seven, is the highest in Africa."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about eighty and a half years, about sixteen more than Africa's sixty four. In 1960, the gap was about four years."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Africa: Most Urban, 1960 to 2025",
+      "subtitle": "Share of people living in towns and cities",
+      "indicator": "SP.URB.TOTL.IN.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "KWT",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL.IN.ZS), from UN estimates. Each country defines urban areas its own way",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, cities: the share of people living in towns and cities. In 1960, Bahrain led at about eighty two percent, ahead of Kuwait and the UAE, both near three quarters."
+        },
+        {
+          "year": null,
+          "text": "South Africa, fifth at about forty seven percent, was the most urban country in Africa. Saudi Arabia was tenth, at about thirty one."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about thirty seven percent of people in the Gulf lived in towns and cities, twice Africa's eighteen percent."
+        },
+        {
+          "year": 1969,
+          "text": "The UAE took first place in 1969."
+        },
+        {
+          "year": 1972,
+          "text": "In 1972, Kuwait took the lead, and it has kept it ever since. That year, Libya passed Saudi Arabia."
+        },
+        {
+          "year": 1974,
+          "text": "Oman joined the top twelve in 1974, the sixth Gulf country there. In 1960, only about one in six of its people lived in towns."
+        },
+        {
+          "year": 1975,
+          "text": "Gabon joined in 1975, and it climbed fast."
+        },
+        {
+          "year": 1989,
+          "text": "Libya passed the UAE in 1989."
+        },
+        {
+          "year": 2000,
+          "text": "Gabon passed the UAE in 2000 and Saudi Arabia in 2001. By 2015, it was fourth, behind only Kuwait, Bahrain and Qatar."
+        },
+        {
+          "year": 2005,
+          "text": "From 2005, Kuwait counted all its people as urban, and Bahrain did from 2010."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kuwait and Bahrain stand at one hundred percent, and Qatar at about ninety nine. Gabon is fourth, at about ninety two, and Libya fifth."
+        },
+        {
+          "year": null,
+          "text": "The Gulf countries hold six of the top eight places. Weighted by population, about eighty seven percent of Gulf residents live in towns and cities, and about forty six percent of Africans."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Africa: CO2 Emissions, 1970 to 2024",
+      "subtitle": "CO2 emissions per year, fuels and industry",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "KWT",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "KWT",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Fuels and industry, no land use. Kuwait's 1991 figure left out",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, total carbon dioxide from fuels and industry. In 1970, South Africa emitted about one hundred and eighty five million tonnes, more than three and a half times Saudi Arabia, second at about fifty two million."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were from the Gulf. Together, the six Gulf countries emitted about one hundred and thirty seven million tonnes, a bit more than a third of Africa's three hundred and seventy million."
+        },
+        {
+          "year": 1973,
+          "text": "Saudi Arabia's emissions more than doubled from 1970 to 1973, to about one hundred and eight million tonnes."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, Saudi Arabia's figure fell by about a quarter in one year."
+        },
+        {
+          "year": 1990,
+          "text": "Kuwait's emissions halved in 1990, and the UAE passed it."
+        },
+        {
+          "year": 2006,
+          "text": "Bahrain joined the top twelve in 2006. Since then, the twelve places have been split evenly, six and six."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Saudi Arabia passed South Africa for first place, at about four hundred and ninety million tonnes."
+        },
+        {
+          "year": 2012,
+          "text": "Qatar passed Kuwait in 2012, and Nigeria in 2023."
+        },
+        {
+          "year": 2015,
+          "text": "By 2015, the six Gulf countries together emitted about four fifths as much as all of Africa, the closest the two have come."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Saudi Arabia leads at about six hundred and fifty million tonnes, ahead of South Africa at about four hundred and forty and Egypt at about two hundred and ninety."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf countries emit about one point two four billion tonnes, about four fifths of Africa's one point five four billion, with about one twenty fifth of the people."
+        },
+        {
+          "year": null,
+          "text": "Africa's economies add up to two and a half times the Gulf's. But people in the six Gulf countries live longer, more of them live in cities, and together they emit four fifths as much carbon dioxide as the whole continent."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs Africa: Economies, Life Expectancy, Cities and CO2 Emissions, 1960 to 2025",
+    "description": "The six Gulf countries and 53 African countries in the same race: the biggest economies at purchasing power since 1990, life expectancy and the share of people in towns and cities since 1960, and total carbon dioxide emissions since 1970. Saudi Arabia leads in economic size and, from 2010, in emissions, while Egypt, Nigeria and Gabon close in on the Gulf.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), life expectancy at birth (SP.DYN.LE00.IN, from UN estimates), urban population as a share of the total (SP.URB.TOTL.IN.ZS, from UN estimates) and CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Africa means all 53 African countries in the data, north and south of the Sahara. GDP at purchasing power is not adjusted for inflation; Sudan's 1990 and 1991 figures are left out, and regional totals count the countries with data. The life expectancy and urban races include every country, however small. Each country defines urban areas its own way. Kuwait's 1991 CO2 figure is left out. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Gulf vs Africa",
+      "Saudi Arabia vs Nigeria",
+      "Saudi Arabia vs Egypt",
+      "Saudi Arabia economy",
+      "GDP PPP",
+      "life expectancy by country",
+      "urbanization",
+      "CO2 emissions by country",
+      "Saudi Arabia CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}

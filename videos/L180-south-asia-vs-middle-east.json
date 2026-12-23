@@ -1,0 +1,410 @@
+{
+  "slug": "L180-south-asia-vs-middle-east",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-13T14:00:00Z",
+  "segments": [
+    {
+      "title": "South Asia vs Middle East: Economies, 1998 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1998,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "EGY",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU",
+        "SYR",
+        "TUR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. From 1998 (Turkey's series). No recent data for Yemen, Syria",
+      "lines": [
+        {
+          "year": 1998,
+          "text": "South Asia and the Middle East, side by side in one race: the size of their economies, their people, their children and their carbon emissions. We start with economies at purchasing power, which accounts for local prices."
+        },
+        {
+          "year": null,
+          "text": "In 1998, India led at about one point eight trillion dollars, two and a half times Saudi Arabia, second at about seven hundred and thirty billion. Iran and Turkey came next."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were Middle Eastern. India, Pakistan and Bangladesh were the only South Asian economies among them."
+        },
+        {
+          "year": null,
+          "text": "Counting the countries with data, the Middle Eastern economies added up to about three point two trillion dollars, and the South Asian ones to about two and a half trillion."
+        },
+        {
+          "year": 2002,
+          "text": "Iran passed Saudi Arabia for second place in 2002. The two traded places until 2008, when Saudi Arabia moved ahead for good."
+        },
+        {
+          "year": 2003,
+          "text": "Sri Lanka joined the top twelve in 2003, the fourth South Asian economy there. Qatar took its place in 2007."
+        },
+        {
+          "year": 2011,
+          "text": "Turkey passed Iran in 2011. In 2014, it passed Saudi Arabia for second place, and it has stayed there since."
+        },
+        {
+          "year": 2014,
+          "text": "Also in 2014, the South Asian economies together moved ahead of the Middle Eastern ones, at about eight point six trillion dollars against eight point three."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Bangladesh passed the UAE, and Sri Lanka came back into the top twelve."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, India's economy alone, at about nine point seven trillion dollars, became bigger than all the Middle Eastern economies with data put together."
+        },
+        {
+          "year": 2020,
+          "text": "Egypt, which had passed Iran the year before, passed Saudi Arabia in 2020 for third place. Saudi Arabia took third back in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "Bangladesh passed Pakistan in 2023. In 1998, its economy had been about half the size of Pakistan's."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India leads at about seventeen point three trillion dollars, as it has in every year of this race. Turkey is second at about three point nine trillion, and Saudi Arabia third at about two point seven."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are still Middle Eastern. But the South Asian economies now add up to about twenty one point four trillion dollars, about one and a half times the Middle East's fourteen point three."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Middle East: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "EGY",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU",
+        "SYR",
+        "TUR",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "QAT",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Qatar's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, India had about four hundred and thirty six million, more than fifteen times Turkey, the Middle East's largest at about twenty eight million."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh and Pakistan followed, with about fifty two and forty six million. The top twelve places were split six and six between the two regions."
+        },
+        {
+          "year": null,
+          "text": "The eight South Asian countries together had about five hundred and sixty million people, five and a half times the Middle East's one hundred million."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Egypt passed Turkey, and Iran passed it two years later."
+        },
+        {
+          "year": 1987,
+          "text": "Also in 1987, Pakistan passed Bangladesh for second place. Both had crossed one hundred million people in the two years before."
+        },
+        {
+          "year": 2002,
+          "text": "Saudi Arabia joined the top twelve in 2002, in place of Syria. In 1960, it had fewer than two and a half million people. By 2024, it had more than fourteen times as many."
+        },
+        {
+          "year": 2007,
+          "text": "Syria came back in 2007 and Sri Lanka dropped out, leaving seven Middle Eastern countries in the top twelve and five South Asian ones."
+        },
+        {
+          "year": 2009,
+          "text": "Afghanistan passed Nepal in 2009. Yemen passed Nepal in 2011, and Saudi Arabia did in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Sri Lanka returned in 2014, and the split was six and six again until 2022, when Syria took its place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, Pakistan about two hundred and fifty five million and Bangladesh about one hundred and seventy six million."
+        },
+        {
+          "year": null,
+          "text": "Egypt, fourth with about one hundred and eighteen million, is the most populous country in the Middle East, as it has been since 1985."
+        },
+        {
+          "year": null,
+          "text": "In 2024, the South Asian countries had almost two billion people, about four times the Middle East's four hundred and ninety million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, South Asia's population has grown about three and a half times, and the Middle East's almost five times, so the gap has narrowed."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Middle East: Youngest, 1960 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "EGY",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU",
+        "SYR",
+        "TUR",
+        "YEM"
+      ],
+      "min_population": 400000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. Countries with at least 400,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, the young: what share of each population is under fifteen. In 1960, Jordan led at about forty six percent, ahead of Syria and Iran."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were Middle Eastern. Bangladesh, seventh at about forty two percent, was the youngest in South Asia."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty two percent of people in the Middle East were under fifteen, and about forty one percent in South Asia."
+        },
+        {
+          "year": 1970,
+          "text": "In 1970, about half of Jordan's people were under fifteen."
+        },
+        {
+          "year": 1983,
+          "text": "Yemen took first place in 1983."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Yemen stood at about fifty one percent, close to the highest figure in this race. Five of the top twelve were now South Asian: Afghanistan, Pakistan, Bhutan, Bangladesh and Nepal."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Afghanistan passed Yemen for first place, at almost fifty percent, and it has led every year since."
+        },
+        {
+          "year": null,
+          "text": "That year, South Asia's average moved above the Middle East's, both at about thirty seven percent."
+        },
+        {
+          "year": 2003,
+          "text": "India joined the top twelve in 2003, and the places were split evenly, six and six."
+        },
+        {
+          "year": 2010,
+          "text": "Israel joined in 2010, at about twenty eight percent, and it has stayed in the top twelve since."
+        },
+        {
+          "year": 2017,
+          "text": "By 2017, the two averages were level again. Since then, the Middle East's has been slightly higher, as South Asia's fell faster."
+        },
+        {
+          "year": 2021,
+          "text": "India left the top twelve in 2021, and Oman took its place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Pakistan passed Iraq for third place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Afghanistan leads at about forty two and a half percent, ahead of Yemen at about forty one. Eight of the top twelve are Middle Eastern, and four South Asian."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the South Asian average has fallen from about forty one percent to about twenty six and a half, and the Middle East's from about forty two to about twenty seven and a half."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Middle East: CO2 Emissions, 1990 to 2024",
+      "subtitle": "CO2 emissions per year, fuels and industry",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "EGY",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU",
+        "SYR",
+        "TUR",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "KWT",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Fuels and industry, no land use. Kuwait's 1991 figure left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide from fuels and industry, in total. In 1990, India emitted about six hundred million tonnes, almost three times Iran, second at about two hundred and ten million."
+        },
+        {
+          "year": null,
+          "text": "Ten of the top twelve were Middle Eastern. Pakistan, seventh, was the only other South Asian country there."
+        },
+        {
+          "year": null,
+          "text": "Together, the Middle Eastern countries emitted about nine hundred and twenty five million tonnes, about a third more than South Asia's six hundred and ninety million."
+        },
+        {
+          "year": 1995,
+          "text": "Bangladesh first reached the top twelve in 1995. It came and went twice, and it has stayed since 2011."
+        },
+        {
+          "year": 2008,
+          "text": "The UAE passed Pakistan in 2008, and Qatar passed Kuwait in 2012."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Pakistan passed the UAE, and Bangladesh passed Kuwait."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, South Asia's total passed the Middle East's for the first time, at about two point nine billion tonnes."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic in 2020, India's emissions fell by almost eight percent, and the Middle East moved ahead for one more year."
+        },
+        {
+          "year": 2021,
+          "text": "South Asia moved ahead again in 2021, and the gap has widened every year since."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Iraq passed Pakistan, and Qatar passed Bangladesh."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India emits almost three point two billion tonnes, more than five times its 1990 figure. Iran is second, as in every year of this race, at about eight hundred and thirty million."
+        },
+        {
+          "year": null,
+          "text": "India alone now emits almost as much as all fifteen Middle Eastern countries together. Nine of the top twelve are Middle Eastern, and three South Asian."
+        },
+        {
+          "year": null,
+          "text": "In all, South Asia emits about three and a half billion tonnes, about a tenth more than the Middle East's three point two billion."
+        },
+        {
+          "year": null,
+          "text": "The Middle East holds most of the top twelve places in all four races. But South Asia, led by India, now has the bigger totals in people, economies and emissions."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia vs Middle East: Economies, Population, Children and CO2 Emissions, 1960 to 2025",
+    "description": "South Asian and Middle Eastern countries in the same race: the biggest economies at purchasing power since 1998, the most people and the youngest populations since 1960, and total carbon dioxide emissions since 1990. The Middle East holds most of the top places, while India gives South Asia the bigger totals: in economies from 2014 and in emissions from 2021.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. The Middle East means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. GDP at purchasing power is not adjusted for inflation; it starts in 1998 because Turkey's earlier figures are not comparable, and there is no data for Yemen after 2013, Syria outside 2017 to 2022 or Afghanistan outside 2000 to 2024. Regional totals count the countries with data. Population uses today's borders; Qatar's 2025 figure is left out. The children race shows countries with at least 400,000 people; regional averages are weighted by population. Kuwait's 1991 CO2 figure is left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "South Asia vs Middle East",
+      "India vs Middle East",
+      "India economy",
+      "Turkey economy",
+      "Pakistan population",
+      "Afghanistan young population",
+      "GDP PPP",
+      "CO2 emissions by country",
+      "India CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}
