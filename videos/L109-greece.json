@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-01-20T14:00:00Z",
+  "publish_at": "2028-01-08T14:00:00Z",
   "segments": [
     {
       "title": "Greece and Its Closest Economies, 1995 to 2025",
@@ -117,13 +117,13 @@
         {"year": 2024, "text": "In 2024, a baby born in Greece can expect about eighty one point eight years, ninth of twelve, and less than half a year less than in Belgium, first."},
         {"year": null, "text": "Greece has gained about eleven and a half years since 1960. Bahrain, last in 1960 at about fifty one, gained almost thirty one, and is now eleventh."},
         {"year": null, "text": "Across the four races, Greece led the economy for fourteen years, and life expectancy for two. Today it is eighth in income per person, and ninth in the economy, in people and in life expectancy."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Greece vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Greece in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Greece runs against the eleven countries closest to it on that measure today. Where Greece started, how the debt crisis moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Greece with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, Iraq is shown from 1997 and Nigeria from 1999, as their earlier figures use official exchange rates; Nigeria's figures were revised upward from 2019. The income race starts in 1995, the first year with data for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Greece in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Greece runs against the eleven countries closest to it on that measure today. Where Greece started, how the debt crisis moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Greece with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, Iraq is shown from 1997 and Nigeria from 1999, as their earlier figures use official exchange rates; Nigeria's figures were revised upward from 2019. The income race starts in 1995, the first year with data for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Greece",
       "Greece economy",

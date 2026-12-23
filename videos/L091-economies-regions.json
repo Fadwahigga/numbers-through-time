@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-09-16T14:00:00Z",
+  "publish_at": "2027-11-06T14:00:00Z",
   "segments": [
     {
       "title": "The Biggest Economies in the Gulf, 2000 to 2025",
@@ -340,14 +340,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Biggest Economies Since 2000: the Gulf, Southeast Asia, South Asia and Asia",
-    "description": "How the biggest economies changed since 2000 in four parts of Asia: Saudi Arabia, the UAE and Qatar in the Gulf, Indonesia, Singapore and Vietnam in Southeast Asia, India, Bangladesh and Pakistan in South Asia, and China passing Japan in Asia as a whole.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), used in all four chapters. Not adjusted for inflation, so currency changes move the bars. Gulf chapter: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia chapter: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia chapter: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; ends in 2024 because Afghanistan has no 2025 figure. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "How the biggest economies changed since 2000 in four parts of Asia: Saudi Arabia, the UAE and Qatar in the Gulf, Indonesia, Singapore and Vietnam in Southeast Asia, India, Bangladesh and Pakistan in South Asia, and China passing Japan in Asia as a whole.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), used in all four chapters. Not adjusted for inflation, so currency changes move the bars. Gulf chapter: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia chapter: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia chapter: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; ends in 2024 because Afghanistan has no 2025 figure. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "biggest economies",
       "GDP by country",

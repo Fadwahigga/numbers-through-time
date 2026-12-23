@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-08-07T14:00:00Z",
+  "publish_at": "2027-04-17T14:00:00Z",
   "segments": [
     {
       "title": "The Biggest Economies in the Middle East, 1995 to 2025",
@@ -419,14 +419,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Middle East in Numbers: Economies, Population, Life Expectancy, Internet and CO2",
-    "description": "Five bar chart races across the Middle East: the biggest economies, the most populated countries, life expectancy, who got online first and carbon dioxide emissions. Turkey and Saudi Arabia passing a trillion dollars, Egypt and Iran neck and neck in 1990, Oman's longer lives, the Gulf going online and Iran's emissions.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), 1995 to 2025; not adjusted for inflation; the race starts in 1995 because earlier figures for Iran and Iraq use official exchange rates. Total population (SP.POP.TOTL), 1960 to 2025. Life expectancy at birth (SP.DYN.LE00.IN), 1966 to 2024; Israel has gaps before 1966. Individuals using the internet, percent of population (IT.NET.USER.ZS), 1995 to 2015; the race ends in 2015 because most Gulf states report about 100 percent in later years, and zero values for Syria and Oman in 1995 and 1996 are left out. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), 1970 to 2024. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Some series have no recent data for Syria and Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across the Middle East: the biggest economies, the most populated countries, life expectancy, who got online first and carbon dioxide emissions. Turkey and Saudi Arabia passing a trillion dollars, Egypt and Iran neck and neck in 1990, Oman's longer lives, the Gulf going online and Iran's emissions.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), 1995 to 2025; not adjusted for inflation; the race starts in 1995 because earlier figures for Iran and Iraq use official exchange rates. Total population (SP.POP.TOTL), 1960 to 2025. Life expectancy at birth (SP.DYN.LE00.IN), 1966 to 2024; Israel has gaps before 1966. Individuals using the internet, percent of population (IT.NET.USER.ZS), 1995 to 2015; the race ends in 2015 because most Gulf states report about 100 percent in later years, and zero values for Syria and Oman in 1995 and 1996 are left out. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), 1970 to 2024. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Some series have no recent data for Syria and Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Middle East",
       "Middle East in numbers",

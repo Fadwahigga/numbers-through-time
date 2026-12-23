@@ -475,15 +475,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-06-05T14:00:00Z",
+  "publish_at": "2027-03-17T14:00:00Z",
   "youtube": {
     "title": "Asia in Data: Economies, Population, Life Expectancy, Internet and CO2 Emissions",
-    "description": "Five bar chart races across Asia: the biggest economies since 1976, population since 1960, life expectancy since 1960, internet use since 1995, and carbon dioxide emissions since 1970. China leads in economy and emissions, India in people, Hong Kong in long lives, and Malaysia online.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), from 1976; Vietnam's figures for 1985 to 1988 removed (official exchange rate). Total population (SP.POP.TOTL). Life expectancy at birth (SP.DYN.LE00.IN), countries with more than 1 million people. Individuals using the internet, share of population (IT.NET.USER.ZS), from the ITU, countries with more than 1 million people; Mongolia and Cambodia left out because of gaps and outliers. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Money is in US dollars of each year, not adjusted for inflation. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Asia: the biggest economies since 1976, population since 1960, life expectancy since 1960, internet use since 1995, and carbon dioxide emissions since 1970. China leads in economy and emissions, India in people, Hong Kong in long lives, and Malaysia online.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), from 1976; Vietnam's figures for 1985 to 1988 removed (official exchange rate). Total population (SP.POP.TOTL). Life expectancy at birth (SP.DYN.LE00.IN), countries with more than 1 million people. Individuals using the internet, share of population (IT.NET.USER.ZS), from the ITU, countries with more than 1 million people; Mongolia and Cambodia left out because of gaps and outliers. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Money is in US dollars of each year, not adjusted for inflation. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Asia in data",
       "Asia economy",

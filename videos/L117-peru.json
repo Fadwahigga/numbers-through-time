@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-03-17T14:00:00Z",
+  "publish_at": "2028-02-05T14:00:00Z",
   "segments": [
     {
       "title": "Peru and Its Closest Economies, 2000 to 2024",
@@ -114,13 +114,13 @@
         {"year": null, "text": "All twelve are now within about seven tenths of a year. Peru has gained more than twenty seven years since 1960, the fourth biggest gain here."},
         {"year": null, "text": "Across the four races, Peru climbed from eleventh to seventh in the economy, and from last for twenty one years to eighth in life expectancy."},
         {"year": null, "text": "In income per person and in people, faster growing rivals passed it: Peru went from sixth to ninth, and from fourth to tenth."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Peru vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Peru in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Peru runs against the eleven countries closest to it on that measure today. How the metals boom lifted its economy, why faster growing rivals passed it in income and population, and how it went from last to eighth in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Peru with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2024, in US dollars of each year, not adjusted for inflation; they start in 2000, after years of very high inflation in Peru and exchange rate swings elsewhere, and end in 2024, as Peru's 2025 figure is a large jump not yet explained. Nigeria's figures were revised upward from 2019, so its bar jumps that year. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Peru in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Peru runs against the eleven countries closest to it on that measure today. How the metals boom lifted its economy, why faster growing rivals passed it in income and population, and how it went from last to eighth in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Peru with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2024, in US dollars of each year, not adjusted for inflation; they start in 2000, after years of very high inflation in Peru and exchange rate swings elsewhere, and end in 2024, as Peru's 2025 figure is a large jump not yet explained. Nigeria's figures were revised upward from 2019, so its bar jumps that year. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Peru",
       "Peru economy",

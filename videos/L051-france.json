@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-12-11T14:00:00Z",
+  "publish_at": "2027-06-19T14:00:00Z",
   "segments": [
     {
       "title": "France and Its Economic Peers, 1960 to 2025",
@@ -133,13 +133,13 @@
         {"year": 2024, "text": "In 2024, France sells about one point zero eight trillion dollars abroad, second of twelve, and about forty three times its 1970 figure in dollars."},
         {"year": null, "text": "That is about fifty billion dollars behind Britain, and more than forty percent ahead of Italy."},
         {"year": null, "text": "Across the five races, France led only briefly: in exports for six years, and in life expectancy for two. Today it is second in exports, fifth in the economy, sixth in people, eighth in life expectancy and ninth in income."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "France vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "France's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, France is compared with the eleven countries closest to it on that measure. Where France started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares France with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; the UAE appears from 1970 and Cyprus from 1975. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel from 1961. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE appears from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "France's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, France is compared with the eleven countries closest to it on that measure. Where France started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares France with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; the UAE appears from 1970 and Cyprus from 1975. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel from 1961. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE appears from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "France",
       "France economy",

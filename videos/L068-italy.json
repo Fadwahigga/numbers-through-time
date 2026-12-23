@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-04-08T14:00:00Z",
+  "publish_at": "2027-08-18T14:00:00Z",
   "segments": [
     {
       "title": "Italy and Its Closest Economies, 1960 to 2025",
@@ -136,13 +136,13 @@
         {"year": 2024, "text": "In 2024, Italy sells about seven hundred and fifty seven billion dollars abroad, sixth of twelve. Singapore leads, at about one trillion."},
         {"year": null, "text": "That is about forty four times its 1970 figure in dollars, but only about a sixth more than in 2008. Only Japan's exports grew less since then."},
         {"year": null, "text": "Across the five races, Italy started in the top five in every one, and led only one, population, for six years. Today it is fifth in four of them, and sixth in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Italy vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Italy in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Italy runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Italy with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988, and Cyprus, Slovenia, the Czech Republic and Estonia appear when their data begins. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024; the UAE appears from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Italy in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Italy runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Italy with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988, and Cyprus, Slovenia, the Czech Republic and Estonia appear when their data begins. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024; the UAE appears from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Italy",
       "Italy economy",

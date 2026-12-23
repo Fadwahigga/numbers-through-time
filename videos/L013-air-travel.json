@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-03-20T14:00:00Z",
+  "publish_at": "2027-02-06T14:00:00Z",
   "segments": [
     {
       "title": "Most Air Passengers in the World, 1970 to 2023",
@@ -516,14 +516,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Most Air Passengers by Country, 1970 to 2023: World, Asia, Africa, Europe and Latin America",
-    "description": "Which countries' airlines carry the most passengers? Five bar chart races: the world, Asia, Africa, Europe and Latin America, with China's climb, Ireland and Hungary's low cost airlines, Ethiopia's rise in Africa and the pandemic crash of 2020.\n\nChapters:\n{chapters}\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR), from ICAO, used in all five chapters. Each country's bar counts domestic and international passengers of the airlines registered there, not passengers at its airports. Some countries' counts jump in 2010. No Soviet data: Russia appears from 1992, and its 1991 figure (a Soviet total) is removed. Asia and Africa start in 1980 because of gaps before; Hong Kong starts in 1998. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa chapter: zero values for Libya 2005 and Cameroon and Senegal 2010 removed. Europe chapter: Norway, Denmark and Sweden left out because their shared airline SAS is counted inconsistently, with gaps. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries' airlines carry the most passengers? Five bar chart races: the world, Asia, Africa, Europe and Latin America, with China's climb, Ireland and Hungary's low cost airlines, Ethiopia's rise in Africa and the pandemic crash of 2020.\n\nChapters:\n{chapters}\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR), from ICAO, used in all five chapters. Each country's bar counts domestic and international passengers of the airlines registered there, not passengers at its airports. Some countries' counts jump in 2010. No Soviet data: Russia appears from 1992, and its 1991 figure (a Soviet total) is removed. Asia and Africa start in 1980 because of gaps before; Hong Kong starts in 1998. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa chapter: zero values for Libya 2005 and Cameroon and Senegal 2010 removed. Europe chapter: Norway, Denmark and Sweden left out because their shared airline SAS is counted inconsistently, with gaps. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "air passengers by country",
       "airline passengers",

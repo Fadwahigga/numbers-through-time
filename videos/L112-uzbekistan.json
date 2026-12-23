@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-02-10T14:00:00Z",
+  "publish_at": "2028-01-19T14:00:00Z",
   "segments": [
     {
       "title": "Uzbekistan and Its Closest Economies, 2010 to 2025",
@@ -115,13 +115,13 @@
         {"year": null, "text": "It has gained about sixteen years since 1960, the second least here, after Venezuela. Egypt, last in 1960, gained more than twenty seven."},
         {"year": null, "text": "Across the four races, Uzbekistan went from eighth to fourth in the economy, stayed near the bottom in income per person, and is sixth again in people."},
         {"year": null, "text": "In how long people live, it started second and is fifth today: never first, and never lower than eighth."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Uzbekistan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Uzbekistan in four bar chart races: the size of the economy, income per person, population and life expectancy. How its economy dropped to eleventh after the som was freed in 2017 and then climbed to fourth, why it is still last in income per person, and how its population caught Poland.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Uzbekistan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2010 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2010 to 2024, in US dollars of each year, not adjusted for inflation; both start in 2010 because Uzbekistan's series jumps by about two thirds that year, so earlier years do not match later ones; income per person ends in 2024 because Bolivia's 2025 figure is converted at an official exchange rate far from the market rate. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Uzbekistan in four bar chart races: the size of the economy, income per person, population and life expectancy. How its economy dropped to eleventh after the som was freed in 2017 and then climbed to fourth, why it is still last in income per person, and how its population caught Poland.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Uzbekistan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2010 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2010 to 2024, in US dollars of each year, not adjusted for inflation; both start in 2010 because Uzbekistan's series jumps by about two thirds that year, so earlier years do not match later ones; income per person ends in 2024 because Bolivia's 2025 figure is converted at an official exchange rate far from the market rate. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Uzbekistan",
       "Uzbekistan economy",

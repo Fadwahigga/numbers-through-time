@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-02-06T14:00:00Z",
+  "publish_at": "2027-01-16T14:00:00Z",
   "segments": [
     {
       "title": "Who Got Online First, 1995 to 2024",
@@ -522,14 +522,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Who Got Online First? Internet Use by Country, 1995 to 2024",
-    "description": "Which countries got online first? Five bar chart races of the share of people using the internet: the world, Asia, Africa, Europe and Latin America, from the Nordic lead of the 1990s to South Korea's jump, Saudi Arabia's rise to the top and Morocco's lead in Africa.\n\nChapters:\n{chapters}\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS), from the International Telecommunication Union, used in all five chapters. World chapter: countries with more than 20 million people; no data for Australia 2002 to 2004. Other chapters: countries with more than 1 million people. Asia chapter: Middle East not included; Mongolia left out (no data for 2003 and 2004) and Cambodia 2018 left out (outlier). Africa chapter: ends in 2021 because several countries have gaps after it; Sudan left out (sparse data) and Ghana 2019 left out (outlier). Europe chapter: Turkey not included. Latin America chapter: Puerto Rico and Venezuela left out (gaps in the data). Some countries change survey methods, so single years can jump; China's 2024 figure is the World Bank's.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries got online first? Five bar chart races of the share of people using the internet: the world, Asia, Africa, Europe and Latin America, from the Nordic lead of the 1990s to South Korea's jump, Saudi Arabia's rise to the top and Morocco's lead in Africa.\n\nChapters:\n{chapters}\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS), from the International Telecommunication Union, used in all five chapters. World chapter: countries with more than 20 million people; no data for Australia 2002 to 2004. Other chapters: countries with more than 1 million people. Asia chapter: Middle East not included; Mongolia left out (no data for 2003 and 2004) and Cambodia 2018 left out (outlier). Africa chapter: ends in 2021 because several countries have gaps after it; Sudan left out (sparse data) and Ghana 2019 left out (outlier). Europe chapter: Turkey not included. Latin America chapter: Puerto Rico and Venezuela left out (gaps in the data). Some countries change survey methods, so single years can jump; China's 2024 figure is the World Bank's.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "internet users by country",
       "who got online first",

@@ -490,15 +490,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2028-10-21T14:00:00Z",
+  "publish_at": "2027-11-24T14:00:00Z",
   "youtube": {
     "title": "Richest Per Person in Asia 1960 to 2000: the Gulf, Southeast Asia and South Asia",
-    "description": "Who was richest per person before the year 2000? Four bar chart races of GDP per person: the UAE's long lead in the Gulf, Brunei's oil boom in Southeast Asia, eight changes at the top in South Asia, and Japan far ahead across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Money is in US dollars of each year, not adjusted for inflation, so currency moves change the bars. Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, from 1970, as there is no earlier data for the UAE, Qatar and Bahrain. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, 1960 to 1990; Vietnam's 1985 to 1988 and Laos's 1984 to 1987 figures left out (exchange rate jumps). South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, 1960 to 1999, ending before Pakistan's series breaks in 2000; Bangladesh's 1975 figure left out; no data for Afghanistan before 2000. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, countries over 1 million people only (Middle East not included); the same early Vietnam and Laos years and Mongolia's 1980 to 1990 figures left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Who was richest per person before the year 2000? Four bar chart races of GDP per person: the UAE's long lead in the Gulf, Brunei's oil boom in Southeast Asia, eight changes at the top in South Asia, and Japan far ahead across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Money is in US dollars of each year, not adjusted for inflation, so currency moves change the bars. Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, from 1970, as there is no earlier data for the UAE, Qatar and Bahrain. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, 1960 to 1990; Vietnam's 1985 to 1988 and Laos's 1984 to 1987 figures left out (exchange rate jumps). South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, 1960 to 1999, ending before Pakistan's series breaks in 2000; Bangladesh's 1975 figure left out; no data for Afghanistan before 2000. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, countries over 1 million people only (Middle East not included); the same early Vietnam and Laos years and Mongolia's 1980 to 1990 figures left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "GDP per capita history",
       "richest countries per person",

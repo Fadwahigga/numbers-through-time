@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-04-01T14:00:00Z",
+  "publish_at": "2027-08-14T14:00:00Z",
   "segments": [
     {
       "title": "The UAE and Its Closest Economies, 1970 to 2025",
@@ -143,13 +143,13 @@
         {"year": null, "text": "Its exports grew almost thirteen times since 2001, second here only to India's."},
         {"year": null, "text": "They are now bigger than its whole economy, a share that only Hong Kong and Ireland top in this group."},
         {"year": null, "text": "Across the five races, the Emirates started last in four of them, and led two for years. Today it is sixth in the economy and in people, fifth in life expectancy, and tenth in income per person and in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "The UAE vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "The United Arab Emirates in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, the UAE runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares the UAE with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; there are no UAE figures before 1970, and Vietnam is shown from 1989 because its earlier official exchange rate is not comparable. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 2001 to 2024, the years with UAE data and with data for all twelve.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The United Arab Emirates in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, the UAE runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares the UAE with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; there are no UAE figures before 1970, and Vietnam is shown from 1989 because its earlier official exchange rate is not comparable. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 2001 to 2024, the years with UAE data and with data for all twelve.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "UAE",
       "United Arab Emirates",

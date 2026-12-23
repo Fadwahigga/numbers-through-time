@@ -275,15 +275,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2028-09-02T14:00:00Z",
+  "publish_at": "2027-10-30T14:00:00Z",
   "youtube": {
     "title": "The World from 2010 to 2025: Economies, People, Exports and Military Budgets",
-    "description": "The world from 2010 to 2025 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest military budgets, with China's tripling economy, the weak yen, India passing China in people, Ireland's and Singapore's exports, and the rise in military spending after 2022.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Military expenditure in current US dollars (MS.MIL.XPND.CD, from SIPRI). Money is not adjusted for inflation, so currency changes move the bars. Exports end in 2024 because 2025 is missing many countries, including the United States. Myanmar is left out of the military chapter because its official exchange rate is far from the market rate. The United Nations dates India passing China in population to 2023; the World Bank to 2021.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The world from 2010 to 2025 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest military budgets, with China's tripling economy, the weak yen, India passing China in people, Ireland's and Singapore's exports, and the rise in military spending after 2022.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Military expenditure in current US dollars (MS.MIL.XPND.CD, from SIPRI). Money is not adjusted for inflation, so currency changes move the bars. Exports end in 2024 because 2025 is missing many countries, including the United States. Myanmar is left out of the military chapter because its official exchange rate is far from the market rate. The United Nations dates India passing China in population to 2023; the World Bank to 2021.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "world 2010 to 2025",
       "world history in data",

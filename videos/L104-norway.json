@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-12-16T14:00:00Z",
+  "publish_at": "2027-12-22T14:00:00Z",
   "segments": [
     {
       "title": "Norway and Its Closest Economies, 1960 to 2025",
@@ -121,13 +121,13 @@
         {"year": null, "text": "Still, Norway has led this chart for twenty three years, more than any other country here."},
         {"year": null, "text": "Across the four races, Norway led the economy for ten years, income per person for thirteen and life expectancy for twenty three, but never led in people."},
         {"year": null, "text": "Today it is sixth in the economy, fourth in income per person, fifth in people and sixth in life expectancy."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Norway vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Norway in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Norway runs against the eleven countries closest to it on that measure today. How North Sea oil lifted it to first place in the economy and income per person, why it fell back, and how it went from first to sixth in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Norway with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE and Qatar appear from 1970, Vietnam from 1989 and Bangladesh's 1975 figure is left out because official exchange rates distort them in dollars; Bangladesh uses a new GDP series from 2016; Ireland's income figure includes large profits of foreign firms. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966, its first year of unbroken data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Norway in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Norway runs against the eleven countries closest to it on that measure today. How North Sea oil lifted it to first place in the economy and income per person, why it fell back, and how it went from first to sixth in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Norway with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE and Qatar appear from 1970, Vietnam from 1989 and Bangladesh's 1975 figure is left out because official exchange rates distort them in dollars; Bangladesh uses a new GDP series from 2016; Ireland's income figure includes large profits of foreign firms. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966, its first year of unbroken data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Norway",
       "Norway economy",

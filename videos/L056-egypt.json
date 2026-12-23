@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-01-15T14:00:00Z",
+  "publish_at": "2027-07-07T14:00:00Z",
   "segments": [
     {
       "title": "Egypt and Its Economic Peers, 1995 to 2025",
@@ -480,14 +480,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Egypt vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Egypt's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Egypt started, whom it passed and when, how the falling pound moved it in dollars, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Egypt with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1995 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, in US dollars of each year, not adjusted for inflation; the GDP race starts in 1995 because earlier Iran figures use official exchange rates, and the GDP per capita race starts in 1990 for the same reason. Venezuela's GDP per capita is shown until 2007 (official exchange rates after), and Zimbabwe's 2017 figure is left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Egypt's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Egypt started, whom it passed and when, how the falling pound moved it in dollars, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Egypt with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1995 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, in US dollars of each year, not adjusted for inflation; the GDP race starts in 1995 because earlier Iran figures use official exchange rates, and the GDP per capita race starts in 1990 for the same reason. Venezuela's GDP per capita is shown until 2007 (official exchange rates after), and Zimbabwe's 2017 figure is left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Egypt",
       "Egypt economy",

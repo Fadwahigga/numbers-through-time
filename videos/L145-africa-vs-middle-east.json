@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-09-29T14:00:00Z",
+  "publish_at": "2028-05-13T14:00:00Z",
   "segments": [
     {
       "title": "Africa vs Middle East: Economies, 2000 to 2025",
@@ -563,14 +563,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Africa vs Middle East: Economies, Population, Science and Life Expectancy, 1960 to 2025",
-    "description": "African and Middle Eastern countries in the same race: the biggest economies since 2000, the most people since 1960, the most science papers since 1996 and the longest lives since 1966, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), scientific and technical journal articles (IP.JRN.ARTC.SC; papers with authors from several countries are shared between them) and life expectancy at birth (SP.DYN.LE00.IN). Africa here means all 53 African countries in the data, north and south of the Sahara, including Egypt. The Middle East means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 2000 because earlier figures for several countries swing with official exchange rates, Nigeria's figures were revised up from 2019, and there is no recent GDP data for Syria, Yemen, Eritrea and South Sudan. Population uses today's borders; Qatar's 2025 figure is left out. Life expectancy starts in 1966 because Israel's earlier series has gaps. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "African and Middle Eastern countries in the same race: the biggest economies since 2000, the most people since 1960, the most science papers since 1996 and the longest lives since 1966, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), scientific and technical journal articles (IP.JRN.ARTC.SC; papers with authors from several countries are shared between them) and life expectancy at birth (SP.DYN.LE00.IN). Africa here means all 53 African countries in the data, north and south of the Sahara, including Egypt. The Middle East means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 2000 because earlier figures for several countries swing with official exchange rates, Nigeria's figures were revised up from 2019, and there is no recent GDP data for Syria, Yemen, Eritrea and South Sudan. Population uses today's borders; Qatar's 2025 figure is left out. Life expectancy starts in 1966 because Israel's earlier series has gaps. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Africa vs Middle East",
       "Africa vs Middle East economy",

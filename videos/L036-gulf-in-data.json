@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 6,
   "voice": "af_heart",
-  "publish_at": "2027-08-28T14:00:00Z",
+  "publish_at": "2027-04-28T14:00:00Z",
   "segments": [
     {
       "title": "Biggest Economies in the Gulf, 1970 to 2025",
@@ -390,14 +390,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Gulf in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
-    "description": "Five bar chart races across the six Gulf states, Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain: the size of their economies, how many people live there, how long they live, who got online first and who emits the most carbon dioxide. Saudi Arabia leads three races from start to finish; in the other two, its smaller neighbours trade places.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population including foreign residents (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN, from UN estimates), individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5). Money is in US dollars of each year, not adjusted for inflation. Economy: starts in 1970, as there is no earlier data for the UAE, Qatar and Bahrain. Internet: Oman from 1997; ends in 2018, as later years sit near 100% for almost every country. CO2: starts in 1980, as Oman's 1970s figures look inconsistent. Per person CO2 uses World Bank population for 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across the six Gulf states, Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain: the size of their economies, how many people live there, how long they live, who got online first and who emits the most carbon dioxide. Saudi Arabia leads three races from start to finish; in the other two, its smaller neighbours trade places.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population including foreign residents (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN, from UN estimates), individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5). Money is in US dollars of each year, not adjusted for inflation. Economy: starts in 1970, as there is no earlier data for the UAE, Qatar and Bahrain. Internet: Oman from 1997; ends in 2018, as later years sit near 100% for almost every country. CO2: starts in 1980, as Oman's 1970s figures look inconsistent. Per person CO2 uses World Bank population for 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Gulf in data",
       "GCC countries",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-09-22T14:00:00Z",
+  "publish_at": "2028-05-10T14:00:00Z",
   "segments": [
     {
       "title": "South vs Southeast Asia: CO2 Emissions, 1975 to 2024",
@@ -365,14 +365,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "South Asia vs Southeast Asia: CO2 Emissions, Exports, Grain and Cities, 1960 to 2025",
-    "description": "South Asian and Southeast Asian countries in the same race: the biggest carbon dioxide emitters since 1975, the biggest exporters since 1990, the biggest grain harvests since 1961 and the biggest urban populations since 1960, and how the two regions compare.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), cereal production (AG.PRD.CREL.MT, from FAO; no data for Singapore) and urban population (SP.URB.TOTL). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Emissions start in 1975 because Malaysia's earlier figures look inconsistent. Exports are not adjusted for inflation; there is no export data for Myanmar, Laos (data ends in 2016) and Sri Lanka (no data for 2010 to 2014) are left out, and Cambodia, the Maldives, Timor-Leste and Afghanistan appear when their data begins. Each country uses its own definition of urban.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "South Asian and Southeast Asian countries in the same race: the biggest carbon dioxide emitters since 1975, the biggest exporters since 1990, the biggest grain harvests since 1961 and the biggest urban populations since 1960, and how the two regions compare.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), cereal production (AG.PRD.CREL.MT, from FAO; no data for Singapore) and urban population (SP.URB.TOTL). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Emissions start in 1975 because Malaysia's earlier figures look inconsistent. Exports are not adjusted for inflation; there is no export data for Myanmar, Laos (data ends in 2016) and Sri Lanka (no data for 2010 to 2014) are left out, and Cambodia, the Maldives, Timor-Leste and Afghanistan appear when their data begins. Each country uses its own definition of urban.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "South Asia vs Southeast Asia",
       "CO2 emissions by country",

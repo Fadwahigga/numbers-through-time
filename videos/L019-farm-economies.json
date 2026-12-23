@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-05-01T14:00:00Z",
+  "publish_at": "2027-02-27T14:00:00Z",
   "segments": [
     {
       "title": "The Biggest Farm Economies, 1997 to 2024",
@@ -495,14 +495,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Biggest Farm Economies, 1995 to 2025: World, Asia, Africa, Europe, Latin America",
-    "description": "Which countries have the biggest farm economies? Five bar chart races of the value added by farming, forestry and fishing, in US dollars: the world, Asia, Africa, Europe and Latin America, with China's climb past one trillion dollars, Japan's slide, Ethiopia's rise, Russia's lead in Europe and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, agriculture, forestry and fishing, value added in current US dollars (NV.AGR.TOTL.CD), used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. World chapter: 1997 to 2024, starting when United States data begins; Nigeria left out (a 2019 revision breaks its series); Pakistan shown from 2000 (series break). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); from 2000 because of a break in Pakistan's series. Africa chapter: from 2004, when Tanzania's data begins; Nigeria, Uganda and Zimbabwe left out (series breaks), DR Congo 2010 left out (outlier). Europe chapter: Turkey not included. Latin America chapter: from 2001 (Guatemala series break), to 2024 (Bolivia has no 2025 data); Venezuela and Cuba left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries have the biggest farm economies? Five bar chart races of the value added by farming, forestry and fishing, in US dollars: the world, Asia, Africa, Europe and Latin America, with China's climb past one trillion dollars, Japan's slide, Ethiopia's rise, Russia's lead in Europe and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, agriculture, forestry and fishing, value added in current US dollars (NV.AGR.TOTL.CD), used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. World chapter: 1997 to 2024, starting when United States data begins; Nigeria left out (a 2019 revision breaks its series); Pakistan shown from 2000 (series break). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); from 2000 because of a break in Pakistan's series. Africa chapter: from 2004, when Tanzania's data begins; Nigeria, Uganda and Zimbabwe left out (series breaks), DR Congo 2010 left out (outlier). Europe chapter: Turkey not included. Latin America chapter: from 2001 (Guatemala series break), to 2024 (Bolivia has no 2025 data); Venezuela and Cuba left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "biggest farm economies",
       "agriculture by country",

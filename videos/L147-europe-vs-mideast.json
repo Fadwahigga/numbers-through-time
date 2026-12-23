@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-10-13T14:00:00Z",
+  "publish_at": "2028-05-20T14:00:00Z",
   "segments": [
     {
       "title": "Europe vs Middle East: Biggest Economies, 1995 to 2025",
@@ -501,14 +501,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Europe vs Middle East: Economies, People, Wealth and Science, 1960 to 2025",
-    "description": "European and Middle Eastern countries in the same race: who has the biggest economies since 1995, the most people since 1960, the most wealth per person since 1970, and the most science papers since 1996, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) GDP per person in current US dollars (NY.GDP.PCAP.CD) and scientific and technical journal articles (IP.JRN.ARTC.SC). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Europe means 33 countries, including Russia and Ukraine. GDP is not adjusted for inflation, so currency changes move the bars; the economies chapter starts in 1995 because earlier figures for Iran and Iraq use official exchange rates. There is no Soviet Union series, so Russia's GDP starts in 1988. The population chapter ends in 2024 because the 2025 estimates for Ukraine and Qatar are not reliable. GDP per person includes all countries however small, and Gulf data starts in 1970. Regional totals add up the countries on each chart that have data that year (no recent GDP figures for Syria or Yemen). Papers with authors from several countries are shared between those countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "European and Middle Eastern countries in the same race: who has the biggest economies since 1995, the most people since 1960, the most wealth per person since 1970, and the most science papers since 1996, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) GDP per person in current US dollars (NY.GDP.PCAP.CD) and scientific and technical journal articles (IP.JRN.ARTC.SC). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Europe means 33 countries, including Russia and Ukraine. GDP is not adjusted for inflation, so currency changes move the bars; the economies chapter starts in 1995 because earlier figures for Iran and Iraq use official exchange rates. There is no Soviet Union series, so Russia's GDP starts in 1988. The population chapter ends in 2024 because the 2025 estimates for Ukraine and Qatar are not reliable. GDP per person includes all countries however small, and Gulf data starts in 1970. Regional totals add up the countries on each chart that have data that year (no recent GDP figures for Syria or Yemen). Papers with authors from several countries are shared between those countries.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Europe vs Middle East",
       "Middle East economy",

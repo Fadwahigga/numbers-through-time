@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-02-12T14:00:00Z",
+  "publish_at": "2027-07-21T14:00:00Z",
   "segments": [
     {
       "title": "Mexico and Its Closest Economies, 1960 to 2025",
@@ -426,14 +426,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Mexico vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Mexico's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Mexico is compared with the eleven countries closest to it on that measure. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Mexico with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; Indonesia from 1967; in the income race, Albania appears from 1980, Kazakhstan and North Macedonia from 1990, and Serbia from 1995. Mexico's GDP series rises sharply in 1993 in the World Bank data. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; UAE from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Mexico's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Mexico is compared with the eleven countries closest to it on that measure. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Mexico with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; Indonesia from 1967; in the income race, Albania appears from 1980, Kazakhstan and North Macedonia from 1990, and Serbia from 1995. Mexico's GDP series rises sharply in 1993 in the World Bank data. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; UAE from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Mexico",
       "Mexico economy",

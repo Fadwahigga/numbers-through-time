@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-11-20T14:00:00Z",
+  "publish_at": "2027-06-09T14:00:00Z",
   "segments": [
     {
       "title": "Japan and Its Economic Rivals, 1960 to 2025",
@@ -400,14 +400,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Japan vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Japan since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race Japan is compared with the eleven countries closest to it on that measure today, so every chapter has a different set of rivals.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation, so yen swings show up as rises and falls; there is no Soviet Union series, so Russia appears from 1988; several countries in the income race have data only from 1962, 1970 or the 1990s. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE has data from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Japan since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race Japan is compared with the eleven countries closest to it on that measure today, so every chapter has a different set of rivals.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation, so yen swings show up as rises and falls; there is no Soviet Union series, so Russia appears from 1988; several countries in the income race have data only from 1962, 1970 or the 1990s. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE has data from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Japan",
       "Japan economy",

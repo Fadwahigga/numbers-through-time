@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-03-13T14:00:00Z",
+  "publish_at": "2027-02-03T14:00:00Z",
   "segments": [
     {
       "title": "Most Mobile Phones in the World, 1990 to 2023",
@@ -491,14 +491,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Most Mobile Phones by Country: World, Asia, Africa, Europe and Latin America Since 1990",
-    "description": "Which countries have the most mobile phones? Five bar chart races of mobile phone subscriptions: the world, Asia, Africa, Europe and Latin America, from the early lead of the United States, Japan and the United Kingdom to China and India passing a billion, Nigeria's rise in Africa, Russia's jump in Europe and Brazil's long lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Mobile cellular subscriptions (IT.CEL.SETS), from the International Telecommunication Union, used in all five chapters. It counts subscriptions, not people, so one person can count more than once. Each chapter ends at the last year with complete data for its leaders: the world in 2023 (later years miss many countries), Asia in 2023 (no 2024 figure for Japan), Africa in 2017 (no 2018 figure for Ethiopia, and gaps for Sudan and Mali after 2022), Europe in 2025, Latin America in 2022 (later years miss Bolivia, Paraguay and Chile). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included. Per person figures use World Bank population totals.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries have the most mobile phones? Five bar chart races of mobile phone subscriptions: the world, Asia, Africa, Europe and Latin America, from the early lead of the United States, Japan and the United Kingdom to China and India passing a billion, Nigeria's rise in Africa, Russia's jump in Europe and Brazil's long lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Mobile cellular subscriptions (IT.CEL.SETS), from the International Telecommunication Union, used in all five chapters. It counts subscriptions, not people, so one person can count more than once. Each chapter ends at the last year with complete data for its leaders: the world in 2023 (later years miss many countries), Asia in 2023 (no 2024 figure for Japan), Africa in 2017 (no 2018 figure for Ethiopia, and gaps for Sudan and Mali after 2022), Europe in 2025, Latin America in 2022 (later years miss Bolivia, Paraguay and Chile). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included. Per person figures use World Bank population totals.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "mobile phones by country",
       "mobile subscriptions",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-12-04T14:00:00Z",
+  "publish_at": "2027-06-16T14:00:00Z",
   "segments": [
     {
       "title": "Britain and Its Economic Peers, 1960 to 2025",
@@ -134,13 +134,13 @@
         {"year": 2024, "text": "In 2024, Britain sells about one point one three trillion dollars abroad, first of twelve, and about thirty nine times its 1970 figure in dollars."},
         {"year": null, "text": "That is about fifty billion dollars ahead of France, in second."},
         {"year": null, "text": "Across the five races, Britain started second in the economy and in people, and first in exports. Today it is third in the economy, sixth in people, seventh in income, ninth in life expectancy, and first in exports again."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Britain vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "The United Kingdom's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Britain is compared with the eleven countries closest to it on that measure. Where Britain started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares the United Kingdom with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988, and the UAE from 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE appears from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The United Kingdom's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Britain is compared with the eleven countries closest to it on that measure. Where Britain started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares the United Kingdom with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988, and the UAE from 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE appears from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "United Kingdom",
       "UK economy",

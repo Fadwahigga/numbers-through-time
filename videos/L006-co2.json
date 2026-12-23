@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-01-30T14:00:00Z",
+  "publish_at": "2027-01-13T14:00:00Z",
   "segments": [
     {
       "title": "The World's Biggest CO2 Emitters, 1970 to 2024",
@@ -447,14 +447,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Biggest CO2 Emitters in the World, Asia, Africa, Europe and Latin America, 1970 to 2024",
-    "description": "Which countries emit the most carbon dioxide? Five bar chart races: the world, Asia, Africa, Europe and Latin America, with China passing the United States, Europe's long decline and the rise of India, Indonesia and Vietnam.\n\nChapters:\n{chapters}\n\nData: World Bank, Carbon dioxide (CO2) emissions excluding land use, in million tonnes (EN.GHG.CO2.MT.CE.AR5), used in all five chapters. Russia, Ukraine, Kazakhstan and the other former Soviet countries are shown within today's borders before 1991. Total emissions per country, not per person. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries emit the most carbon dioxide? Five bar chart races: the world, Asia, Africa, Europe and Latin America, with China passing the United States, Europe's long decline and the rise of India, Indonesia and Vietnam.\n\nChapters:\n{chapters}\n\nData: World Bank, Carbon dioxide (CO2) emissions excluding land use, in million tonnes (EN.GHG.CO2.MT.CE.AR5), used in all five chapters. Russia, Ukraine, Kazakhstan and the other former Soviet countries are shown within today's borders before 1991. Total emissions per country, not per person. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "CO2 emissions",
       "biggest CO2 emitters",

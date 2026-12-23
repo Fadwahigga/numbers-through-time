@@ -504,15 +504,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-06-26T14:00:00Z",
+  "publish_at": "2027-03-27T14:00:00Z",
   "youtube": {
     "title": "Europe in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
-    "description": "Five bar chart races across Europe: the biggest economies since 1990, the most populated countries, the longest lives, who got online first and the biggest carbon dioxide emitters. Germany leads the economy race every year, Russia has the most people and the most emissions, and Switzerland now has the longest lives.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN), individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Economies: not adjusted for inflation; starts in 1990, the first year with both Russia and Poland in the data. Population and CO2: countries within today's borders, so Russia and Ukraine before 1992 are their present territory. Life expectancy and internet: countries with more than 1 million people, so not Luxembourg or Iceland. Internet: ends in 2015, before most countries bunched near 100 percent. Per person figures use World Bank population data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Europe: the biggest economies since 1990, the most populated countries, the longest lives, who got online first and the biggest carbon dioxide emitters. Germany leads the economy race every year, Russia has the most people and the most emissions, and Switzerland now has the longest lives.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN), individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Economies: not adjusted for inflation; starts in 1990, the first year with both Russia and Poland in the data. Population and CO2: countries within today's borders, so Russia and Ukraine before 1992 are their present territory. Life expectancy and internet: countries with more than 1 million people, so not Luxembourg or Iceland. Internet: ends in 2015, before most countries bunched near 100 percent. Per person figures use World Bank population data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Europe in data",
       "biggest economies in Europe",

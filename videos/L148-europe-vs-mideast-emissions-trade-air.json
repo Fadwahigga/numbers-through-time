@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-10-20T14:00:00Z",
+  "publish_at": "2028-05-24T14:00:00Z",
   "segments": [
     {
       "title": "Europe vs Middle East: Biggest CO2 Emitters, 1970 to 2024",
@@ -481,14 +481,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Europe vs Middle East: CO2, Exports, Manufacturing and Air Travel, 1970 to 2024",
-    "description": "European and Middle Eastern countries in the same race: the biggest CO2 emitters since 1970, the biggest exporters since 2001, the biggest manufacturers since 2002 and the most air passengers since 2010, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), manufacturing value added in current US dollars (NV.IND.MANF.CD) and air passengers carried (IS.AIR.PSGR, from ICAO). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Europe means 33 countries, including Russia and Ukraine. Emissions for Russia, Ukraine and other former Soviet states before 1992 cover their present territory. Exports are not adjusted for inflation; they start in 2001 because there is no UAE data before, and Qatar's data ends in 2022. Manufacturing starts in 2002, the first year with Russian data, and has no data for Syria or Yemen. Air passengers count the airlines registered in each country, wherever they fly; there is no data for Denmark or Norway, and the chapter starts in 2010 because several series have gaps and jumps before. Regional totals add up the countries on each chart that have data that year.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "European and Middle Eastern countries in the same race: the biggest CO2 emitters since 1970, the biggest exporters since 2001, the biggest manufacturers since 2002 and the most air passengers since 2010, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), manufacturing value added in current US dollars (NV.IND.MANF.CD) and air passengers carried (IS.AIR.PSGR, from ICAO). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Europe means 33 countries, including Russia and Ukraine. Emissions for Russia, Ukraine and other former Soviet states before 1992 cover their present territory. Exports are not adjusted for inflation; they start in 2001 because there is no UAE data before, and Qatar's data ends in 2022. Manufacturing starts in 2002, the first year with Russian data, and has no data for Syria or Yemen. Air passengers count the airlines registered in each country, wherever they fly; there is no data for Denmark or Norway, and the chapter starts in 2010 because several series have gaps and jumps before. Regional totals add up the countries on each chart that have data that year.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Europe vs Middle East",
       "CO2 emissions by country",

@@ -3,10 +3,10 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-11-04T14:00:00Z",
+  "publish_at": "2027-12-01T14:00:00Z",
   "youtube": {
     "title": "Biggest Manufacturers in the Gulf, Southeast Asia, South Asia and Asia, 1960 to 2025",
-    "description": "Which countries have the biggest factories in Asia? Four bar chart races of manufacturing value added: Saudi Arabia's lead in the Gulf since 2010, Indonesia and Thailand trading first place in Southeast Asia from 1983 to 2009, India's lead in South Asia from 1960 to 1990, and China, Japan and South Korea across Asia since 2010.\n\nChapters:\n{chapters}\n\nData: World Bank, Manufacturing, value added (current US$) (NV.IND.MANF.CD), used in all four chapters. In US dollars of each year, not adjusted for inflation, so currency changes move the bars. Gulf (2010 to 2025): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia (1983 to 2009): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; starts when Indonesia's figures begin; no data for the Philippines before 2000, Vietnam before 2005 or Myanmar before 2010. South Asia (1960 to 1990): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, within today's borders; no data for Afghanistan or the Maldives in these years. Asia (2010 to 2024): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); ends in 2024, as Japan has no 2025 figure. Bangladesh's figures are revised upward from 2016.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries have the biggest factories in Asia? Four bar chart races of manufacturing value added: Saudi Arabia's lead in the Gulf since 2010, Indonesia and Thailand trading first place in Southeast Asia from 1983 to 2009, India's lead in South Asia from 1960 to 1990, and China, Japan and South Korea across Asia since 2010.\n\nChapters:\n{chapters}\n\nData: World Bank, Manufacturing, value added (current US$) (NV.IND.MANF.CD), used in all four chapters. In US dollars of each year, not adjusted for inflation, so currency changes move the bars. Gulf (2010 to 2025): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia (1983 to 2009): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; starts when Indonesia's figures begin; no data for the Philippines before 2000, Vietnam before 2005 or Myanmar before 2010. South Asia (1960 to 1990): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, within today's borders; no data for Afghanistan or the Maldives in these years. Asia (2010 to 2024): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); ends in 2024, as Japan has no 2025 figure. Bangladesh's figures are revised upward from 2016.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "biggest manufacturers by country",
       "manufacturing value added",
@@ -360,7 +360,7 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }

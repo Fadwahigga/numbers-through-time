@@ -282,15 +282,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2028-08-19T14:00:00Z",
+  "publish_at": "2027-10-23T14:00:00Z",
   "youtube": {
     "title": "The World from 1990 to 2010: Economies, People, Trade and Military Budgets",
-    "description": "The world from 1990 to 2010 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest military budgets, with the end of the Cold War, the Asian financial crisis, China's rise after joining the WTO, Russia's oil boom and the 2009 financial crisis.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Military expenditure in current US dollars (MS.MIL.XPND.CD, from SIPRI). Money is not adjusted for inflation, so currency swings show up as rises and falls. There is no Soviet Union data: Russia's exports are shown from 1994 (earlier figures swing with the ruble) and its military spending from 1993. Iran and Myanmar are left out of the military chapter because their official exchange rates were far from market rates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The world from 1990 to 2010 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest military budgets, with the end of the Cold War, the Asian financial crisis, China's rise after joining the WTO, Russia's oil boom and the 2009 financial crisis.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Military expenditure in current US dollars (MS.MIL.XPND.CD, from SIPRI). Money is not adjusted for inflation, so currency swings show up as rises and falls. There is no Soviet Union data: Russia's exports are shown from 1994 (earlier figures swing with the ruble) and its military spending from 1993. Iran and Myanmar are left out of the military chapter because their official exchange rates were far from market rates.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "world 1990 to 2010",
       "world history in data",

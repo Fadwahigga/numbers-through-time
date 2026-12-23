@@ -3,10 +3,10 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-10-28T14:00:00Z",
+  "publish_at": "2027-11-27T14:00:00Z",
   "youtube": {
     "title": "Who Got Online First? Internet Use in the Gulf, Southeast Asia, South Asia and Asia",
-    "description": "Which countries got online first? Four bar chart races of the share of people using the internet: the Gulf's race to one hundred percent, Brunei overtaking Singapore in Southeast Asia, Bhutan and the Maldives in South Asia, and South Korea's lead in Asia's first internet years.\n\nChapters:\n{chapters}\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS), from the International Telecommunication Union, used in all four chapters. Gulf (2005 to 2024): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia (2010 to 2023): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; ends in 2023 because the Philippines' 2024 figure falls by ten points, out of line with its trend; Cambodia shown from 2019, as its earlier figures jump up and down; no data for Myanmar after 2020 or Timor-Leste after 2021. South Asia (2010 to 2024): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; Pakistan shown to 2020, as it has no data for 2021 to 2023 and its 2024 figure, three times its 2020 one, does not look comparable. Asia (1995 to 2010): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, North Korea and Laos (Middle East not included); Mongolia left out (gaps). Numbers of people online are computed from this share and the World Bank population series (SP.POP.TOTL). Some countries change survey methods, so single years can jump.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries got online first? Four bar chart races of the share of people using the internet: the Gulf's race to one hundred percent, Brunei overtaking Singapore in Southeast Asia, Bhutan and the Maldives in South Asia, and South Korea's lead in Asia's first internet years.\n\nChapters:\n{chapters}\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS), from the International Telecommunication Union, used in all four chapters. Gulf (2005 to 2024): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia (2010 to 2023): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; ends in 2023 because the Philippines' 2024 figure falls by ten points, out of line with its trend; Cambodia shown from 2019, as its earlier figures jump up and down; no data for Myanmar after 2020 or Timor-Leste after 2021. South Asia (2010 to 2024): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; Pakistan shown to 2020, as it has no data for 2021 to 2023 and its 2024 figure, three times its 2020 one, does not look comparable. Asia (1995 to 2010): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, North Korea and Laos (Middle East not included); Mongolia left out (gaps). Numbers of people online are computed from this share and the World Bank population series (SP.POP.TOTL). Some countries change survey methods, so single years can jump.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "internet users by country",
       "who got online first",
@@ -400,7 +400,7 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }

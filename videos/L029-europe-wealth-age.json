@@ -555,15 +555,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-07-10T14:00:00Z",
+  "publish_at": "2027-04-03T14:00:00Z",
   "youtube": {
     "title": "Europe in Data: Richest Per Person, Oldest Populations, Air Travel, Grain and Reserves",
-    "description": "Five bar chart races of Europe: Ireland's climb to the top in wealth per person and air passengers, Italy's ageing, Russia and Ukraine in grain, and Switzerland's rise to more than a trillion dollars in reserves.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita (NY.GDP.PCAP.CD), Population ages 65 and above (SP.POP.65UP.TO.ZS), Air transport passengers carried (IS.AIR.PSGR), Cereal production (AG.PRD.CREL.MT) and Total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Wealth and ageing chapters: countries with more than 1 million people. Air passengers are counted for the country where each airline is registered; Norway, Denmark and Sweden are left out (years missing), Russia appears from 1993 and some counts jump in 2010. Grain starts in 1992 because there is no Soviet Union series. Reserves end in 2024 because there is no 2025 figure for Russia. Ireland's GDP includes large profits of multinational companies.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races of Europe: Ireland's climb to the top in wealth per person and air passengers, Italy's ageing, Russia and Ukraine in grain, and Switzerland's rise to more than a trillion dollars in reserves.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita (NY.GDP.PCAP.CD), Population ages 65 and above (SP.POP.65UP.TO.ZS), Air transport passengers carried (IS.AIR.PSGR), Cereal production (AG.PRD.CREL.MT) and Total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Wealth and ageing chapters: countries with more than 1 million people. Air passengers are counted for the country where each airline is registered; Norway, Denmark and Sweden are left out (years missing), Russia appears from 1993 and some counts jump in 2010. Grain starts in 1992 because there is no Soviet Union series. Reserves end in 2024 because there is no 2025 figure for Russia. Ireland's GDP includes large profits of multinational companies.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Europe in data",
       "richest countries in Europe",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-07-31T14:00:00Z",
+  "publish_at": "2027-04-14T14:00:00Z",
   "segments": [
     {
       "title": "The Richest in Latin America Per Person, 1960 to 2025",
@@ -336,14 +336,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Latin America in Numbers: Wealth Per Person, Aging, Air Travel, Grain and Reserves",
-    "description": "Five more bar chart races across Latin America and the Caribbean: GDP per person, the share of people aged 65 and over, airline passengers, grain harvests and foreign reserves. Panama and Guyana climbing, Jamaica and Bolivia staying young, the pandemic in the air, Paraguay's grain and the reserves of Brazil, Mexico, Peru and Guatemala.\n\nChapters:\n{chapters}\n\nData: World Bank, Latin America and Caribbean region in all five chapters. GDP per capita in current US dollars (NY.GDP.PCAP.CD), 1960 to 2025, countries and territories over 500,000 people; not adjusted for inflation; Cuba left out (official exchange rate) and Venezuela after 2015 uncertain. Population ages 65 and above, percent of total (SP.POP.65UP.TO.ZS), from UN estimates, 1960 to 2025, over 500,000 people. Air transport passengers carried (IS.AIR.PSGR), 2010 to 2023; passengers of airlines registered in each country; the race starts in 2010 because many countries' counts jump that year. Cereal production in metric tons (AG.PRD.CREL.MT), from FAO, 1961 to 2024. Total reserves including gold, current US dollars (FI.RES.TOTL.CD), 1970 to 2024; no data for Venezuela after 2017. Regional totals and shares computed from the same series and SP.POP.TOTL.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five more bar chart races across Latin America and the Caribbean: GDP per person, the share of people aged 65 and over, airline passengers, grain harvests and foreign reserves. Panama and Guyana climbing, Jamaica and Bolivia staying young, the pandemic in the air, Paraguay's grain and the reserves of Brazil, Mexico, Peru and Guatemala.\n\nChapters:\n{chapters}\n\nData: World Bank, Latin America and Caribbean region in all five chapters. GDP per capita in current US dollars (NY.GDP.PCAP.CD), 1960 to 2025, countries and territories over 500,000 people; not adjusted for inflation; Cuba left out (official exchange rate) and Venezuela after 2015 uncertain. Population ages 65 and above, percent of total (SP.POP.65UP.TO.ZS), from UN estimates, 1960 to 2025, over 500,000 people. Air transport passengers carried (IS.AIR.PSGR), 2010 to 2023; passengers of airlines registered in each country; the race starts in 2010 because many countries' counts jump that year. Cereal production in metric tons (AG.PRD.CREL.MT), from FAO, 1961 to 2024. Total reserves including gold, current US dollars (FI.RES.TOTL.CD), 1970 to 2024; no data for Venezuela after 2017. Regional totals and shares computed from the same series and SP.POP.TOTL.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Latin America",
       "Latin America in numbers",

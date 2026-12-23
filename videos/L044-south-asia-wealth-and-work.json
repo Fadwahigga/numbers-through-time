@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 8,
   "voice": "af_heart",
-  "publish_at": "2027-10-23T14:00:00Z",
+  "publish_at": "2027-05-26T14:00:00Z",
   "segments": [
     {
       "title": "Richest Per Person in South Asia, 2000 to 2024",
@@ -133,13 +133,13 @@
         {"year": 2024, "text": "In 2024, India holds about six hundred and forty three billion dollars, about thirty times Bangladesh, in second."},
         {"year": null, "text": "Nepal, fourth, holds more than four fifths as much as Pakistan, with about an eighth as many people."},
         {"year": null, "text": "Across the five races, India led every year on the totals: workers, grain and reserves. On the per person measures, smaller countries led every year: the Maldives on income, and Sri Lanka on age."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "South Asia in Numbers: Income, Ageing, Workforces, Grain and Reserves",
-    "description": "Five bar chart races across South Asia: income per person, the share of older people, workforces, grain harvests and foreign reserves in India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP per capita (NY.GDP.PCAP.CD), 2000 to 2024; starts in 2000 because Pakistan's series breaks in 2000, and Bangladesh's series is revised from 2016. Population ages 65 and above, percent of total (SP.POP.65UP.TO.ZS), 1960 to 2025. Labor force, total (SL.TLF.TOTL.IN), ILO modeled estimates, 1990 to 2025. Cereal production (AG.PRD.CREL.MT), 1961 to 2024; the top seven of eight are shown, as the Maldives grows almost no grain. Total reserves including gold (FI.RES.TOTL.CD), 1970 to 2024; Afghanistan left out (no data for 1992 to 2007, and none after 2020), and the Maldives shown from 1978. Older people and population comparisons use total population (SP.POP.TOTL). All money in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across South Asia: income per person, the share of older people, workforces, grain harvests and foreign reserves in India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP per capita (NY.GDP.PCAP.CD), 2000 to 2024; starts in 2000 because Pakistan's series breaks in 2000, and Bangladesh's series is revised from 2016. Population ages 65 and above, percent of total (SP.POP.65UP.TO.ZS), 1960 to 2025. Labor force, total (SL.TLF.TOTL.IN), ILO modeled estimates, 1990 to 2025. Cereal production (AG.PRD.CREL.MT), 1961 to 2024; the top seven of eight are shown, as the Maldives grows almost no grain. Total reserves including gold (FI.RES.TOTL.CD), 1970 to 2024; Afghanistan left out (no data for 1992 to 2007, and none after 2020), and the Maldives shown from 1978. Older people and population comparisons use total population (SP.POP.TOTL). All money in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "South Asia",
       "South Asia in numbers",

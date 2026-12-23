@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-01-01T14:00:00Z",
+  "publish_at": "2027-06-30T14:00:00Z",
   "segments": [
     {
       "title": "Saudi Arabia and Its Closest Economies, 1960 to 2025",
@@ -136,13 +136,13 @@
         {"year": 2024, "text": "In 2024, Saudi Arabia sells about three hundred and sixty nine billion dollars abroad, seventh of twelve, and about one hundred and thirty five times its 1970 figure in dollars."},
         {"year": null, "text": "Its exports fell by a fifth or more in eight different years, the most of any country here. Russia, next, had four."},
         {"year": null, "text": "Across the five races, Saudi Arabia started last in the economy, in people and in life expectancy. Today it is ninth in the economy, eighth in income per person, sixth in people, fourth in life expectancy, and seventh in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Saudi Arabia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Saudi Arabia since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Saudi Arabia runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Saudi Arabia with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; countries appear when their data begins (Indonesia 1967, Poland, the Czech Republic and Slovenia 1990, Estonia 1993, Lithuania 1995). Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; there is no Soviet Union series, and Russia is shown from 1994, as its earlier figures swing with the ruble.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Saudi Arabia since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Saudi Arabia runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Saudi Arabia with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; countries appear when their data begins (Indonesia 1967, Poland, the Czech Republic and Slovenia 1990, Estonia 1993, Lithuania 1995). Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; there is no Soviet Union series, and Russia is shown from 1994, as its earlier figures swing with the ruble.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Saudi Arabia",
       "Saudi economy",

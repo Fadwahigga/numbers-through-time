@@ -644,15 +644,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-05-22T14:00:00Z",
+  "publish_at": "2027-03-10T14:00:00Z",
   "youtube": {
     "title": "Africa in Data: Workforces, Factories, Cities, Mobile Phones and Military Budgets",
-    "description": "Five bar chart races across Africa: the biggest workforces since 1990, manufacturing since 2011, city populations since 1960, mobile phones from 1995 to 2017, and military budgets since 1999. Nigeria leads in people, while Egypt and Algeria lead in factories and military spending.\n\nChapters:\n{chapters}\n\nData: World Bank. Labor force, total (SL.TLF.TOTL.IN), from ILO modeled estimates. Manufacturing, value added in current US dollars (NV.IND.MANF.CD), from 2011 because of series breaks before; Zimbabwe, Uganda and Ghana left out (series breaks). Urban population (SP.URB.TOTL), from UN estimates; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), from the ITU, counting subscriptions, not people; ends in 2017 because there is no 2018 figure for Ethiopia and later years miss several countries. Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, from 1999 because Nigeria's earlier figures use its old official exchange rate; Sudan, South Sudan, Libya, Chad, Congo, Equatorial Guinea and Zimbabwe left out (gaps in the data or exchange rates). Money is in US dollars of each year, not adjusted for inflation, so currency changes move the bars. Countries: the 53 African countries in this channel's Africa list.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Africa: the biggest workforces since 1990, manufacturing since 2011, city populations since 1960, mobile phones from 1995 to 2017, and military budgets since 1999. Nigeria leads in people, while Egypt and Algeria lead in factories and military spending.\n\nChapters:\n{chapters}\n\nData: World Bank. Labor force, total (SL.TLF.TOTL.IN), from ILO modeled estimates. Manufacturing, value added in current US dollars (NV.IND.MANF.CD), from 2011 because of series breaks before; Zimbabwe, Uganda and Ghana left out (series breaks). Urban population (SP.URB.TOTL), from UN estimates; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), from the ITU, counting subscriptions, not people; ends in 2017 because there is no 2018 figure for Ethiopia and later years miss several countries. Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, from 1999 because Nigeria's earlier figures use its old official exchange rate; Sudan, South Sudan, Libya, Chad, Congo, Equatorial Guinea and Zimbabwe left out (gaps in the data or exchange rates). Money is in US dollars of each year, not adjusted for inflation, so currency changes move the bars. Countries: the 53 African countries in this channel's Africa list.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Africa in data",
       "Africa economy",

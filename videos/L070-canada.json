@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-04-22T14:00:00Z",
+  "publish_at": "2027-08-25T14:00:00Z",
   "segments": [
     {
       "title": "Canada and Its Closest Economies, 1960 to 2025",
@@ -137,13 +137,13 @@
         {"year": null, "text": "Japan has led this race every year since 1970."},
         {"year": null, "text": "Across the five races, Canada led two: life expectancy for thirty two years, and income per person in 2022."},
         {"year": null, "text": "Today it is fifth in the economy, sixth in people and in life expectancy, seventh in exports, and ninth in income per person."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Canada vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Canada's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Canada started, whom it passed and when, the year it led on income, its long lead on life expectancy, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Canada with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; Indonesia's GDP starts in 1967, there is no Soviet Union series so Russia appears from 1988, and UAE GDP per capita starts in 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; UAE from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Canada's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Canada started, whom it passed and when, the year it led on income, its long lead on life expectancy, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Canada with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; Indonesia's GDP starts in 1967, there is no Soviet Union series so Russia appears from 1988, and UAE GDP per capita starts in 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; UAE from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Canada",
       "Canada economy",

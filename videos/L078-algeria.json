@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-06-17T14:00:00Z",
+  "publish_at": "2027-09-22T14:00:00Z",
   "segments": [
     {
       "title": "Algeria and Its Closest Economies, 1995 to 2025",
@@ -134,13 +134,13 @@
         {"year": 2024, "text": "In 2024, Ukraine moved back ahead. Algeria sold about fifty three billion dollars abroad, second of twelve, almost five times its 1995 figure in dollars."},
         {"year": null, "text": "Algeria led this chart in nine of the thirty years, and Ukraine in the other twenty one."},
         {"year": null, "text": "Across the five races, Algeria's biggest climb came in life expectancy, from last in 1960 to seventh. It is seventh in people, eighth in the economy and in income per person, and second in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Algeria vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Algeria in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Algeria runs against the eleven countries closest to it on that measure today. Where Algeria started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Algeria with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, and exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, all in US dollars of each year, not adjusted for inflation. The money races start in 1995 because earlier official exchange rates, Algeria's among them, distort figures in dollars; for the same reason Nigeria's GDP is shown from 1999 and Serbia's exports from 2001. Nigeria's GDP figures were revised upward from 2019. The exports race ends in 2024, the last year with data for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Algeria in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Algeria runs against the eleven countries closest to it on that measure today. Where Algeria started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Algeria with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, and exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, all in US dollars of each year, not adjusted for inflation. The money races start in 1995 because earlier official exchange rates, Algeria's among them, distort figures in dollars; for the same reason Nigeria's GDP is shown from 1999 and Serbia's exports from 2001. Nigeria's GDP figures were revised upward from 2019. The exports race ends in 2024, the last year with data for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Algeria",
       "Algeria economy",

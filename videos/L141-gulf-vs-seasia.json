@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-09-01T14:00:00Z",
+  "publish_at": "2028-04-29T14:00:00Z",
   "segments": [
     {
       "title": "The Gulf vs Southeast Asia: Biggest Economies, 1970 to 2025",
@@ -427,14 +427,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Gulf vs Southeast Asia: Economies, Wealth, Population and Life Expectancy, 1960 to 2025",
-    "description": "The six Gulf countries and eleven Southeast Asian countries in the same race: the biggest economies and the richest per person since 1970, and the most populated and the longest lives since 1960. Saudi Arabia and Indonesia trade first place, and Singapore overtakes Qatar.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), GDP per person (NY.GDP.PCAP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN, from UN estimates). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. GDP is not adjusted for inflation, so oil prices and currency changes move the bars. The economic races start in 1970, the first year with data for the UAE, Qatar and Bahrain. Vietnam's figures before 1989 and Laos's for 1984 to 1987 are left out because they are not comparable. Population counts everyone living in each country, including foreign residents; Qatar's 2025 figure is left out. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The six Gulf countries and eleven Southeast Asian countries in the same race: the biggest economies and the richest per person since 1970, and the most populated and the longest lives since 1960. Saudi Arabia and Indonesia trade first place, and Singapore overtakes Qatar.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), GDP per person (NY.GDP.PCAP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN, from UN estimates). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. GDP is not adjusted for inflation, so oil prices and currency changes move the bars. The economic races start in 1970, the first year with data for the UAE, Qatar and Bahrain. Vietnam's figures before 1989 and Laos's for 1984 to 1987 are left out because they are not comparable. Population counts everyone living in each country, including foreign residents; Qatar's 2025 figure is left out. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Gulf vs Southeast Asia",
       "Saudi Arabia vs Indonesia",

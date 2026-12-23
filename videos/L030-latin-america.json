@@ -379,15 +379,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-07-17T14:00:00Z",
+  "publish_at": "2027-04-07T14:00:00Z",
   "youtube": {
     "title": "Latin America in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
-    "description": "Five bar chart races of Latin America and the Caribbean: Brazil and Mexico trading first place, Argentina's swings, Guatemala's fast growth, Costa Rica and Puerto Rico's long lives, Chile's lead online, and the region's carbon dioxide peak in 2014.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Total population (SP.POP.TOTL), Life expectancy at birth (SP.DYN.LE00.IN), Individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). All chapters use the World Bank Latin America and Caribbean region. Economies: in US dollars of each year, not adjusted for inflation; Cuba is left out (official exchange rate, no data after 2020) and so is Peru's 1987 figure (exchange rate outlier); Venezuela's figures after 2015 are uncertain. Life expectancy: countries and territories with more than 500,000 people. Internet: countries with more than 1 million people; Puerto Rico and Venezuela are left out because of gaps in their data. Puerto Rico is a United States territory.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races of Latin America and the Caribbean: Brazil and Mexico trading first place, Argentina's swings, Guatemala's fast growth, Costa Rica and Puerto Rico's long lives, Chile's lead online, and the region's carbon dioxide peak in 2014.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Total population (SP.POP.TOTL), Life expectancy at birth (SP.DYN.LE00.IN), Individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). All chapters use the World Bank Latin America and Caribbean region. Economies: in US dollars of each year, not adjusted for inflation; Cuba is left out (official exchange rate, no data after 2020) and so is Peru's 1987 figure (exchange rate outlier); Venezuela's figures after 2015 are uncertain. Life expectancy: countries and territories with more than 500,000 people. Internet: countries with more than 1 million people; Puerto Rico and Venezuela are left out because of gaps in their data. Puerto Rico is a United States territory.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Latin America in data",
       "Latin America economy",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 8,
   "voice": "af_heart",
-  "publish_at": "2027-10-16T14:00:00Z",
+  "publish_at": "2027-05-22T14:00:00Z",
   "segments": [
     {
       "title": "South Asia's Biggest Exporters, 1970 to 2024",
@@ -140,13 +140,13 @@
         {"year": 2025, "text": "In 2025, India spends about ninety two billion dollars, more than five times all the others here combined."},
         {"year": null, "text": "Pakistan's budget, almost two fifths of India's in 1995, is now about an eighth of it."},
         {"year": null, "text": "Across the five races, India led every year of every one. Below it, Bangladesh rose past Pakistan in exports and factories, while Pakistan held second in money sent home and in military spending."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "South Asia in Numbers: Exports, Factories, Cities, Remittances and Military Budgets",
-    "description": "Five bar chart races across South Asia: exports, manufacturing, urban populations, money sent home by workers abroad, and military spending in India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives.\n\nChapters:\n{chapters}\n\nData: World Bank. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024; Sri Lanka left out because its series has no data for 2010 to 2014, and Afghanistan shown from 2020, after a gap from 1979 to 2019. Manufacturing value added (NV.IND.MANF.CD), 1990 to 2025; Bangladesh's series is revised from 2016, and Afghanistan is left out because its series breaks in 2016 and ends in 2024. Urban population (SP.URB.TOTL), 1960 to 2025, by each country's own definition of urban; urban shares computed with total population (SP.POP.TOTL). Personal remittances received (BX.TRF.PWKR.CD.DT), 1990 to 2025; Afghanistan left out (data for 2008 to 2020 only). Military expenditure (MS.MIL.XPND.CD), 1995 to 2025; no data for Bhutan or the Maldives, and Afghanistan left out (data for 2004 to 2021 only). All money in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across South Asia: exports, manufacturing, urban populations, money sent home by workers abroad, and military spending in India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives.\n\nChapters:\n{chapters}\n\nData: World Bank. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024; Sri Lanka left out because its series has no data for 2010 to 2014, and Afghanistan shown from 2020, after a gap from 1979 to 2019. Manufacturing value added (NV.IND.MANF.CD), 1990 to 2025; Bangladesh's series is revised from 2016, and Afghanistan is left out because its series breaks in 2016 and ends in 2024. Urban population (SP.URB.TOTL), 1960 to 2025, by each country's own definition of urban; urban shares computed with total population (SP.POP.TOTL). Personal remittances received (BX.TRF.PWKR.CD.DT), 1990 to 2025; Afghanistan left out (data for 2008 to 2020 only). Military expenditure (MS.MIL.XPND.CD), 1995 to 2025; no data for Bhutan or the Maldives, and Afghanistan left out (data for 2004 to 2021 only). All money in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "South Asia",
       "South Asia in numbers",

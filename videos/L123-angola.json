@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-04-28T14:00:00Z",
+  "publish_at": "2028-02-26T14:00:00Z",
   "segments": [
     {
       "title": "Angola and Its Closest Economies, 2000 to 2025",
@@ -117,13 +117,13 @@
         {"year": null, "text": "Since 2000, Angola has gained more than eighteen years, the most here. Since 1960, it has gained almost twenty seven, second only to Cameroon."},
         {"year": null, "text": "Across the four races, Angola climbed from tenth to fourth in life expectancy and from eleventh to fourth in people."},
         {"year": null, "text": "In money, it rose and fell in sharp swings: it led the economy race three separate times, and it is now eighth."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Angola vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Angola in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Angola runs against the eleven countries closest to it on that measure today. How it went from tenth to first in the economy three times, how its population climbed from eleventh to fourth, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Angola with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates distort Angola and others in dollars; Venezuela's figures from 2008 and Zimbabwe's 2017 figure are left out for the same reason. Ghana's series moves to revised, larger figures in 2006 and 2013. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Angola in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Angola runs against the eleven countries closest to it on that measure today. How it went from tenth to first in the economy three times, how its population climbed from eleventh to fourth, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Angola with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates distort Angola and others in dollars; Venezuela's figures from 2008 and Zimbabwe's 2017 figure are left out for the same reason. Ghana's series moves to revised, larger figures in 2006 and 2013. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Angola",
       "Angola economy",

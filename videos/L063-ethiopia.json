@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-03-04T14:00:00Z",
+  "publish_at": "2027-07-31T14:00:00Z",
   "segments": [
     {
       "title": "Ethiopia and Its Closest Economies, 2000 to 2025",
@@ -421,14 +421,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Ethiopia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Ethiopia in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Ethiopia runs against the countries closest to it on that measure today. Where Ethiopia started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Ethiopia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. In the exports chapter, Venezuela is left out because its figures after 2015 use an official exchange rate, so ten rivals remain.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2001 to 2025, in US dollars of each year, not adjusted for inflation; earlier years are left out because official exchange rates distort several countries in dollars. Ethiopia's birr was allowed to float in 2024, so its 2025 figures fall in dollars. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so Ethiopia excludes Eritrea in every year. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 2016 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Ethiopia in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Ethiopia runs against the countries closest to it on that measure today. Where Ethiopia started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Ethiopia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. In the exports chapter, Venezuela is left out because its figures after 2015 use an official exchange rate, so ten rivals remain.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2001 to 2025, in US dollars of each year, not adjusted for inflation; earlier years are left out because official exchange rates distort several countries in dollars. Ethiopia's birr was allowed to float in 2024, so its 2025 figures fall in dollars. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so Ethiopia excludes Eritrea in every year. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 2016 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Ethiopia",
       "Ethiopia economy",

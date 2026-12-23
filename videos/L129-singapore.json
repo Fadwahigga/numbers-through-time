@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-06-09T14:00:00Z",
+  "publish_at": "2028-03-18T14:00:00Z",
   "segments": [
     {
       "title": "Singapore and Its Closest Economies, 1960 to 2025",
@@ -515,7 +515,7 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ],
       "drop": [
@@ -532,7 +532,7 @@
   ],
   "youtube": {
     "title": "Singapore vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Singapore in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Singapore runs against the eleven countries closest to it on that measure today. How it went from last or near last in every race in 1960 to third in income per person.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Singapore with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, the UAE has figures from 1970; Vietnam is shown from 1989 and Argentina from 1991, because their earlier dollar figures rest on official exchange rates and very high inflation. In the income race, Qatar has figures from 1970, and Ireland's figure includes large profits of foreign companies. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Singapore in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Singapore runs against the eleven countries closest to it on that measure today. How it went from last or near last in every race in 1960 to third in income per person.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Singapore with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, the UAE has figures from 1970; Vietnam is shown from 1989 and Argentina from 1991, because their earlier dollar figures rest on official exchange rates and very high inflation. In the income race, Qatar has figures from 1970, and Ireland's figure includes large profits of foreign companies. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Singapore",
       "Singapore economy",

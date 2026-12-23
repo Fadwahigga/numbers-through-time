@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-06-10T14:00:00Z",
+  "publish_at": "2027-09-18T14:00:00Z",
   "segments": [
     {
       "title": "Kenya and Its Closest Economies, 2000 to 2025",
@@ -492,14 +492,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Kenya vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Kenya in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Kenya runs against the eleven countries closest to it on that measure today. Where Kenya started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Kenya with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, and exports of goods and services (NE.EXP.GNFS.CD), 1960 to 2024, all in US dollars of each year, not adjusted for inflation. The GDP race starts in 2000 and the income race in 1990, because earlier official exchange rates distort Ethiopia, Angola, Bulgaria, Guinea and Laos in dollars. Bangladesh's figures come from a newer, larger series from 2016. Exports: Mongolia is shown from 1993 and Georgia from 1996, after their Soviet-era and transition figures; there is no Sri Lanka data for 2010 to 2014. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Kenya in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Kenya runs against the eleven countries closest to it on that measure today. Where Kenya started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Kenya with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, and exports of goods and services (NE.EXP.GNFS.CD), 1960 to 2024, all in US dollars of each year, not adjusted for inflation. The GDP race starts in 2000 and the income race in 1990, because earlier official exchange rates distort Ethiopia, Angola, Bulgaria, Guinea and Laos in dollars. Bangladesh's figures come from a newer, larger series from 2016. Exports: Mongolia is shown from 1993 and Georgia from 1996, after their Soviet-era and transition figures; there is no Sri Lanka data for 2010 to 2014. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Kenya",
       "Kenya economy",

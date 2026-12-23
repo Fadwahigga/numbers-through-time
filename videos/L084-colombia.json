@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-07-29T14:00:00Z",
+  "publish_at": "2027-10-13T14:00:00Z",
   "segments": [
     {
       "title": "Colombia and Its Closest Economies, 1960 to 2025",
@@ -135,13 +135,13 @@
         {"year": null, "text": "Morocco, fourth, is only about two million dollars behind. Kuwait leads, at about ninety billion."},
         {"year": null, "text": "Across the five races, Colombia never led. Its best places were second in income per person, and third in the economy and exports."},
         {"year": null, "text": "Today it is third in exports, fifth in people, sixth in the economy and income per person, and eighth in life expectancy."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Colombia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Colombia's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Colombia started, whom it passed and when, how oil prices and the peso moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Colombia with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; Iran 1980 to 1994 and Vietnam before 1989 are left out because official exchange rates distort them in dollars, Bangladesh 1975 is left out, Romania starts in 1987, and Pakistan (2000) and Bangladesh (2016) switch to new, higher series. GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, not adjusted for inflation; Azerbaijan 1992 is left out (exchange rates) and Kosovo starts in 2008. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates. Exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, not adjusted for inflation; Serbia 2000 is left out (exchange rates).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Colombia's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Colombia started, whom it passed and when, how oil prices and the peso moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Colombia with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; Iran 1980 to 1994 and Vietnam before 1989 are left out because official exchange rates distort them in dollars, Bangladesh 1975 is left out, Romania starts in 1987, and Pakistan (2000) and Bangladesh (2016) switch to new, higher series. GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, not adjusted for inflation; Azerbaijan 1992 is left out (exchange rates) and Kosovo starts in 2008. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates. Exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, not adjusted for inflation; Serbia 2000 is left out (exchange rates).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Colombia",
       "Colombia economy",

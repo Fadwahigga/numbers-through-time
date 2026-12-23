@@ -462,15 +462,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-06-12T14:00:00Z",
+  "publish_at": "2027-03-20T14:00:00Z",
   "youtube": {
     "title": "Asia in Data: Exports, Factories, Cities, Mobile Phones and Military Budgets, 1960 to 2025",
-    "description": "Five bar chart races across Asia: who sells the most abroad, who makes the most, where the biggest cities are, who has the most mobile phones and who spends the most on the military. Japan led four of the five at the start; China leads all five today.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL), mobile cellular subscriptions (IT.CEL.SETS) and military expenditure (MS.MIL.XPND.CD, from SIPRI). Money is in US dollars of each year, not adjusted for inflation, so currency swings move the bars. Countries in every chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Exports: the Philippines from 1981, Vietnam from 1986, Kazakhstan from 1992. Manufacturing: starts in 2004, the first year with China data, and ends in 2024, the last year with Japan data; Vietnam from 2005. Mobile phones: subscriptions, not people; ends in 2023, as Japan has no 2024 figure. Military budgets: Myanmar left out because of its official exchange rate; Vietnam from 2003.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Asia: who sells the most abroad, who makes the most, where the biggest cities are, who has the most mobile phones and who spends the most on the military. Japan led four of the five at the start; China leads all five today.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL), mobile cellular subscriptions (IT.CEL.SETS) and military expenditure (MS.MIL.XPND.CD, from SIPRI). Money is in US dollars of each year, not adjusted for inflation, so currency swings move the bars. Countries in every chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Exports: the Philippines from 1981, Vietnam from 1986, Kazakhstan from 1992. Manufacturing: starts in 2004, the first year with China data, and ends in 2024, the last year with Japan data; Vietnam from 2005. Mobile phones: subscriptions, not people; ends in 2023, as Japan has no 2024 figure. Military budgets: Myanmar left out because of its official exchange rate; Vietnam from 2003.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Asia in data",
       "Asia economy",

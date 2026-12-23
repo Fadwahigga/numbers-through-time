@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-01-13T14:00:00Z",
+  "publish_at": "2028-01-05T14:00:00Z",
   "segments": [
     {
       "title": "Portugal and Its Closest Economies, 2000 to 2025",
@@ -119,13 +119,13 @@
         {"year": 2024, "text": "In 2024, Portugal is second, at about eighty two point four, about a seventh of a year behind Qatar."},
         {"year": null, "text": "In 1960, it was more than nine years behind first place. The Netherlands, first then, is now tenth."},
         {"year": null, "text": "Across the four races, Portugal fell from third to seventh in the economy and from fourth to sixth in income per person. In people, it went from third to seventh, but in life expectancy it rose from eleventh to second."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Portugal vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Portugal in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Portugal runs against the eleven countries closest to it on that measure today. Where Portugal started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Portugal with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2000 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 2000 because earlier official exchange rates and a series break in Pakistan distort some rivals in dollars; Nigeria's figures were revised upward from 2019. The income race starts in 1995, the first year with data for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Portugal in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Portugal runs against the eleven countries closest to it on that measure today. Where Portugal started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Portugal with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2000 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 2000 because earlier official exchange rates and a series break in Pakistan distort some rivals in dollars; Nigeria's figures were revised upward from 2019. The income race starts in 1995, the first year with data for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Portugal",
       "Portugal economy",

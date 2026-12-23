@@ -253,15 +253,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2028-08-12T14:00:00Z",
+  "publish_at": "2027-10-20T14:00:00Z",
   "youtube": {
     "title": "The World from 1960 to 1990: Lives, Cities, Emissions and Air Travel",
-    "description": "The world from 1960 to 1990 in four bar chart races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters and the most air passengers, with Japan's rise to first place, China's cities, France's fall in emissions and the growth of flying.\n\nChapters:\n{chapters}\n\nData: World Bank, Life expectancy at birth, total (SP.DYN.LE00.IN), Urban population (SP.URB.TOTL, from UN estimates), Carbon dioxide (CO2) emissions excluding land use in million tonnes (EN.GHG.CO2.MT.CE.AR5), and Air transport, passengers carried (IS.AIR.PSGR, from ICAO). The life expectancy chapter shows countries with more than 17.5 million people. Each country uses its own definition of urban. Russia, Ukraine and Kazakhstan are shown within today's borders before 1991 in the life, urban and CO2 chapters. CO2 and air passenger data start in 1970. Air passengers count the airlines registered in each country; there is no Soviet Union data, and Russia appears only from 1992. A mobile phone chapter was planned, but that data starts in 1990, so air travel replaces it.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The world from 1960 to 1990 in four bar chart races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters and the most air passengers, with Japan's rise to first place, China's cities, France's fall in emissions and the growth of flying.\n\nChapters:\n{chapters}\n\nData: World Bank, Life expectancy at birth, total (SP.DYN.LE00.IN), Urban population (SP.URB.TOTL, from UN estimates), Carbon dioxide (CO2) emissions excluding land use in million tonnes (EN.GHG.CO2.MT.CE.AR5), and Air transport, passengers carried (IS.AIR.PSGR, from ICAO). The life expectancy chapter shows countries with more than 17.5 million people. Each country uses its own definition of urban. Russia, Ukraine and Kazakhstan are shown within today's borders before 1991 in the life, urban and CO2 chapters. CO2 and air passenger data start in 1970. Air passengers count the airlines registered in each country; there is no Soviet Union data, and Russia appears only from 1992. A mobile phone chapter was planned, but that data starts in 1990, so air travel replaces it.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "world 1960 to 1990",
       "world history in data",

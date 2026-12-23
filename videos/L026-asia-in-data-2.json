@@ -571,15 +571,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-06-19T14:00:00Z",
+  "publish_at": "2027-03-24T14:00:00Z",
   "youtube": {
     "title": "Asia in Data: Wealth Per Person, Ageing, Air Travel, Grain and Foreign Reserves, 1960 to 2025",
-    "description": "Five more bar chart races across Asia: the richest countries per person, the oldest populations, the busiest airlines, the biggest grain harvests and the largest foreign reserves. Japan led four of the five at the start; today China leads three, Singapore is the richest per person, and Japan is the oldest.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita (NY.GDP.PCAP.CD), population aged 65 and over (SP.POP.65UP.TO.ZS), air passengers carried (IS.AIR.PSGR), cereal production (AG.PRD.CREL.MT) and total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Wealth chapter: countries with more than 1 million people; Vietnam before 1989, Laos before 1988 and Mongolia before 1993 left out (official exchange rates). Air travel: passengers of airlines registered in each country; many counts jump in 2010; Hong Kong from 1998. Grain: Kazakhstan from 1992. Reserves: Hong Kong left out because its series has gaps. Per person figures use World Bank population data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five more bar chart races across Asia: the richest countries per person, the oldest populations, the busiest airlines, the biggest grain harvests and the largest foreign reserves. Japan led four of the five at the start; today China leads three, Singapore is the richest per person, and Japan is the oldest.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita (NY.GDP.PCAP.CD), population aged 65 and over (SP.POP.65UP.TO.ZS), air passengers carried (IS.AIR.PSGR), cereal production (AG.PRD.CREL.MT) and total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Wealth chapter: countries with more than 1 million people; Vietnam before 1989, Laos before 1988 and Mongolia before 1993 left out (official exchange rates). Air travel: passengers of airlines registered in each country; many counts jump in 2010; Hong Kong from 1998. Grain: Kazakhstan from 1992. Reserves: Hong Kong left out because its series has gaps. Per person figures use World Bank population data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Asia in data",
       "richest countries in Asia",

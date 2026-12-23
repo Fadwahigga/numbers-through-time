@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-01-23T14:00:00Z",
+  "publish_at": "2027-01-09T14:00:00Z",
   "segments": [
     {
       "title": "The World's Biggest Military Budgets, 1995 to 2025",
@@ -457,14 +457,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Biggest Military Budgets in the World, Asia, Africa, Europe and Latin America, 1995 to 2025",
-    "description": "Who spends the most on the military? Five bar chart races of military spending: the world, Asia, Africa, Europe and Latin America, with China's steady rise, Russia's comeback, Algeria's lead in Africa and Europe's jump after 2022.\n\nChapters:\n{chapters}\n\nData: World Bank, Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. Myanmar (official exchange rate), Sudan and South Sudan (exchange rate, split in 2011), Venezuela and Cuba (exchange rates) are left out. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Who spends the most on the military? Five bar chart races of military spending: the world, Asia, Africa, Europe and Latin America, with China's steady rise, Russia's comeback, Algeria's lead in Africa and Europe's jump after 2022.\n\nChapters:\n{chapters}\n\nData: World Bank, Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. Myanmar (official exchange rate), Sudan and South Sudan (exchange rate, split in 2011), Venezuela and Cuba (exchange rates) are left out. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "military spending",
       "biggest military budgets",

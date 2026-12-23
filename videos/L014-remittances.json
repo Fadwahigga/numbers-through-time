@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-03-27T14:00:00Z",
+  "publish_at": "2027-02-10T14:00:00Z",
   "segments": [
     {
       "title": "Most Money Sent Home in the World, 2005 to 2024",
@@ -438,14 +438,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Which Countries Receive the Most Money Sent Home? Remittances by Country, 2005 to 2024",
-    "description": "Which countries receive the most money from people working abroad? Five bar chart races of remittances: the world, Asia, Africa, Latin America and Europe, with India passing one hundred billion dollars, Mexico's growth, Egypt and Nigeria trading first place, and France's cross-border workers.\n\nChapters:\n{chapters}\n\nData: World Bank, Personal remittances, received (current US$) (BX.TRF.PWKR.CD.DT), used in all five chapters. Includes the pay of people who live in one country and work in another, which is why France, Germany and Belgium rank high. Not adjusted for inflation, so currency swings show up as rises and falls. 2025 is left out because many countries have no data for it yet; the Africa chapter ends in 2023 for the same reason. Several countries' series break in the 1990s and early 2000s, so the races start in 2005 (Africa in 2014, Europe in 2013). South Sudan is left out of the Africa chapter (erratic series). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). The planned Middle East chapter was replaced by Europe because too many Middle East series are missing or broken.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries receive the most money from people working abroad? Five bar chart races of remittances: the world, Asia, Africa, Latin America and Europe, with India passing one hundred billion dollars, Mexico's growth, Egypt and Nigeria trading first place, and France's cross-border workers.\n\nChapters:\n{chapters}\n\nData: World Bank, Personal remittances, received (current US$) (BX.TRF.PWKR.CD.DT), used in all five chapters. Includes the pay of people who live in one country and work in another, which is why France, Germany and Belgium rank high. Not adjusted for inflation, so currency swings show up as rises and falls. 2025 is left out because many countries have no data for it yet; the Africa chapter ends in 2023 for the same reason. Several countries' series break in the 1990s and early 2000s, so the races start in 2005 (Africa in 2014, Europe in 2013). South Sudan is left out of the Africa chapter (erratic series). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). The planned Middle East chapter was replaced by Europe because too many Middle East series are missing or broken.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "remittances by country",
       "money sent home",

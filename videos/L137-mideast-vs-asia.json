@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-08-04T14:00:00Z",
+  "publish_at": "2028-04-15T14:00:00Z",
   "segments": [
     {
       "title": "Middle East vs Asia: Biggest Economies, 1995 to 2025",
@@ -585,14 +585,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Middle East vs Asia: Biggest Economies, Populations and Wealth Per Person, 1960 to 2025",
-    "description": "Middle Eastern and Asian countries in the same race: the biggest economies since 1995, the most people since 1960, and the highest income per person since 1970, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and GDP per person in current US dollars (NY.GDP.PCAP.CD). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. GDP is not adjusted for inflation, so currency changes move the bars. The GDP chapter starts in 1995 because Iran's earlier figures use official exchange rates; there is no GDP data for North Korea. The per person chapter leaves out Iran before 1995, Iraq from 1989 to 1996, and early years for Vietnam, Laos and Mongolia, for the same reason. It starts in 1970, the first year with data for the UAE, Qatar and Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Middle Eastern and Asian countries in the same race: the biggest economies since 1995, the most people since 1960, and the highest income per person since 1970, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and GDP per person in current US dollars (NY.GDP.PCAP.CD). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. GDP is not adjusted for inflation, so currency changes move the bars. The GDP chapter starts in 1995 because Iran's earlier figures use official exchange rates; there is no GDP data for North Korea. The per person chapter leaves out Iran before 1995, Iraq from 1989 to 1996, and early years for Vietnam, Laos and Mongolia, for the same reason. It starts in 1970, the first year with data for the UAE, Qatar and Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Middle East vs Asia",
       "Middle East economy",

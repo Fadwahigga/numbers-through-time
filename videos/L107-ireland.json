@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-01-06T14:00:00Z",
+  "publish_at": "2028-01-01T14:00:00Z",
   "segments": [
     {
       "title": "Ireland and Its Closest Economies, 1960 to 2025",
@@ -118,13 +118,13 @@
         {"year": null, "text": "Ireland gained about twelve point eight years since 1960, and it has never led this chart."},
         {"year": null, "text": "Across the four races, Ireland rose from ninth to third in the economy and from tenth to first in income per person, while its population almost doubled."},
         {"year": null, "text": "Today it is third in the economy, first in income per person, seventh in people and seventh in life expectancy."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Ireland vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Ireland in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Ireland runs against the eleven countries closest to it on that measure today. How it climbed from near the bottom to the top in income per person, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Ireland with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE and Qatar appear from 1970, and Vietnam from 1989 because its earlier official exchange rates distort it in dollars. Ireland's GDP includes large profits that foreign companies book there. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966, its first year of unbroken data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Ireland in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Ireland runs against the eleven countries closest to it on that measure today. How it climbed from near the bottom to the top in income per person, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Ireland with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE and Qatar appear from 1970, and Vietnam from 1989 because its earlier official exchange rates distort it in dollars. Ireland's GDP includes large profits that foreign companies book there. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966, its first year of unbroken data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Ireland",
       "Ireland economy",

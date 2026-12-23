@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-12-30T14:00:00Z",
+  "publish_at": "2027-12-29T14:00:00Z",
   "segments": [
     {
       "title": "Austria and Its Closest Economies, 1960 to 2025",
@@ -117,13 +117,13 @@
         {"year": null, "text": "Austria gained about thirteen point four years since 1960, more than every country here except Cyprus, Portugal and Finland."},
         {"year": null, "text": "Across the four races, Austria never once led. It was second in the economy for eleven years, third at best in income per person, and second in life expectancy twice."},
         {"year": null, "text": "Today it is seventh in the economy and in people, fifth in income per person and eighth in life expectancy."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Austria vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Austria in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Austria runs against the eleven countries closest to it on that measure today. Where it started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Austria with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE and Qatar appear from 1970, and Vietnam from 1989 because its earlier official exchange rates distort it in dollars. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Austria in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Austria runs against the eleven countries closest to it on that measure today. Where it started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Austria with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE and Qatar appear from 1970, and Vietnam from 1989 because its earlier official exchange rates distort it in dollars. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Austria",
       "Austria economy",

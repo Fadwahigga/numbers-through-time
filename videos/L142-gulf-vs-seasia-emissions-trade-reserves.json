@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-09-08T14:00:00Z",
+  "publish_at": "2028-05-03T14:00:00Z",
   "segments": [
     {
       "title": "The Gulf vs Southeast Asia: Biggest CO2 Emitters, 1980 to 2024",
@@ -351,14 +351,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Gulf vs Southeast Asia: CO2 Emissions, Exports, Reserves and Air Passengers, 1980 to 2024",
-    "description": "The six Gulf countries and eleven Southeast Asian countries in the same race: the biggest CO2 emitters since 1980, the biggest exporters from 2001 to 2022, the biggest reserves since 2005 and the most air passengers since 2010. Saudi Arabia and Indonesia trade first place, Singapore leads every year in exports, and the UAE races Indonesia in the air.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), total reserves including gold (FI.RES.TOTL.CD) and air passengers carried (IS.AIR.PSGR). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Emissions start in 1980 because Oman's 1970s figures look inconsistent. Exports are not adjusted for inflation and run from 2001, the first year with UAE data, to 2022, the last year with Qatar data; there is no export data for Myanmar, and Laos is left out because its series ends in 2016. Reserves count central banks only, not sovereign wealth funds; they start in 2005 because earlier Saudi figures use a narrower basis, and Myanmar is left out because its data ends in 2023. Air passengers are counted by the country where each airline is registered; the race starts in 2010 because several counts jump that year, and there is no data for Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The six Gulf countries and eleven Southeast Asian countries in the same race: the biggest CO2 emitters since 1980, the biggest exporters from 2001 to 2022, the biggest reserves since 2005 and the most air passengers since 2010. Saudi Arabia and Indonesia trade first place, Singapore leads every year in exports, and the UAE races Indonesia in the air.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), total reserves including gold (FI.RES.TOTL.CD) and air passengers carried (IS.AIR.PSGR). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Emissions start in 1980 because Oman's 1970s figures look inconsistent. Exports are not adjusted for inflation and run from 2001, the first year with UAE data, to 2022, the last year with Qatar data; there is no export data for Myanmar, and Laos is left out because its series ends in 2016. Reserves count central banks only, not sovereign wealth funds; they start in 2005 because earlier Saudi figures use a narrower basis, and Myanmar is left out because its data ends in 2023. Air passengers are counted by the country where each airline is registered; the race starts in 2010 because several counts jump that year, and there is no data for Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Gulf vs Southeast Asia",
       "Saudi Arabia vs Indonesia",

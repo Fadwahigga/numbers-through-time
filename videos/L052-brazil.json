@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-12-18T14:00:00Z",
+  "publish_at": "2027-06-23T14:00:00Z",
   "segments": [
     {
       "title": "Brazil and Its Closest Economies, 1960 to 2025",
@@ -138,13 +138,13 @@
         {"year": 2024, "text": "In 2024, Brazil sells about three hundred and ninety two billion dollars abroad, fourth of twelve, and about one hundred and thirty times its 1970 figure in dollars."},
         {"year": null, "text": "That is about eighteen percent of its economy, the lowest share here. Vietnam's economy is about a fifth the size of Brazil's, but it exports more."},
         {"year": null, "text": "Across the five races, Brazil climbed and fell more than once. Today it is sixth in the economy, fifth in income per person and in people, eighth in life expectancy, and fourth in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Brazil vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Brazil since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Brazil runs against the eleven countries closest to it on that measure today. Where Brazil started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Brazil with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, the first year all twelve countries in that chapter have data; both in US dollars of each year, not adjusted for inflation. There is no Soviet Union series, so Russia appears from 1988. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; Russia shown from 1994, as its earlier figures swing with the ruble.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Brazil since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Brazil runs against the eleven countries closest to it on that measure today. Where Brazil started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Brazil with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, the first year all twelve countries in that chapter have data; both in US dollars of each year, not adjusted for inflation. There is no Soviet Union series, so Russia appears from 1988. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; Russia shown from 1994, as its earlier figures swing with the ruble.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Brazil",
       "Brazil economy",

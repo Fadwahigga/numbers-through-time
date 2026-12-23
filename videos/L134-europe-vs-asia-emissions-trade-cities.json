@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-07-14T14:00:00Z",
+  "publish_at": "2028-04-05T14:00:00Z",
   "segments": [
     {
       "title": "Europe vs Asia: Biggest CO2 Emitters, 1970 to 2024",
@@ -563,14 +563,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Europe vs Asia: CO2 Emissions, Exports, City Populations and Ageing, 1960 to 2025",
-    "description": "European and Asian countries in the same race: the biggest CO2 emitters and exporters since 1970, and the biggest city populations and oldest populations since 1960, and when Asia took the lead in each.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), urban population from UN estimates (SP.URB.TOTL) and the share of people aged 65 and over, from UN estimates (SP.POP.65UP.TO.ZS). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Emissions of former Soviet states before 1992 are for today's territory; no emissions data for Serbia. Exports are not adjusted for inflation; there is no Soviet Union series, and Russia's figures before 1994 are left out because they swing with the ruble. Each country defines urban in its own way. Regional shares of older people are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "European and Asian countries in the same race: the biggest CO2 emitters and exporters since 1970, and the biggest city populations and oldest populations since 1960, and when Asia took the lead in each.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), urban population from UN estimates (SP.URB.TOTL) and the share of people aged 65 and over, from UN estimates (SP.POP.65UP.TO.ZS). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Emissions of former Soviet states before 1992 are for today's territory; no emissions data for Serbia. Exports are not adjusted for inflation; there is no Soviet Union series, and Russia's figures before 1994 are left out because they swing with the ruble. Each country defines urban in its own way. Regional shares of older people are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Europe vs Asia",
       "CO2 emissions by country",

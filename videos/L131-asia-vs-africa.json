@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-06-23T14:00:00Z",
+  "publish_at": "2028-03-25T14:00:00Z",
   "segments": [
     {
       "title": "Asia vs Africa: Biggest Economies, 2000 to 2025",
@@ -481,14 +481,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Asia vs Africa: Biggest Economies, Populations and Longest Lives, 1960 to 2025",
-    "description": "Asian and African countries in the same race: who has the biggest economies since 2000, the most people since 1960, and the longest lives since 1960, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 2000 because earlier figures for Nigeria and others swing with official exchange rates, and Nigeria's figures were revised up from 2019. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Asian and African countries in the same race: who has the biggest economies since 2000, the most people since 1960, and the longest lives since 1960, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 2000 because earlier figures for Nigeria and others swing with official exchange rates, and Nigeria's figures were revised up from 2019. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Asia vs Africa",
       "Asia vs Africa economy",

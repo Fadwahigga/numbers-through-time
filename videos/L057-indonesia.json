@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-01-22T14:00:00Z",
+  "publish_at": "2027-07-10T14:00:00Z",
   "segments": [
     {
       "title": "Indonesia and Its Economic Peers, 1967 to 2025",
@@ -390,14 +390,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Indonesia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Indonesia's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Indonesia started, the oil boom and the 1998 crisis, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Indonesia with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1967 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; Indonesia's GDP figures begin in 1967 and Poland's in 1990; the GDP per capita race starts in 1995 because earlier Iran and Iraq figures use official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, not adjusted for inflation; Czech Republic from 1990.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Indonesia's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Indonesia started, the oil boom and the 1998 crisis, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Indonesia with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1967 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; Indonesia's GDP figures begin in 1967 and Poland's in 1990; the GDP per capita race starts in 1995 because earlier Iran and Iraq figures use official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, not adjusted for inflation; Czech Republic from 1990.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Indonesia",
       "Indonesia economy",

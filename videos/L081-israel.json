@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-07-08T14:00:00Z",
+  "publish_at": "2027-10-02T14:00:00Z",
   "segments": [
     {
       "title": "Israel and Its Closest Economies, 1960 to 2025",
@@ -129,13 +129,13 @@
         {"year": 2025, "text": "In 2025, Israel sells about one hundred and seventy four billion dollars abroad, fourth of twelve, about five billion behind Hungary."},
         {"year": null, "text": "That is about one hundred and fifteen times its 1970 figure in dollars, more than any other country here with data back to 1970."},
         {"year": null, "text": "Across the five races, Israel ends fifth in the economy, its best place in that race, sixth in income, ninth in people, fifth in life expectancy and fourth in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Israel vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Israel in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Israel runs against the eleven countries closest to it on that measure today. Where Israel started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Israel with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE has data from 1970, and Vietnam is shown from 1989 because its earlier figures use an official exchange rate. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1966 to 2024; it starts in 1966, Israel's first year of unbroken data. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, not adjusted for inflation; Israel has no earlier data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Israel in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Israel runs against the eleven countries closest to it on that measure today. Where Israel started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Israel with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE has data from 1970, and Vietnam is shown from 1989 because its earlier figures use an official exchange rate. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1966 to 2024; it starts in 1966, Israel's first year of unbroken data. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, not adjusted for inflation; Israel has no earlier data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Israel",
       "Israel economy",

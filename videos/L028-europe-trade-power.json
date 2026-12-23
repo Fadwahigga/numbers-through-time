@@ -556,15 +556,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-07-03T14:00:00Z",
+  "publish_at": "2027-03-31T14:00:00Z",
   "youtube": {
     "title": "Europe in Data: Exports, Factories, Cities, Mobile Phones and Military Budgets, 1960 to 2025",
-    "description": "Five bar chart races of Europe: Germany's run as the biggest exporter and manufacturer, Ireland's climb, Russia's rise in cities, mobile phones and military spending, and the jump in Europe's military budgets since 2021.\n\nChapters:\n{chapters}\n\nData: World Bank, Exports of goods and services (NE.EXP.GNFS.CD), Manufacturing value added (NV.IND.MANF.CD), Urban population (SP.URB.TOTL), Mobile cellular subscriptions (IT.CEL.SETS) and Military expenditure (MS.MIL.XPND.CD, from SIPRI). Money is in US dollars of each year, not adjusted for inflation, so currency swings show up as rises and falls. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). No data for the Soviet Union. Exports: Russia from 1994 (its 1989 to 1993 figures are left out), Poland from 1995. Manufacturing: Russia from 2002. Urban population uses each country's own definition of urban. Mobile phones count subscriptions, not people. Ireland's figures include large profits of multinational companies.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races of Europe: Germany's run as the biggest exporter and manufacturer, Ireland's climb, Russia's rise in cities, mobile phones and military spending, and the jump in Europe's military budgets since 2021.\n\nChapters:\n{chapters}\n\nData: World Bank, Exports of goods and services (NE.EXP.GNFS.CD), Manufacturing value added (NV.IND.MANF.CD), Urban population (SP.URB.TOTL), Mobile cellular subscriptions (IT.CEL.SETS) and Military expenditure (MS.MIL.XPND.CD, from SIPRI). Money is in US dollars of each year, not adjusted for inflation, so currency swings show up as rises and falls. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). No data for the Soviet Union. Exports: Russia from 1994 (its 1989 to 1993 figures are left out), Poland from 1995. Manufacturing: Russia from 2002. Urban population uses each country's own definition of urban. Mobile phones count subscriptions, not people. Ireland's figures include large profits of multinational companies.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Europe in data",
       "Europe exports by country",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-07-28T14:00:00Z",
+  "publish_at": "2028-04-12T14:00:00Z",
   "segments": [
     {
       "title": "Latin America vs Africa: Biggest CO2 Emitters, 1970 to 2024",
@@ -542,14 +542,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Latin America vs Africa: CO2 Emissions, Life Expectancy and City Populations, 1960 to 2025",
-    "description": "Latin American and African countries in the same race: the biggest carbon dioxide emitters since 1970, the longest lives since 1960, and the most people living in cities since 1960, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), life expectancy at birth (SP.DYN.LE00.IN) and urban population (SP.URB.TOTL, from UN estimates). Latin America means the World Bank's Latin America and Caribbean region; Africa means all 53 African countries in the data, north and south of the Sahara. The life expectancy chapter shows countries and territories over 500,000 people; regional averages are weighted by population. Each country uses its own definition of urban, so city populations are not strictly comparable.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Latin American and African countries in the same race: the biggest carbon dioxide emitters since 1970, the longest lives since 1960, and the most people living in cities since 1960, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), life expectancy at birth (SP.DYN.LE00.IN) and urban population (SP.URB.TOTL, from UN estimates). Latin America means the World Bank's Latin America and Caribbean region; Africa means all 53 African countries in the data, north and south of the Sahara. The life expectancy chapter shows countries and territories over 500,000 people; regional averages are weighted by population. Each country uses its own definition of urban, so city populations are not strictly comparable.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Latin America vs Africa",
       "CO2 emissions by country",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-02-20T14:00:00Z",
+  "publish_at": "2027-01-23T14:00:00Z",
   "segments": [
     {
       "title": "The Biggest Urban Populations, 1960 to 2025",
@@ -459,14 +459,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Biggest Urban Populations, 1960 to 2025: World, Asia, Africa, Europe and Latin America",
-    "description": "Which countries have the most people living in cities and towns? Five bar chart races of urban population from 1960 to 2025: the world, Asia, Africa, Europe and Latin America, with China's huge rise, Nigeria and DR Congo in Africa, Europe's slow growth and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Urban population (SP.URB.TOTL), based on United Nations estimates, used in all five chapters. Each country uses its own definition of urban, so the numbers are not strictly comparable between countries. Totals for regions are sums over the countries in each chapter. Asia chapter: Middle East not included. Europe chapter: Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries have the most people living in cities and towns? Five bar chart races of urban population from 1960 to 2025: the world, Asia, Africa, Europe and Latin America, with China's huge rise, Nigeria and DR Congo in Africa, Europe's slow growth and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Urban population (SP.URB.TOTL), based on United Nations estimates, used in all five chapters. Each country uses its own definition of urban, so the numbers are not strictly comparable between countries. Totals for regions are sums over the countries in each chapter. Asia chapter: Middle East not included. Europe chapter: Turkey not included.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "urban population by country",
       "biggest cities population",

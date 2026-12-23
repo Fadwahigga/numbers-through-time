@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-02-13T14:00:00Z",
+  "publish_at": "2027-01-20T14:00:00Z",
   "segments": [
     {
       "title": "The Richest Countries Per Person, 1970 to 2025",
@@ -618,14 +618,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Richest Countries Per Person, 1960 to 2025: World, Asia, Africa, Europe, Latin America",
-    "description": "Which countries are the richest per person? Five bar chart races of GDP per person in US dollars: the world, Asia, Africa, Europe and Latin America, with Japan's peak, Singapore's rise, oil booms in Libya, Equatorial Guinea and Guyana, Ireland's climb, and the currency crises that moved the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD), used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. World chapter: countries with more than 20 million people, starting in 1970 so that Canada is in the race from the start; no data for the Soviet Union, Russia appears from 1988. Asia chapter: countries with more than 1 million people, Middle East not included; Vietnam before 1989, Laos before 1988 and Mongolia before 1993 left out (official exchange rates). Africa chapter: countries with more than 500,000 people; Guinea, Sudan and Nigeria left out (exchange rate jumps), and Zimbabwe 2017 left out (outlier). Europe chapter: countries with more than 1 million people, so not Luxembourg or Iceland; Turkey not included. Ireland's GDP includes large profits of multinational companies. Latin America chapter: countries with more than 500,000 people; Cuba left out (official exchange rate, no data after 2020), Peru 1987 left out (outlier); Venezuela after 2015 is uncertain; Puerto Rico is a United States territory.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries are the richest per person? Five bar chart races of GDP per person in US dollars: the world, Asia, Africa, Europe and Latin America, with Japan's peak, Singapore's rise, oil booms in Libya, Equatorial Guinea and Guyana, Ireland's climb, and the currency crises that moved the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD), used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. World chapter: countries with more than 20 million people, starting in 1970 so that Canada is in the race from the start; no data for the Soviet Union, Russia appears from 1988. Asia chapter: countries with more than 1 million people, Middle East not included; Vietnam before 1989, Laos before 1988 and Mongolia before 1993 left out (official exchange rates). Africa chapter: countries with more than 500,000 people; Guinea, Sudan and Nigeria left out (exchange rate jumps), and Zimbabwe 2017 left out (outlier). Europe chapter: countries with more than 1 million people, so not Luxembourg or Iceland; Turkey not included. Ireland's GDP includes large profits of multinational companies. Latin America chapter: countries with more than 500,000 people; Cuba left out (official exchange rate, no data after 2020), Peru 1987 left out (outlier); Venezuela after 2015 is uncertain; Puerto Rico is a United States territory.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "richest countries per person",
       "GDP per capita by country",

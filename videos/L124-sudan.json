@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-05-05T14:00:00Z",
+  "publish_at": "2028-03-01T14:00:00Z",
   "segments": [
     {
       "title": "Sudan and Its Closest Economies, 2000 to 2023",
@@ -375,14 +375,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Sudan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Sudan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Sudan runs against the eleven countries closest to it on that measure. How it led its economic peers for eight years, why its dollar figures swing so hard, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Sudan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2023, in US dollars of each year, not adjusted for inflation; they start in 2000, as Sudan's earlier dollar figures swing sharply with its exchange rate, and end in 2023, as Sudan's 2024 and 2025 figures rise by about a fifth a year during the fighting and could not be checked; Zimbabwe's 2017 GDP is left out (exchange rate), and Jordan's series jumps by about half from 2007 to 2008, a break in its figures. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, worked out from each year's death rates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Sudan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Sudan runs against the eleven countries closest to it on that measure. How it led its economic peers for eight years, why its dollar figures swing so hard, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Sudan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2023, in US dollars of each year, not adjusted for inflation; they start in 2000, as Sudan's earlier dollar figures swing sharply with its exchange rate, and end in 2023, as Sudan's 2024 and 2025 figures rise by about a fifth a year during the fighting and could not be checked; Zimbabwe's 2017 GDP is left out (exchange rate), and Jordan's series jumps by about half from 2007 to 2008, a break in its figures. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, worked out from each year's death rates.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Sudan",
       "Sudan economy",

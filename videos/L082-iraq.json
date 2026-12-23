@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-07-15T14:00:00Z",
+  "publish_at": "2027-10-06T14:00:00Z",
   "segments": [
     {
       "title": "Iraq and Its Closest Economies, 1997 to 2025",
@@ -138,13 +138,13 @@
         {"year": null, "text": "Chile, fifth, is only about one hundred and thirty million dollars behind Iraq."},
         {"year": null, "text": "Across the five races, Iraq led two: income per person for four years, and exports for two. In both, its ups and downs tracked oil prices."},
         {"year": null, "text": "Today it is fourth in exports, sixth in life expectancy, seventh in income per person, and eighth in both the economy and people."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Iraq vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Iraq's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Iraq started, whom it passed and when, how war and oil prices moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Iraq with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1997 to 2025, in US dollars of each year, not adjusted for inflation; the money chapters start in 1997 because earlier Iraqi dollar figures use an official exchange rate far from the market rate. Nigeria's GDP starts in 1999 for the same reason, and its figures were revised up from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates. Exports of goods and services (NE.EXP.GNFS.CD), 1997 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Iraq's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Iraq started, whom it passed and when, how war and oil prices moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Iraq with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1997 to 2025, in US dollars of each year, not adjusted for inflation; the money chapters start in 1997 because earlier Iraqi dollar figures use an official exchange rate far from the market rate. Nigeria's GDP starts in 1999 for the same reason, and its figures were revised up from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates. Exports of goods and services (NE.EXP.GNFS.CD), 1997 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Iraq",
       "Iraq economy",

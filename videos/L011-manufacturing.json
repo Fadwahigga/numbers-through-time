@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-03-06T14:00:00Z",
+  "publish_at": "2027-01-30T14:00:00Z",
   "segments": [
     {
       "title": "The World's Biggest Manufacturers, 2004 to 2024",
@@ -484,14 +484,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Biggest Manufacturers in the World, Asia, Africa, Europe and Latin America",
-    "description": "Which countries make the most? Five bar chart races of manufacturing value added: the world, Asia, Africa, Europe and Latin America, with China passing Japan and the United States, Egypt and Nigeria trading the lead in Africa, Germany's unbroken lead in Europe and the long contest between Mexico and Brazil.\n\nChapters:\n{chapters}\n\nData: World Bank, Manufacturing, value added (current US$) (NV.IND.MANF.CD), used in all five chapters. In US dollars of each year, not adjusted for inflation, so currency swings move the bars. World and Asia chapters: 2004 to 2024, because China's data starts in 2004 and there is no 2025 figure for the United States or Japan; Vietnam's data starts in 2005. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists (Middle East not included). Africa chapter: 2001 to 2024, because earlier exchange rates distort Nigeria and Algeria and Algeria has no 2025 figure; Uganda, Ghana and Zimbabwe left out because of breaks in their series. Europe chapter: from 2002, the first year with data for Russia; Turkey not included. Latin America chapter: World Bank Latin America and Caribbean region; Venezuela (no data after 1990) and Cuba (official exchange rate) left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries make the most? Five bar chart races of manufacturing value added: the world, Asia, Africa, Europe and Latin America, with China passing Japan and the United States, Egypt and Nigeria trading the lead in Africa, Germany's unbroken lead in Europe and the long contest between Mexico and Brazil.\n\nChapters:\n{chapters}\n\nData: World Bank, Manufacturing, value added (current US$) (NV.IND.MANF.CD), used in all five chapters. In US dollars of each year, not adjusted for inflation, so currency swings move the bars. World and Asia chapters: 2004 to 2024, because China's data starts in 2004 and there is no 2025 figure for the United States or Japan; Vietnam's data starts in 2005. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists (Middle East not included). Africa chapter: 2001 to 2024, because earlier exchange rates distort Nigeria and Algeria and Algeria has no 2025 figure; Uganda, Ghana and Zimbabwe left out because of breaks in their series. Europe chapter: from 2002, the first year with data for Russia; Turkey not included. Latin America chapter: World Bank Latin America and Caribbean region; Venezuela (no data after 1990) and Cuba (official exchange rate) left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "biggest manufacturers",
       "manufacturing by country",

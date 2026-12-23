@@ -282,15 +282,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2028-08-05T14:00:00Z",
+  "publish_at": "2027-10-16T14:00:00Z",
   "youtube": {
     "title": "The World from 1960 to 1990: Economies, People, Trade and Grain",
-    "description": "The world from 1960 to 1990 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest grain harvests, with Japan's rise, the oil shocks, Mexico's debt crisis, China's slowing population growth and its farm reforms.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Cereal production in metric tons (AG.PRD.CREL.MT, from FAO). Money is not adjusted for inflation, so currency changes move the bars. There is no Soviet Union data: Russia's GDP appears from 1988 and its grain from 1992, and its 1989 and 1990 export figures (Soviet exchange rate) are left out. Population shows Russia within today's borders. Exports start in 1970 and grain in 1961, when those series begin. A military spending chapter was planned, but that data has no Soviet Union before 1990, so grain replaces it.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "The world from 1960 to 1990 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest grain harvests, with Japan's rise, the oil shocks, Mexico's debt crisis, China's slowing population growth and its farm reforms.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Cereal production in metric tons (AG.PRD.CREL.MT, from FAO). Money is not adjusted for inflation, so currency changes move the bars. There is no Soviet Union data: Russia's GDP appears from 1988 and its grain from 1992, and its 1989 and 1990 export figures (Soviet exchange rate) are left out. Population shows Russia within today's borders. Exports start in 1970 and grain in 1961, when those series begin. A military spending chapter was planned, but that data has no Soviet Union before 1990, so grain replaces it.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "world 1960 to 1990",
       "world history in data",

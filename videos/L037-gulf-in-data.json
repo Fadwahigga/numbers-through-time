@@ -387,15 +387,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-09-04T14:00:00Z",
+  "publish_at": "2027-05-01T14:00:00Z",
   "youtube": {
     "title": "The Gulf in Data: Exports, Factories, Cities, Mobile Phones and Workforces",
-    "description": "Five bar chart races across Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain: who sells the most abroad, who makes the most, whose cities grew fastest, who has the most mobile phones and who has the biggest workforce. Saudi Arabia ends first in four races; the UAE has led in exports since 2013.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL), mobile cellular subscriptions (IT.CEL.SETS) and labor force, total (SL.TLF.TOTL.IN). Money is in US dollars of each year, not adjusted for inflation. Exports: 2001 to 2022, as there is no UAE data before 2001 and no Qatar data after 2022. Manufacturing: Oman from 1998, Bahrain from 2006. Urban population: each country uses its own definition of urban. Mobile phones: subscriptions, not people. Workforce: modeled estimates from the International Labour Organization (ILO), counting everyone working or looking for work, including foreign workers living in each country.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain: who sells the most abroad, who makes the most, whose cities grew fastest, who has the most mobile phones and who has the biggest workforce. Saudi Arabia ends first in four races; the UAE has led in exports since 2013.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL), mobile cellular subscriptions (IT.CEL.SETS) and labor force, total (SL.TLF.TOTL.IN). Money is in US dollars of each year, not adjusted for inflation. Exports: 2001 to 2022, as there is no UAE data before 2001 and no Qatar data after 2022. Manufacturing: Oman from 1998, Bahrain from 2006. Urban population: each country uses its own definition of urban. Mobile phones: subscriptions, not people. Workforce: modeled estimates from the International Labour Organization (ILO), counting everyone working or looking for work, including foreign workers living in each country.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Gulf in data",
       "GCC economy",

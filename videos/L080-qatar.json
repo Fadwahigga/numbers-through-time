@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-07-01T14:00:00Z",
+  "publish_at": "2027-09-29T14:00:00Z",
   "segments": [
     {
       "title": "Qatar and Its Closest Economies, 2000 to 2025",
@@ -110,13 +110,13 @@
         {"year": 2024, "text": "In 2024, a baby born in Qatar can expect about eighty two and a half years, fourth of twelve, about half a year less than in Australia, first."},
         {"year": null, "text": "That is almost twenty five years more than in 1960, the biggest gain here. Portugal is next, with about eighteen."},
         {"year": null, "text": "Across the four races, Qatar started ninth or lower in every one, and it now stands fourth in income, in people and in life expectancy, and seventh in the economy."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Qatar vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Qatar in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Qatar runs against the eleven countries closest to it on that measure today. Where Qatar started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Qatar with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; it starts in 2000 because earlier official exchange rates distort Nigeria and Iraq in dollars, and Nigeria's figures were revised upward from 2019. GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, the years with data for Qatar, not adjusted for inflation. Population (SP.POP.TOTL), 1960 to 2024, within today's borders; it ends in 2024 because the 2025 estimate for Qatar shows a sharp one-year drop. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Qatar in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Qatar runs against the eleven countries closest to it on that measure today. Where Qatar started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Qatar with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; it starts in 2000 because earlier official exchange rates distort Nigeria and Iraq in dollars, and Nigeria's figures were revised upward from 2019. GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, the years with data for Qatar, not adjusted for inflation. Population (SP.POP.TOTL), 1960 to 2024, within today's borders; it ends in 2024 because the 2025 estimate for Qatar shows a sharp one-year drop. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Qatar",
       "Qatar economy",

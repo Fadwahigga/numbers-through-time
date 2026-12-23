@@ -254,7 +254,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2026-12-31T15:00:00Z"
+   "publish_at": "2026-12-28T13:00:00Z"
   },
   {
    "slug": "016-urbanpct-world",
@@ -265,7 +265,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2026-12-31T21:00:00Z",
+   "publish_at": "2026-12-28T17:00:00Z",
    "min_population": 20000000
   },
   {
@@ -277,7 +277,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-01T15:00:00Z",
+   "publish_at": "2026-12-28T21:00:00Z",
    "min_population": 20000000
   },
   {
@@ -289,7 +289,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "world",
-   "publish_at": "2027-01-01T21:00:00Z"
+   "publish_at": "2026-12-29T09:00:00Z"
   },
   {
    "slug": "019-reserves-world",
@@ -300,7 +300,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-02T15:00:00Z"
+   "publish_at": "2026-12-29T13:00:00Z"
   },
   {
    "slug": "020-manuf-world",
@@ -311,7 +311,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-02T21:00:00Z"
+   "publish_at": "2026-12-29T17:00:00Z"
   },
   {
    "slug": "021-agri-world",
@@ -322,7 +322,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-03T15:00:00Z"
+   "publish_at": "2026-12-29T21:00:00Z"
   },
   {
    "slug": "022-remit-world",
@@ -333,7 +333,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-03T21:00:00Z"
+   "publish_at": "2026-12-30T09:00:00Z"
   },
   {
    "slug": "023-internet-seasia",
@@ -344,7 +344,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-01-04T15:00:00Z",
+   "publish_at": "2026-12-30T13:00:00Z",
    "min_population": 1000000
   },
   {
@@ -356,7 +356,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "africa",
-   "publish_at": "2027-01-04T21:00:00Z"
+   "publish_at": "2026-12-30T17:00:00Z"
   },
   {
    "slug": "025-co2-world",
@@ -367,7 +367,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "world",
-   "publish_at": "2027-01-05T15:00:00Z"
+   "publish_at": "2026-12-30T21:00:00Z"
   },
   {
    "slug": "026-forest-world",
@@ -378,7 +378,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-05T21:00:00Z"
+   "publish_at": "2026-12-31T09:00:00Z"
   },
   {
    "slug": "027-mobile-world",
@@ -389,7 +389,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-06T15:00:00Z"
+   "publish_at": "2026-12-31T13:00:00Z"
   },
   {
    "slug": "028-broadband-world",
@@ -400,7 +400,7 @@
    "first_year": 2002,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-06T21:00:00Z"
+   "publish_at": "2026-12-31T17:00:00Z"
   },
   {
    "slug": "029-patents-world",
@@ -411,7 +411,7 @@
    "first_year": 1996,
    "last_year": 2024,
    "scope": "world",
-   "publish_at": "2027-01-07T15:00:00Z"
+   "publish_at": "2026-12-31T21:00:00Z"
   },
   {
    "slug": "030-science-world",
@@ -422,7 +422,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "world",
-   "publish_at": "2027-01-07T21:00:00Z"
+   "publish_at": "2027-01-01T09:00:00Z"
   },
   {
    "slug": "031-air-world",
@@ -433,7 +433,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "world",
-   "publish_at": "2027-01-08T15:00:00Z"
+   "publish_at": "2027-01-01T13:00:00Z"
   },
   {
    "slug": "032-army-world",
@@ -444,7 +444,7 @@
    "first_year": 1985,
    "last_year": 2020,
    "scope": "world",
-   "publish_at": "2027-01-08T21:00:00Z"
+   "publish_at": "2027-01-01T17:00:00Z"
   },
   {
    "slug": "033-grain-world",
@@ -455,7 +455,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "world",
-   "publish_at": "2027-01-09T15:00:00Z"
+   "publish_at": "2027-01-01T21:00:00Z"
   },
   {
    "slug": "034-labor-world",
@@ -466,7 +466,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "world",
-   "publish_at": "2027-01-09T21:00:00Z"
+   "publish_at": "2027-01-02T09:00:00Z"
   },
   {
    "slug": "035-density-world",
@@ -477,7 +477,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "world",
-   "publish_at": "2027-01-10T15:00:00Z",
+   "publish_at": "2027-01-02T13:00:00Z",
    "min_population": 20000000
   },
   {
@@ -489,7 +489,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-10T21:00:00Z",
+   "publish_at": "2027-01-02T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -501,7 +501,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-11T15:00:00Z"
+   "publish_at": "2027-01-02T21:00:00Z"
   },
   {
    "slug": "038-urban-asia",
@@ -512,7 +512,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-11T21:00:00Z"
+   "publish_at": "2027-01-03T09:00:00Z"
   },
   {
    "slug": "039-urbanpct-asia",
@@ -523,7 +523,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-12T15:00:00Z",
+   "publish_at": "2027-01-03T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -535,7 +535,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-12T21:00:00Z",
+   "publish_at": "2027-01-03T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -547,7 +547,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-13T15:00:00Z",
+   "publish_at": "2027-01-03T21:00:00Z",
    "min_population": 5000000
   },
   {
@@ -559,7 +559,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-13T21:00:00Z"
+   "publish_at": "2027-01-04T09:00:00Z"
   },
   {
    "slug": "043-imports-asia",
@@ -570,7 +570,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-14T15:00:00Z"
+   "publish_at": "2027-01-04T13:00:00Z"
   },
   {
    "slug": "044-reserves-asia",
@@ -581,7 +581,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-14T21:00:00Z"
+   "publish_at": "2027-01-04T17:00:00Z"
   },
   {
    "slug": "045-manuf-asia",
@@ -592,7 +592,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-15T15:00:00Z"
+   "publish_at": "2027-01-04T21:00:00Z"
   },
   {
    "slug": "046-agri-asia",
@@ -603,7 +603,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-15T21:00:00Z"
+   "publish_at": "2027-01-05T09:00:00Z"
   },
   {
    "slug": "047-remit-asia",
@@ -614,7 +614,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-16T15:00:00Z"
+   "publish_at": "2027-01-05T13:00:00Z"
   },
   {
    "slug": "048-gdp-southasia",
@@ -625,7 +625,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "southasia",
-   "publish_at": "2027-01-16T21:00:00Z"
+   "publish_at": "2027-01-05T17:00:00Z"
   },
   {
    "slug": "049-tourmoney-gulf",
@@ -636,7 +636,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "gulf",
-   "publish_at": "2027-01-17T15:00:00Z"
+   "publish_at": "2027-01-05T21:00:00Z"
   },
   {
    "slug": "050-power-southasia",
@@ -647,7 +647,7 @@
    "first_year": 1991,
    "last_year": 2024,
    "scope": "southasia",
-   "publish_at": "2027-01-17T21:00:00Z",
+   "publish_at": "2027-01-06T09:00:00Z",
    "min_population": 5000000
   },
   {
@@ -659,7 +659,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-18T15:00:00Z"
+   "publish_at": "2027-01-06T13:00:00Z"
   },
   {
    "slug": "052-forest-asia",
@@ -670,7 +670,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-18T21:00:00Z"
+   "publish_at": "2027-01-06T17:00:00Z"
   },
   {
    "slug": "053-mobile-asia",
@@ -681,7 +681,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-19T15:00:00Z"
+   "publish_at": "2027-01-06T21:00:00Z"
   },
   {
    "slug": "054-internet-asia",
@@ -692,7 +692,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-19T21:00:00Z",
+   "publish_at": "2027-01-07T09:00:00Z",
    "min_population": 5000000
   },
   {
@@ -704,7 +704,7 @@
    "first_year": 2002,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-20T15:00:00Z"
+   "publish_at": "2027-01-07T13:00:00Z"
   },
   {
    "slug": "056-patents-asia",
@@ -715,7 +715,7 @@
    "first_year": 1996,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-20T21:00:00Z"
+   "publish_at": "2027-01-07T17:00:00Z"
   },
   {
    "slug": "057-science-asia",
@@ -726,7 +726,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "asia",
-   "publish_at": "2027-01-21T15:00:00Z"
+   "publish_at": "2027-01-07T21:00:00Z"
   },
   {
    "slug": "058-air-asia",
@@ -737,7 +737,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "asia",
-   "publish_at": "2027-01-21T21:00:00Z"
+   "publish_at": "2027-01-08T09:00:00Z"
   },
   {
    "slug": "059-army-asia",
@@ -748,7 +748,7 @@
    "first_year": 1985,
    "last_year": 2020,
    "scope": "asia",
-   "publish_at": "2027-01-22T15:00:00Z"
+   "publish_at": "2027-01-08T13:00:00Z"
   },
   {
    "slug": "060-military-asia",
@@ -759,7 +759,7 @@
    "first_year": 1995,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-22T21:00:00Z"
+   "publish_at": "2027-01-08T17:00:00Z"
   },
   {
    "slug": "061-grain-asia",
@@ -770,7 +770,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-23T15:00:00Z"
+   "publish_at": "2027-01-08T21:00:00Z"
   },
   {
    "slug": "062-labor-asia",
@@ -781,7 +781,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "asia",
-   "publish_at": "2027-01-23T21:00:00Z"
+   "publish_at": "2027-01-09T09:00:00Z"
   },
   {
    "slug": "063-density-asia",
@@ -792,7 +792,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "asia",
-   "publish_at": "2027-01-24T15:00:00Z",
+   "publish_at": "2027-01-09T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -804,7 +804,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-24T21:00:00Z",
+   "publish_at": "2027-01-09T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -816,7 +816,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-25T15:00:00Z"
+   "publish_at": "2027-01-09T21:00:00Z"
   },
   {
    "slug": "066-urbanpct-africa",
@@ -827,7 +827,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-25T21:00:00Z",
+   "publish_at": "2027-01-10T09:00:00Z",
    "min_population": 5000000
   },
   {
@@ -839,7 +839,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-26T15:00:00Z",
+   "publish_at": "2027-01-10T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -851,7 +851,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-01-26T21:00:00Z",
+   "publish_at": "2027-01-10T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -863,7 +863,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "seasia",
-   "publish_at": "2027-01-27T15:00:00Z"
+   "publish_at": "2027-01-10T21:00:00Z"
   },
   {
    "slug": "070-broadband-seasia",
@@ -874,7 +874,7 @@
    "first_year": 2002,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-01-27T21:00:00Z"
+   "publish_at": "2027-01-11T09:00:00Z"
   },
   {
    "slug": "071-reserves-africa",
@@ -885,7 +885,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-28T15:00:00Z"
+   "publish_at": "2027-01-11T13:00:00Z"
   },
   {
    "slug": "072-manuf-africa",
@@ -896,7 +896,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-28T21:00:00Z"
+   "publish_at": "2027-01-11T17:00:00Z"
   },
   {
    "slug": "073-agri-africa",
@@ -907,7 +907,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-29T15:00:00Z"
+   "publish_at": "2027-01-11T21:00:00Z"
   },
   {
    "slug": "074-remit-africa",
@@ -918,7 +918,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-29T21:00:00Z"
+   "publish_at": "2027-01-12T09:00:00Z"
   },
   {
    "slug": "075-power-africa",
@@ -929,7 +929,7 @@
    "first_year": 2000,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-01-30T15:00:00Z",
+   "publish_at": "2027-01-12T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -941,7 +941,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-01-30T21:00:00Z"
+   "publish_at": "2027-01-12T17:00:00Z"
   },
   {
    "slug": "077-forest-africa",
@@ -952,7 +952,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-01-31T15:00:00Z"
+   "publish_at": "2027-01-12T21:00:00Z"
   },
   {
    "slug": "078-mobile-africa",
@@ -963,7 +963,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-01-31T21:00:00Z"
+   "publish_at": "2027-01-13T09:00:00Z"
   },
   {
    "slug": "079-internet-africa",
@@ -974,7 +974,7 @@
    "first_year": 2002,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-02-01T15:00:00Z",
+   "publish_at": "2027-01-13T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -986,7 +986,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "africa",
-   "publish_at": "2027-02-01T21:00:00Z"
+   "publish_at": "2027-01-13T17:00:00Z"
   },
   {
    "slug": "081-air-africa",
@@ -997,7 +997,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "africa",
-   "publish_at": "2027-02-02T15:00:00Z"
+   "publish_at": "2027-01-13T21:00:00Z"
   },
   {
    "slug": "082-army-africa",
@@ -1008,7 +1008,7 @@
    "first_year": 1989,
    "last_year": 2005,
    "scope": "africa",
-   "publish_at": "2027-02-02T21:00:00Z"
+   "publish_at": "2027-01-14T09:00:00Z"
   },
   {
    "slug": "083-military-africa",
@@ -1019,7 +1019,7 @@
    "first_year": 1995,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-02-03T15:00:00Z"
+   "publish_at": "2027-01-14T13:00:00Z"
   },
   {
    "slug": "084-grain-africa",
@@ -1030,7 +1030,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-02-03T21:00:00Z"
+   "publish_at": "2027-01-14T17:00:00Z"
   },
   {
    "slug": "085-labor-africa",
@@ -1041,7 +1041,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "africa",
-   "publish_at": "2027-02-04T15:00:00Z"
+   "publish_at": "2027-01-14T21:00:00Z"
   },
   {
    "slug": "086-density-africa",
@@ -1052,7 +1052,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "africa",
-   "publish_at": "2027-02-04T21:00:00Z",
+   "publish_at": "2027-01-15T09:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1064,7 +1064,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-05T15:00:00Z",
+   "publish_at": "2027-01-15T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1076,7 +1076,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-05T21:00:00Z"
+   "publish_at": "2027-01-15T17:00:00Z"
   },
   {
    "slug": "089-urban-europe",
@@ -1087,7 +1087,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-06T15:00:00Z"
+   "publish_at": "2027-01-15T21:00:00Z"
   },
   {
    "slug": "090-urbanpct-europe",
@@ -1098,7 +1098,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-06T21:00:00Z",
+   "publish_at": "2027-01-16T09:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1110,7 +1110,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-07T15:00:00Z",
+   "publish_at": "2027-01-16T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1122,7 +1122,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-07T21:00:00Z",
+   "publish_at": "2027-01-16T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1134,7 +1134,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-08T15:00:00Z"
+   "publish_at": "2027-01-16T21:00:00Z"
   },
   {
    "slug": "094-imports-europe",
@@ -1145,7 +1145,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-08T21:00:00Z"
+   "publish_at": "2027-01-17T09:00:00Z"
   },
   {
    "slug": "095-reserves-europe",
@@ -1156,7 +1156,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-09T15:00:00Z"
+   "publish_at": "2027-01-17T13:00:00Z"
   },
   {
    "slug": "096-manuf-europe",
@@ -1167,7 +1167,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-09T21:00:00Z"
+   "publish_at": "2027-01-17T17:00:00Z"
   },
   {
    "slug": "097-agri-europe",
@@ -1178,7 +1178,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-10T15:00:00Z"
+   "publish_at": "2027-01-17T21:00:00Z"
   },
   {
    "slug": "098-remit-europe",
@@ -1189,7 +1189,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "europe",
-   "publish_at": "2027-02-10T21:00:00Z"
+   "publish_at": "2027-01-18T09:00:00Z"
   },
   {
    "slug": "099-tourmoney-southasia",
@@ -1200,7 +1200,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "southasia",
-   "publish_at": "2027-02-11T15:00:00Z"
+   "publish_at": "2027-01-18T13:00:00Z"
   },
   {
    "slug": "100-co2-europe",
@@ -1211,7 +1211,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-11T21:00:00Z"
+   "publish_at": "2027-01-18T17:00:00Z"
   },
   {
    "slug": "101-forest-europe",
@@ -1222,7 +1222,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-12T15:00:00Z"
+   "publish_at": "2027-01-18T21:00:00Z"
   },
   {
    "slug": "102-mobile-europe",
@@ -1233,7 +1233,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-12T21:00:00Z"
+   "publish_at": "2027-01-19T09:00:00Z"
   },
   {
    "slug": "103-internet-europe",
@@ -1244,7 +1244,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-13T15:00:00Z",
+   "publish_at": "2027-01-19T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1256,7 +1256,7 @@
    "first_year": 2002,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-13T21:00:00Z"
+   "publish_at": "2027-01-19T17:00:00Z"
   },
   {
    "slug": "105-life-southasia",
@@ -1268,7 +1268,7 @@
    "last_year": 2024,
    "scope": "southasia",
    "min_population": 100000,
-   "publish_at": "2027-02-14T15:00:00Z"
+   "publish_at": "2027-01-19T21:00:00Z"
   },
   {
    "slug": "106-science-europe",
@@ -1279,7 +1279,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "europe",
-   "publish_at": "2027-02-14T21:00:00Z"
+   "publish_at": "2027-01-20T09:00:00Z"
   },
   {
    "slug": "107-air-europe",
@@ -1290,7 +1290,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "europe",
-   "publish_at": "2027-02-15T15:00:00Z"
+   "publish_at": "2027-01-20T13:00:00Z"
   },
   {
    "slug": "108-army-europe",
@@ -1301,7 +1301,7 @@
    "first_year": 1985,
    "last_year": 2020,
    "scope": "europe",
-   "publish_at": "2027-02-15T21:00:00Z"
+   "publish_at": "2027-01-20T17:00:00Z"
   },
   {
    "slug": "109-military-europe",
@@ -1312,7 +1312,7 @@
    "first_year": 1995,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-16T15:00:00Z"
+   "publish_at": "2027-01-20T21:00:00Z"
   },
   {
    "slug": "110-grain-europe",
@@ -1323,7 +1323,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-16T21:00:00Z"
+   "publish_at": "2027-01-21T09:00:00Z"
   },
   {
    "slug": "111-labor-europe",
@@ -1334,7 +1334,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "europe",
-   "publish_at": "2027-02-17T15:00:00Z"
+   "publish_at": "2027-01-21T13:00:00Z"
   },
   {
    "slug": "112-density-europe",
@@ -1345,7 +1345,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "europe",
-   "publish_at": "2027-02-17T21:00:00Z",
+   "publish_at": "2027-01-21T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1357,7 +1357,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-18T15:00:00Z",
+   "publish_at": "2027-01-21T21:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1369,7 +1369,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-18T21:00:00Z"
+   "publish_at": "2027-01-22T09:00:00Z"
   },
   {
    "slug": "115-urban-latam",
@@ -1380,7 +1380,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-19T15:00:00Z"
+   "publish_at": "2027-01-22T13:00:00Z"
   },
   {
    "slug": "116-urbanpct-latam",
@@ -1391,7 +1391,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-19T21:00:00Z",
+   "publish_at": "2027-01-22T17:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1403,7 +1403,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-20T15:00:00Z",
+   "publish_at": "2027-01-22T21:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1415,7 +1415,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-02-20T21:00:00Z",
+   "publish_at": "2027-01-23T09:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1427,7 +1427,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-02-21T15:00:00Z"
+   "publish_at": "2027-01-23T13:00:00Z"
   },
   {
    "slug": "120-imports-latam",
@@ -1438,7 +1438,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-02-21T21:00:00Z"
+   "publish_at": "2027-01-23T17:00:00Z"
   },
   {
    "slug": "121-reserves-latam",
@@ -1449,7 +1449,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-22T15:00:00Z"
+   "publish_at": "2027-01-23T21:00:00Z"
   },
   {
    "slug": "122-manuf-latam",
@@ -1460,7 +1460,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-22T21:00:00Z"
+   "publish_at": "2027-01-24T09:00:00Z"
   },
   {
    "slug": "123-agri-latam",
@@ -1471,7 +1471,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-23T15:00:00Z"
+   "publish_at": "2027-01-24T13:00:00Z"
   },
   {
    "slug": "124-remit-latam",
@@ -1482,7 +1482,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-23T21:00:00Z"
+   "publish_at": "2027-01-24T17:00:00Z"
   },
   {
    "slug": "125-pop-southasia",
@@ -1493,7 +1493,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "southasia",
-   "publish_at": "2027-02-24T15:00:00Z"
+   "publish_at": "2027-01-24T21:00:00Z"
   },
   {
    "slug": "126-tourmoney-latam",
@@ -1504,7 +1504,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "latam",
-   "publish_at": "2027-02-24T21:00:00Z"
+   "publish_at": "2027-01-25T09:00:00Z"
   },
   {
    "slug": "127-urban-southasia",
@@ -1515,7 +1515,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "southasia",
-   "publish_at": "2027-02-25T15:00:00Z"
+   "publish_at": "2027-01-25T13:00:00Z"
   },
   {
    "slug": "128-co2-latam",
@@ -1526,7 +1526,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-02-25T21:00:00Z"
+   "publish_at": "2027-01-25T17:00:00Z"
   },
   {
    "slug": "129-forest-latam",
@@ -1537,7 +1537,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-26T15:00:00Z"
+   "publish_at": "2027-01-25T21:00:00Z"
   },
   {
    "slug": "130-mobile-latam",
@@ -1548,7 +1548,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-26T21:00:00Z"
+   "publish_at": "2027-01-26T09:00:00Z"
   },
   {
    "slug": "131-internet-latam",
@@ -1559,7 +1559,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-02-27T15:00:00Z",
+   "publish_at": "2027-01-26T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1571,7 +1571,7 @@
    "first_year": 2002,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-02-27T21:00:00Z"
+   "publish_at": "2027-01-26T17:00:00Z"
   },
   {
    "slug": "133-science-latam",
@@ -1582,7 +1582,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "latam",
-   "publish_at": "2027-02-28T15:00:00Z"
+   "publish_at": "2027-01-26T21:00:00Z"
   },
   {
    "slug": "134-air-latam",
@@ -1593,7 +1593,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "latam",
-   "publish_at": "2027-02-28T21:00:00Z"
+   "publish_at": "2027-01-27T09:00:00Z"
   },
   {
    "slug": "135-army-latam",
@@ -1604,7 +1604,7 @@
    "first_year": 1985,
    "last_year": 2020,
    "scope": "latam",
-   "publish_at": "2027-03-01T15:00:00Z"
+   "publish_at": "2027-01-27T13:00:00Z"
   },
   {
    "slug": "136-military-latam",
@@ -1615,7 +1615,7 @@
    "first_year": 1995,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-03-01T21:00:00Z"
+   "publish_at": "2027-01-27T17:00:00Z"
   },
   {
    "slug": "137-grain-latam",
@@ -1626,7 +1626,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-03-02T15:00:00Z"
+   "publish_at": "2027-01-27T21:00:00Z"
   },
   {
    "slug": "138-labor-latam",
@@ -1637,7 +1637,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "latam",
-   "publish_at": "2027-03-02T21:00:00Z"
+   "publish_at": "2027-01-28T09:00:00Z"
   },
   {
    "slug": "139-density-latam",
@@ -1648,7 +1648,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "latam",
-   "publish_at": "2027-03-03T15:00:00Z",
+   "publish_at": "2027-01-28T13:00:00Z",
    "min_population": 5000000
   },
   {
@@ -1660,7 +1660,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-03T21:00:00Z",
+   "publish_at": "2027-01-28T17:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1672,7 +1672,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-04T15:00:00Z"
+   "publish_at": "2027-01-28T21:00:00Z"
   },
   {
    "slug": "142-urbanpct-mideast",
@@ -1683,7 +1683,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-04T21:00:00Z",
+   "publish_at": "2027-01-29T09:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1695,7 +1695,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-05T15:00:00Z",
+   "publish_at": "2027-01-29T13:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1707,7 +1707,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "mideast",
-   "publish_at": "2027-03-05T21:00:00Z",
+   "publish_at": "2027-01-29T17:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1719,7 +1719,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "mideast",
-   "publish_at": "2027-03-06T15:00:00Z"
+   "publish_at": "2027-01-29T21:00:00Z"
   },
   {
    "slug": "146-imports-mideast",
@@ -1730,7 +1730,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "mideast",
-   "publish_at": "2027-03-06T21:00:00Z"
+   "publish_at": "2027-01-30T09:00:00Z"
   },
   {
    "slug": "147-reserves-mideast",
@@ -1741,7 +1741,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-07T15:00:00Z"
+   "publish_at": "2027-01-30T13:00:00Z"
   },
   {
    "slug": "148-manuf-mideast",
@@ -1752,7 +1752,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-07T21:00:00Z"
+   "publish_at": "2027-01-30T17:00:00Z"
   },
   {
    "slug": "149-agri-mideast",
@@ -1763,7 +1763,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-08T15:00:00Z"
+   "publish_at": "2027-01-30T21:00:00Z"
   },
   {
    "slug": "150-remit-mideast",
@@ -1774,7 +1774,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-08T21:00:00Z"
+   "publish_at": "2027-01-31T09:00:00Z"
   },
   {
    "slug": "151-gdppc-southasia",
@@ -1785,7 +1785,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "southasia",
-   "publish_at": "2027-03-09T15:00:00Z",
+   "publish_at": "2027-01-31T13:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1797,7 +1797,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "mideast",
-   "publish_at": "2027-03-09T21:00:00Z"
+   "publish_at": "2027-01-31T17:00:00Z"
   },
   {
    "slug": "153-grain-seasia",
@@ -1808,7 +1808,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-03-10T15:00:00Z"
+   "publish_at": "2027-01-31T21:00:00Z"
   },
   {
    "slug": "154-co2-mideast",
@@ -1819,7 +1819,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "mideast",
-   "publish_at": "2027-03-10T21:00:00Z"
+   "publish_at": "2027-02-01T09:00:00Z"
   },
   {
    "slug": "155-mobile-mideast",
@@ -1830,7 +1830,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-11T15:00:00Z"
+   "publish_at": "2027-02-01T13:00:00Z"
   },
   {
    "slug": "156-internet-mideast",
@@ -1841,7 +1841,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "mideast",
-   "publish_at": "2027-03-11T21:00:00Z",
+   "publish_at": "2027-02-01T17:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1853,7 +1853,7 @@
    "first_year": 2002,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-12T15:00:00Z"
+   "publish_at": "2027-02-01T21:00:00Z"
   },
   {
    "slug": "158-science-mideast",
@@ -1864,7 +1864,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "mideast",
-   "publish_at": "2027-03-12T21:00:00Z"
+   "publish_at": "2027-02-02T09:00:00Z"
   },
   {
    "slug": "159-air-mideast",
@@ -1875,7 +1875,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "mideast",
-   "publish_at": "2027-03-13T15:00:00Z"
+   "publish_at": "2027-02-02T13:00:00Z"
   },
   {
    "slug": "160-army-mideast",
@@ -1886,7 +1886,7 @@
    "first_year": 1985,
    "last_year": 2020,
    "scope": "mideast",
-   "publish_at": "2027-03-13T21:00:00Z"
+   "publish_at": "2027-02-02T17:00:00Z"
   },
   {
    "slug": "161-military-mideast",
@@ -1897,7 +1897,7 @@
    "first_year": 1995,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-14T15:00:00Z"
+   "publish_at": "2027-02-02T21:00:00Z"
   },
   {
    "slug": "162-labor-mideast",
@@ -1908,7 +1908,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "mideast",
-   "publish_at": "2027-03-14T21:00:00Z"
+   "publish_at": "2027-02-03T09:00:00Z"
   },
   {
    "slug": "163-density-mideast",
@@ -1919,7 +1919,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "mideast",
-   "publish_at": "2027-03-15T15:00:00Z",
+   "publish_at": "2027-02-03T13:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1931,7 +1931,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-15T21:00:00Z"
+   "publish_at": "2027-02-03T17:00:00Z"
   },
   {
    "slug": "165-gdppc-gulf",
@@ -1942,7 +1942,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-16T15:00:00Z",
+   "publish_at": "2027-02-03T21:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1954,7 +1954,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-16T21:00:00Z"
+   "publish_at": "2027-02-04T09:00:00Z"
   },
   {
    "slug": "167-urban-gulf",
@@ -1965,7 +1965,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-17T15:00:00Z"
+   "publish_at": "2027-02-04T13:00:00Z"
   },
   {
    "slug": "168-urbanpct-gulf",
@@ -1976,7 +1976,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-17T21:00:00Z",
+   "publish_at": "2027-02-04T17:00:00Z",
    "min_population": 1000000
   },
   {
@@ -1988,7 +1988,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "southasia",
-   "publish_at": "2027-03-18T15:00:00Z"
+   "publish_at": "2027-02-04T21:00:00Z"
   },
   {
    "slug": "170-life-gulf",
@@ -1999,7 +1999,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "gulf",
-   "publish_at": "2027-03-18T21:00:00Z",
+   "publish_at": "2027-02-05T09:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2011,7 +2011,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "gulf",
-   "publish_at": "2027-03-19T15:00:00Z"
+   "publish_at": "2027-02-05T13:00:00Z"
   },
   {
    "slug": "172-imports-gulf",
@@ -2022,7 +2022,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "gulf",
-   "publish_at": "2027-03-19T21:00:00Z"
+   "publish_at": "2027-02-05T17:00:00Z"
   },
   {
    "slug": "173-reserves-gulf",
@@ -2033,7 +2033,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-20T15:00:00Z"
+   "publish_at": "2027-02-05T21:00:00Z"
   },
   {
    "slug": "174-manuf-gulf",
@@ -2044,7 +2044,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-20T21:00:00Z"
+   "publish_at": "2027-02-06T09:00:00Z"
   },
   {
    "slug": "175-co2-gulf",
@@ -2055,7 +2055,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "gulf",
-   "publish_at": "2027-03-21T15:00:00Z"
+   "publish_at": "2027-02-06T13:00:00Z"
   },
   {
    "slug": "176-mobile-gulf",
@@ -2066,7 +2066,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-21T21:00:00Z"
+   "publish_at": "2027-02-06T17:00:00Z"
   },
   {
    "slug": "177-internet-gulf",
@@ -2077,7 +2077,7 @@
    "first_year": 1995,
    "last_year": 2024,
    "scope": "gulf",
-   "publish_at": "2027-03-22T15:00:00Z",
+   "publish_at": "2027-02-06T21:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2089,7 +2089,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "gulf",
-   "publish_at": "2027-03-22T21:00:00Z"
+   "publish_at": "2027-02-07T09:00:00Z"
   },
   {
    "slug": "179-science-gulf",
@@ -2100,7 +2100,7 @@
    "first_year": 1996,
    "last_year": 2023,
    "scope": "gulf",
-   "publish_at": "2027-03-23T15:00:00Z"
+   "publish_at": "2027-02-07T13:00:00Z"
   },
   {
    "slug": "180-labor-gulf",
@@ -2111,7 +2111,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "gulf",
-   "publish_at": "2027-03-23T21:00:00Z"
+   "publish_at": "2027-02-07T17:00:00Z"
   },
   {
    "slug": "181-density-gulf",
@@ -2122,7 +2122,7 @@
    "first_year": 1961,
    "last_year": 2024,
    "scope": "gulf",
-   "publish_at": "2027-03-24T15:00:00Z",
+   "publish_at": "2027-02-07T21:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2134,7 +2134,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-24T21:00:00Z"
+   "publish_at": "2027-02-08T09:00:00Z"
   },
   {
    "slug": "183-gdppc-seasia",
@@ -2145,7 +2145,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-25T15:00:00Z",
+   "publish_at": "2027-02-08T13:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2157,7 +2157,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-25T21:00:00Z"
+   "publish_at": "2027-02-08T17:00:00Z"
   },
   {
    "slug": "185-urban-seasia",
@@ -2168,7 +2168,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-26T15:00:00Z"
+   "publish_at": "2027-02-08T21:00:00Z"
   },
   {
    "slug": "186-urbanpct-seasia",
@@ -2179,7 +2179,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-26T21:00:00Z",
+   "publish_at": "2027-02-09T09:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2191,7 +2191,7 @@
    "first_year": 1960,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-27T15:00:00Z",
+   "publish_at": "2027-02-09T13:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2203,7 +2203,7 @@
    "first_year": 1960,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-03-27T21:00:00Z",
+   "publish_at": "2027-02-09T17:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2215,7 +2215,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-03-28T15:00:00Z"
+   "publish_at": "2027-02-09T21:00:00Z"
   },
   {
    "slug": "190-imports-seasia",
@@ -2226,7 +2226,7 @@
    "first_year": 1974,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-03-28T21:00:00Z"
+   "publish_at": "2027-02-10T09:00:00Z"
   },
   {
    "slug": "191-reserves-seasia",
@@ -2237,7 +2237,7 @@
    "first_year": 1970,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-29T15:00:00Z"
+   "publish_at": "2027-02-10T13:00:00Z"
   },
   {
    "slug": "192-manuf-seasia",
@@ -2248,7 +2248,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-29T21:00:00Z"
+   "publish_at": "2027-02-10T17:00:00Z"
   },
   {
    "slug": "193-agri-seasia",
@@ -2259,7 +2259,7 @@
    "first_year": 1980,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-30T15:00:00Z"
+   "publish_at": "2027-02-10T21:00:00Z"
   },
   {
    "slug": "194-labor-seasia",
@@ -2270,7 +2270,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-03-30T21:00:00Z"
+   "publish_at": "2027-02-11T09:00:00Z"
   },
   {
    "slug": "195-air-seasia",
@@ -2281,7 +2281,7 @@
    "first_year": 1970,
    "last_year": 2023,
    "scope": "seasia",
-   "publish_at": "2027-03-31T15:00:00Z"
+   "publish_at": "2027-02-11T13:00:00Z"
   },
   {
    "slug": "196-tourmoney-seasia",
@@ -2292,7 +2292,7 @@
    "first_year": 1995,
    "last_year": 2019,
    "scope": "seasia",
-   "publish_at": "2027-03-31T21:00:00Z"
+   "publish_at": "2027-02-11T17:00:00Z"
   },
   {
    "slug": "197-power-seasia",
@@ -2303,7 +2303,7 @@
    "first_year": 1991,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-04-01T15:00:00Z",
+   "publish_at": "2027-02-11T21:00:00Z",
    "min_population": 1000000
   },
   {
@@ -2315,7 +2315,7 @@
    "first_year": 1970,
    "last_year": 2024,
    "scope": "seasia",
-   "publish_at": "2027-04-01T21:00:00Z"
+   "publish_at": "2027-02-12T09:00:00Z"
   },
   {
    "slug": "199-forest-seasia",
@@ -2326,7 +2326,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-04-02T15:00:00Z"
+   "publish_at": "2027-02-12T13:00:00Z"
   },
   {
    "slug": "200-mobile-seasia",
@@ -2337,7 +2337,7 @@
    "first_year": 1990,
    "last_year": 2025,
    "scope": "seasia",
-   "publish_at": "2027-04-02T21:00:00Z"
+   "publish_at": "2027-02-12T17:00:00Z"
   }
  ],
  "longs": [
@@ -2372,7 +2372,7 @@
   {
    "slug": "L002",
    "format": "long",
-   "publish_at": "2027-01-02T14:00:00Z",
+   "publish_at": "2026-12-30T14:00:00Z",
    "theme": "Most Populated Countries: around the world",
    "chapters": [
     [
@@ -2400,7 +2400,7 @@
   {
    "slug": "L003",
    "format": "long",
-   "publish_at": "2027-01-09T14:00:00Z",
+   "publish_at": "2027-01-02T14:00:00Z",
    "theme": "Longest Lives: around the world",
    "chapters": [
     [
@@ -2428,7 +2428,7 @@
   {
    "slug": "L004",
    "format": "long",
-   "publish_at": "2027-01-16T14:00:00Z",
+   "publish_at": "2027-01-06T14:00:00Z",
    "theme": "Biggest Exporters: around the world",
    "chapters": [
     [
@@ -2456,7 +2456,7 @@
   {
    "slug": "L005",
    "format": "long",
-   "publish_at": "2027-01-23T14:00:00Z",
+   "publish_at": "2027-01-09T14:00:00Z",
    "theme": "Biggest Military Budgets: around the world",
    "chapters": [
     [
@@ -2484,7 +2484,7 @@
   {
    "slug": "L006",
    "format": "long",
-   "publish_at": "2027-01-30T14:00:00Z",
+   "publish_at": "2027-01-13T14:00:00Z",
    "theme": "Biggest CO2 Emitters: around the world",
    "chapters": [
     [
@@ -2512,7 +2512,7 @@
   {
    "slug": "L007",
    "format": "long",
-   "publish_at": "2027-02-06T14:00:00Z",
+   "publish_at": "2027-01-16T14:00:00Z",
    "theme": "Who Got Online First: around the world",
    "chapters": [
     [
@@ -2540,7 +2540,7 @@
   {
    "slug": "L008",
    "format": "long",
-   "publish_at": "2027-02-13T14:00:00Z",
+   "publish_at": "2027-01-20T14:00:00Z",
    "theme": "Richest Countries Per Person: around the world",
    "chapters": [
     [
@@ -2568,7 +2568,7 @@
   {
    "slug": "L009",
    "format": "long",
-   "publish_at": "2027-02-20T14:00:00Z",
+   "publish_at": "2027-01-23T14:00:00Z",
    "theme": "Biggest Urban Populations: around the world",
    "chapters": [
     [
@@ -2596,7 +2596,7 @@
   {
    "slug": "L010",
    "format": "long",
-   "publish_at": "2027-02-27T14:00:00Z",
+   "publish_at": "2027-01-27T14:00:00Z",
    "theme": "Oldest Populations: around the world",
    "chapters": [
     [
@@ -2624,7 +2624,7 @@
   {
    "slug": "L011",
    "format": "long",
-   "publish_at": "2027-03-06T14:00:00Z",
+   "publish_at": "2027-01-30T14:00:00Z",
    "theme": "Biggest Manufacturers: around the world",
    "chapters": [
     [
@@ -2652,7 +2652,7 @@
   {
    "slug": "L012",
    "format": "long",
-   "publish_at": "2027-03-13T14:00:00Z",
+   "publish_at": "2027-02-03T14:00:00Z",
    "theme": "Most Mobile Phones: around the world",
    "chapters": [
     [
@@ -2680,7 +2680,7 @@
   {
    "slug": "L013",
    "format": "long",
-   "publish_at": "2027-03-20T14:00:00Z",
+   "publish_at": "2027-02-06T14:00:00Z",
    "theme": "Most Air Passengers: around the world",
    "chapters": [
     [
@@ -2708,7 +2708,7 @@
   {
    "slug": "L014",
    "format": "long",
-   "publish_at": "2027-03-27T14:00:00Z",
+   "publish_at": "2027-02-10T14:00:00Z",
    "theme": "Most Money Sent Home: around the world",
    "chapters": [
     [
@@ -2736,7 +2736,7 @@
   {
    "slug": "L015",
    "format": "long",
-   "publish_at": "2027-04-03T14:00:00Z",
+   "publish_at": "2027-02-13T14:00:00Z",
    "theme": "Biggest Grain Producers: around the world",
    "chapters": [
     [
@@ -2764,7 +2764,7 @@
   {
    "slug": "L016",
    "format": "long",
-   "publish_at": "2027-04-10T14:00:00Z",
+   "publish_at": "2027-02-17T14:00:00Z",
    "theme": "Biggest Reserves: around the world",
    "chapters": [
     [
@@ -2792,7 +2792,7 @@
   {
    "slug": "L017",
    "format": "long",
-   "publish_at": "2027-04-17T14:00:00Z",
+   "publish_at": "2027-02-20T14:00:00Z",
    "theme": "Biggest Importers: around the world",
    "chapters": [
     [
@@ -2820,7 +2820,7 @@
   {
    "slug": "L018",
    "format": "long",
-   "publish_at": "2027-04-24T14:00:00Z",
+   "publish_at": "2027-02-24T14:00:00Z",
    "theme": "Biggest Workforces: around the world",
    "chapters": [
     [
@@ -2848,7 +2848,7 @@
   {
    "slug": "L019",
    "format": "long",
-   "publish_at": "2027-05-01T14:00:00Z",
+   "publish_at": "2027-02-27T14:00:00Z",
    "theme": "Biggest Farm Economies: around the world",
    "chapters": [
     [
@@ -2876,7 +2876,7 @@
   {
    "slug": "L020",
    "format": "long",
-   "publish_at": "2027-05-08T14:00:00Z",
+   "publish_at": "2027-03-03T14:00:00Z",
    "theme": "South Asia in numbers",
    "chapters": [
     [
@@ -2900,7 +2900,7 @@
   {
    "slug": "L021",
    "format": "long",
-   "publish_at": "2027-05-15T14:00:00Z",
+   "publish_at": "2027-03-06T14:00:00Z",
    "theme": "Africa in data",
    "chapters": [
     [
@@ -2928,7 +2928,7 @@
   {
    "slug": "L022",
    "format": "long",
-   "publish_at": "2027-05-22T14:00:00Z",
+   "publish_at": "2027-03-10T14:00:00Z",
    "theme": "Africa in data",
    "chapters": [
     [
@@ -2956,7 +2956,7 @@
   {
    "slug": "L023",
    "format": "long",
-   "publish_at": "2027-05-29T14:00:00Z",
+   "publish_at": "2027-03-13T14:00:00Z",
    "theme": "Africa in data",
    "chapters": [
     [
@@ -2984,7 +2984,7 @@
   {
    "slug": "L024",
    "format": "long",
-   "publish_at": "2027-06-05T14:00:00Z",
+   "publish_at": "2027-03-17T14:00:00Z",
    "theme": "Asia in data",
    "chapters": [
     [
@@ -3012,7 +3012,7 @@
   {
    "slug": "L025",
    "format": "long",
-   "publish_at": "2027-06-12T14:00:00Z",
+   "publish_at": "2027-03-20T14:00:00Z",
    "theme": "Asia in data",
    "chapters": [
     [
@@ -3040,7 +3040,7 @@
   {
    "slug": "L026",
    "format": "long",
-   "publish_at": "2027-06-19T14:00:00Z",
+   "publish_at": "2027-03-24T14:00:00Z",
    "theme": "Asia in data",
    "chapters": [
     [
@@ -3068,7 +3068,7 @@
   {
    "slug": "L027",
    "format": "long",
-   "publish_at": "2027-06-26T14:00:00Z",
+   "publish_at": "2027-03-27T14:00:00Z",
    "theme": "Europe in data",
    "chapters": [
     [
@@ -3096,7 +3096,7 @@
   {
    "slug": "L028",
    "format": "long",
-   "publish_at": "2027-07-03T14:00:00Z",
+   "publish_at": "2027-03-31T14:00:00Z",
    "theme": "Europe in data",
    "chapters": [
     [
@@ -3124,7 +3124,7 @@
   {
    "slug": "L029",
    "format": "long",
-   "publish_at": "2027-07-10T14:00:00Z",
+   "publish_at": "2027-04-03T14:00:00Z",
    "theme": "Europe in data",
    "chapters": [
     [
@@ -3152,7 +3152,7 @@
   {
    "slug": "L030",
    "format": "long",
-   "publish_at": "2027-07-17T14:00:00Z",
+   "publish_at": "2027-04-07T14:00:00Z",
    "theme": "Latin America in data",
    "chapters": [
     [
@@ -3180,7 +3180,7 @@
   {
    "slug": "L031",
    "format": "long",
-   "publish_at": "2027-07-24T14:00:00Z",
+   "publish_at": "2027-04-10T14:00:00Z",
    "theme": "Latin America in data",
    "chapters": [
     [
@@ -3208,7 +3208,7 @@
   {
    "slug": "L032",
    "format": "long",
-   "publish_at": "2027-07-31T14:00:00Z",
+   "publish_at": "2027-04-14T14:00:00Z",
    "theme": "Latin America in data",
    "chapters": [
     [
@@ -3236,7 +3236,7 @@
   {
    "slug": "L033",
    "format": "long",
-   "publish_at": "2027-08-07T14:00:00Z",
+   "publish_at": "2027-04-17T14:00:00Z",
    "theme": "The Middle East in data",
    "chapters": [
     [
@@ -3264,7 +3264,7 @@
   {
    "slug": "L034",
    "format": "long",
-   "publish_at": "2027-08-14T14:00:00Z",
+   "publish_at": "2027-04-21T14:00:00Z",
    "theme": "The Middle East in data",
    "chapters": [
     [
@@ -3292,7 +3292,7 @@
   {
    "slug": "L035",
    "format": "long",
-   "publish_at": "2027-08-21T14:00:00Z",
+   "publish_at": "2027-04-24T14:00:00Z",
    "theme": "The Middle East in data",
    "chapters": [
     [
@@ -3316,7 +3316,7 @@
   {
    "slug": "L036",
    "format": "long",
-   "publish_at": "2027-08-28T14:00:00Z",
+   "publish_at": "2027-04-28T14:00:00Z",
    "theme": "The Gulf in data",
    "chapters": [
     [
@@ -3344,7 +3344,7 @@
   {
    "slug": "L037",
    "format": "long",
-   "publish_at": "2027-09-04T14:00:00Z",
+   "publish_at": "2027-05-01T14:00:00Z",
    "theme": "The Gulf in data",
    "chapters": [
     [
@@ -3372,7 +3372,7 @@
   {
    "slug": "L038",
    "format": "long",
-   "publish_at": "2027-09-11T14:00:00Z",
+   "publish_at": "2027-05-05T14:00:00Z",
    "theme": "The Gulf in data",
    "chapters": [
     [
@@ -3396,7 +3396,7 @@
   {
    "slug": "L039",
    "format": "long",
-   "publish_at": "2027-09-18T14:00:00Z",
+   "publish_at": "2027-05-08T14:00:00Z",
    "theme": "Southeast Asia in data",
    "chapters": [
     [
@@ -3424,7 +3424,7 @@
   {
    "slug": "L040",
    "format": "long",
-   "publish_at": "2027-09-25T14:00:00Z",
+   "publish_at": "2027-05-12T14:00:00Z",
    "theme": "Southeast Asia in data",
    "chapters": [
     [
@@ -3452,7 +3452,7 @@
   {
    "slug": "L041",
    "format": "long",
-   "publish_at": "2027-10-02T14:00:00Z",
+   "publish_at": "2027-05-15T14:00:00Z",
    "theme": "Southeast Asia in data",
    "chapters": [
     [
@@ -3480,7 +3480,7 @@
   {
    "slug": "L042",
    "format": "long",
-   "publish_at": "2027-10-09T14:00:00Z",
+   "publish_at": "2027-05-19T14:00:00Z",
    "theme": "South Asia in data",
    "chapters": [
     [
@@ -3508,7 +3508,7 @@
   {
    "slug": "L043",
    "format": "long",
-   "publish_at": "2027-10-16T14:00:00Z",
+   "publish_at": "2027-05-22T14:00:00Z",
    "theme": "South Asia in data",
    "chapters": [
     [
@@ -3536,7 +3536,7 @@
   {
    "slug": "L044",
    "format": "long",
-   "publish_at": "2027-10-23T14:00:00Z",
+   "publish_at": "2027-05-26T14:00:00Z",
    "theme": "South Asia in data",
    "chapters": [
     [
@@ -3564,7 +3564,7 @@
   {
    "slug": "L045",
    "format": "long",
-   "publish_at": "2027-10-30T14:00:00Z",
+   "publish_at": "2027-05-29T14:00:00Z",
    "theme": "focus:CHN",
    "focus_country": "CHN",
    "chapters": [
@@ -3594,7 +3594,7 @@
   {
    "slug": "L046",
    "format": "long",
-   "publish_at": "2027-11-06T14:00:00Z",
+   "publish_at": "2027-06-02T14:00:00Z",
    "theme": "focus:IND",
    "focus_country": "IND",
    "chapters": [
@@ -3624,7 +3624,7 @@
   {
    "slug": "L047",
    "format": "long",
-   "publish_at": "2027-11-13T14:00:00Z",
+   "publish_at": "2027-06-05T14:00:00Z",
    "theme": "focus:USA",
    "focus_country": "USA",
    "chapters": [
@@ -3654,7 +3654,7 @@
   {
    "slug": "L048",
    "format": "long",
-   "publish_at": "2027-11-20T14:00:00Z",
+   "publish_at": "2027-06-09T14:00:00Z",
    "theme": "focus:JPN",
    "focus_country": "JPN",
    "chapters": [
@@ -3684,7 +3684,7 @@
   {
    "slug": "L049",
    "format": "long",
-   "publish_at": "2027-11-27T14:00:00Z",
+   "publish_at": "2027-06-12T14:00:00Z",
    "theme": "focus:DEU",
    "focus_country": "DEU",
    "chapters": [
@@ -3714,7 +3714,7 @@
   {
    "slug": "L050",
    "format": "long",
-   "publish_at": "2027-12-04T14:00:00Z",
+   "publish_at": "2027-06-16T14:00:00Z",
    "theme": "focus:GBR",
    "focus_country": "GBR",
    "chapters": [
@@ -3744,7 +3744,7 @@
   {
    "slug": "L051",
    "format": "long",
-   "publish_at": "2027-12-11T14:00:00Z",
+   "publish_at": "2027-06-19T14:00:00Z",
    "theme": "focus:FRA",
    "focus_country": "FRA",
    "chapters": [
@@ -3774,7 +3774,7 @@
   {
    "slug": "L052",
    "format": "long",
-   "publish_at": "2027-12-18T14:00:00Z",
+   "publish_at": "2027-06-23T14:00:00Z",
    "theme": "focus:BRA",
    "focus_country": "BRA",
    "chapters": [
@@ -3804,7 +3804,7 @@
   {
    "slug": "L053",
    "format": "long",
-   "publish_at": "2027-12-25T14:00:00Z",
+   "publish_at": "2027-06-26T14:00:00Z",
    "theme": "focus:NGA",
    "focus_country": "NGA",
    "chapters": [
@@ -3830,7 +3830,7 @@
   {
    "slug": "L054",
    "format": "long",
-   "publish_at": "2028-01-01T14:00:00Z",
+   "publish_at": "2027-06-30T14:00:00Z",
    "theme": "focus:SAU",
    "focus_country": "SAU",
    "chapters": [
@@ -3860,7 +3860,7 @@
   {
    "slug": "L055",
    "format": "long",
-   "publish_at": "2028-01-08T14:00:00Z",
+   "publish_at": "2027-07-03T14:00:00Z",
    "theme": "focus:TUR",
    "focus_country": "TUR",
    "chapters": [
@@ -3890,7 +3890,7 @@
   {
    "slug": "L056",
    "format": "long",
-   "publish_at": "2028-01-15T14:00:00Z",
+   "publish_at": "2027-07-07T14:00:00Z",
    "theme": "focus:EGY",
    "focus_country": "EGY",
    "chapters": [
@@ -3920,7 +3920,7 @@
   {
    "slug": "L057",
    "format": "long",
-   "publish_at": "2028-01-22T14:00:00Z",
+   "publish_at": "2027-07-10T14:00:00Z",
    "theme": "focus:IDN",
    "focus_country": "IDN",
    "chapters": [
@@ -3950,7 +3950,7 @@
   {
    "slug": "L058",
    "format": "long",
-   "publish_at": "2028-01-29T14:00:00Z",
+   "publish_at": "2027-07-14T14:00:00Z",
    "theme": "focus:KOR",
    "focus_country": "KOR",
    "chapters": [
@@ -3980,7 +3980,7 @@
   {
    "slug": "L059",
    "format": "long",
-   "publish_at": "2028-02-05T14:00:00Z",
+   "publish_at": "2027-07-17T14:00:00Z",
    "theme": "focus:RUS",
    "focus_country": "RUS",
    "chapters": [
@@ -4010,7 +4010,7 @@
   {
    "slug": "L060",
    "format": "long",
-   "publish_at": "2028-02-12T14:00:00Z",
+   "publish_at": "2027-07-21T14:00:00Z",
    "theme": "focus:MEX",
    "focus_country": "MEX",
    "chapters": [
@@ -4040,7 +4040,7 @@
   {
    "slug": "L061",
    "format": "long",
-   "publish_at": "2028-02-19T14:00:00Z",
+   "publish_at": "2027-07-24T14:00:00Z",
    "theme": "focus:PAK",
    "focus_country": "PAK",
    "chapters": [
@@ -4070,7 +4070,7 @@
   {
    "slug": "L062",
    "format": "long",
-   "publish_at": "2028-02-26T14:00:00Z",
+   "publish_at": "2027-07-28T14:00:00Z",
    "theme": "focus:BGD",
    "focus_country": "BGD",
    "chapters": [
@@ -4100,7 +4100,7 @@
   {
    "slug": "L063",
    "format": "long",
-   "publish_at": "2028-03-04T14:00:00Z",
+   "publish_at": "2027-07-31T14:00:00Z",
    "theme": "focus:ETH",
    "focus_country": "ETH",
    "chapters": [
@@ -4130,7 +4130,7 @@
   {
    "slug": "L064",
    "format": "long",
-   "publish_at": "2028-03-11T14:00:00Z",
+   "publish_at": "2027-08-04T14:00:00Z",
    "theme": "focus:ZAF",
    "focus_country": "ZAF",
    "chapters": [
@@ -4160,7 +4160,7 @@
   {
    "slug": "L065",
    "format": "long",
-   "publish_at": "2028-03-18T14:00:00Z",
+   "publish_at": "2027-08-07T14:00:00Z",
    "theme": "focus:IRN",
    "focus_country": "IRN",
    "chapters": [
@@ -4190,7 +4190,7 @@
   {
    "slug": "L066",
    "format": "long",
-   "publish_at": "2028-03-25T14:00:00Z",
+   "publish_at": "2027-08-11T14:00:00Z",
    "theme": "focus:VNM",
    "focus_country": "VNM",
    "chapters": [
@@ -4220,7 +4220,7 @@
   {
    "slug": "L067",
    "format": "long",
-   "publish_at": "2028-04-01T14:00:00Z",
+   "publish_at": "2027-08-14T14:00:00Z",
    "theme": "focus:ARE",
    "focus_country": "ARE",
    "chapters": [
@@ -4250,7 +4250,7 @@
   {
    "slug": "L068",
    "format": "long",
-   "publish_at": "2028-04-08T14:00:00Z",
+   "publish_at": "2027-08-18T14:00:00Z",
    "theme": "focus:ITA",
    "focus_country": "ITA",
    "chapters": [
@@ -4280,7 +4280,7 @@
   {
    "slug": "L069",
    "format": "long",
-   "publish_at": "2028-04-15T14:00:00Z",
+   "publish_at": "2027-08-21T14:00:00Z",
    "theme": "focus:ESP",
    "focus_country": "ESP",
    "chapters": [
@@ -4310,7 +4310,7 @@
   {
    "slug": "L070",
    "format": "long",
-   "publish_at": "2028-04-22T14:00:00Z",
+   "publish_at": "2027-08-25T14:00:00Z",
    "theme": "focus:CAN",
    "focus_country": "CAN",
    "chapters": [
@@ -4340,7 +4340,7 @@
   {
    "slug": "L071",
    "format": "long",
-   "publish_at": "2028-04-29T14:00:00Z",
+   "publish_at": "2027-08-28T14:00:00Z",
    "theme": "focus:AUS",
    "focus_country": "AUS",
    "chapters": [
@@ -4370,7 +4370,7 @@
   {
    "slug": "L072",
    "format": "long",
-   "publish_at": "2028-05-06T14:00:00Z",
+   "publish_at": "2027-09-01T14:00:00Z",
    "theme": "focus:ARG",
    "focus_country": "ARG",
    "chapters": [
@@ -4400,7 +4400,7 @@
   {
    "slug": "L073",
    "format": "long",
-   "publish_at": "2028-05-13T14:00:00Z",
+   "publish_at": "2027-09-04T14:00:00Z",
    "theme": "focus:POL",
    "focus_country": "POL",
    "chapters": [
@@ -4430,7 +4430,7 @@
   {
    "slug": "L074",
    "format": "long",
-   "publish_at": "2028-05-20T14:00:00Z",
+   "publish_at": "2027-09-08T14:00:00Z",
    "theme": "focus:PHL",
    "focus_country": "PHL",
    "chapters": [
@@ -4460,7 +4460,7 @@
   {
    "slug": "L075",
    "format": "long",
-   "publish_at": "2028-05-27T14:00:00Z",
+   "publish_at": "2027-09-11T14:00:00Z",
    "theme": "focus:THA",
    "focus_country": "THA",
    "chapters": [
@@ -4490,7 +4490,7 @@
   {
    "slug": "L076",
    "format": "long",
-   "publish_at": "2028-06-03T14:00:00Z",
+   "publish_at": "2027-09-15T14:00:00Z",
    "theme": "focus:MYS",
    "focus_country": "MYS",
    "chapters": [
@@ -4520,7 +4520,7 @@
   {
    "slug": "L077",
    "format": "long",
-   "publish_at": "2028-06-10T14:00:00Z",
+   "publish_at": "2027-09-18T14:00:00Z",
    "theme": "focus:KEN",
    "focus_country": "KEN",
    "chapters": [
@@ -4550,7 +4550,7 @@
   {
    "slug": "L078",
    "format": "long",
-   "publish_at": "2028-06-17T14:00:00Z",
+   "publish_at": "2027-09-22T14:00:00Z",
    "theme": "focus:DZA",
    "focus_country": "DZA",
    "chapters": [
@@ -4580,7 +4580,7 @@
   {
    "slug": "L079",
    "format": "long",
-   "publish_at": "2028-06-24T14:00:00Z",
+   "publish_at": "2027-09-25T14:00:00Z",
    "theme": "focus:MAR",
    "focus_country": "MAR",
    "chapters": [
@@ -4610,7 +4610,7 @@
   {
    "slug": "L080",
    "format": "long",
-   "publish_at": "2028-07-01T14:00:00Z",
+   "publish_at": "2027-09-29T14:00:00Z",
    "theme": "focus:QAT",
    "focus_country": "QAT",
    "chapters": [
@@ -4636,7 +4636,7 @@
   {
    "slug": "L081",
    "format": "long",
-   "publish_at": "2028-07-08T14:00:00Z",
+   "publish_at": "2027-10-02T14:00:00Z",
    "theme": "focus:ISR",
    "focus_country": "ISR",
    "chapters": [
@@ -4666,7 +4666,7 @@
   {
    "slug": "L082",
    "format": "long",
-   "publish_at": "2028-07-15T14:00:00Z",
+   "publish_at": "2027-10-06T14:00:00Z",
    "theme": "focus:IRQ",
    "focus_country": "IRQ",
    "chapters": [
@@ -4696,7 +4696,7 @@
   {
    "slug": "L083",
    "format": "long",
-   "publish_at": "2028-07-22T14:00:00Z",
+   "publish_at": "2027-10-09T14:00:00Z",
    "theme": "focus:CHL",
    "focus_country": "CHL",
    "chapters": [
@@ -4726,7 +4726,7 @@
   {
    "slug": "L084",
    "format": "long",
-   "publish_at": "2028-07-29T14:00:00Z",
+   "publish_at": "2027-10-13T14:00:00Z",
    "theme": "focus:COL",
    "focus_country": "COL",
    "chapters": [
@@ -4756,7 +4756,7 @@
   {
    "slug": "L085",
    "format": "long",
-   "publish_at": "2028-08-05T14:00:00Z",
+   "publish_at": "2027-10-16T14:00:00Z",
    "theme": "era:1960-1990",
    "era": [
     1960,
@@ -4784,7 +4784,7 @@
   {
    "slug": "L086",
    "format": "long",
-   "publish_at": "2028-08-12T14:00:00Z",
+   "publish_at": "2027-10-20T14:00:00Z",
    "theme": "era:1960-1990",
    "era": [
     1960,
@@ -4812,7 +4812,7 @@
   {
    "slug": "L087",
    "format": "long",
-   "publish_at": "2028-08-19T14:00:00Z",
+   "publish_at": "2027-10-23T14:00:00Z",
    "theme": "era:1990-2010",
    "era": [
     1990,
@@ -4840,7 +4840,7 @@
   {
    "slug": "L088",
    "format": "long",
-   "publish_at": "2028-08-26T14:00:00Z",
+   "publish_at": "2027-10-27T14:00:00Z",
    "theme": "era:1990-2010",
    "era": [
     1990,
@@ -4868,7 +4868,7 @@
   {
    "slug": "L089",
    "format": "long",
-   "publish_at": "2028-09-02T14:00:00Z",
+   "publish_at": "2027-10-30T14:00:00Z",
    "theme": "era:2010-2025",
    "era": [
     2010,
@@ -4896,7 +4896,7 @@
   {
    "slug": "L090",
    "format": "long",
-   "publish_at": "2028-09-09T14:00:00Z",
+   "publish_at": "2027-11-03T14:00:00Z",
    "theme": "era:2010-2025",
    "era": [
     2010,
@@ -4924,7 +4924,7 @@
   {
    "slug": "L091",
    "format": "long",
-   "publish_at": "2028-09-16T14:00:00Z",
+   "publish_at": "2027-11-06T14:00:00Z",
    "theme": "Biggest Economies: the regions",
    "chapters": [
     [
@@ -4948,7 +4948,7 @@
   {
    "slug": "L092",
    "format": "long",
-   "publish_at": "2028-09-23T14:00:00Z",
+   "publish_at": "2027-11-10T14:00:00Z",
    "theme": "Most Populated Countries: the regions",
    "chapters": [
     [
@@ -4972,7 +4972,7 @@
   {
    "slug": "L093",
    "format": "long",
-   "publish_at": "2028-09-30T14:00:00Z",
+   "publish_at": "2027-11-13T14:00:00Z",
    "theme": "Biggest Exporters: the regions",
    "chapters": [
     [
@@ -4996,7 +4996,7 @@
   {
    "slug": "L094",
    "format": "long",
-   "publish_at": "2028-10-07T14:00:00Z",
+   "publish_at": "2027-11-17T14:00:00Z",
    "theme": "Biggest CO2 Emitters: the regions",
    "chapters": [
     [
@@ -5020,7 +5020,7 @@
   {
    "slug": "L095",
    "format": "long",
-   "publish_at": "2028-10-14T14:00:00Z",
+   "publish_at": "2027-11-20T14:00:00Z",
    "theme": "Biggest Military Budgets: the regions",
    "chapters": [
     [
@@ -5044,7 +5044,7 @@
   {
    "slug": "L096",
    "format": "long",
-   "publish_at": "2028-10-21T14:00:00Z",
+   "publish_at": "2027-11-24T14:00:00Z",
    "theme": "Richest Countries Per Person: the regions",
    "chapters": [
     [
@@ -5068,7 +5068,7 @@
   {
    "slug": "L097",
    "format": "long",
-   "publish_at": "2028-10-28T14:00:00Z",
+   "publish_at": "2027-11-27T14:00:00Z",
    "theme": "Who Got Online First: the regions",
    "chapters": [
     [
@@ -5092,7 +5092,7 @@
   {
    "slug": "L098",
    "format": "long",
-   "publish_at": "2028-11-04T14:00:00Z",
+   "publish_at": "2027-12-01T14:00:00Z",
    "theme": "Biggest Manufacturers: the regions",
    "chapters": [
     [
@@ -5116,7 +5116,7 @@
   {
    "slug": "L099",
    "format": "long",
-   "publish_at": "2028-11-11T14:00:00Z",
+   "publish_at": "2027-12-04T14:00:00Z",
    "theme": "Biggest Urban Populations: the regions",
    "chapters": [
     [
@@ -5140,7 +5140,7 @@
   {
    "slug": "L100",
    "format": "long",
-   "publish_at": "2028-11-18T14:00:00Z",
+   "publish_at": "2027-12-08T14:00:00Z",
    "theme": "Most Air Passengers: the regions",
    "chapters": [
     [
@@ -5164,7 +5164,7 @@
   {
    "slug": "L101",
    "format": "long",
-   "publish_at": "2028-11-25T14:00:00Z",
+   "publish_at": "2027-12-11T14:00:00Z",
    "theme": "focus:NLD",
    "focus_country": "NLD",
    "chapters": [
@@ -5194,7 +5194,7 @@
   {
    "slug": "L102",
    "format": "long",
-   "publish_at": "2028-12-02T14:00:00Z",
+   "publish_at": "2027-12-15T14:00:00Z",
    "theme": "focus:CHE",
    "focus_country": "CHE",
    "chapters": [
@@ -5224,7 +5224,7 @@
   {
    "slug": "L103",
    "format": "long",
-   "publish_at": "2028-12-09T14:00:00Z",
+   "publish_at": "2027-12-18T14:00:00Z",
    "theme": "focus:SWE",
    "focus_country": "SWE",
    "chapters": [
@@ -5254,7 +5254,7 @@
   {
    "slug": "L104",
    "format": "long",
-   "publish_at": "2028-12-16T14:00:00Z",
+   "publish_at": "2027-12-22T14:00:00Z",
    "theme": "focus:NOR",
    "focus_country": "NOR",
    "chapters": [
@@ -5284,7 +5284,7 @@
   {
    "slug": "L105",
    "format": "long",
-   "publish_at": "2028-12-23T14:00:00Z",
+   "publish_at": "2027-12-25T14:00:00Z",
    "theme": "focus:BEL",
    "focus_country": "BEL",
    "chapters": [
@@ -5314,7 +5314,7 @@
   {
    "slug": "L106",
    "format": "long",
-   "publish_at": "2028-12-30T14:00:00Z",
+   "publish_at": "2027-12-29T14:00:00Z",
    "theme": "focus:AUT",
    "focus_country": "AUT",
    "chapters": [
@@ -5344,7 +5344,7 @@
   {
    "slug": "L107",
    "format": "long",
-   "publish_at": "2029-01-06T14:00:00Z",
+   "publish_at": "2028-01-01T14:00:00Z",
    "theme": "focus:IRL",
    "focus_country": "IRL",
    "chapters": [
@@ -5374,7 +5374,7 @@
   {
    "slug": "L108",
    "format": "long",
-   "publish_at": "2029-01-13T14:00:00Z",
+   "publish_at": "2028-01-05T14:00:00Z",
    "theme": "focus:PRT",
    "focus_country": "PRT",
    "chapters": [
@@ -5404,7 +5404,7 @@
   {
    "slug": "L109",
    "format": "long",
-   "publish_at": "2029-01-20T14:00:00Z",
+   "publish_at": "2028-01-08T14:00:00Z",
    "theme": "focus:GRC",
    "focus_country": "GRC",
    "chapters": [
@@ -5434,7 +5434,7 @@
   {
    "slug": "L110",
    "format": "long",
-   "publish_at": "2029-01-27T14:00:00Z",
+   "publish_at": "2028-01-12T14:00:00Z",
    "theme": "focus:UKR",
    "focus_country": "UKR",
    "chapters": [
@@ -5464,7 +5464,7 @@
   {
    "slug": "L111",
    "format": "long",
-   "publish_at": "2029-02-03T14:00:00Z",
+   "publish_at": "2028-01-15T14:00:00Z",
    "theme": "focus:KAZ",
    "focus_country": "KAZ",
    "chapters": [
@@ -5494,7 +5494,7 @@
   {
    "slug": "L112",
    "format": "long",
-   "publish_at": "2029-02-10T14:00:00Z",
+   "publish_at": "2028-01-19T14:00:00Z",
    "theme": "focus:UZB",
    "focus_country": "UZB",
    "chapters": [
@@ -5524,7 +5524,7 @@
   {
    "slug": "L113",
    "format": "long",
-   "publish_at": "2029-02-17T14:00:00Z",
+   "publish_at": "2028-01-22T14:00:00Z",
    "theme": "focus:LKA",
    "focus_country": "LKA",
    "chapters": [
@@ -5554,7 +5554,7 @@
   {
    "slug": "L114",
    "format": "long",
-   "publish_at": "2029-02-24T14:00:00Z",
+   "publish_at": "2028-01-26T14:00:00Z",
    "theme": "focus:NPL",
    "focus_country": "NPL",
    "chapters": [
@@ -5584,7 +5584,7 @@
   {
    "slug": "L115",
    "format": "long",
-   "publish_at": "2029-03-03T14:00:00Z",
+   "publish_at": "2028-01-29T14:00:00Z",
    "theme": "focus:MMR",
    "focus_country": "MMR",
    "chapters": [
@@ -5610,7 +5610,7 @@
   {
    "slug": "L116",
    "format": "long",
-   "publish_at": "2029-03-10T14:00:00Z",
+   "publish_at": "2028-02-02T14:00:00Z",
    "theme": "focus:KHM",
    "focus_country": "KHM",
    "chapters": [
@@ -5640,7 +5640,7 @@
   {
    "slug": "L117",
    "format": "long",
-   "publish_at": "2029-03-17T14:00:00Z",
+   "publish_at": "2028-02-05T14:00:00Z",
    "theme": "focus:PER",
    "focus_country": "PER",
    "chapters": [
@@ -5670,7 +5670,7 @@
   {
    "slug": "L118",
    "format": "long",
-   "publish_at": "2029-03-24T14:00:00Z",
+   "publish_at": "2028-02-09T14:00:00Z",
    "theme": "focus:VEN",
    "focus_country": "VEN",
    "chapters": [
@@ -5700,7 +5700,7 @@
   {
    "slug": "L119",
    "format": "long",
-   "publish_at": "2029-03-31T14:00:00Z",
+   "publish_at": "2028-02-12T14:00:00Z",
    "theme": "focus:ECU",
    "focus_country": "ECU",
    "chapters": [
@@ -5730,7 +5730,7 @@
   {
    "slug": "L120",
    "format": "long",
-   "publish_at": "2029-04-07T14:00:00Z",
+   "publish_at": "2028-02-16T14:00:00Z",
    "theme": "focus:GHA",
    "focus_country": "GHA",
    "chapters": [
@@ -5760,7 +5760,7 @@
   {
    "slug": "L121",
    "format": "long",
-   "publish_at": "2029-04-14T14:00:00Z",
+   "publish_at": "2028-02-19T14:00:00Z",
    "theme": "focus:TZA",
    "focus_country": "TZA",
    "chapters": [
@@ -5790,7 +5790,7 @@
   {
    "slug": "L122",
    "format": "long",
-   "publish_at": "2029-04-21T14:00:00Z",
+   "publish_at": "2028-02-23T14:00:00Z",
    "theme": "focus:UGA",
    "focus_country": "UGA",
    "chapters": [
@@ -5820,7 +5820,7 @@
   {
    "slug": "L123",
    "format": "long",
-   "publish_at": "2029-04-28T14:00:00Z",
+   "publish_at": "2028-02-26T14:00:00Z",
    "theme": "focus:AGO",
    "focus_country": "AGO",
    "chapters": [
@@ -5850,7 +5850,7 @@
   {
    "slug": "L124",
    "format": "long",
-   "publish_at": "2029-05-05T14:00:00Z",
+   "publish_at": "2028-03-01T14:00:00Z",
    "theme": "focus:SDN",
    "focus_country": "SDN",
    "chapters": [
@@ -5880,7 +5880,7 @@
   {
    "slug": "L125",
    "format": "long",
-   "publish_at": "2029-05-12T14:00:00Z",
+   "publish_at": "2028-03-04T14:00:00Z",
    "theme": "focus:KWT",
    "focus_country": "KWT",
    "chapters": [
@@ -5910,7 +5910,7 @@
   {
    "slug": "L126",
    "format": "long",
-   "publish_at": "2029-05-19T14:00:00Z",
+   "publish_at": "2028-03-08T14:00:00Z",
    "theme": "focus:OMN",
    "focus_country": "OMN",
    "chapters": [
@@ -5940,7 +5940,7 @@
   {
    "slug": "L127",
    "format": "long",
-   "publish_at": "2029-05-26T14:00:00Z",
+   "publish_at": "2028-03-11T14:00:00Z",
    "theme": "focus:JOR",
    "focus_country": "JOR",
    "chapters": [
@@ -5966,7 +5966,7 @@
   {
    "slug": "L128",
    "format": "long",
-   "publish_at": "2029-06-02T14:00:00Z",
+   "publish_at": "2028-03-15T14:00:00Z",
    "theme": "focus:LBN",
    "focus_country": "LBN",
    "chapters": [
@@ -5996,7 +5996,7 @@
   {
    "slug": "L129",
    "format": "long",
-   "publish_at": "2029-06-09T14:00:00Z",
+   "publish_at": "2028-03-18T14:00:00Z",
    "theme": "focus:SGP",
    "focus_country": "SGP",
    "chapters": [
@@ -6026,7 +6026,7 @@
   {
    "slug": "L130",
    "format": "long",
-   "publish_at": "2029-06-16T14:00:00Z",
+   "publish_at": "2028-03-22T14:00:00Z",
    "theme": "focus:HKG",
    "focus_country": "HKG",
    "chapters": [
@@ -6056,7 +6056,7 @@
   {
    "slug": "L131",
    "format": "long",
-   "publish_at": "2029-06-23T14:00:00Z",
+   "publish_at": "2028-03-25T14:00:00Z",
    "theme": "versus:asia:africa",
    "chapters": [
     [
@@ -6073,7 +6073,7 @@
   {
    "slug": "L132",
    "format": "long",
-   "publish_at": "2029-06-30T14:00:00Z",
+   "publish_at": "2028-03-29T14:00:00Z",
    "theme": "versus:asia:africa",
    "chapters": [
     [
@@ -6090,7 +6090,7 @@
   {
    "slug": "L133",
    "format": "long",
-   "publish_at": "2029-07-07T14:00:00Z",
+   "publish_at": "2028-04-01T14:00:00Z",
    "theme": "versus:europe:asia",
    "chapters": [
     [
@@ -6107,7 +6107,7 @@
   {
    "slug": "L134",
    "format": "long",
-   "publish_at": "2029-07-14T14:00:00Z",
+   "publish_at": "2028-04-05T14:00:00Z",
    "theme": "versus:europe:asia",
    "chapters": [
     [
@@ -6124,7 +6124,7 @@
   {
    "slug": "L135",
    "format": "long",
-   "publish_at": "2029-07-21T14:00:00Z",
+   "publish_at": "2028-04-08T14:00:00Z",
    "theme": "versus:latam:africa",
    "chapters": [
     [
@@ -6141,7 +6141,7 @@
   {
    "slug": "L136",
    "format": "long",
-   "publish_at": "2029-07-28T14:00:00Z",
+   "publish_at": "2028-04-12T14:00:00Z",
    "theme": "versus:latam:africa",
    "chapters": [
     [
@@ -6158,7 +6158,7 @@
   {
    "slug": "L137",
    "format": "long",
-   "publish_at": "2029-08-04T14:00:00Z",
+   "publish_at": "2028-04-15T14:00:00Z",
    "theme": "versus:mideast:asia",
    "chapters": [
     [
@@ -6175,7 +6175,7 @@
   {
    "slug": "L138",
    "format": "long",
-   "publish_at": "2029-08-11T14:00:00Z",
+   "publish_at": "2028-04-19T14:00:00Z",
    "theme": "versus:mideast:asia",
    "chapters": [
     [
@@ -6192,7 +6192,7 @@
   {
    "slug": "L139",
    "format": "long",
-   "publish_at": "2029-08-18T14:00:00Z",
+   "publish_at": "2028-04-22T14:00:00Z",
    "theme": "versus:europe:latam",
    "chapters": [
     [
@@ -6209,7 +6209,7 @@
   {
    "slug": "L140",
    "format": "long",
-   "publish_at": "2029-08-25T14:00:00Z",
+   "publish_at": "2028-04-26T14:00:00Z",
    "theme": "versus:europe:latam",
    "chapters": [
     [
@@ -6226,7 +6226,7 @@
   {
    "slug": "L141",
    "format": "long",
-   "publish_at": "2029-09-01T14:00:00Z",
+   "publish_at": "2028-04-29T14:00:00Z",
    "theme": "versus:gulf:seasia",
    "chapters": [
     [
@@ -6243,7 +6243,7 @@
   {
    "slug": "L142",
    "format": "long",
-   "publish_at": "2029-09-08T14:00:00Z",
+   "publish_at": "2028-05-03T14:00:00Z",
    "theme": "versus:gulf:seasia",
    "chapters": [
     [
@@ -6260,7 +6260,7 @@
   {
    "slug": "L143",
    "format": "long",
-   "publish_at": "2029-09-15T14:00:00Z",
+   "publish_at": "2028-05-06T14:00:00Z",
    "theme": "versus:southasia:seasia",
    "chapters": [
     [
@@ -6277,7 +6277,7 @@
   {
    "slug": "L144",
    "format": "long",
-   "publish_at": "2029-09-22T14:00:00Z",
+   "publish_at": "2028-05-10T14:00:00Z",
    "theme": "versus:southasia:seasia",
    "chapters": [
     [
@@ -6294,7 +6294,7 @@
   {
    "slug": "L145",
    "format": "long",
-   "publish_at": "2029-09-29T14:00:00Z",
+   "publish_at": "2028-05-13T14:00:00Z",
    "theme": "versus:africa:mideast",
    "chapters": [
     [
@@ -6311,7 +6311,7 @@
   {
    "slug": "L146",
    "format": "long",
-   "publish_at": "2029-10-06T14:00:00Z",
+   "publish_at": "2028-05-17T14:00:00Z",
    "theme": "versus:africa:mideast",
    "chapters": [
     [
@@ -6328,7 +6328,7 @@
   {
    "slug": "L147",
    "format": "long",
-   "publish_at": "2029-10-13T14:00:00Z",
+   "publish_at": "2028-05-20T14:00:00Z",
    "theme": "versus:europe:mideast",
    "chapters": [
     [
@@ -6345,7 +6345,7 @@
   {
    "slug": "L148",
    "format": "long",
-   "publish_at": "2029-10-20T14:00:00Z",
+   "publish_at": "2028-05-24T14:00:00Z",
    "theme": "versus:europe:mideast",
    "chapters": [
     [
@@ -6362,7 +6362,7 @@
   {
    "slug": "L149",
    "format": "long",
-   "publish_at": "2029-10-27T14:00:00Z",
+   "publish_at": "2028-05-27T14:00:00Z",
    "theme": "versus:latam:asia",
    "chapters": [
     [
@@ -6379,7 +6379,7 @@
   {
    "slug": "L150",
    "format": "long",
-   "publish_at": "2029-11-03T14:00:00Z",
+   "publish_at": "2028-05-31T14:00:00Z",
    "theme": "versus:latam:asia",
    "chapters": [
     [

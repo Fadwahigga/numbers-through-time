@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-08-14T14:00:00Z",
+  "publish_at": "2027-04-21T14:00:00Z",
   "segments": [
     {
       "title": "The Middle East's Biggest Exporters, 2001 to 2022",
@@ -563,14 +563,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "The Middle East in Data: Exports, Factories, Cities, Mobile Phones and Science Papers",
-    "description": "Five bar chart races across the Middle East: who sells the most abroad, who makes the most, where the biggest urban populations are, who has the most mobile phones and who publishes the most science papers. Oil booms and busts, currency crises and the pandemic all move the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL, from UN estimates), mobile cellular subscriptions (IT.CEL.SETS, from the ITU) and scientific and technical journal articles (IP.JRN.ARTC.SC). Money is in US dollars of each year, not adjusted for inflation, so currency swings move the bars. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Exports: 2001 to 2022, as there is no UAE data before 2001 and no Qatar data after 2022. Manufacturing: no data for Syria or Yemen; Bahrain from 2006. Urban population: each country uses its own definition of urban, and Turkey's count rises faster from 2012 after a change in which areas count as urban. Mobile phones: subscriptions, not people; ends in 2023, as later years miss countries; years with zero subscriptions left out. Science papers: articles in science and engineering journals; papers with authors from several countries are shared between them.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across the Middle East: who sells the most abroad, who makes the most, where the biggest urban populations are, who has the most mobile phones and who publishes the most science papers. Oil booms and busts, currency crises and the pandemic all move the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL, from UN estimates), mobile cellular subscriptions (IT.CEL.SETS, from the ITU) and scientific and technical journal articles (IP.JRN.ARTC.SC). Money is in US dollars of each year, not adjusted for inflation, so currency swings move the bars. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Exports: 2001 to 2022, as there is no UAE data before 2001 and no Qatar data after 2022. Manufacturing: no data for Syria or Yemen; Bahrain from 2006. Urban population: each country uses its own definition of urban, and Turkey's count rises faster from 2012 after a change in which areas count as urban. Mobile phones: subscriptions, not people; ends in 2023, as later years miss countries; years with zero subscriptions left out. Science papers: articles in science and engineering journals; papers with authors from several countries are shared between them.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Middle East in data",
       "Middle East economy",

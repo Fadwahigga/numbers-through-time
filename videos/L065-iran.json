@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-03-18T14:00:00Z",
+  "publish_at": "2027-08-07T14:00:00Z",
   "segments": [
     {
       "title": "Iran and Its Closest Economies, 1995 to 2025",
@@ -135,13 +135,13 @@
         {"year": 2024, "text": "In 2024, Iran sells about one hundred and twelve billion dollars abroad, fifth of twelve, and about fifty five times its 1970 figure in dollars."},
         {"year": null, "text": "Across the five races, Iran led its economic rivals for thirteen years, its income rivals for twelve, and its export rivals for seventeen."},
         {"year": null, "text": "Today it is eighth in the economy and in income, sixth in people, ninth in life expectancy and fifth in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Iran vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Iran in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Iran runs against the eleven countries closest to it on that measure today. Where Iran started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Iran with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier dollar figures for Iran and Iraq use official exchange rates far from market rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; Kazakhstan shown from 1993.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Iran in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Iran runs against the eleven countries closest to it on that measure today. Where Iran started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Iran with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier dollar figures for Iran and Iraq use official exchange rates far from market rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; Kazakhstan shown from 1993.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Iran",
       "Iran economy",

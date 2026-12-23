@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-03-03T14:00:00Z",
+  "publish_at": "2028-01-29T14:00:00Z",
   "segments": [
     {
       "title": "Myanmar and Its Closest Economies, 2012 to 2025",
@@ -112,13 +112,13 @@
         {"year": null, "text": "Timor-Leste, last in 1960, gained about thirty five and a half years. Myanmar gained about twenty three."},
         {"year": null, "text": "Across the four races, Myanmar led its peers only in the economy, for six years from 2015, before falling to last by 2023."},
         {"year": null, "text": "In people it has never been lower than fourth, and in how long people live it climbed from seventh to second, then slipped back to seventh."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Myanmar vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Myanmar in four bar chart races: the size of the economy, income per person, population and life expectancy. How Myanmar led its peers in the economy from 2015 to 2020 and fell to last by 2023, and how Cyclone Nargis shows up in its life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Myanmar with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2012 to 2025, in US dollars of each year, not adjusted for inflation; both start in 2012, the year the kyat was floated, because earlier dollar figures for Myanmar depend on how the kyat is converted; Venezuela is left out of the GDP race because its dollar figures rest on official exchange rates; Nigeria's figures were revised up from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Myanmar in four bar chart races: the size of the economy, income per person, population and life expectancy. How Myanmar led its peers in the economy from 2015 to 2020 and fell to last by 2023, and how Cyclone Nargis shows up in its life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Myanmar with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2012 to 2025, in US dollars of each year, not adjusted for inflation; both start in 2012, the year the kyat was floated, because earlier dollar figures for Myanmar depend on how the kyat is converted; Venezuela is left out of the GDP race because its dollar figures rest on official exchange rates; Nigeria's figures were revised up from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Myanmar",
       "Burma",

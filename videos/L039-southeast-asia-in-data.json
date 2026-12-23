@@ -437,15 +437,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-09-18T14:00:00Z",
+  "publish_at": "2027-05-08T14:00:00Z",
   "youtube": {
     "title": "Southeast Asia in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
-    "description": "Five bar chart races across the eleven countries of Southeast Asia: the biggest economies, the most people, the longest lives, who got online first and who emits the most carbon dioxide. Indonesia leads three of the five; Singapore and Brunei lead the other two.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN), individuals using the internet as a share of the population (IT.NET.USER.ZS) and carbon dioxide emissions (EN.GHG.CO2.MT.CE.AR5). Countries: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Economies: not adjusted for inflation; starts in 1967, the first year with Indonesia data; Vietnam shown from 1989 and Laos from 1988, as earlier figures at official exchange rates are not comparable. Population and life expectancy: UN estimates. Internet: ends in 2020, as there is no later data for Myanmar; Cambodia left out because its series jumps up and down between years.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across the eleven countries of Southeast Asia: the biggest economies, the most people, the longest lives, who got online first and who emits the most carbon dioxide. Indonesia leads three of the five; Singapore and Brunei lead the other two.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN), individuals using the internet as a share of the population (IT.NET.USER.ZS) and carbon dioxide emissions (EN.GHG.CO2.MT.CE.AR5). Countries: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Economies: not adjusted for inflation; starts in 1967, the first year with Indonesia data; Vietnam shown from 1989 and Laos from 1988, as earlier figures at official exchange rates are not comparable. Population and life expectancy: UN estimates. Internet: ends in 2020, as there is no later data for Myanmar; Cambodia left out because its series jumps up and down between years.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Southeast Asia in data",
       "ASEAN economy",

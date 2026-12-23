@@ -438,15 +438,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-04-24T14:00:00Z",
+  "publish_at": "2027-02-24T14:00:00Z",
   "youtube": {
     "title": "Biggest Workforces 1990 to 2025: World, Asia, Africa, Europe and Latin America",
-    "description": "Which countries have the most workers? Five bar chart races of the labor force, people working or looking for work, since 1990: China's plateau and India's climb, Nigeria's rise, Japan's dip and recovery, Russia's shrinking workforce, and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, labor force, total (SL.TLF.TOTL.IN), based on International Labour Organization modeled estimates, used in all five chapters. The labor force counts people aged 15 and over who are working or looking for work. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included; ends in 2021, the last year with figures for Ukraine. Africa chapter: no figures for Sudan and South Sudan after 2022. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Which countries have the most workers? Five bar chart races of the labor force, people working or looking for work, since 1990: China's plateau and India's climb, Nigeria's rise, Japan's dip and recovery, Russia's shrinking workforce, and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, labor force, total (SL.TLF.TOTL.IN), based on International Labour Organization modeled estimates, used in all five chapters. The labor force counts people aged 15 and over who are working or looking for work. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included; ends in 2021, the last year with figures for Ukraine. Africa chapter: no figures for Sudan and South Sudan after 2022. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "biggest workforces",
       "labor force by country",

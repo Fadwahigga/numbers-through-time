@@ -655,15 +655,15 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
-  "publish_at": "2027-05-29T14:00:00Z",
+  "publish_at": "2027-03-13T14:00:00Z",
   "youtube": {
     "title": "Africa in Data: Income Per Person, Oldest Populations, Air Travel, Grain and Reserves",
-    "description": "Five bar chart races across Africa: income per person and the oldest populations since 1960, air passengers since 1970, grain harvests since 1961, and foreign reserves since 1970. Mauritius leads in income and age, Egypt in air travel, Ethiopia in grain, and Libya in reserves.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP per person in current US dollars (NY.GDP.PCAP.CD), countries with more than 500,000 people; Guinea, Sudan and Nigeria left out because of exchange rate jumps, and Zimbabwe's 2017 figure removed. Population aged 65 and older, share of total (SP.POP.65UP.TO.ZS), from UN estimates. Air passengers carried (IS.AIR.PSGR), counting airlines registered in each country; some counts jump in 2010; Zimbabwe and Libya left out because of gaps, and zero values for Cameroon and Senegal in 2010 removed. Cereal production (AG.PRD.CREL.MT), from FAO. Total reserves including gold at market prices (FI.RES.TOTL.CD), ending in 2024 because 2025 is missing most countries; DR Congo left out (no 2024 figure). Money is in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Africa: income per person and the oldest populations since 1960, air passengers since 1970, grain harvests since 1961, and foreign reserves since 1970. Mauritius leads in income and age, Egypt in air travel, Ethiopia in grain, and Libya in reserves.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP per person in current US dollars (NY.GDP.PCAP.CD), countries with more than 500,000 people; Guinea, Sudan and Nigeria left out because of exchange rate jumps, and Zimbabwe's 2017 figure removed. Population aged 65 and older, share of total (SP.POP.65UP.TO.ZS), from UN estimates. Air passengers carried (IS.AIR.PSGR), counting airlines registered in each country; some counts jump in 2010; Zimbabwe and Libya left out because of gaps, and zero values for Cameroon and Senegal in 2010 removed. Cereal production (AG.PRD.CREL.MT), from FAO. Total reserves including gold at market prices (FI.RES.TOTL.CD), ending in 2024 because 2025 is missing most countries; DR Congo left out (no 2024 figure). Money is in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Africa in data",
       "richest African countries",

@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-10-27T14:00:00Z",
+  "publish_at": "2028-05-27T14:00:00Z",
   "segments": [
     {
       "title": "Latin America vs Asia: Biggest Economies, 1991 to 2025",
@@ -591,14 +591,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Latin America vs Asia: Economies, People, Lives and Wealth, 1960 to 2025",
-    "description": "Latin American and Asian countries in the same race: who has the biggest economies since 1991, the most people since 1960, the longest lives since 1960 and the most wealth per person since 1991, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) life expectancy at birth (SP.DYN.LE00.IN) and GDP per person in current US dollars (NY.GDP.PCAP.CD). Latin America means all countries and territories of the World Bank's Latin America and Caribbean region. Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). GDP is not adjusted for inflation, so currency changes move the bars; it starts in 1991 because Argentina's earlier figures swing with its exchange rates, and Cuba is left out because its figures use the official exchange rate. Argentina's 2022 and 2023 figures also use an official rate far from the market rate. The life expectancy chapter includes countries and territories with more than 500,000 people; regional averages are weighted by population. GDP per person includes countries and territories with more than 1 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Latin American and Asian countries in the same race: who has the biggest economies since 1991, the most people since 1960, the longest lives since 1960 and the most wealth per person since 1991, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) life expectancy at birth (SP.DYN.LE00.IN) and GDP per person in current US dollars (NY.GDP.PCAP.CD). Latin America means all countries and territories of the World Bank's Latin America and Caribbean region. Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). GDP is not adjusted for inflation, so currency changes move the bars; it starts in 1991 because Argentina's earlier figures swing with its exchange rates, and Cuba is left out because its figures use the official exchange rate. Argentina's 2022 and 2023 figures also use an official rate far from the market rate. The life expectancy chapter includes countries and territories with more than 500,000 people; regional averages are weighted by population. GDP per person includes countries and territories with more than 1 million people.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Latin America vs Asia",
       "Latin America economy",

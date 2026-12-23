@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-08-11T14:00:00Z",
+  "publish_at": "2028-04-19T14:00:00Z",
   "segments": [
     {
       "title": "Middle East vs Asia: Biggest CO2 Emitters, 1970 to 2024",
@@ -377,14 +377,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Middle East vs Asia: CO2 Emissions, Exports and Life Expectancy, 1966 to 2024",
-    "description": "Middle Eastern and Asian countries in the same race: the biggest carbon dioxide emitters since 1970, the biggest exporters since 2001, and the longest lives since 1966, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD) and life expectancy at birth (SP.DYN.LE00.IN). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. Emissions for Kazakhstan and Uzbekistan before 1992 are for today's territory; Malaysia's start in 1972. Exports are not adjusted for inflation and start in 2001, the first year with UAE figures; there is no data for Myanmar or North Korea, and none for Qatar after 2022 or Syria after 2022. Life expectancy starts in 1966 because Israel's earlier figures have gaps, and ends in 2023 because Kuwait's 2024 figure rises sharply and could not be checked. Regional averages are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Middle Eastern and Asian countries in the same race: the biggest carbon dioxide emitters since 1970, the biggest exporters since 2001, and the longest lives since 1966, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD) and life expectancy at birth (SP.DYN.LE00.IN). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. Emissions for Kazakhstan and Uzbekistan before 1992 are for today's territory; Malaysia's start in 1972. Exports are not adjusted for inflation and start in 2001, the first year with UAE figures; there is no data for Myanmar or North Korea, and none for Qatar after 2022 or Syria after 2022. Life expectancy starts in 1966 because Israel's earlier figures have gaps, and ends in 2023 because Kuwait's 2024 figure rises sharply and could not be checked. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Middle East vs Asia",
       "CO2 emissions by country",

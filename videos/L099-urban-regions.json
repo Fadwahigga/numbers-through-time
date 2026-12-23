@@ -3,10 +3,10 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-11-11T14:00:00Z",
+  "publish_at": "2027-12-04T14:00:00Z",
   "youtube": {
     "title": "Biggest Urban Populations Since 1990: the Gulf, Southeast Asia, South Asia and Asia",
-    "description": "How many people moved into cities across Asia since 1990? Four bar chart races of urban population from 1990 to 2025: Saudi Arabia and the UAE in the Gulf, Indonesia, the Philippines and Thailand in Southeast Asia, India, Pakistan and Bangladesh in South Asia, and China and India across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, Urban population (SP.URB.TOTL), from UN estimates, used in all four chapters. Each country uses its own definition of urban, so levels are not strictly comparable between countries, and a change in definition can make a count jump. Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Urban shares are from the World Bank series SP.URB.TOTL.IN.ZS and SP.POP.TOTL.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "How many people moved into cities across Asia since 1990? Four bar chart races of urban population from 1990 to 2025: Saudi Arabia and the UAE in the Gulf, Indonesia, the Philippines and Thailand in Southeast Asia, India, Pakistan and Bangladesh in South Asia, and China and India across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, Urban population (SP.URB.TOTL), from UN estimates, used in all four chapters. Each country uses its own definition of urban, so levels are not strictly comparable between countries, and a change in definition can make a count jump. Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Urban shares are from the World Bank series SP.URB.TOTL.IN.ZS and SP.POP.TOTL.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "urban population by country",
       "biggest cities population",
@@ -336,7 +336,7 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }

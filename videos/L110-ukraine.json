@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-01-27T14:00:00Z",
+  "publish_at": "2028-01-12T14:00:00Z",
   "segments": [
     {
       "title": "Ukraine and Its Closest Economies, 1995 to 2025",
@@ -119,13 +119,13 @@
         {"year": 2023, "text": "In 2023, Paraguay passed it too. By these estimates, a baby born in Ukraine can expect about seventy three point four years, last of the twelve."},
         {"year": null, "text": "Ukraine has gained about four years since 1960, the least here. Morocco, last in 1960, gained more than thirty three and a half, and now leads."},
         {"year": null, "text": "Across the four races, Ukraine started first in people and in life expectancy. In the latest figures, it is sixth in people and last in life expectancy, eighth in the economy and seventh in income per person."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Ukraine vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
-    "description": "Ukraine in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Ukraine runs against the eleven countries closest to it on that measure today. Where Ukraine started, how the falls of the hryvnia and the war moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Ukraine with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier Ukrainian figures come from the Soviet years and the very high inflation that followed. In the GDP race, Iraq is shown from 1997 and Nigeria from 1999 (official exchange rates); Nigeria's figures were revised upward from 2019, and Vietnam's from 2010. Population (SP.POP.TOTL), 1960 to 2024, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023. These two chapters stop a year before the latest data, because Ukraine's newest wartime estimates jump in a way the data does not explain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Ukraine in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Ukraine runs against the eleven countries closest to it on that measure today. Where Ukraine started, how the falls of the hryvnia and the war moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Ukraine with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier Ukrainian figures come from the Soviet years and the very high inflation that followed. In the GDP race, Iraq is shown from 1997 and Nigeria from 1999 (official exchange rates); Nigeria's figures were revised upward from 2019, and Vietnam's from 2010. Population (SP.POP.TOTL), 1960 to 2024, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023. These two chapters stop a year before the latest data, because Ukraine's newest wartime estimates jump in a way the data does not explain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Ukraine",
       "Ukraine economy",

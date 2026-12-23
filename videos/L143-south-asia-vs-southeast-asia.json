@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-09-15T14:00:00Z",
+  "publish_at": "2028-05-06T14:00:00Z",
   "segments": [
     {
       "title": "South vs Southeast Asia: Economies, 1990 to 2025",
@@ -301,14 +301,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "South Asia vs Southeast Asia: Economies, Population and Life Expectancy, 1960 to 2025",
-    "description": "South Asian and Southeast Asian countries in the same race: the biggest economies since 1990, the most people since 1960 and the longest lives since 1960, and when the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 1990 because earlier Vietnam figures are not comparable, Pakistan's figures jump in 2000 and Bangladesh's in 2016 with new, larger series, and Afghanistan has GDP data only for 2000 to 2024. Population uses today's borders for all years. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "South Asian and Southeast Asian countries in the same race: the biggest economies since 1990, the most people since 1960 and the longest lives since 1960, and when the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 1990 because earlier Vietnam figures are not comparable, Pakistan's figures jump in 2000 and Bangladesh's in 2016 with new, larger series, and Afghanistan has GDP data only for 2000 to 2024. Population uses today's borders for all years. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "South Asia vs Southeast Asia",
       "India vs Indonesia",

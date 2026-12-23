@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2028-04-15T14:00:00Z",
+  "publish_at": "2027-08-21T14:00:00Z",
   "segments": [
     {
       "title": "Spain and Its Closest Economies, 1960 to 2025",
@@ -138,13 +138,13 @@
         {"year": 2024, "text": "In 2024, Spain sells about six hundred and forty four billion dollars abroad, tenth of twelve, and about seven tenths as much as Japan, first."},
         {"year": null, "text": "That is about one hundred and thirty times its 1970 figure in dollars, more growth than Japan, Italy, Canada, Belgium or Switzerland."},
         {"year": null, "text": "Across the five races, Spain started first in population, and sixth or seventh in the other four. Today it is fifth in the economy, fourth in income per person, seventh in people, sixth in life expectancy, and tenth in exports."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
       ]
     }
   ],
   "youtube": {
     "title": "Spain vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
-    "description": "Spain in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Spain runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Spain with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988, and Indonesia, Cyprus, Slovenia, the Czech Republic, Estonia and Lithuania appear when their data begins. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024; Poland appears from 1995 and the UAE from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Spain in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Spain runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Spain with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988, and Indonesia, Cyprus, Slovenia, the Czech Republic, Estonia and Lithuania appear when their data begins. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024; Poland appears from 1995 and the UAE from 2001.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Spain",
       "Spain economy",

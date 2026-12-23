@@ -53,7 +53,7 @@ Look at the facts output for artifacts before writing. Leave a period or a count
 ## Lines
 
 - **Short** (vertical, `format` short): 6 to 8 lines, 35 to 58 seconds of speech in total. The first line is anchored to `first_year` and describes that year (the chart holds still while it plays). Each later line has the year where its event starts on screen, a little before the event itself, years going up. The last story line is usually the final year. Then one line with `"year": null` for a closing fact, and the call to action `Follow for more of the world, in numbers.`
-- **Long** (horizontal, `format` long, `top_n` 12 to 15): 4 or 5 chapters in `segments`, each its own race with its own title, subtitle, indicator, years, source and 12 to 18 lines; 8 to 12 minutes in total. Open chapter 1 with one line that says what the whole video covers. Close the last chapter with a line that ties the chapters together, then `Subscribe for a new full story every Saturday.` Chapters must each say something the Shorts did not; a long video is not five Shorts glued together.
+- **Long** (horizontal, `format` long, `top_n` 12 to 15): 4 or 5 chapters in `segments`, each its own race with its own title, subtitle, indicator, years, source and 12 to 18 lines; 8 to 12 minutes in total. Open chapter 1 with one line that says what the whole video covers. Close the last chapter with a line that ties the chapters together, then `Subscribe for a new full story every Wednesday and Saturday.` Chapters must each say something the Shorts did not; a long video is not five Shorts glued together.
 - Each line is one caption on screen: a Short caption may wrap to 5 rows (about 170 characters), a long-video caption to 3 rows (about 230 characters). Split longer thoughts into two lines; the second may have `"year": null`. The checker enforces this.
 - Write for the ear: short sentences, numbers spoken in words ("about four hundred and fifty billion dollars", "one point four trillion"), years as digits. One idea per line.
 - Plain words, no em dashes, no hype ("shocking", "insane"), no opinions about countries or people, no politics beyond what the numbers show.
@@ -61,7 +61,7 @@ Look at the facts output for artifacts before writing. Leave a period or a count
 ## YouTube block
 
 - `title`: the video title, plus ` #shorts` for a Short. Under 100 characters.
-- `description`: one or two sentences on what the video shows; a blank line; `Data: World Bank, <indicator name> (<code>).` plus caveats and any country list; then the schedule line is added by the writer: `New Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.`
+- `description`: one or two sentences on what the video shows; a blank line; `Data: World Bank, <indicator name> (<code>).` plus caveats and any country list; then the schedule line is added by the writer: `New Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.`
 - Long videos: under `Chapters:` put the single line `{chapters}`. The upload replaces it with real start times from the render (`out/<slug>/chapters.txt`); never type times or placeholders.
 - `tags`: 6 to 10, specific to the video.
 

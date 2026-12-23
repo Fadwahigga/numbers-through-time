@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2027-07-24T14:00:00Z",
+  "publish_at": "2027-04-10T14:00:00Z",
   "segments": [
     {
       "title": "Latin America's Biggest Exporters, 1970 to 2024",
@@ -439,14 +439,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Latin America in Numbers: Exports, Factories, Cities, Phones and Military Budgets",
-    "description": "Five bar chart races across Latin America and the Caribbean: who sells the most abroad, who makes the most in factories, where the cities grew, how mobile phones spread and who spends the most on the military. Mexico's export climb, Puerto Rico's factories, Brazil's cities and phones, and the budgets of Brazil, Colombia and Mexico.\n\nChapters:\n{chapters}\n\nData: World Bank, World Bank Latin America and Caribbean region in all five chapters. Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), 1970 to 2024. Manufacturing value added in current US dollars (NV.IND.MANF.CD), 1995 to 2025. Urban population (SP.URB.TOTL), from UN estimates, 1960 to 2025; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), 1990 to 2022; subscriptions are not people, and later years are missing for Bolivia, Chile and others. Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, 1995 to 2025. Money is not adjusted for inflation, so currency changes move the bars. Venezuela and Cuba are left out of the exports, manufacturing and military chapters: Venezuela has gaps and exchange rate problems, and Cuba's figures use an official exchange rate. Population figures for per person comparisons from SP.POP.TOTL.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Five bar chart races across Latin America and the Caribbean: who sells the most abroad, who makes the most in factories, where the cities grew, how mobile phones spread and who spends the most on the military. Mexico's export climb, Puerto Rico's factories, Brazil's cities and phones, and the budgets of Brazil, Colombia and Mexico.\n\nChapters:\n{chapters}\n\nData: World Bank, World Bank Latin America and Caribbean region in all five chapters. Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), 1970 to 2024. Manufacturing value added in current US dollars (NV.IND.MANF.CD), 1995 to 2025. Urban population (SP.URB.TOTL), from UN estimates, 1960 to 2025; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), 1990 to 2022; subscriptions are not people, and later years are missing for Bolivia, Chile and others. Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, 1995 to 2025. Money is not adjusted for inflation, so currency changes move the bars. Venezuela and Cuba are left out of the exports, manufacturing and military chapters: Venezuela has gaps and exchange rate problems, and Cuba's figures use an official exchange rate. Population figures for per person comparisons from SP.POP.TOTL.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Latin America",
       "Latin America in numbers",

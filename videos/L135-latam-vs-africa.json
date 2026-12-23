@@ -3,7 +3,7 @@
   "format": "long",
   "top_n": 12,
   "voice": "af_heart",
-  "publish_at": "2029-07-21T14:00:00Z",
+  "publish_at": "2028-04-08T14:00:00Z",
   "segments": [
     {
       "title": "Latin America vs Africa: Biggest Economies, 2000 to 2025",
@@ -660,14 +660,14 @@
         },
         {
           "year": null,
-          "text": "Subscribe for a new full story every Saturday."
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
         }
       ]
     }
   ],
   "youtube": {
     "title": "Latin America vs Africa: Biggest Economies, Populations and Wealth Per Person, 1960 to 2025",
-    "description": "Latin American and African countries in the same race: the biggest economies since 2000, the most people since 1960, and the highest income per person since 1991, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and GDP per person in current US dollars (NY.GDP.PCAP.CD). Latin America means the World Bank's Latin America and Caribbean region; Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, so currency changes move the bars. GDP starts in 2000 because earlier figures for Nigeria and others swing with official exchange rates; Nigeria's figures were revised up from 2019. Cuba is left out of the money chapters (official exchange rate), and Venezuela is shown to 2015 in GDP and to 2007 per person, because its later dollar figures use an official exchange rate. The per person chapter shows countries over 500,000 people and starts in 1991 (Argentina's earlier figures are unreliable); Sudan 1991 and Zimbabwe 2017 are left out. Regional averages are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Latin American and African countries in the same race: the biggest economies since 2000, the most people since 1960, and the highest income per person since 1991, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and GDP per person in current US dollars (NY.GDP.PCAP.CD). Latin America means the World Bank's Latin America and Caribbean region; Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, so currency changes move the bars. GDP starts in 2000 because earlier figures for Nigeria and others swing with official exchange rates; Nigeria's figures were revised up from 2019. Cuba is left out of the money chapters (official exchange rate), and Venezuela is shown to 2015 in GDP and to 2007 per person, because its later dollar figures use an official exchange rate. The per person chapter shows countries over 500,000 people and starts in 1991 (Argentina's earlier figures are unreliable); Sudan 1991 and Zimbabwe 2017 are left out. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
     "tags": [
       "Latin America vs Africa",
       "Africa vs Latin America economy",
