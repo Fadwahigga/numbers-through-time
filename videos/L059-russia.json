@@ -1,0 +1,458 @@
+{
+  "slug": "L059-russia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-02-05T14:00:00Z",
+  "segments": [
+    {
+      "title": "Russia and Its Closest Economies, 1988 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1988,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "BRA",
+        "CAN",
+        "ESP",
+        "FRA",
+        "GBR",
+        "IND",
+        "ITA",
+        "KOR",
+        "MEX",
+        "RUS",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No data for the Soviet Union; Russia's own series starts in 1988",
+      "lines": [
+        {
+          "year": 1988,
+          "text": "This is Russia in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Russia on that measure."
+        },
+        {
+          "year": null,
+          "text": "There is no Soviet Union series, so this race starts in 1988, the first year of Russia's own figures."
+        },
+        {
+          "year": null,
+          "text": "In 1988, Russia's economy was about five hundred and fifty billion dollars, fourth of twelve, behind France, Britain and Italy, and a little more than half the size of France's."
+        },
+        {
+          "year": 1989,
+          "text": "Canada passed Russia in 1989, and Spain in 1990."
+        },
+        {
+          "year": 1992,
+          "text": "After the Soviet Union broke up, Russia's economy shrank in dollars in four of the next five years. Mexico passed it in 1993, and Brazil and South Korea in 1994."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Mexico, Australia and India moved ahead, and Russia was eleventh."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, in a financial crisis, its economy fell by a third in dollars, and Russia was last of the twelve. It fell by more than a quarter again in 1999."
+        },
+        {
+          "year": 1999,
+          "text": "By 1999, it was less than an eighth the size of Britain's, first."
+        },
+        {
+          "year": 2001,
+          "text": "Then, as oil prices rose, it grew fast. Russia passed Turkey in 2001, Australia in 2005, India in 2006, and South Korea and Mexico in 2007."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it passed Spain and Canada, for fifth. From 1999 to 2008, its economy grew more than eight times in dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it fell by more than a quarter, and Russia dropped to eighth."
+        },
+        {
+          "year": 2011,
+          "text": "It climbed back. In 2012, it passed Italy for fourth, its place of 1988, and in 2013 it reached about two point three trillion dollars."
+        },
+        {
+          "year": 2014,
+          "text": "Then oil prices and the ruble fell. In 2015, Russia's economy shrank by about a third in dollars, and it was eighth every year until 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, it fell by more than a tenth, but Brazil fell further, and Russia was seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its economy grew by a quarter in dollars, and it passed Canada, Italy and South Korea, for fourth. In 2023, it fell by about a tenth, back to seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia's economy is about two point six trillion dollars, fourth of twelve, just ahead of Italy, and almost two thirds of Britain's, first."
+        },
+        {
+          "year": null,
+          "text": "That is about four and a half times its 1988 size in dollars. No other economy here fell by a quarter or more in as many years."
+        },
+        {
+          "year": null,
+          "text": "Next, what that means per person."
+        }
+      ]
+    },
+    {
+      "title": "Russia's Income Per Person, 1988 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1988,
+      "last_year": 2025,
+      "countries": [
+        "ARG",
+        "BGR",
+        "CHL",
+        "CRI",
+        "KAZ",
+        "MUS",
+        "OMN",
+        "PAN",
+        "RUS",
+        "SRB",
+        "TTO",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Russia from 1988, Kazakhstan 1990, Serbia 1995",
+      "lines": [
+        {
+          "year": 1988,
+          "text": "In 1988, Russia's income per person was about three thousand eight hundred dollars, third of the ten countries with data, behind Oman and Argentina."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Russia on this measure today. Kazakhstan, also once part of the Soviet Union, appears from 1990, and Serbia from 1995."
+        },
+        {
+          "year": 1992,
+          "text": "Through the 1990s, Russia's figure fell in dollars. Chile, Panama, Turkey and Mauritius passed it in 1992 and 1993."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998 and 1999, it fell by more than half. By 1999, Russia was eleventh of twelve, at about one thousand three hundred dollars, about a third of its 1988 figure."
+        },
+        {
+          "year": 2000,
+          "text": "Then it rose fast, almost nine times in dollars from 1999 to 2008."
+        },
+        {
+          "year": 2005,
+          "text": "Russia passed Argentina, Panama and Costa Rica in 2005, and Turkey and Chile in 2008, for third."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its figure fell by more than a quarter, and it dropped to fifth."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it passed Chile for third again, and in 2013 it reached almost sixteen thousand dollars, behind only Oman and Trinidad and Tobago."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by about a third in dollars, and six countries passed Russia in one year. It was tenth."
+        },
+        {
+          "year": 2018,
+          "text": "It climbed slowly, to eighth in 2018 and seventh in 2019."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure grew by about a quarter, and Russia passed Chile, Bulgaria and Costa Rica, for fourth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it fell by about a tenth, and four countries moved back ahead."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia's income per person is about seventeen thousand five hundred dollars, eighth of twelve, and more than four and a half times its 1988 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Bulgaria, which had about two thirds of Russia's figure in 1988, now leads this chart for the first time, at about twenty thousand four hundred dollars."
+        },
+        {
+          "year": null,
+          "text": "Next, Russia's people."
+        }
+      ]
+    },
+    {
+      "title": "Russia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "COD",
+        "EGY",
+        "ETH",
+        "IRN",
+        "JPN",
+        "MEX",
+        "NGA",
+        "PHL",
+        "RUS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Russia had about one hundred and twenty million people, first of these twelve, and almost twenty seven million more than Japan, second."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Nigeria and Brazil to Vietnam and Iran."
+        },
+        {
+          "year": 1961,
+          "text": "From the mid 1960s, Russia grew by less than one percent a year, while ten of the others grew by more than two percent a year."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Russia had about one hundred and thirty nine million people. Brazil, third in 1960, was now second, with about one hundred and twenty one million."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Brazil passed Russia for first place. Russia had led this chart for thirty years."
+        },
+        {
+          "year": 1992,
+          "text": "Russia's population peaked in 1992, at about one hundred and forty eight and a half million, and it fell every year from 1993 to 2008."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Nigeria and Bangladesh both passed Russia, and it dropped to fourth, where it has stayed."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009, it grew again for eleven years, to about one hundred and forty five and a half million in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "Since 2020, it has fallen every year."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia has about one hundred and forty three and a half million people, fourth of twelve, and about a fifth more than in 1960."
+        },
+        {
+          "year": null,
+          "text": "That is the slowest growth here. Japan, next, grew by about a third. In 2025, only Russia and Japan shrank."
+        },
+        {
+          "year": null,
+          "text": "Nigeria, with less than two fifths of Russia's population in 1960, now has about two hundred and thirty eight million people, and leads."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Russia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BLR",
+        "DOM",
+        "GTM",
+        "HND",
+        "MUS",
+        "PRK",
+        "PRY",
+        "RUS",
+        "SYR",
+        "TTO",
+        "UZB",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Russia could expect about sixty seven and a half years, second of these twelve, behind Belarus, and almost twenty two years more than in Guatemala, last."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Russia's figure today."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s and 1970s, Russia's figure barely moved, while most others here rose fast."
+        },
+        {
+          "year": 1977,
+          "text": "Venezuela passed Russia in 1977, and North Korea in 1980."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Russia's figure was about sixty seven and a quarter, lower than in 1960, and Mauritius and Syria moved ahead too."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, it jumped by one and a half years, and Russia moved back up to fourth."
+        },
+        {
+          "year": 1991,
+          "text": "Then it fell. From 1991 to 1994, Russia's figure dropped by four years, to about sixty four and a half, and it was eleventh."
+        },
+        {
+          "year": 1999,
+          "text": "After a short recovery, it fell again from 1999. In 2003, Russia was last of the twelve, at about sixty five, and it stayed last until 2011."
+        },
+        {
+          "year": 2006,
+          "text": "From 2005 to 2019, Russia's figure rose by about seven and a half years, more than any other country here."
+        },
+        {
+          "year": 2012,
+          "text": "It passed Syria in 2012, and by 2019 it was fifth, at about seventy three."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, it fell by more than three years."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by more than two and a half years, and by 2023 Russia was seventh."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Russia can expect about seventy three and a half years, seventh of twelve, and less than a year behind Belarus, first."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Russia has gained about six years. Only Belarus gained less. Guatemala, last in 1960, gained almost twenty seven."
+        },
+        {
+          "year": null,
+          "text": "In 1960, first and last were about twenty three and a half years apart. Now the gap is under two. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Russia's Exports, 1994 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1994,
+      "last_year": 2024,
+      "countries": [
+        "AUS",
+        "BEL",
+        "BRA",
+        "IDN",
+        "MYS",
+        "POL",
+        "RUS",
+        "SAU",
+        "SWE",
+        "THA",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 1994, as Russia's earlier figures swing with the ruble. Poland from 1995",
+      "lines": [
+        {
+          "year": 1994,
+          "text": "In 1994, Russia sold about one hundred and ten billion dollars of goods and services abroad, second of eleven, and about three quarters as much as Belgium, first."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Russia in exports today. Its figures before 1994 swing wildly with the ruble, so the race starts here."
+        },
+        {
+          "year": 1996,
+          "text": "Sweden passed Russia in 1996."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, its exports fell by about a sixth, and in 1999 Malaysia passed it too. Russia was fourth, at about eighty five billion dollars."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, its exports grew by more than a third, and Russia was second again."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002 to 2008, as oil prices rose, they grew more than four times in dollars."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Russia passed Belgium for first, and it led every year until 2015."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its exports were about five hundred and twenty billion dollars, about a quarter more than Belgium's."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015 and 2016, as oil prices fell, they dropped by about two fifths, and Belgium took first place in 2016."
+        },
+        {
+          "year": 2018,
+          "text": "Russia led again in 2018 and 2019, and in 2021 and 2022."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its exports reached about six hundred and thirty five billion dollars, its highest so far, about fourteen percent more than Belgium's."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, they fell by more than a quarter, and Belgium and Poland moved ahead."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia sells about four hundred and seventy eight billion dollars abroad, third of twelve, a fraction of a percent behind Poland, and more than four times its 1994 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Poland's exports have grown almost fifteen times since 1995. Vietnam's have grown more than sixty times."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Russia started near the top in every one. Today it is third in exports, fourth in the economy and in people, seventh in life expectancy, and eighth in income per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Russia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Russia's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Russia is compared with the eleven countries closest to it on that measure. Where it started, who passed it and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Russia with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1988 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, and Russia's own series starts in 1988; in the income race, Kazakhstan appears from 1990 and Serbia from 1995. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1994 to 2024, not adjusted for inflation; the race starts in 1994 because Russia's figures for 1989 to 1993 swing with the ruble; Poland appears from 1995.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Russia",
+      "Russia economy",
+      "Russia GDP history",
+      "Russia GDP per capita",
+      "Russia population",
+      "Russia life expectancy",
+      "Russia exports",
+      "Russia vs Brazil",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

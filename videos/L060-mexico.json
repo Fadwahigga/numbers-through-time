@@ -1,0 +1,450 @@
+{
+  "slug": "L060-mexico",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-02-12T14:00:00Z",
+  "segments": [
+    {
+      "title": "Mexico and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "BRA",
+        "CAN",
+        "ESP",
+        "IDN",
+        "ITA",
+        "KOR",
+        "MEX",
+        "NLD",
+        "RUS",
+        "SAU",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Indonesia from 1967. No data for the Soviet Union; Russia appears from 1988",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Mexico in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Mexico on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Mexico's economy was about thirteen billion dollars, sixth of the ten countries on this chart, and less than a third the size of Italy's, first."
+        },
+        {
+          "year": null,
+          "text": "Indonesia's figures begin in 1967. There is no Soviet Union series, so Russia appears only from 1988."
+        },
+        {
+          "year": 1961,
+          "text": "Spain passed Mexico in 1961, and Mexico was seventh every year until 1979."
+        },
+        {
+          "year": 1978,
+          "text": "Then came the oil boom. From 1977 to 1981, Mexico's economy more than tripled in dollars."
+        },
+        {
+          "year": 1980,
+          "text": "It passed the Netherlands and Australia in 1980, and Brazil and Spain in 1981, for third, behind Italy and Canada."
+        },
+        {
+          "year": 1982,
+          "text": "Then came the debt crisis. In 1982, its economy fell by about thirty percent in dollars, and Mexico dropped to sixth."
+        },
+        {
+          "year": 1986,
+          "text": "It fell by almost a third again in 1986, and by 1988 Mexico was ninth of twelve."
+        },
+        {
+          "year": 1993,
+          "text": "By the World Bank's figures, its economy jumped by almost half in dollars in 1993, and Mexico was third again."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, in the peso crisis, it fell by almost a third, and Mexico dropped to eighth."
+        },
+        {
+          "year": 1997,
+          "text": "Then it climbed every year: sixth in 1997, fifth in 1998, fourth in 1999, and third in 2000."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Mexico passed Canada for second, its best place, behind only Italy. It held second in 2002."
+        },
+        {
+          "year": 2003,
+          "text": "Then others grew faster. Spain and Canada moved ahead in 2003, South Korea in 2004, Brazil in 2006, and Russia in 2007."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Mexico's economy fell by almost a fifth in dollars. It was eighth in every year but one from 2010 to 2021."
+        },
+        {
+          "year": 2022,
+          "text": "Then it moved up, past Spain in 2022, and Australia in 2023, for sixth. In 2023 alone, it grew by more than a fifth in dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mexico's economy is about one point eight trillion dollars, seventh of twelve, and about one hundred and forty times its 1960 size in dollars."
+        },
+        {
+          "year": null,
+          "text": "It barely grew in dollars in 2025, the least here, and Spain moved ahead. Mexico and South Korea have swapped places seven times since 1987. Today South Korea is about two and a half percent ahead."
+        },
+        {
+          "year": null,
+          "text": "Next, what that means for each person."
+        }
+      ]
+    },
+    {
+      "title": "Mexico's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "ARG",
+        "CHL",
+        "CHN",
+        "DOM",
+        "KAZ",
+        "MEX",
+        "MKD",
+        "MUS",
+        "MYS",
+        "RUS",
+        "SRB"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Albania from 1980, Russia 1988, Kazakhstan, North Macedonia 1990, Serbia 1995",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Mexico's income per person was about three hundred and fifty five dollars, third of the seven countries with data, behind Argentina and Chile."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Mexico on this measure today. Albania appears from 1980, Russia from 1988, Kazakhstan and North Macedonia from 1990, and Serbia from 1995."
+        },
+        {
+          "year": 1961,
+          "text": "China, last here in 1960, had about ninety dollars per person, about a quarter of Mexico's figure."
+        },
+        {
+          "year": 1975,
+          "text": "Mexico passed Chile in 1975, for second."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, during the oil boom, its figure grew by about half in dollars, and Mexico passed Argentina for first. In 1981, it reached about three thousand eight hundred dollars."
+        },
+        {
+          "year": 1982,
+          "text": "Then came the debt crisis. By 1983, its figure had fallen by more than two fifths in dollars, and Argentina led again."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, it fell by about a third, and Mexico was third. It was back to second from 1991 to 1994."
+        },
+        {
+          "year": 1995,
+          "text": "In the 1995 peso crisis, it fell by about a third again, and Mexico dropped to fourth."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Mexico passed Argentina, and it led this chart every year until 2006."
+        },
+        {
+          "year": 2007,
+          "text": "Chile passed it in 2007, and Russia in 2008. In 2009, Mexico's figure fell by a fifth in dollars."
+        },
+        {
+          "year": 2011,
+          "text": "By 2011, Mexico was fifth. China passed it in 2018, and again in 2020."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Mexico's figure fell by about a seventh, and it was sixth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it grew by about a fifth in dollars, and Mexico passed China and Malaysia, for fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Serbia, Argentina and Mauritius moved ahead. Mexico's income per person is about thirteen thousand nine hundred dollars, seventh of twelve, about thirty nine times its 1960 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "China, eighth, is less than fifty dollars behind. Its figure has grown more than one hundred and fifty times since 1960."
+        },
+        {
+          "year": null,
+          "text": "Next, Mexico's people."
+        }
+      ]
+    },
+    {
+      "title": "Mexico's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COD",
+        "DEU",
+        "EGY",
+        "ETH",
+        "IRN",
+        "JPN",
+        "MEX",
+        "PHL",
+        "RUS",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Mexico had about thirty seven million people, fifth of these twelve, and about half as many as Germany."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Bangladesh and Russia to Turkey and Germany."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Mexico grew by more than three percent a year, the fastest here."
+        },
+        {
+          "year": 1976,
+          "text": "Mexico was fifth every year from 1960 to 1986, while Germany, just above it, barely changed."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, it passed Germany for fourth."
+        },
+        {
+          "year": 1990,
+          "text": "Its growth slowed, to under two percent a year by the 1990s, and to about one percent by 2016."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Mexico passed Japan for third. In 1960, Japan had about two and a half times as many people."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Ethiopia passed Mexico, and it was fourth again."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mexico has about one hundred and thirty two million people, fourth of twelve, and about three and a half times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "It has added about ninety five million people since 1960, more than Germany's whole population today."
+        },
+        {
+          "year": null,
+          "text": "Germany, third in 1960, is now last of the twelve."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Mexico's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AZE",
+        "BGD",
+        "BGR",
+        "BRA",
+        "GEO",
+        "KAZ",
+        "MAR",
+        "MEX",
+        "NIC",
+        "SRB",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Mexico could expect about fifty three and a half years, seventh of these twelve, and almost sixteen years less than in Ukraine, first."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Mexico's figure today."
+        },
+        {
+          "year": 1961,
+          "text": "For four decades, Mexico's figure rose by almost half a year a year, on average."
+        },
+        {
+          "year": 1974,
+          "text": "It passed Kazakhstan in 1974, and Vietnam and Georgia in 1990, for fourth."
+        },
+        {
+          "year": 1992,
+          "text": "Then it passed Ukraine in 1992, Bulgaria in 1996, and Serbia in 1999, for second."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Mexico passed Vietnam for first place, at about seventy three. It led every year until 2007."
+        },
+        {
+          "year": 2008,
+          "text": "Then its figure stalled. Serbia passed Mexico in 2008, Brazil in 2010, and Bulgaria in 2011."
+        },
+        {
+          "year": 2012,
+          "text": "From 2007 to 2019, Mexico gained less than a year, the smallest gain here. It was fourth from 2011 to 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Mexico's figure fell by about four years in one year, and it dropped from fourth to eleventh."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it fell again, and Mexico was last. From 2019 to 2021, it lost almost four and three quarter years, the most here."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by more than four years, and in 2023 Mexico was fifth again."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Mexico can expect about seventy five and a quarter years, fifth of twelve, and less than a year behind Brazil, first."
+        },
+        {
+          "year": null,
+          "text": "Mexico has gained almost twenty two years since 1960. Morocco, last in 1960, gained almost thirty four. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Mexico's Exports, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BEL",
+        "CAN",
+        "CHE",
+        "ESP",
+        "HKG",
+        "IND",
+        "IRL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "MEX"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. UAE from 2001. Ends in 2024, the last year with data for all twelve",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Mexico sold less than three billion dollars of goods and services abroad, eighth of the eleven countries here, and about an eighth as much as Japan, first."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Mexico in exports today. The UAE appears from 2001."
+        },
+        {
+          "year": 1976,
+          "text": "South Korea passed Mexico in 1976. In 1979 and 1980, during the oil boom, Mexico's exports grew by about two fifths each year, and it moved back ahead."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, it passed Hong Kong for seventh."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, its exports fell by about a fifth, and Mexico was ninth, where it stayed until 1998."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Mexico's trade agreement with the United States and Canada took effect. From 1993 to 2000, its exports almost tripled in dollars."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, it passed Belgium and Spain, for sixth, its best place, at about one hundred and eighty billion dollars."
+        },
+        {
+          "year": 2001,
+          "text": "Then others grew faster. Spain moved back ahead in 2001, and Belgium in 2002."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Mexico's exports fell by a fifth, and it was tenth every year from 2009 to 2013."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, it had climbed to eighth, at about five hundred billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "Its exports fell by an eighth in 2020, then grew by more than two fifths in 2021 and 2022 together."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mexico sells about six hundred and eighty billion dollars abroad, ninth of twelve, and almost two hundred and fifty times its 1970 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "That is about thirty seven percent of its economy."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Mexico led two for a time: income per person, in the early 1980s and 2000s, and life expectancy, from 2003 to 2007."
+        },
+        {
+          "year": null,
+          "text": "Today it is fourth in people, fifth in life expectancy, seventh in the economy and in income per person, and ninth in exports."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Mexico vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Mexico's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Mexico is compared with the eleven countries closest to it on that measure. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Mexico with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; Indonesia from 1967; in the income race, Albania appears from 1980, Kazakhstan and North Macedonia from 1990, and Serbia from 1995. Mexico's GDP series rises sharply in 1993 in the World Bank data. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; UAE from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Mexico",
+      "Mexico economy",
+      "Mexico GDP history",
+      "Mexico GDP per capita",
+      "Mexico vs South Korea",
+      "Mexico population",
+      "Mexico life expectancy",
+      "Mexico exports",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
