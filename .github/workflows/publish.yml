@@ -1,11 +1,13 @@
 name: Publish
 
-# Once a day: render every video whose publish_at is within the next 40 hours and upload it as a
-# scheduled video, so YouTube itself publishes it at the exact minute. Late or missed runs are
-# covered by the window; a publish_at already past uploads public at once.
+# Every 4 hours: render every video whose publish_at is within the next 40 hours and upload it as
+# a scheduled video, so YouTube itself publishes it at the exact minute. GitHub's scheduler skips
+# or delays runs (the first daily run never started), so several runs a day plus the 40-hour window
+# make a missed run harmless; a run with nothing due ends in seconds. A publish_at already past
+# uploads public at once.
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "17 */4 * * *"
   workflow_dispatch:
     inputs:
       hours:
