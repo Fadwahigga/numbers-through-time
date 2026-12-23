@@ -1,0 +1,70 @@
+{
+  "slug": "350-mobile100-southasia",
+  "format": "short",
+  "title": "Most Phones Per Person in South Asia, 2003 to 2024",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 2003,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS.P2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2003,
+      "text": "In 2003, mobile phones were still rare in most of South Asia. The Maldives led with about twenty two subscriptions for every hundred people. India had three."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, Pakistan moved into third place, ahead of India."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, the Maldives passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2016,
+      "text": "The Maldives peaked in 2017, at about one hundred and ninety six, as Nepal took second place."
+    },
+    {
+      "year": 2021,
+      "text": "Sri Lanka led in 2022 and 2023, and the Maldives took first place back in 2024, at about one hundred and forty eight."
+    },
+    {
+      "year": null,
+      "text": "India and Pakistan still have fewer subscriptions than people, about four for every five."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-22T09:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in South Asia, 2003 to 2024 #shorts",
+    "description": "Which South Asian countries have the most mobile phone subscriptions per person? From 2003, when mobile phones were still rare, to 2024: the Maldives' long lead.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. The video starts in 2003, when only the Maldives and Sri Lanka had more than five subscriptions for every hundred people. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "South Asia",
+      "Maldives",
+      "Sri Lanka",
+      "Nepal",
+      "India",
+      "Pakistan",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

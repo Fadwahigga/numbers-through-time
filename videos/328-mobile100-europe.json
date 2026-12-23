@@ -1,0 +1,99 @@
+{
+  "slug": "328-mobile100-europe",
+  "format": "short",
+  "title": "Most Phones Per Person in Europe, 1990 to 2024",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS.P2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the Nordic countries led Europe. Sweden had about five mobile subscriptions for every hundred people."
+    },
+    {
+      "year": 1991,
+      "text": "Sweden and Finland swapped first place three times in the 1990s."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Luxembourg passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2004,
+      "text": "Lithuania jumped to first in 2005, and led three times in four years."
+    },
+    {
+      "year": 2008,
+      "text": "Russia first led in 2009, and it has been first every year since 2014."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Russia has about one hundred and eighty six subscriptions per hundred people, and Estonia about one hundred and fifty one."
+    },
+    {
+      "year": null,
+      "text": "Of the Nordic leaders of 1990, only Sweden is still in the top ten."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-16T17:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in Europe, 1990 to 2024 #shorts",
+    "description": "Which European countries have the most mobile phone subscriptions per person? From 1990 to 2024: the Nordic start, then Luxembourg, Lithuania and Russia.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Europe",
+      "Russia",
+      "Sweden",
+      "Finland",
+      "Luxembourg",
+      "Lithuania",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

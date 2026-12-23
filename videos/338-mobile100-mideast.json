@@ -1,0 +1,81 @@
+{
+  "slug": "338-mobile100-mideast",
+  "format": "short",
+  "title": "Most Phones Per Person in the Middle East, 1993 to 2024",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1993,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS.P2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1993,
+      "text": "In 1993, Kuwait led the Middle East with about four mobile subscriptions for every hundred people, ahead of the UAE and Bahrain."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, Israel took first place, and kept it for twelve years."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Israel passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2006,
+      "text": "Then the Gulf took over. Saudi Arabia led from 2008 to 2012, passing two hundred in 2010."
+    },
+    {
+      "year": 2013,
+      "text": "Since 2015, the UAE has been first every year."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, the UAE has about two hundred and three subscriptions per hundred people. Israel is second, at about one hundred and seventy seven."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia, first for five years, is now fifth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-19T09:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in the Middle East, 1993 to 2024 #shorts",
+    "description": "Which Middle Eastern countries have the most mobile phone subscriptions per person? From 1993 to 2024: Kuwait, then Israel's long lead, then the Gulf.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. The video starts in 1993, when most of the region had less than one subscription for every hundred people. Lebanon has no figures after 2022 and Yemen none after 2023. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Middle East",
+      "UAE",
+      "Israel",
+      "Saudi Arabia",
+      "Kuwait",
+      "Gulf",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "302-mobile100-world",
+  "format": "short",
+  "title": "Most Phones Per Person, 1990 to 2022",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1990,
+  "last_year": 2022,
+  "top_n": 10,
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.CEL.SETS.P2). Places over 1 million people. Ends in 2022: later years miss many countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Sweden led with about five mobile subscriptions for every hundred people, just ahead of Finland and Norway."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, Hong Kong took first place, at about sixty five."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Hong Kong and Israel passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2004,
+      "text": "Lithuania led in 2005 and 2006, and Saudi Arabia in 2009 and 2010."
+    },
+    {
+      "year": 2010,
+      "text": "Since 2011, Hong Kong has been first every year, passing three hundred in 2021."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Hong Kong has about two hundred and ninety. The UAE and Libya follow, both just under two hundred."
+    },
+    {
+      "year": null,
+      "text": "Of the top ten in 1990, only Hong Kong and the UAE are still there."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-10T09:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person, 1990 to 2022 #shorts",
+    "description": "Which places have the most mobile phone subscriptions per person? From 1990 to 2022, for countries and territories with more than 1 million people: the Nordic start, then Hong Kong's long lead.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. Only places with more than 1 million people are shown, so very small states and territories are left out. The video ends in 2022 because later years are missing many countries, Libya among them. Libya has no figure for 2018.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "SIM cards",
+      "Hong Kong",
+      "UAE",
+      "Sweden",
+      "Finland",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

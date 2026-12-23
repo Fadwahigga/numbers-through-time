@@ -1,0 +1,84 @@
+{
+  "slug": "313-mobile100-asia",
+  "format": "short",
+  "title": "Most Phones Per Person in Asia, 1995 to 2023",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1995,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS.P2). Ends in 2023: Japan has no 2024 figure",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Hong Kong led Asia with about thirteen mobile subscriptions for every hundred people. Japan and Singapore had about nine."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, South Korea moved into second place, at about fifty."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Hong Kong passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2011,
+      "text": "Kazakhstan was second from 2012 to 2014, and Thailand from 2016 to 2022."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Hong Kong has about three hundred and twenty subscriptions per hundred people. Japan is second, at about one hundred and seventy eight."
+    },
+    {
+      "year": null,
+      "text": "China, with more subscriptions than any other country, is tenth per person, at about one hundred and twenty eight."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-12T21:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in Asia, 1995 to 2023 #shorts",
+    "description": "Which places in Asia have the most mobile phone subscriptions per person? From 1995, when mobile phones were still rare, to 2023: Hong Kong first every year.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. The video starts in 1995, when most of the region had less than one subscription for every hundred people, and ends in 2023 because Japan has no figure for 2024. Places: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Asia",
+      "Hong Kong",
+      "Japan",
+      "Thailand",
+      "Kazakhstan",
+      "China",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

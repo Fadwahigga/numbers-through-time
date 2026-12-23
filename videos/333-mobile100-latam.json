@@ -1,0 +1,66 @@
+{
+  "slug": "333-mobile100-latam",
+  "format": "short",
+  "title": "Most Phones Per Person in Latin America, 1998 to 2023",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1998,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.CEL.SETS.P2). Over 1 million people. Ends in 2023: later years miss several countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1998,
+      "text": "In 1998, Puerto Rico led Latin America with about fifteen mobile subscriptions for every hundred people. Venezuela was next, at about eight and a half."
+    },
+    {
+      "year": 2001,
+      "text": "Jamaica took first place in 2002 and kept it for four years."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, Trinidad and Tobago passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2008,
+      "text": "Panama led from 2009 to 2014, then Costa Rica until 2018."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, El Salvador took first place."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, El Salvador has about one hundred and eighty subscriptions per hundred people, and Colombia about one hundred and sixty seven."
+    },
+    {
+      "year": null,
+      "text": "Puerto Rico, first until 2001, is now tenth, at about one hundred and twenty five."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-17T21:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in Latin America, 1998 to 2023 #shorts",
+    "description": "Which places in Latin America and the Caribbean have the most mobile phone subscriptions per person? From 1998, when mobile phones were still rare, to 2023: Puerto Rico, Panama, Costa Rica and El Salvador.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. Places in the World Bank's Latin America and Caribbean region with more than 1 million people. The video starts in 1998, when most of the region had fewer than ten subscriptions for every hundred people, and ends in 2023 because Paraguay has no figure for 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Latin America",
+      "Caribbean",
+      "El Salvador",
+      "Panama",
+      "Costa Rica",
+      "Puerto Rico",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "322-mobile100-africa",
+  "format": "short",
+  "title": "Most Phones Per Person in Africa, 1999 to 2022",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1999,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.CEL.SETS.P2). Countries over 1 million people. Ends in 2022: later years miss Libya and others",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1999,
+      "text": "In 1999, South Africa led Africa with about eleven mobile subscriptions for every hundred people, ahead of Mauritius and Botswana."
+    },
+    {
+      "year": 2002,
+      "text": "Mauritius took first place in 2003, and South Africa took it back in 2005."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Libya jumped to first, at about one hundred and eighteen: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2013,
+      "text": "Botswana led from 2014 to 2016, then South Africa for two years."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Libya was first again."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Libya has about one hundred and ninety three subscriptions per hundred people, and Botswana about one hundred and seventy eight."
+    },
+    {
+      "year": null,
+      "text": "Ivory Coast went from about three in 2000 to about one hundred and sixty, now fourth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-15T09:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in Africa, 1999 to 2022 #shorts",
+    "description": "Which African countries have the most mobile phone subscriptions per person? From 1999, when mobile phones were still rare, to 2022: South Africa, Libya and Botswana trade the lead.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. Only countries with more than 1 million people are shown. The video starts in 1999, when the leader had about eleven subscriptions for every hundred people, and ends in 2022 because later years are missing several countries, Libya among them. Libya has no figure for 2018. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Africa",
+      "Libya",
+      "Botswana",
+      "South Africa",
+      "Mauritius",
+      "Ivory Coast",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

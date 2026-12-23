@@ -1,0 +1,77 @@
+{
+  "slug": "348-mobile100-seasia",
+  "format": "short",
+  "title": "Most Phones Per Person in Southeast Asia, 1993 to 2024",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1993,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS.P2). Timor-Leste from 2003",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1993,
+      "text": "In 1993, Singapore led Southeast Asia with about five mobile subscriptions for every hundred people. Brunei had about three."
+    },
+    {
+      "year": 1994,
+      "text": "Brunei led in 1995 and 1996, then Singapore pulled ahead."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, Singapore passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2014,
+      "text": "Myanmar entered the top ten in 2015, and by 2019 it was third, at about one hundred and fifty six."
+    },
+    {
+      "year": 2016,
+      "text": "Thailand led from 2016 to 2022."
+    },
+    {
+      "year": 2022,
+      "text": "Singapore took first place back in 2023. In 2024 it has about one hundred and seventy two per hundred people, Thailand about one hundred and sixty one."
+    },
+    {
+      "year": null,
+      "text": "The Philippines, fourth in 2019, is now ninth, at about one hundred and fifteen."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-21T17:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in Southeast Asia, 1993 to 2024 #shorts",
+    "description": "Which Southeast Asian countries have the most mobile phone subscriptions per person? From 1993 to 2024: Singapore and Brunei, then Thailand, and Myanmar's fast rise.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. The video starts in 1993, when most of the region had less than one subscription for every hundred people. Timor-Leste has figures from 2003, and Laos none for 2024. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Southeast Asia",
+      "Singapore",
+      "Thailand",
+      "Myanmar",
+      "Brunei",
+      "ASEAN",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

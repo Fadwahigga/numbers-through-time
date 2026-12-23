@@ -1,0 +1,72 @@
+{
+  "slug": "343-mobile100-gulf",
+  "format": "short",
+  "title": "Most Phones Per Person in the Gulf, 1995 to 2024",
+  "subtitle": "Mobile subscriptions per 100 people",
+  "indicator": "IT.CEL.SETS.P2",
+  "unit": "decimal",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS.P2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Kuwait led the Gulf with about seven mobile subscriptions for every hundred people. In Saudi Arabia, it was about one per thousand."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, the UAE took first place."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, the UAE passed one hundred: more subscriptions than people, since many people have more than one SIM card."
+    },
+    {
+      "year": 2007,
+      "text": "Saudi Arabia climbed quickly, and led from 2008 to 2012, passing two hundred in 2010."
+    },
+    {
+      "year": 2013,
+      "text": "Kuwait led for one year, in 2014. Since 2015, the UAE has been first every year."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, the UAE has about two hundred and three subscriptions per hundred people. Oman has the fewest, about one hundred and twenty one."
+    },
+    {
+      "year": null,
+      "text": "Kuwait has been second every year since 2017."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-20T13:00:00Z",
+  "youtube": {
+    "title": "Most Phones Per Person in the Gulf, 1995 to 2024 #shorts",
+    "description": "Which Gulf countries have the most mobile phone subscriptions per person? From 1995 to 2024: Kuwait first, then the UAE and Saudi Arabia.\n\nData: World Bank, Mobile cellular subscriptions (per 100 people) (IT.CEL.SETS.P2). Counts subscriptions (SIM cards), so a value over 100 means more subscriptions than people. The video starts in 1995, when every Gulf country had fewer than ten subscriptions for every hundred people. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "mobile phones",
+      "mobile subscriptions per person",
+      "Gulf",
+      "UAE",
+      "Saudi Arabia",
+      "Kuwait",
+      "Oman",
+      "GCC",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
