@@ -1,0 +1,62 @@
+{
+  "slug": "404-govspend-world",
+  "format": "short",
+  "title": "The Biggest Government Spending, 1970 to 2024",
+  "subtitle": "What governments spend on services and staff",
+  "indicator": "NE.CON.GOVT.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (NE.CON.GOVT.CD). Not adjusted for inflation. No Soviet Union; Russia from 1988",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States government spent about one hundred and ninety billion dollars on services and staff, more than the next fourteen countries combined."
+    },
+    {
+      "year": 1979,
+      "text": "In 1981, Japan passed Germany for second place, and held it for thirty one years."
+    },
+    {
+      "year": 1986,
+      "text": "The data has no Soviet Union. Russia appears in 1988, in eighth place."
+    },
+    {
+      "year": 2006,
+      "text": "China climbed fast, passing France and the United Kingdom in 2008, Germany in 2009 and Japan in 2012."
+    },
+    {
+      "year": 2021,
+      "text": "As the yen weakened, Japan fell in dollars, and Germany passed it in 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, the United States spent about four trillion dollars, and China about three point one trillion."
+    },
+    {
+      "year": null,
+      "text": "In dollars of each year, America's spending is about twenty times its 1970 level, and China's about three hundred times."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-04T17:00:00Z",
+  "youtube": {
+    "title": "The Biggest Government Spending, 1970 to 2024 #shorts",
+    "description": "The countries whose governments spend the most on services and staff, from 1970 to 2024: the United States far ahead, and China's climb to second.\n\nData: World Bank, General government final consumption expenditure (current US$) (NE.CON.GOVT.CD). General government spending on goods and services, including the pay of public employees; not transfers or investment. In US dollars of each year, not adjusted for inflation. No series for the Soviet Union; Russia appears from 1988.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "government spending",
+      "public spending",
+      "government consumption",
+      "United States",
+      "China",
+      "Japan",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "432-farmland-africa",
+  "format": "short",
+  "title": "The Most Farmland in Africa, 1993 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1993,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (AG.LND.ARBL.HA). Starts 1993, the first year for Ethiopia; Sudan from 2012, after South Sudan's independence",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1993,
+      "text": "In 1993, Nigeria had the most farmland in Africa, about thirty million hectares, more than twice as much as South Africa."
+    },
+    {
+      "year": null,
+      "text": "Ethiopia's series starts in 1993, the year Eritrea became independent, so the race starts there."
+    },
+    {
+      "year": 2003,
+      "text": "Ethiopia's farmland grew from about ten million hectares to sixteen million, and it passed South Africa in 2006."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, South Sudan became independent. Sudan's own series starts in 2012, straight into second place."
+    },
+    {
+      "year": 2014,
+      "text": "South Africa's farmland shrank to about twelve million hectares, and it fell to seventh."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Nigeria has about thirty seven million hectares, far ahead of Sudan with twenty one million."
+    },
+    {
+      "year": null,
+      "text": "About one hectare in every seven of the farmland in this race is in Nigeria."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-11T17:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in Africa, 1993 to 2023 #shorts",
+    "description": "Which African countries have the most farmland? Arable land from 1993 to 2023: Nigeria far ahead every year.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. Starts in 1993, the first year with figures for Ethiopia after Eritrea's independence. Sudan's series starts in 2012, after South Sudan's independence in 2011. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "Africa",
+      "Nigeria",
+      "Ethiopia",
+      "Sudan",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

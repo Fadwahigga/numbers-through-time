@@ -1,0 +1,71 @@
+{
+  "slug": "470-methane-gulf",
+  "format": "short",
+  "title": "The Biggest Methane Emitters in the Gulf, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Kuwait emitted the most methane in the Gulf, about forty million tons of CO2 equivalent, ahead of Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "Bahrain was third, though last on carbon dioxide alone: more than four fifths of its total was methane."
+    },
+    {
+      "year": 1972,
+      "text": "In 1973, Saudi Arabia took first place, and it has held it every year since."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, after the Iraqi invasion, Kuwait's methane fell to about seven million tons, and it dropped to last place for a year."
+    },
+    {
+      "year": 1992,
+      "text": "By 1993, Kuwait was second again, where it has stayed."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia emits about one hundred and thirteen million tons of methane, almost three times Kuwait."
+    },
+    {
+      "year": null,
+      "text": "Gulf methane is now more than twice its 1970 level, but only about a sixth of the region's greenhouse gases."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-21T09:00:00Z",
+  "youtube": {
+    "title": "The Biggest Methane Emitters in the Gulf, 1970 to 2024 #shorts",
+    "description": "Which Gulf countries emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: Kuwait first in 1970, Saudi Arabia first every year since 1973, and Kuwait's drop in 1991.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "Gulf",
+      "Saudi Arabia",
+      "Kuwait",
+      "Bahrain",
+      "UAE",
+      "greenhouse gases",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

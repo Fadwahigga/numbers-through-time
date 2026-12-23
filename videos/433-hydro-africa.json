@@ -1,0 +1,122 @@
+{
+  "slug": "433-hydro-africa",
+  "format": "short",
+  "title": "Most Hydropower in Africa, 2000 to 2021",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "STP"
+  ],
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). 2000 to 2021, the years most countries have data. Sao Tome and Principe left out (92% to 9% in a year)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, ten African countries made at least ninety seven percent of their electricity from water power, led by DR Congo and Lesotho."
+    },
+    {
+      "year": 2002,
+      "text": "Congo was at one hundred percent in 2002. By 2021, it was down to twenty nine."
+    },
+    {
+      "year": 2005,
+      "text": "Uganda fell from ninety four percent in 2005 to fifty four in 2010, then climbed back to eighty eight."
+    },
+    {
+      "year": 2010,
+      "text": "Sierra Leone jumped from thirty five percent in 2009 to eighty seven in 2010."
+    },
+    {
+      "year": 2014,
+      "text": "Mozambique slid from ninety eight percent in 2014 to eighty in 2017."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Lesotho and DR Congo lead, both above ninety nine percent. Guinea jumps to seventh, at eighty seven."
+    },
+    {
+      "year": null,
+      "text": "Of the ten countries above ninety seven percent in 2000, only those two still were."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-11T21:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in Africa, 2000 to 2021 #shorts",
+    "description": "Which African countries make the largest share of their electricity from water power? In 2000, ten were at 97% or more; by 2021, only Lesotho and DR Congo still were.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. The video covers 2000 to 2021: Lesotho, the Central African Republic, Malawi, Guinea, Sierra Leone and several other countries have no data before 2000 or after 2021. Sao Tome and Principe is left out: its series jumps from 92% in 2013 to 9% in 2014. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "Africa",
+      "Lesotho",
+      "DR Congo",
+      "Uganda",
+      "Mozambique",
+      "Guinea",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

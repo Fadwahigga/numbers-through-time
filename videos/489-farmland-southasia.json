@@ -1,0 +1,69 @@
+{
+  "slug": "489-farmland-southasia",
+  "format": "short",
+  "title": "The Most Farmland in South Asia, 1961 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1961,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (AG.LND.ARBL.HA)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, India had the most farmland in South Asia, about one hundred and fifty six million hectares, five times as much as Pakistan."
+    },
+    {
+      "year": 1975,
+      "text": "India's farmland grew until 1990, to almost one hundred and sixty four million hectares."
+    },
+    {
+      "year": 1995,
+      "text": "Since then it has slowly shrunk, by more than nine million hectares by 2023."
+    },
+    {
+      "year": 2010,
+      "text": "Bangladesh lost farmland too, and Afghanistan passed it for third place in 2013. They swapped places three more times."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, India has about one hundred and fifty four million hectares, still about five times as much as Pakistan."
+    },
+    {
+      "year": null,
+      "text": "That is about three quarters of all the farmland in South Asia."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-25T21:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in South Asia, 1961 to 2023 #shorts",
+    "description": "Which South Asian countries have the most farmland? Arable land from 1961 to 2023: India far ahead every year.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "South Asia",
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

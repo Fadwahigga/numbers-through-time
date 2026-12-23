@@ -1,0 +1,74 @@
+{
+  "slug": "490-hydro-southasia",
+  "format": "short",
+  "title": "Most Hydropower in South Asia, 1990 to 2021",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Bhutan and Afghanistan have data only from 2000 to 2021",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Nepal and Sri Lanka made almost all of their electricity from water power. Pakistan was third, at about forty five percent."
+    },
+    {
+      "year": 1993,
+      "text": "Sri Lanka led in 1993 and 1994. By 2000, it was down to about forty six percent."
+    },
+    {
+      "year": 1999,
+      "text": "Bhutan and Afghanistan join in 2000, when their data starts. Bhutan enters first, at one hundred percent, and stays there."
+    },
+    {
+      "year": 2003,
+      "text": "Afghanistan fell from ninety four percent in 2002 to sixty three in 2004, then recovered."
+    },
+    {
+      "year": 2010,
+      "text": "Pakistan fell from forty five percent in 1990 to twenty in 2021, and India from twenty five to ten."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Bhutan and Nepal are both above ninety nine percent. Afghanistan is third, at seventy two."
+    },
+    {
+      "year": null,
+      "text": "Nepal never dropped below ninety percent in any year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-26T09:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in South Asia, 1990 to 2021 #shorts",
+    "description": "Which South Asian countries make the largest share of their electricity from water power? Bhutan and Nepal stay near 100%, while Sri Lanka, Pakistan and India rely on it less and less from 1990 to 2021.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. Bhutan and Afghanistan have data only from 2000 to 2021, so the video ends in 2021. The Maldives make no hydropower. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "South Asia",
+      "Bhutan",
+      "Nepal",
+      "Sri Lanka",
+      "Afghanistan",
+      "Pakistan",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

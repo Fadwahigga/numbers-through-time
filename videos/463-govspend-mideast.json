@@ -1,0 +1,75 @@
+{
+  "slug": "463-govspend-mideast",
+  "format": "short",
+  "title": "Government Spending in the Middle East, 2001 to 2022",
+  "subtitle": "What governments spend on services and staff",
+  "indicator": "NE.CON.GOVT.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NE.CON.GOVT.CD). Not adjusted for inflation. Starts 2001, the first year for the UAE; ends 2022, the last for Qatar",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Saudi Arabia's government spent about fifty billion dollars on services and staff, the most in the Middle East, ahead of Israel and Turkey."
+    },
+    {
+      "year": 2003,
+      "text": "Turkey's spending more than tripled in dollars, and in 2007 it passed Saudi Arabia for first place."
+    },
+    {
+      "year": 2010,
+      "text": "Saudi Arabia took first place back in 2011, and has held it every year since."
+    },
+    {
+      "year": 2016,
+      "text": "As the Turkish lira lost value, Turkey's spending fell in dollars, and in 2022 Israel passed it for second place."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, Saudi Arabia spent about two hundred and thirty seven billion dollars, more than Israel and Turkey together."
+    },
+    {
+      "year": null,
+      "text": "That is almost five times its spending in 2001, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-19T13:00:00Z",
+  "youtube": {
+    "title": "Government Spending in the Middle East, 2001 to 2022 #shorts",
+    "description": "Which Middle Eastern governments spend the most on services and staff? From 2001 to 2022: Saudi Arabia and Turkey trade first place.\n\nData: World Bank, General government final consumption expenditure (current US$) (NE.CON.GOVT.CD). General government spending on goods and services, including the pay of public employees; not transfers or investment. In US dollars of each year, not adjusted for inflation. Starts in 2001, the first year with figures for the UAE; Iran's and Iraq's earlier figures use official exchange rates. Ends in 2022, the last year with figures for Qatar and Syria. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "government spending",
+      "public spending",
+      "Middle East",
+      "Saudi Arabia",
+      "Turkey",
+      "Israel",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

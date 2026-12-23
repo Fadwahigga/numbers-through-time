@@ -1,0 +1,107 @@
+{
+  "slug": "409-hydro-world",
+  "format": "short",
+  "title": "Most Hydropower in the World, 1990 to 2021",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "drop": [
+    [
+      "RWA",
+      1990
+    ],
+    [
+      "RWA",
+      1991
+    ],
+    [
+      "RWA",
+      1992
+    ],
+    [
+      "RWA",
+      1993
+    ],
+    [
+      "RWA",
+      1994
+    ],
+    [
+      "RWA",
+      1995
+    ],
+    [
+      "RWA",
+      1996
+    ],
+    [
+      "RWA",
+      1997
+    ],
+    [
+      "RWA",
+      1998
+    ],
+    [
+      "RWA",
+      1999
+    ]
+  ],
+  "min_population": 500000,
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Countries over 500,000 people. Rwanda's 1990s figures (a flat 100%) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, ten countries made at least ninety eight percent of their electricity from water power, led by Ghana, Paraguay and Nepal."
+    },
+    {
+      "year": 1997,
+      "text": "Ghana stayed near one hundred percent until 1997. By 2021 it was at thirty four."
+    },
+    {
+      "year": 1999,
+      "text": "Laos, Bhutan, Lesotho and the Central African Republic join in 2000, when their data starts, all near one hundred."
+    },
+    {
+      "year": 2007,
+      "text": "Albania climbed from about eighty six percent in 1990 to one hundred in 2008."
+    },
+    {
+      "year": 2013,
+      "text": "Zambia dipped from ninety nine percent in 2013 to eighty three in 2019."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, six countries are above ninety nine percent, with Bhutan first."
+    },
+    {
+      "year": null,
+      "text": "Of the top ten in 1990, five are still there: Paraguay, Nepal, DR Congo, Norway and Zambia."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-05T21:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in the World, 1990 to 2021 #shorts",
+    "description": "Which countries make the largest share of their electricity from water power? From 1990 to 2021, the top of the list stays close to one hundred percent, but who is there changes: Ghana falls away, while Bhutan, Lesotho and Albania join the leaders.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. Countries with more than 500,000 people only. Rwanda's figures for 1990 to 1999 (exactly 100% every year, then 63% in 2000) are left out. Laos, Bhutan, Lesotho and the Central African Republic have no data before 2000; the video ends in 2021 because several leaders have no data after it.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "electricity",
+      "Paraguay",
+      "Bhutan",
+      "Nepal",
+      "DR Congo",
+      "Albania",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

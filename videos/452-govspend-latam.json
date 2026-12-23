@@ -1,0 +1,67 @@
+{
+  "slug": "452-govspend-latam",
+  "format": "short",
+  "title": "Government Spending in Latin America, 1993 to 2024",
+  "subtitle": "What governments spend on services and staff",
+  "indicator": "NE.CON.GOVT.CD",
+  "unit": "usd",
+  "first_year": 1993,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "source": "Source: World Bank (NE.CON.GOVT.CD). Not adjusted for inflation. From 1993; Venezuela and Cuba left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1993,
+      "text": "In 1993, Brazil's government spent about sixty five billion dollars on services and staff, the most in Latin America, ahead of Mexico and Argentina."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, Mexico's peso crisis cut its spending in dollars, and Argentina was second for two years."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, Brazil's currency lost value, and its spending in dollars fell by almost a third."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Argentina's peso lost its link to the dollar, and its spending in dollars fell by more than two thirds."
+    },
+    {
+      "year": 2004,
+      "text": "Then Brazil's spending grew almost fivefold in dollars, to about four hundred and ninety billion in 2011."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil spent about four hundred and ten billion dollars, almost twice as much as Mexico."
+    },
+    {
+      "year": null,
+      "text": "Mexico's two hundred and thirteen billion dollars was its highest yet."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-16T17:00:00Z",
+  "youtube": {
+    "title": "Government Spending in Latin America, 1993 to 2024 #shorts",
+    "description": "Which Latin American governments spend the most on services and staff? From 1993 to 2024: Brazil first every year, with currency swings in dollars.\n\nData: World Bank, General government final consumption expenditure (current US$) (NE.CON.GOVT.CD). General government spending on goods and services, including the pay of public employees; not transfers or investment. In US dollars of each year, not adjusted for inflation. Starts in 1993: Argentina's earlier figures use official exchange rates far from the market rate. Venezuela is left out (its figures in dollars are not usable and end in 2011), and so is Cuba (official exchange rate, series ends in 2020). Argentina's 2022 and 2023 figures use a fixed official exchange rate. Countries: all of Latin America and the Caribbean with data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "government spending",
+      "public spending",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Argentina",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

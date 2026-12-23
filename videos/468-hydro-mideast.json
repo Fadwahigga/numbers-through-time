@@ -1,0 +1,80 @@
+{
+  "slug": "468-hydro-mideast",
+  "format": "short",
+  "title": "Most Hydropower in the Middle East, 1990 to 2023",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Top 6: the other countries make little or no hydropower",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Turkey made about forty percent of its electricity from water power, the most in the Middle East. Lebanon was second, at thirty three."
+    },
+    {
+      "year": 1991,
+      "text": "Lebanon's share fell to about three percent by 1999."
+    },
+    {
+      "year": 1993,
+      "text": "Turkey's share swings widely: forty six percent in 1993, sixteen in 2014, twenty nine in 2019."
+    },
+    {
+      "year": 2000,
+      "text": "Egypt's share kept falling, from about twenty four percent in 1990 to seven by 2015."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Lebanon jumped to second, at about seventeen percent, then fell to eight."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Turkey still leads, at about nineteen percent, less than half its 1990 share."
+    },
+    {
+      "year": null,
+      "text": "No other country here made more than about eight and a half percent from water that year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-20T17:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in the Middle East, 1990 to 2023 #shorts",
+    "description": "Which Middle Eastern countries make the largest share of their electricity from water power? Turkey leads every year from 1990 to 2023, but its share and Egypt's fall over the period.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. Only the six countries with real hydropower are shown; Jordan stays under 1% and the Gulf states, Israel and Yemen make little or none. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "Middle East",
+      "Turkey",
+      "Lebanon",
+      "Egypt",
+      "Iran",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

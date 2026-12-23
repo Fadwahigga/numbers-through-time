@@ -1,0 +1,64 @@
+{
+  "slug": "456-farmland-latam",
+  "format": "short",
+  "title": "The Most Farmland in Latin America, 1961 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1961,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (AG.LND.ARBL.HA)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Brazil had the most farmland in Latin America, about twenty four million hectares, ahead of Mexico and Argentina."
+    },
+    {
+      "year": 1962,
+      "text": "In 1963, Argentina passed Mexico for second place, and it has held that place ever since."
+    },
+    {
+      "year": 1972,
+      "text": "Brazil's farmland about doubled in twenty years, to almost forty nine million hectares by 1981."
+    },
+    {
+      "year": 2001,
+      "text": "From 2003, Argentina's farmland grew fast, from about thirty million hectares to forty six million in 2023."
+    },
+    {
+      "year": 2005,
+      "text": "Bolivia climbed too, and in 2007 it took fourth place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Brazil has about fifty six million hectares, and Argentina about forty six million."
+    },
+    {
+      "year": null,
+      "text": "Together they hold almost two thirds of all the farmland in Latin America and the Caribbean."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-17T17:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in Latin America, 1961 to 2023 #shorts",
+    "description": "Which Latin American countries have the most farmland? Arable land from 1961 to 2023: Brazil first every year, and Argentina's rise.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. Countries: all of Latin America and the Caribbean.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "Latin America",
+      "Brazil",
+      "Argentina",
+      "Bolivia",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

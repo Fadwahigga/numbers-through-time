@@ -1,0 +1,83 @@
+{
+  "slug": "420-farmland-asia",
+  "format": "short",
+  "title": "The Most Farmland in Asia, 1961 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1961,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (AG.LND.ARBL.HA). No Soviet Union series; Kazakhstan from 1992",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, India had the most farmland in Asia, about one hundred and fifty six million hectares, about one and a half times as much as China."
+    },
+    {
+      "year": 1968,
+      "text": "Thailand's farmland grew by more than half in twenty years, to about seventeen million hectares by 1981."
+    },
+    {
+      "year": 1990,
+      "text": "The data has no Soviet Union. Kazakhstan appears in 1992, in third place, and Japan drops out of the top ten."
+    },
+    {
+      "year": 1998,
+      "text": "Pakistan passed Kazakhstan in 2000, and Kazakhstan took third place back in 2022."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, India still leads with about one hundred and fifty four million hectares, ahead of China with about one hundred and nine million."
+    },
+    {
+      "year": null,
+      "text": "India alone has more farmland than all the other countries here except China, combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-08T17:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in Asia, 1961 to 2023 #shorts",
+    "description": "Which Asian countries have the most farmland? Arable land from 1961 to 2023: India first every year, China second.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. There is no Soviet Union series; Kazakhstan and Uzbekistan appear from 1992. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "Asia",
+      "India",
+      "China",
+      "Kazakhstan",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

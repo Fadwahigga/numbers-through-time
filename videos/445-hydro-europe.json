@@ -1,0 +1,102 @@
+{
+  "slug": "445-hydro-europe",
+  "format": "short",
+  "title": "Most Hydropower in Europe, 1990 to 2023",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "exclude": [
+    "LUX"
+  ],
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Luxembourg left out: its figure is mostly pumped storage",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Norway made over ninety nine percent of its electricity from water power, the most in Europe. Iceland was second, at ninety three."
+    },
+    {
+      "year": 1995,
+      "text": "Iceland's share fell from about ninety four percent in 1995 to seventy in 2007."
+    },
+    {
+      "year": 2003,
+      "text": "Portugal swings from year to year: thirty four percent in 2003, eleven in 2005."
+    },
+    {
+      "year": 2012,
+      "text": "Latvia fell from sixty percent in 2012 to thirty three in 2019, then climbed back."
+    },
+    {
+      "year": 2021,
+      "text": "Norway dipped to about eighty eight percent in 2022, its lowest in this period."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Norway leads at eighty nine percent, Iceland is second at seventy, and Latvia and Austria are level, at fifty nine."
+    },
+    {
+      "year": null,
+      "text": "Norway and Iceland have held the top two places every year since 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-14T21:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in Europe, 1990 to 2023 #shorts",
+    "description": "Which European countries make the largest share of their electricity from water power? Norway and Iceland hold the top two places every year from 1990 to 2023, while Latvia and Portugal swing widely.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. Luxembourg is left out: its hydro figure is mostly a pumped-storage plant, and in the 1990s it was many times its renewable share. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "Europe",
+      "Norway",
+      "Iceland",
+      "Latvia",
+      "Austria",
+      "Portugal",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

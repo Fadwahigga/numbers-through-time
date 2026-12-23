@@ -1,0 +1,72 @@
+{
+  "slug": "478-farmland-seasia",
+  "format": "short",
+  "title": "The Most Farmland in Southeast Asia, 1961 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1961,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (AG.LND.ARBL.HA)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Indonesia had the most farmland in Southeast Asia, about fifteen million hectares, ahead of Thailand and Myanmar."
+    },
+    {
+      "year": 1968,
+      "text": "Thailand's farmland grew by more than two thirds, to almost eighteen million hectares by 1985."
+    },
+    {
+      "year": 1984,
+      "text": "Indonesia's farmland peaked in 1987, at about twenty one million hectares."
+    },
+    {
+      "year": 1990,
+      "text": "By 1992 it had fallen to about eighteen million, less than nine hundred thousand hectares ahead of Thailand."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Indonesia has about eighteen million hectares of farmland, ahead of Thailand with almost sixteen million."
+    },
+    {
+      "year": null,
+      "text": "Together, the two hold more than half of all the farmland in Southeast Asia."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-23T09:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in Southeast Asia, 1961 to 2023 #shorts",
+    "description": "Which Southeast Asian countries have the most farmland? Arable land from 1961 to 2023: Indonesia first every year, with Thailand close behind.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "Southeast Asia",
+      "Indonesia",
+      "Thailand",
+      "Myanmar",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

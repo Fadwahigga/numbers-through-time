@@ -1,0 +1,98 @@
+{
+  "slug": "444-farmland-europe",
+  "format": "short",
+  "title": "The Most Farmland in Europe, 1992 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1992,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (AG.LND.ARBL.HA). Starts 1992: no Soviet Union series",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1992,
+      "text": "In 1992, Russia had the most farmland in Europe, about one hundred and thirty two million hectares, about four times as much as Ukraine."
+    },
+    {
+      "year": null,
+      "text": "There is no Soviet Union series, so the race starts in 1992, with Russia, Ukraine and Belarus."
+    },
+    {
+      "year": 1995,
+      "text": "Russia's farmland shrank by about ten million hectares by 2005, and has barely changed since."
+    },
+    {
+      "year": 2000,
+      "text": "Poland lost almost a quarter of its farmland, from about fourteen million hectares to eleven million by 2010."
+    },
+    {
+      "year": 2006,
+      "text": "Germany barely changed, and by 2023 it was fourth, ahead of Spain and Poland."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Russia has about one hundred and twenty two million hectares, more than seven times as much as France, in third place."
+    },
+    {
+      "year": null,
+      "text": "Ukraine is second, with almost twice as much as France."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-14T17:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in Europe, 1992 to 2023 #shorts",
+    "description": "Which European countries have the most farmland? Arable land from 1992 to 2023: Russia far ahead, then Ukraine and France.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. There is no Soviet Union series, so the race starts in 1992, the first year with Russia, Ukraine and Belarus. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "Europe",
+      "Russia",
+      "Ukraine",
+      "France",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

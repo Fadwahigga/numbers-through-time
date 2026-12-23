@@ -1,0 +1,64 @@
+{
+  "slug": "412-nuclear-world",
+  "format": "short",
+  "title": "Most Nuclear Power in the World, 1990 to 2021",
+  "subtitle": "Share of electricity made from nuclear power",
+  "indicator": "EG.ELC.NUCL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "source": "Source: World Bank (EG.ELC.NUCL.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, France made about three quarters of its electricity from nuclear power, more than any other country. Belgium and Lithuania were next, near sixty."
+    },
+    {
+      "year": 1991,
+      "text": "In 1992, Lithuania took first place, and reached almost eighty seven percent in 1993."
+    },
+    {
+      "year": 1995,
+      "text": "Armenia went from zero in 1994 to thirty seven percent in 1996."
+    },
+    {
+      "year": 2003,
+      "text": "South Korea, fourth in 1990, dropped out of the top ten after 2003."
+    },
+    {
+      "year": 2004,
+      "text": "France took first place for good in 2005. Lithuania's plant closed at the end of 2009, and its share fell to zero."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, France still leads, at about sixty eight percent. Ukraine is second, at fifty four."
+    },
+    {
+      "year": null,
+      "text": "That year, only thirty two countries in the World Bank data made any nuclear power."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-06T17:00:00Z",
+  "youtube": {
+    "title": "Most Nuclear Power in the World, 1990 to 2021 #shorts",
+    "description": "Which countries make the largest share of their electricity from nuclear power? France leads in most years from 1990 to 2021, apart from Lithuania's run at the top until its plant closed.\n\nData: World Bank, electricity production from nuclear sources (% of total) (EG.ELC.NUCL.ZS). Nuclear output as a share of all electricity produced in the country. Taiwan is not in the World Bank data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "nuclear power",
+      "nuclear energy",
+      "electricity",
+      "France",
+      "Lithuania",
+      "Ukraine",
+      "Armenia",
+      "South Korea",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

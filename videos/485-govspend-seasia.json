@@ -1,0 +1,76 @@
+{
+  "slug": "485-govspend-seasia",
+  "format": "short",
+  "title": "Government Spending in Southeast Asia, 1995 to 2024",
+  "subtitle": "What governments spend on services and staff",
+  "indicator": "NE.CON.GOVT.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NE.CON.GOVT.CD). Not adjusted for inflation. Starts 1995, the first year for Vietnam; no data for Myanmar",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Thailand's government spent about nineteen billion dollars on services and staff, the most in Southeast Asia, ahead of Indonesia."
+    },
+    {
+      "year": 1997,
+      "text": "In the 1997 Asian financial crisis, the rupiah collapsed, and in 1998 Indonesia's spending in dollars fell by almost two thirds, to fifth place."
+    },
+    {
+      "year": 2004,
+      "text": "Indonesia passed Thailand in 2006, lost first place in 2007, and has led every year since 2008."
+    },
+    {
+      "year": 2010,
+      "text": "The Philippines climbed too, passing Singapore in 2012 and Malaysia in 2019 for third place."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Singapore passed Malaysia for fourth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Indonesia spent about one hundred and eight billion dollars, ahead of Thailand with about eighty eight billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Indonesia's spending is about twenty times its 1998 low."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-24T21:00:00Z",
+  "youtube": {
+    "title": "Government Spending in Southeast Asia, 1995 to 2024 #shorts",
+    "description": "Which Southeast Asian governments spend the most on services and staff? From 1995 to 2024: Thailand, then Indonesia, and the 1997 crisis.\n\nData: World Bank, General government final consumption expenditure (current US$) (NE.CON.GOVT.CD). General government spending on goods and services, including the pay of public employees; not transfers or investment. In US dollars of each year, not adjusted for inflation. Starts in 1995, the first year with figures for Vietnam. No figures for Myanmar. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "government spending",
+      "public spending",
+      "Southeast Asia",
+      "Indonesia",
+      "Thailand",
+      "Philippines",
+      "Asian financial crisis",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

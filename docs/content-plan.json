@@ -5133,14 +5133,14 @@
    "publish_at": "2027-04-10T13:00:00Z"
   },
   {
-   "slug": "428-govspend-africa",
+   "slug": "428-bband100-southasia",
    "format": "short",
-   "topic": "The Biggest Government Spending in Africa",
-   "indicator": "NE.CON.GOVT.CD",
-   "unit": "usd",
-   "first_year": 1970,
+   "topic": "The Most Broadband Per Person in South Asia",
+   "indicator": "IT.NET.BBND.P2",
+   "unit": "decimal",
+   "first_year": 2002,
    "last_year": 2024,
-   "scope": "africa",
+   "scope": "southasia",
    "publish_at": "2027-04-10T17:00:00Z"
   },
   {
@@ -5595,14 +5595,14 @@
    "publish_at": "2027-04-20T21:00:00Z"
   },
   {
-   "slug": "470-coal-mideast",
+   "slug": "470-methane-gulf",
    "format": "short",
-   "topic": "The Most Coal Electricity in the Middle East",
-   "indicator": "EG.ELC.COAL.ZS",
-   "unit": "percent",
-   "first_year": 1990,
-   "last_year": 2023,
-   "scope": "mideast",
+   "topic": "The Biggest Methane Emitters in the Gulf",
+   "indicator": "EN.GHG.CH4.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "gulf",
    "publish_at": "2027-04-21T09:00:00Z"
   },
   {
@@ -5826,14 +5826,14 @@
    "publish_at": "2027-04-26T09:00:00Z"
   },
   {
-   "slug": "491-gas-southasia",
+   "slug": "491-elecpc-africa",
    "format": "short",
-   "topic": "The Most Gas Electricity in South Asia",
-   "indicator": "EG.ELC.NGAS.ZS",
-   "unit": "percent",
+   "topic": "The Most Electricity Used Per Person in Africa",
+   "indicator": "EG.USE.ELEC.KH.PC",
+   "unit": "count",
    "first_year": 1990,
-   "last_year": 2023,
-   "scope": "southasia",
+   "last_year": 2024,
+   "scope": "africa",
    "publish_at": "2027-04-26T13:00:00Z"
   },
   {

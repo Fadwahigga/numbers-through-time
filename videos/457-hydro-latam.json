@@ -1,0 +1,65 @@
+{
+  "slug": "457-hydro-latam",
+  "format": "short",
+  "title": "Most Hydropower in Latin America, 1990 to 2023",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Suriname from 2000, when its data starts",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Paraguay made almost all of its electricity from water power. Honduras, Costa Rica, Uruguay and Brazil were all above ninety percent."
+    },
+    {
+      "year": 1991,
+      "text": "Honduras fell fastest, from ninety nine percent in 1991 to sixty one in 1995."
+    },
+    {
+      "year": 2001,
+      "text": "Uruguay was above ninety nine percent from 2001 to 2003. By 2020, it was at thirty."
+    },
+    {
+      "year": 2011,
+      "text": "Brazil slid from about eighty percent in 2011 to fifty five in 2021."
+    },
+    {
+      "year": 2018,
+      "text": "Venezuela climbed to second in 2019, and passed ninety percent in 2020."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Paraguay still leads at nearly one hundred percent. Venezuela is second, just under ninety."
+    },
+    {
+      "year": null,
+      "text": "Of the five countries above ninety percent in 1990, only Paraguay still is."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-17T21:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in Latin America, 1990 to 2023 #shorts",
+    "description": "Which Latin American countries make the largest share of their electricity from water power? Paraguay stays near 100% from 1990 to 2023, while Honduras, Uruguay and Brazil fall back and Venezuela climbs to second.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. All World Bank Latin America and Caribbean countries with data; Suriname has no data before 2000.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "Latin America",
+      "Paraguay",
+      "Venezuela",
+      "Brazil",
+      "Uruguay",
+      "Honduras",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

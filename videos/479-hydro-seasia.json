@@ -1,0 +1,103 @@
+{
+  "slug": "479-hydro-seasia",
+  "format": "short",
+  "title": "Most Hydropower in Southeast Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "SGP",
+    "BRN"
+  ],
+  "drop": [
+    [
+      "KHM",
+      1995
+    ],
+    [
+      "KHM",
+      1996
+    ],
+    [
+      "KHM",
+      1997
+    ],
+    [
+      "KHM",
+      1998
+    ],
+    [
+      "KHM",
+      1999
+    ]
+  ],
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Laos and Cambodia from 2000. Singapore and Brunei make none",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Vietnam led Southeast Asia in water power, at about sixty two percent of its electricity. Myanmar was second, at forty eight."
+    },
+    {
+      "year": 1999,
+      "text": "Laos joins in 2000, when its data starts, at one hundred percent, and has led ever since."
+    },
+    {
+      "year": 2004,
+      "text": "Myanmar's share more than tripled, from twenty two percent in 1999 to seventy three in 2009."
+    },
+    {
+      "year": 2013,
+      "text": "Malaysia also more than tripled, from five percent in 2010 to seventeen in 2021."
+    },
+    {
+      "year": 2022,
+      "text": "Cambodia fell from fifty eight percent in 2022 to thirty four in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Laos leads at about seventy five percent, down from one hundred in 2014."
+    },
+    {
+      "year": null,
+      "text": "The Philippines fell from twenty three percent in 1990 to nine, and Indonesia from seventeen to six."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-23T13:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in Southeast Asia, 1990 to 2023 #shorts",
+    "description": "Which Southeast Asian countries make the largest share of their electricity from water power? From 1990 to 2023, Vietnam leads until Laos joins the data in 2000, and Myanmar, Malaysia and Cambodia move up and down.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. Laos has no data before 2000. Cambodia's series starts in 1995 with zeros and is shown from 2000. Singapore and Brunei make no hydropower and are left out. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "Southeast Asia",
+      "Laos",
+      "Myanmar",
+      "Vietnam",
+      "Cambodia",
+      "Malaysia",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

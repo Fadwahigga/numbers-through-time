@@ -1,0 +1,58 @@
+{
+  "slug": "408-farmland-world",
+  "format": "short",
+  "title": "The Most Farmland, 1992 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1992,
+  "last_year": 2023,
+  "top_n": 10,
+  "source": "Source: World Bank (AG.LND.ARBL.HA). Starts 1992: no Soviet Union series; Russia, Kazakhstan and Ukraine from 1992",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1992,
+      "text": "In 1992, the United States had the most farmland in the world, about one hundred and eighty four million hectares, ahead of India and Russia."
+    },
+    {
+      "year": null,
+      "text": "The data has no Soviet Union, so Russia, Kazakhstan and Ukraine appear only from 1992."
+    },
+    {
+      "year": 1998,
+      "text": "Over the years that follow, American farmland shrinks by about thirty two million hectares, almost as much as all of Ukraine's."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, India passed the United States for first place. The two swapped places again in 2016 and 2019."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, India has about one hundred and fifty four million hectares of farmland, just ahead of the United States, Russia and China."
+    },
+    {
+      "year": null,
+      "text": "Those four countries hold almost two fifths of all the world's farmland."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-05T17:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland, 1992 to 2023 #shorts",
+    "description": "Which countries have the most farmland? Arable land from 1992 to 2023: the United States and India trade first place.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. There is no Soviet Union series, so the race starts in 1992, the first year with Russia, Kazakhstan and Ukraine.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "agriculture",
+      "India",
+      "United States",
+      "Russia",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

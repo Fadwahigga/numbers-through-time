@@ -1,0 +1,88 @@
+{
+  "slug": "421-hydro-asia",
+  "format": "short",
+  "title": "Most Hydropower in Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from water power",
+  "indicator": "EG.ELC.HYRO.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EG.ELC.HYRO.ZS). Laos from 2000, when its data starts",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Nepal and Sri Lanka each made over ninety nine percent of their electricity from water power. China was ninth, at about twenty."
+    },
+    {
+      "year": 1995,
+      "text": "Sri Lanka slipped from about ninety three percent in 1995 to forty six by 2000."
+    },
+    {
+      "year": 1999,
+      "text": "Laos joins in 2000, when its data starts, at one hundred percent, and leads until 2014."
+    },
+    {
+      "year": 2005,
+      "text": "North Korea stays between about forty six and sixty three percent, in the top five every year."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Nepal took first place back, as Laos fell to about sixty three by 2019."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Nepal leads at about ninety nine percent, Laos is second at seventy five."
+    },
+    {
+      "year": null,
+      "text": "China's share has stayed between about thirteen and twenty percent the whole time."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-08T21:00:00Z",
+  "youtube": {
+    "title": "Most Hydropower in Asia, 1990 to 2023 #shorts",
+    "description": "Which Asian countries make the largest share of their electricity from water power? From 1990 to 2023, Nepal and Laos trade first place, while Sri Lanka falls from almost all hydropower to under half.\n\nData: World Bank, electricity production from hydroelectric sources (% of total) (EG.ELC.HYRO.ZS). Hydroelectric output as a share of all electricity produced in the country. Laos has no data before 2000 and Cambodia none before 1995. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "hydropower",
+      "hydroelectricity",
+      "Asia",
+      "Nepal",
+      "Laos",
+      "Sri Lanka",
+      "North Korea",
+      "China",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

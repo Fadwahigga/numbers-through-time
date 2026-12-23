@@ -1,0 +1,59 @@
+{
+  "slug": "448-nuclear-latam",
+  "format": "short",
+  "title": "Most Nuclear Power in Latin America, 1990 to 2021",
+  "subtitle": "Share of electricity made from nuclear power",
+  "indicator": "EG.ELC.NUCL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 3,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (EG.ELC.NUCL.ZS). Only three countries in the region make nuclear power",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, only three Latin American countries made nuclear power. Argentina led, at about fourteen percent of its electricity. Mexico and Brazil were under three."
+    },
+    {
+      "year": 1993,
+      "text": "Brazil's share fell to almost zero in 1994. Mexico rose to about six percent in 1997."
+    },
+    {
+      "year": 2000,
+      "text": "Argentina's share fell from about fourteen percent in 1991 to four in 2014."
+    },
+    {
+      "year": 2018,
+      "text": "Then it climbed back, to about seven percent in 2020."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Argentina leads at about seven percent. Mexico is at three and Brazil at two."
+    },
+    {
+      "year": null,
+      "text": "Argentina has been first every year, but its 2021 share is about half of 1990's. Mexico has stayed between two and six percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-15T17:00:00Z",
+  "youtube": {
+    "title": "Most Nuclear Power in Latin America, 1990 to 2021 #shorts",
+    "description": "Which Latin American countries make the largest share of their electricity from nuclear power? Only Argentina, Mexico and Brazil make any, and Argentina leads every year from 1990 to 2021.\n\nData: World Bank, electricity production from nuclear sources (% of total) (EG.ELC.NUCL.ZS). Nuclear output as a share of all electricity produced in the country. All World Bank Latin America and Caribbean countries were checked; only Argentina, Mexico and Brazil make nuclear power.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "nuclear power",
+      "nuclear energy",
+      "Latin America",
+      "Argentina",
+      "Mexico",
+      "Brazil",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

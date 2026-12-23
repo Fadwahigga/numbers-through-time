@@ -1,0 +1,67 @@
+{
+  "slug": "474-govspend-gulf",
+  "format": "short",
+  "title": "Government Spending in the Gulf, 2001 to 2022",
+  "subtitle": "What governments spend on services and staff",
+  "indicator": "NE.CON.GOVT.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NE.CON.GOVT.CD). Not adjusted for inflation. 2001 to 2022: the years with data for the UAE and Qatar",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Saudi Arabia's government spent about fifty billion dollars on services and staff, almost five times as much as the UAE."
+    },
+    {
+      "year": 2005,
+      "text": "Qatar's spending grew fast, from about three billion dollars in 2001 to about thirty two billion in 2014."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Qatar passed the UAE for second place, and held it for two years."
+    },
+    {
+      "year": 2016,
+      "text": "The UAE took second place back in 2016, and by 2022 its spending had doubled."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, Saudi Arabia spent about two hundred and thirty seven billion dollars, one and a half times as much as the other five combined."
+    },
+    {
+      "year": null,
+      "text": "Qatar's spending grew more than ninefold over these years, the most of any country here."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-22T09:00:00Z",
+  "youtube": {
+    "title": "Government Spending in the Gulf, 2001 to 2022 #shorts",
+    "description": "Which Gulf governments spend the most on services and staff? From 2001 to 2022: Saudi Arabia far ahead, and Qatar's fast climb.\n\nData: World Bank, General government final consumption expenditure (current US$) (NE.CON.GOVT.CD). General government spending on goods and services, including the pay of public employees; not transfers or investment. In US dollars of each year, not adjusted for inflation. Starts in 2001, the first year with figures for the UAE, and ends in 2022, the last year with figures for Qatar. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "government spending",
+      "public spending",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "Kuwait",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

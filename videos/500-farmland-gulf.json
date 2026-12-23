@@ -1,0 +1,67 @@
+{
+  "slug": "500-farmland-gulf",
+  "format": "short",
+  "title": "The Most Farmland in the Gulf, 1961 to 2023",
+  "subtitle": "Arable land, in hectares",
+  "indicator": "AG.LND.ARBL.HA",
+  "unit": "count",
+  "first_year": 1961,
+  "last_year": 2023,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (AG.LND.ARBL.HA)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Saudi Arabia had almost all of the Gulf's farmland, about one point one million hectares."
+    },
+    {
+      "year": 1982,
+      "text": "From the early 1980s it grew fast, to about three point seven million hectares by 1993."
+    },
+    {
+      "year": 1996,
+      "text": "Then it shrank slowly, year after year, to about three point four million by 2019."
+    },
+    {
+      "year": 2010,
+      "text": "Oman's farmland grew more than fourfold from 1961 to 2023, and in 2015 it passed the UAE for second place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Saudi Arabia has about three point nine million hectares of farmland."
+    },
+    {
+      "year": null,
+      "text": "That is about twenty two times as much as the other five countries here combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-28T17:00:00Z",
+  "youtube": {
+    "title": "The Most Farmland in the Gulf, 1961 to 2023 #shorts",
+    "description": "Which Gulf countries have the most farmland? Arable land from 1961 to 2023: Saudi Arabia holds almost all of it.\n\nData: World Bank, Arable land (hectares) (AG.LND.ARBL.HA). Arable land is land under temporary crops, temporary meadows, market gardens and land left fallow for less than five years. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "farmland",
+      "arable land",
+      "Gulf",
+      "Saudi Arabia",
+      "Oman",
+      "UAE",
+      "agriculture",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

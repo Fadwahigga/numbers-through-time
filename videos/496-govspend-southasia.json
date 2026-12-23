@@ -1,0 +1,69 @@
+{
+  "slug": "496-govspend-southasia",
+  "format": "short",
+  "title": "Government Spending in South Asia, 2015 to 2024",
+  "subtitle": "What governments spend on services and staff",
+  "indicator": "NE.CON.GOVT.CD",
+  "unit": "usd",
+  "first_year": 2015,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (NE.CON.GOVT.CD). Not adjusted for inflation. Starts 2015, after a gap for Sri Lanka; Afghanistan from 2020",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2015,
+      "text": "In 2015, India's government spent about two hundred and twenty billion dollars on services and staff, about seven and a half times as much as Pakistan."
+    },
+    {
+      "year": 2016,
+      "text": "Bangladesh's spending grew fast, and more than doubled between 2015 and 2019."
+    },
+    {
+      "year": 2019,
+      "text": "Afghanistan's series starts in 2020, so its bar appears that year, in fifth place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Sri Lanka's spending fell by more than a third in dollars, as its rupee lost value."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, India spent about four hundred and seven billion dollars, more than twelve times as much as Pakistan."
+    },
+    {
+      "year": null,
+      "text": "That is more than five times all the other countries here combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-27T17:00:00Z",
+  "youtube": {
+    "title": "Government Spending in South Asia, 2015 to 2024 #shorts",
+    "description": "Which South Asian governments spend the most on services and staff? From 2015 to 2024: India far ahead every year.\n\nData: World Bank, General government final consumption expenditure (current US$) (NE.CON.GOVT.CD). General government spending on goods and services, including the pay of public employees; not transfers or investment. In US dollars of each year, not adjusted for inflation. Starts in 2015, the first year after a gap in Sri Lanka's series (2010 to 2014). Afghanistan's series starts in 2020. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "government spending",
+      "public spending",
+      "South Asia",
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

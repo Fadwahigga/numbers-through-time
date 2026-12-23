@@ -1,0 +1,121 @@
+{
+  "slug": "424-nuclear-asia",
+  "format": "short",
+  "title": "Most Nuclear Power in Asia, 1990 to 2021",
+  "subtitle": "Share of electricity made from nuclear power",
+  "indicator": "EG.ELC.NUCL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 5,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "exclude": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "drop": [
+    [
+      "CHN",
+      1990
+    ],
+    [
+      "CHN",
+      1991
+    ],
+    [
+      "CHN",
+      1992
+    ]
+  ],
+  "source": "Source: World Bank (EG.ELC.NUCL.ZS). Only the Asian countries here that make nuclear power",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, only four Asian countries here made nuclear power. South Korea led at about forty eight percent, and Japan was second at twenty three."
+    },
+    {
+      "year": 1993,
+      "text": "China's nuclear power shows up in the data in 1993, at under one percent."
+    },
+    {
+      "year": 1997,
+      "text": "Japan peaked at about thirty two percent in 1998."
+    },
+    {
+      "year": 2010,
+      "text": "After 2011, Japan's reactors were shut down. Its share fell from twenty five percent in 2010 to zero in 2014."
+    },
+    {
+      "year": 2016,
+      "text": "Pakistan climbed from under one percent in 1990 to twelve in 2021, passing Japan in 2012."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, South Korea leads at about twenty five percent, Pakistan is second, and Japan third at seven."
+    },
+    {
+      "year": null,
+      "text": "South Korea has been first every year, but its 2021 share is about half of 1990's."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-09T17:00:00Z",
+  "youtube": {
+    "title": "Most Nuclear Power in Asia, 1990 to 2021 #shorts",
+    "description": "Which Asian countries make the largest share of their electricity from nuclear power? South Korea leads every year from 1990 to 2021, Japan's share drops to zero after 2011, and Pakistan climbs to second.\n\nData: World Bank, electricity production from nuclear sources (% of total) (EG.ELC.NUCL.ZS). Nuclear output as a share of all electricity produced in the country. Asian countries checked: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos. Only South Korea, Japan, China, India and Pakistan make nuclear power; China's series shows none before 1993. Armenia and Iran are not in this list, and Taiwan is not in the World Bank data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "nuclear power",
+      "nuclear energy",
+      "Asia",
+      "South Korea",
+      "Japan",
+      "Pakistan",
+      "China",
+      "India",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

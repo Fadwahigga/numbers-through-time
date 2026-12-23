@@ -1,0 +1,99 @@
+{
+  "slug": "436-nuclear-europe",
+  "format": "short",
+  "title": "Most Nuclear Power in Europe, 1990 to 2021",
+  "subtitle": "Share of electricity made from nuclear power",
+  "indicator": "EG.ELC.NUCL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (EG.ELC.NUCL.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, France led Europe, making about seventy five percent of its electricity from nuclear power. Belgium was second at sixty, just ahead of Lithuania."
+    },
+    {
+      "year": 1991,
+      "text": "Lithuania led from 1992 to 1998, and again from 2001 to 2004. Its plant closed at the end of 2009."
+    },
+    {
+      "year": 1995,
+      "text": "Ukraine entered the top ten in 1995 and kept climbing."
+    },
+    {
+      "year": 2014,
+      "text": "Belgium's share swung between thirty seven and fifty one percent from 2014 to 2021."
+    },
+    {
+      "year": 2017,
+      "text": "Ukraine reached second place in 2017, at about fifty five percent."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, France leads at about sixty eight percent, Ukraine is second, and the Czech Republic sixth, up from fifteenth in 1990."
+    },
+    {
+      "year": null,
+      "text": "Sweden's share fell from fifty three percent in 1996 to thirty one in 2021."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-12T17:00:00Z",
+  "youtube": {
+    "title": "Most Nuclear Power in Europe, 1990 to 2021 #shorts",
+    "description": "Which European countries make the largest share of their electricity from nuclear power? France leads in most years from 1990 to 2021, Lithuania leads until its plant closes, and Ukraine climbs to second.\n\nData: World Bank, electricity production from nuclear sources (% of total) (EG.ELC.NUCL.ZS). Nuclear output as a share of all electricity produced in the country. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "nuclear power",
+      "nuclear energy",
+      "Europe",
+      "France",
+      "Lithuania",
+      "Ukraine",
+      "Belgium",
+      "Sweden",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}
