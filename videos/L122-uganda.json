@@ -1,0 +1,389 @@
+{
+  "slug": "L122-uganda",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-04-21T14:00:00Z",
+  "segments": [
+    {
+      "title": "Uganda and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AZE",
+        "BHR",
+        "BOL",
+        "CMR",
+        "JOR",
+        "KHM",
+        "LVA",
+        "PRY",
+        "SDN",
+        "TKM",
+        "TUN",
+        "UGA"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000. Uganda revised up from 2009. Bolivia at its official rate",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Uganda in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Uganda on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Uganda's economy was about six billion dollars, ninth of these twelve. Tunisia led, with about three and a half times as much."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000, after years when official exchange rates distort several of these countries in dollars."
+        },
+        {
+          "year": 2001,
+          "text": "In the early 2000s, Uganda's economy barely grew in dollars, and Azerbaijan passed it in 2002."
+        },
+        {
+          "year": 2004,
+          "text": "From 2003 to 2008, it more than doubled in dollars, but Turkmenistan grew faster and passed it in 2006. Uganda was eleventh, ahead of only Cambodia."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Uganda's figures move to a revised, larger series, and its bar jumps by about three quarters. It passed four countries in a single year, for seventh."
+        },
+        {
+          "year": 2010,
+          "text": "That place did not last. Paraguay and Bahrain moved back ahead in 2010, Turkmenistan in 2011, and Bolivia and Latvia in 2013. Uganda was eleventh again."
+        },
+        {
+          "year": 2014,
+          "text": "It passed Latvia again in 2014, and Cameroon in 2015, for ninth."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, its economy shrank by about a tenth in dollars, and Cameroon moved back ahead."
+        },
+        {
+          "year": 2017,
+          "text": "Then it grew every year from 2017 to 2025, nine years in a row, the only country here to do so."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, it passed Sudan and Turkmenistan, while Latvia and Cambodia moved ahead. In 2019, it passed Latvia, for ninth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Uganda's economy grew by more than six percent in dollars, the most here, while eight of the others shrank. It passed Bahrain, Paraguay and Cambodia, for sixth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it passed Tunisia and Cameroon, and in 2023 Bahrain and Sudan, for fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Cameroon, for fourth, and in 2025 it passed Jordan."
+        },
+        {
+          "year": 2025,
+          "text": "Uganda's economy is now about sixty two billion dollars, third of twelve, and about ten times its 2000 figure in dollars. Bolivia, second, is counted at its fixed official exchange rate."
+        },
+        {
+          "year": null,
+          "text": "Azerbaijan leads, at about seventy six billion. Uganda is less than four hundred million dollars ahead of Jordan, fourth."
+        },
+        {
+          "year": null,
+          "text": "Tunisia, first in 2000, is now seventh, behind Uganda. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Uganda's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BFA",
+        "GNB",
+        "LSO",
+        "MLI",
+        "NGA",
+        "RWA",
+        "SDN",
+        "TCD",
+        "TGO",
+        "TLS",
+        "TZA",
+        "UGA"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000, as above. Uganda revised up from 2009, Nigeria from 2019",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Uganda's income per person was about two hundred and sixty dollars, ninth of these twelve. Nigeria led, at about five hundred and fifty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Timor-Leste and Togo to Lesotho and Chad."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, its figure fell by about eight and a half percent in dollars, and Burkina Faso and Rwanda passed it."
+        },
+        {
+          "year": 2004,
+          "text": "From 2003 to 2008, it almost doubled in dollars, but the countries around it grew faster, and from 2006 to 2008 Uganda was last."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, with the revised series, Uganda's figure jumped by more than two thirds, and it passed seven countries in a single year, from last to fifth."
+        },
+        {
+          "year": 2011,
+          "text": "Timor-Leste and Mali moved ahead in 2011, and Tanzania and Togo in 2012, when Uganda's figure fell by about five percent. It was ninth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Mali and Togo, for seventh, even as its figure dipped."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, it fell by about an eighth in dollars, and Uganda was ninth again."
+        },
+        {
+          "year": 2017,
+          "text": "From 2017 to 2025, its figure rose every year, the only one here to do so."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, it still grew by about three percent, and Uganda passed Rwanda, for eighth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Sudan and Rwanda moved ahead, but Uganda passed Guinea-Bissau and Burkina Faso."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, its figure passed one thousand dollars, and it passed Chad, Lesotho and Sudan in a single year, for seventh."
+        },
+        {
+          "year": 2024,
+          "text": "It passed Rwanda in 2024, and Mali in 2025, for fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Uganda's income per person is about one thousand two hundred dollars, fifth of twelve, less than twenty dollars behind Nigeria."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, its figure has grown more than four and a half times in dollars. Only Chad, last in both 2000 and 2025, grew faster."
+        },
+        {
+          "year": null,
+          "text": "Timor-Leste leads, at about one thousand four hundred and ten, and the whole chart spans less than four hundred dollars. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Uganda's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "ARG",
+        "COL",
+        "DZA",
+        "ESP",
+        "IRQ",
+        "ITA",
+        "KEN",
+        "KOR",
+        "MMR",
+        "SDN",
+        "UGA"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Uganda had about seven and a half million people, eleventh of these twelve, ahead of only Iraq. Italy led, with more than six and a half times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Italy and Kenya to Algeria, Iraq and Afghanistan."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, it grew by about three percent a year, and it passed ten million people in 1969."
+        },
+        {
+          "year": 1972,
+          "text": "From 1972 to 1982, its growth slowed, to between about two and two and three quarter percent a year."
+        },
+        {
+          "year": 1978,
+          "text": "Iraq passed it in 1978, and for two years Uganda was last. It passed Afghanistan in 1980."
+        },
+        {
+          "year": 1986,
+          "text": "From the mid 1980s, its growth sped up again, to about three and a half percent a year in the early 1990s."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Uganda passed Iraq, for tenth. Iraq moved back ahead in 1994, the year Uganda passed twenty million people."
+        },
+        {
+          "year": 2006,
+          "text": "Uganda passed Iraq again in 2006. Iraq moved ahead once more in 2014, and Uganda passed it a third time in 2016."
+        },
+        {
+          "year": 2017,
+          "text": "From ten to twenty million took Uganda twenty five years. Thirty million took fourteen more, forty million nine more, in 2017, and fifty million seven more, in 2024."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, it passed Algeria, in 2021 Argentina, and in 2023 Spain, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Uganda has about fifty one point four million people, seventh of twelve, about six and three quarter times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "It is now only about three hundred thousand people behind both Sudan and South Korea."
+        },
+        {
+          "year": null,
+          "text": "Spain, with four times Uganda's population in 1960, now has about two million fewer people."
+        },
+        {
+          "year": null,
+          "text": "Uganda still grows by about two point seven percent a year, faster than any country here except Afghanistan."
+        },
+        {
+          "year": null,
+          "text": "Italy still leads, with about fifty nine million, but Kenya is now less than one and a half million behind. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Uganda's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BOL",
+        "BWA",
+        "ERI",
+        "GAB",
+        "LAO",
+        "MRT",
+        "PAK",
+        "PSE",
+        "RWA",
+        "SEN",
+        "TLS",
+        "UGA"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Uganda could expect about forty five and a half years, fourth of the eleven with figures. Botswana led, at about fifty one."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Botswana and Laos to Rwanda and Pakistan. The West Bank and Gaza joins in 1990."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Uganda's figure rose by about half a year each year, and in 1963 it was third."
+        },
+        {
+          "year": 1970,
+          "text": "By 1970, it reached almost fifty years."
+        },
+        {
+          "year": 1971,
+          "text": "Then it fell. In 1971, it dropped by about two and a half years, and it kept falling almost every year until 1982, to about forty three."
+        },
+        {
+          "year": 1977,
+          "text": "Laos passed it in 1977, Senegal and Rwanda in 1978, and Eritrea in 1980. Uganda was tenth."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, a baby born in Uganda could expect fewer years than in 1960."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, its figure rose by almost two years, and by 1987 it was back above forty seven."
+        },
+        {
+          "year": 1988,
+          "text": "Then it barely moved. From 1987 to 1996, it stayed between forty seven and forty eight years, and Uganda was tenth or eleventh."
+        },
+        {
+          "year": 2000,
+          "text": "Only in 2000 did it pass its 1970 figure, thirty years later."
+        },
+        {
+          "year": 2001,
+          "text": "Then the climb began. From 2000 to 2016, Uganda gained almost fifteen years, close to a year every year."
+        },
+        {
+          "year": 2003,
+          "text": "Others gained too. In 2003, Rwanda passed it, and Uganda was last for a year. Botswana moved back ahead in 2017, and Uganda was last again until 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, Uganda's figure still rose a little, while Bolivia's and Botswana's each fell by more than four years. Uganda passed four countries, for eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Uganda can expect about sixty eight and a half years, ninth of twelve, just behind Gabon."
+        },
+        {
+          "year": null,
+          "text": "Botswana leads, at about sixty nine point three, and all twelve are within about one and a half years of each other."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Uganda rose from ninth to second in the economy, from ninth to fifth in income and from eleventh to seventh in people."
+        },
+        {
+          "year": null,
+          "text": "In life expectancy, its figure in 2000 was no higher than in 1970, and it has gained almost nineteen years since."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Uganda vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Uganda in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Uganda runs against the eleven countries closest to it on that measure today. How it climbed to second in the economy, its long race with Iraq in population, and the thirty years it took life expectancy to pass its 1970 level.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Uganda with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates distort several countries in dollars. Uganda's series moves to revised, larger figures in 2009, and Nigeria's in 2019. Bolivia's 2025 GDP is left out (official exchange rate). Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; the West Bank and Gaza from 1990.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Uganda",
+      "Uganda economy",
+      "Uganda GDP",
+      "Uganda GDP per capita",
+      "Uganda population",
+      "Uganda life expectancy",
+      "East Africa economy",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
