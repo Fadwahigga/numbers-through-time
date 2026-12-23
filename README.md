@@ -7,7 +7,8 @@ Pipeline for the YouTube channel [@NumbersThroughTimeTV](https://www.youtube.com
 - Google Cloud project: `numbers-through-time` (account fadwa.20abdo@gmail.com), YouTube Data API v3 on, OAuth app External and In production
 - Home page and privacy policy for the OAuth app: public repo `Fadwahigga/numbers-through-time-site`
 - Upload key: run `python3 scripts/get_refresh_token.py` once in your own terminal and sign in with the channel's account
-- GitHub secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
+- GitHub secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, and `MUSIC_TOKEN` (fine-grained token, Contents read-only on the private music repo, no expiry)
+- Background music: YouTube Audio Library tracks in the private repo `Fadwahigga/numbers-through-time-music` (their licence forbids sharing the files, so never copy them here). The workflows check it out into `music/`; for a local render, clone it into `music/` yourself. Without `music/` a video renders with the voice only.
 
 ## Make a video locally
 
@@ -24,7 +25,7 @@ Or run the "Render video" workflow in GitHub Actions; the MP4 is kept as a run a
 ## Publishing
 
 - Each video is one config in `videos/`. A config with `publish_at` (UTC, e.g. `2026-12-24T15:00:00Z`) is queued; without it, it is a draft.
-- The **Publish** workflow runs every 4 hours (GitHub's scheduler can skip runs), renders every queued video due within 40 hours and uploads it as a scheduled video, so YouTube publishes it at that minute. Uploads are listed in `state/uploaded.txt`.
+- The **Publish** workflow runs every 4 hours, started by a cron-job.org job through the workflow_dispatch API (GitHub's own scheduler never fired), renders every queued video due within 40 hours and uploads it as a scheduled video, so YouTube publishes it at that minute. Uploads are listed in `state/uploaded.txt`.
 - `scripts/upload_youtube.py` refuses to upload unless the key belongs to the Numbers Through Time channel.
 - Schedule: Shorts at 15:00 and 21:00 UTC every day, a long video (`"format": "long"`) every Saturday.
 - Before writing a script: `.venv/bin/python scripts/facts.py videos/<slug>.json` prints the leaders, passes and entries the voice lines may claim.

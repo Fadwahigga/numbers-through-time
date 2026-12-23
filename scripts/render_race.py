@@ -18,15 +18,22 @@ with every key it does not set taken from the top level, and joins them into one
 needs at least title, subtitle, indicator, first_year, last_year, source and lines. The chapter start
 times go to out/<slug>/chapters.txt, which upload_youtube.py puts in place of "{chapters}".
 
+Music: when music/ holds .mp3 tracks (YouTube Audio Library, kept in a private repo that the publish
+workflow checks out there, since the licence forbids sharing the files), each race gets one track,
+picked from its slug, looped if short, MUSIC_DB below the voice and faded in and out. With no
+music/ the video is rendered with the voice only.
+
 Timing: voice lines play one after another with GAP seconds between them. A line with a "year"
 starts when the race reaches that year; the race speed between those anchors is linear. The first
 line's year is held until it and any undated lines right after it end, so the opening describes
 what is on screen.
 """
+import glob
 import json
 import os
 import subprocess
 import sys
+import zlib
 
 import numpy as np
 import soundfile as sf
@@ -51,6 +58,7 @@ LAYOUTS = {
 LEAD, GAP, TAIL = 0.8, 0.35, 1.8
 SMOOTH = 0.3  # how fast bars move to a new rank each frame
 TIE = 0.002  # neighbours closer than this share of their own value count as tied
+MUSIC_DB, MUSIC_FADE = -20, (1.5, 3.0)  # music level against the voice (dB of RMS); fade in, fade out
 
 BG = "#101216"
 TEXT = "#f2f1ec"
@@ -210,6 +218,25 @@ def main():
         print(f"wrote {video} ({len(races)} chapters)")
 
 
+def music(slug, voice, rate):
+    """A music bed as long as the voice track, MUSIC_DB below the voice, or silence without music/."""
+    tracks = sorted(glob.glob("music/*.mp3"))
+    if not tracks:
+        print("no music/ tracks: rendering with the voice only")
+        return np.zeros_like(voice)
+    track = tracks[zlib.crc32(slug.encode()) % len(tracks)]
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", track, "-ac", "1", "-ar", str(rate), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    bed = np.resize(np.frombuffer(raw, dtype=np.float32), len(voice))  # loops a short track
+    rms = lambda x: np.sqrt(np.mean(x ** 2))
+    bed = bed * (rms(voice[np.abs(voice) > 0.01]) / rms(bed) * 10 ** (MUSIC_DB / 20))
+    fade_in, fade_out = (int(t * rate) for t in MUSIC_FADE)
+    bed[:fade_in] *= np.linspace(0, 1, fade_in)
+    bed[-fade_out:] *= np.linspace(1, 0, fade_out)
+    print(f"music: {os.path.basename(track)}")
+    return bed
+
+
 def render(cfg):
     slug, n = cfg["slug"], cfg["top_n"]
     voice = f"out/{slug}/voice"
@@ -228,6 +255,7 @@ def render(cfg):
         clip, _ = sf.read(f"{voice}/{i:02d}.wav", dtype="float32")
         a = int(s * rate)
         audio[a:a + len(clip)] += clip
+    audio += music(slug, audio, rate)
     sf.write(f"out/{slug}/audio.wav", audio, rate)
 
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=BG)
