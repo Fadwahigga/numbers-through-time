@@ -1,0 +1,79 @@
+{
+  "slug": "482-landlines-seasia",
+  "format": "short",
+  "title": "The Most Landlines in Southeast Asia, 2006 to 2023",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 2006,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "BRN"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Starts 2006: gaps before. Brunei left out: no 2013 data. Ends 2023: no 2024 figure for Laos",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2006,
+      "text": "In 2006, Indonesia had about fifteen million landlines, the most in Southeast Asia. Vietnam was second, with about eight and a half million."
+    },
+    {
+      "year": 2007,
+      "text": "Both grew fast. By 2009, Vietnam's count had doubled, to about seventeen million."
+    },
+    {
+      "year": 2009,
+      "text": "Indonesia peaked in 2010, at about forty one million."
+    },
+    {
+      "year": 2010,
+      "text": "Then, as mobile phones spread, both fell. By 2015, Indonesia was down to about ten million."
+    },
+    {
+      "year": 2016,
+      "text": "Vietnam dropped to fourth place in 2017, and to fifth in 2019."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Malaysia passed Indonesia by a small margin, but in 2023 Indonesia is first again, with about nine point two million."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's count in 2023 is less than a seventh of its 2009 peak."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-24T09:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines in Southeast Asia, 2006 to 2023 #shorts",
+    "description": "Which Southeast Asian countries have the most fixed telephone lines? From 2006 to 2023: Indonesia and Vietnam's rise and fall, and a close finish between Indonesia and Malaysia.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). The race starts in 2006 because earlier years have gaps (Vietnam has no figure for 2005). Brunei is left out because it has no figure for 2013. Ends in 2023 because Laos has no figure for 2024. Indonesia's count is much higher from about 2008 to 2014 than in the years around it, and Thailand's 2017 figure is about twice the years before and after. Countries: Indonesia, Vietnam, Thailand, Malaysia, Singapore, Philippines, Myanmar, Cambodia, Laos, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Southeast Asia",
+      "Indonesia",
+      "Vietnam",
+      "Malaysia",
+      "Thailand",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

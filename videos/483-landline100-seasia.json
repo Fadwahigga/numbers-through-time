@@ -1,0 +1,77 @@
+{
+  "slug": "483-landline100-seasia",
+  "format": "short",
+  "title": "Most Landlines Per Person in Southeast Asia, 2006 to 2023",
+  "subtitle": "Landlines per 100 people",
+  "indicator": "IT.MLT.MAIN.P2",
+  "unit": "decimal",
+  "first_year": 2006,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.MLT.MAIN.P2). Over 1 million people. Starts 2006: gaps before. Ends 2023: no 2024 figure for Laos",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2006,
+      "text": "In 2006, Singapore had about forty two landlines for every hundred people, the most in Southeast Asia. Malaysia was second, with about sixteen."
+    },
+    {
+      "year": 2007,
+      "text": "Vietnam rose fast. In 2008, it passed Malaysia for second place, and in 2009 it reached about twenty."
+    },
+    {
+      "year": 2009,
+      "text": "Then, as mobile phones spread, Vietnam's figure fell, to about six by 2016. Singapore's slipped too."
+    },
+    {
+      "year": 2011,
+      "text": "Laos grew more than ten times from 2011 to 2016, taking second place."
+    },
+    {
+      "year": 2016,
+      "text": "Malaysia took second place back in 2017, and reached a record of about twenty four in 2022."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Singapore has about thirty three lines per hundred people, and Malaysia about twenty four."
+    },
+    {
+      "year": null,
+      "text": "In the World Bank data, Singapore has been first in this list every year since 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-24T13:00:00Z",
+  "youtube": {
+    "title": "Most Landlines Per Person in Southeast Asia, 2006 to 2023 #shorts",
+    "description": "Which Southeast Asian countries have the most fixed telephone lines per person? From 2006 to 2023, for countries with more than 1 million people: Singapore's lead throughout, Vietnam's rise and fall, the sudden rise of Laos, and Malaysia in second place.\n\nData: World Bank, Fixed telephone subscriptions (per 100 people) (IT.MLT.MAIN.P2). Only countries with more than 1 million people are shown, so Brunei is left out. The race starts in 2006 because earlier years have gaps (Vietnam has no figure for 2005); Timor-Leste appears in 2007. Ends in 2023 because Laos has no figure for 2024. Indonesia's figure is much higher from about 2008 to 2014 than in the years around it, and Thailand's 2017 figure is about twice the years before and after. Countries: Indonesia, Vietnam, Thailand, Malaysia, Singapore, Philippines, Myanmar, Cambodia, Laos, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines per person",
+      "fixed telephone lines",
+      "Southeast Asia",
+      "Singapore",
+      "Malaysia",
+      "Vietnam",
+      "Laos",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
