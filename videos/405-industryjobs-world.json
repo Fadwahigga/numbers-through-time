@@ -1,0 +1,64 @@
+{
+  "slug": "405-industryjobs-world",
+  "format": "short",
+  "title": "The Most Jobs in Industry in the World, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates. Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, among countries with more than twenty million people, Russia had the largest share of workers in industry by the ILO's estimate, about forty percent."
+    },
+    {
+      "year": 1994,
+      "text": "Iran moved into first place in 1995, and stayed there for thirty years."
+    },
+    {
+      "year": 2004,
+      "text": "South Korea and Japan both left the top ten in 2005."
+    },
+    {
+      "year": 2008,
+      "text": "China joined the top ten in 2009, and Vietnam in 2019."
+    },
+    {
+      "year": 2021,
+      "text": "Germany, third in 1991, dropped out of the top ten for good in 2022."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Vietnam and Iran are level, both at about thirty five percent."
+    },
+    {
+      "year": null,
+      "text": "In 1991, Vietnam's share was about seven percent, roughly one worker in fourteen."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-04T21:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Industry in the World, 1991 to 2025 #shorts",
+    "description": "Which large countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: Russia first in 1991, Iran for thirty years, and Vietnam level with Iran in 2025.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. Countries with more than 20 million people in each year, so smaller countries are not shown.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "manufacturing jobs",
+      "employment by sector",
+      "ILO",
+      "Iran",
+      "Vietnam",
+      "China",
+      "Germany",
+      "bar chart race"
+    ]
+  }
+}

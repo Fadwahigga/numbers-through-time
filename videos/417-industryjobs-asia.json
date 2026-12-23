@@ -1,0 +1,92 @@
+{
+  "slug": "417-industryjobs-asia",
+  "format": "short",
+  "title": "The Most Jobs in Industry in Asia, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, South Korea had Asia's largest share of workers in industry, about thirty seven percent by the ILO's estimate."
+    },
+    {
+      "year": null,
+      "text": "Hong Kong and Singapore were close behind."
+    },
+    {
+      "year": 1996,
+      "text": "Malaysia took first place in 1997, and kept it for twelve years."
+    },
+    {
+      "year": 2001,
+      "text": "Hong Kong left the top ten in 2002, and Singapore in 2010."
+    },
+    {
+      "year": 2010,
+      "text": "By 2011, China was first, about a point ahead of Malaysia."
+    },
+    {
+      "year": 2015,
+      "text": "Vietnam joined the top ten in 2016. By 2021 it was first, at about thirty three percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Vietnam is at about thirty five percent, three points above China. South Korea is tenth."
+    },
+    {
+      "year": null,
+      "text": "Its share fell from about thirty seven percent in 1991 to about twenty three."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-07T21:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Industry in Asia, 1991 to 2025 #shorts",
+    "description": "Which Asian countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: South Korea, then Malaysia, China and Vietnam in first place.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "manufacturing jobs",
+      "Asia",
+      "employment by sector",
+      "ILO",
+      "Vietnam",
+      "China",
+      "Malaysia",
+      "South Korea",
+      "bar chart race"
+    ]
+  }
+}

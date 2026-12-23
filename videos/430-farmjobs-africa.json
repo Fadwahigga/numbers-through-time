@@ -1,0 +1,119 @@
+{
+  "slug": "430-farmjobs-africa",
+  "format": "short",
+  "title": "The Most Jobs in Farming in Africa, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, Burundi had Africa's largest share of workers in farming, about ninety one percent."
+    },
+    {
+      "year": null,
+      "text": "Mozambique and Chad were next, at about eighty four."
+    },
+    {
+      "year": 2002,
+      "text": "By 2003, Madagascar was second, at about eighty two percent."
+    },
+    {
+      "year": 2007,
+      "text": "Rwanda, fifth in 1991 at about seventy nine percent, left the top ten in 2008. Zambia followed in 2012."
+    },
+    {
+      "year": 2012,
+      "text": "Uganda joined the top ten in 2013, and the Central African Republic in 2018."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Burundi is still first, at about eighty five percent, more than twelve points ahead of the rest."
+    },
+    {
+      "year": null,
+      "text": "Rwanda's share is now about thirty five percent, less than half its 1991 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-11T09:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Farming in Africa, 1991 to 2025 #shorts",
+    "description": "Which African countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Burundi first every year, and Rwanda's share falling by more than half.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Sudan has no estimate after 2022 and South Sudan none after 2023; neither is in the top ten in those years. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia and Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "Africa",
+      "employment by sector",
+      "ILO",
+      "Burundi",
+      "Rwanda",
+      "Madagascar",
+      "Mozambique",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "441-industryjobs-europe",
+  "format": "short",
+  "title": "The Most Jobs in Industry in Europe, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "exclude": [
+    "UKR"
+  ],
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates. Ukraine left out: no estimate after 2021",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, the Czech Republic had Europe's largest share of workers in industry, almost forty eight percent by the ILO's estimate. Bulgaria had about forty five."
+    },
+    {
+      "year": 1995,
+      "text": "Russia, fifth in 1991 at about forty percent, left the top ten in 1996."
+    },
+    {
+      "year": 2006,
+      "text": "Poland joined the top ten in 2007, and has stayed there."
+    },
+    {
+      "year": 2012,
+      "text": "By 2013, Bulgaria's share had fallen to about thirty percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the Czech Republic is still first, at about thirty five percent, with Slovakia close behind."
+    },
+    {
+      "year": null,
+      "text": "The Czech share has fallen by about thirteen points since 1991, but it has been first every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-13T21:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Industry in Europe, 1991 to 2025 #shorts",
+    "description": "Which European countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: the Czech Republic first every year, as shares fall across the region.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. Ukraine is left out: there is no estimate after 2021. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "manufacturing jobs",
+      "Europe",
+      "employment by sector",
+      "ILO",
+      "Czech Republic",
+      "Slovakia",
+      "Bulgaria",
+      "Poland",
+      "bar chart race"
+    ]
+  }
+}

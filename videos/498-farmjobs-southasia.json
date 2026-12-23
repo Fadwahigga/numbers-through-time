@@ -1,0 +1,74 @@
+{
+  "slug": "498-farmjobs-southasia",
+  "format": "short",
+  "title": "The Most Jobs in Farming in South Asia, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, Bangladesh had South Asia's largest share of workers in farming, about seventy percent."
+    },
+    {
+      "year": null,
+      "text": "Bhutan, Afghanistan and India were all above sixty."
+    },
+    {
+      "year": 2000,
+      "text": "Bangladesh's share then fell fast, from about sixty eight percent in 2000 to about fifty one in 2005."
+    },
+    {
+      "year": 2003,
+      "text": "Bhutan was first for nineteen years, from 2002 to 2020."
+    },
+    {
+      "year": 2017,
+      "text": "Afghanistan's share rose after 2017, from about forty three percent to about fifty one and a half in 2022, first by a wide margin."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Afghanistan is first, at about fifty two percent, with Bangladesh second, at about forty four."
+    },
+    {
+      "year": null,
+      "text": "Nepal's share fell from about forty percent in 1991 to about twenty three."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-28T09:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Farming in South Asia, 1991 to 2025 #shorts",
+    "description": "Which South Asian countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Bangladesh, then Bhutan, then Afghanistan in first place.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "South Asia",
+      "employment by sector",
+      "ILO",
+      "Afghanistan",
+      "Bangladesh",
+      "Bhutan",
+      "India",
+      "bar chart race"
+    ]
+  }
+}

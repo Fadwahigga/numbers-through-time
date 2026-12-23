@@ -1,0 +1,115 @@
+{
+  "slug": "429-industryjobs-africa",
+  "format": "short",
+  "title": "The Most Jobs in Industry in Africa, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Mauritius had Africa's largest share of workers in industry, about thirty five percent by the ILO's estimate. Tunisia had about thirty."
+    },
+    {
+      "year": 2005,
+      "text": "From 2005, Tunisia and Mauritius were level at about thirty two percent. Then Mauritius fell back."
+    },
+    {
+      "year": 2010,
+      "text": "Lesotho, at about fourteen percent in 1991, kept climbing, and was second by 2015, at about thirty three percent."
+    },
+    {
+      "year": 2016,
+      "text": "Since then, Tunisia and Lesotho have stayed within a point of each other."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Tunisia, Lesotho and Algeria are all at about thirty two or thirty three percent. Mauritius is eleventh, at about twenty one."
+    },
+    {
+      "year": null,
+      "text": "Lesotho's share has more than doubled since 1991."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-10T21:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Industry in Africa, 1991 to 2025 #shorts",
+    "description": "Which African countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: Mauritius first in 1991, then Tunisia, with Lesotho close behind.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. Sudan has no estimate after 2022 and South Sudan none after 2023; neither is near the top ten. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia and Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "manufacturing jobs",
+      "Africa",
+      "employment by sector",
+      "ILO",
+      "Tunisia",
+      "Lesotho",
+      "Mauritius",
+      "Algeria",
+      "bar chart race"
+    ]
+  }
+}

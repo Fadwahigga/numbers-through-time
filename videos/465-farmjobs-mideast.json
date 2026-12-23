@@ -1,0 +1,80 @@
+{
+  "slug": "465-farmjobs-mideast",
+  "format": "short",
+  "title": "Most Farming Jobs in the Middle East, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "exclude": [
+    "LBN"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates. Lebanon left out: no estimate after 2023",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, Yemen had the largest share of workers in farming in the Middle East, about sixty percent. Turkey was second, at about forty six."
+    },
+    {
+      "year": 1999,
+      "text": "Yemen's share fell from about fifty nine percent in 1999 to about thirty five by 2005."
+    },
+    {
+      "year": 2004,
+      "text": "By 2005, Turkey's share was below twenty five percent."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007 and 2008, Egypt and Yemen were level, at about thirty two percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Yemen is first, at about thirty two percent. Egypt is second, at about seventeen and a half, and Syria third, at about sixteen."
+    },
+    {
+      "year": null,
+      "text": "Turkey's share is now less than a third of its 1991 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-19T21:00:00Z",
+  "youtube": {
+    "title": "Most Farming Jobs in the Middle East, 1991 to 2025 #shorts",
+    "description": "Which Middle Eastern countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Yemen first in almost every year, and Turkey's share falling to less than a third.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Lebanon is left out: there is no estimate after 2023. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Syria and Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "Middle East",
+      "employment by sector",
+      "ILO",
+      "Yemen",
+      "Egypt",
+      "Turkey",
+      "Syria",
+      "bar chart race"
+    ]
+  }
+}

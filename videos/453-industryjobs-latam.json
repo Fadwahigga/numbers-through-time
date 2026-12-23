@@ -1,0 +1,70 @@
+{
+  "slug": "453-industryjobs-latam",
+  "format": "short",
+  "title": "Most Jobs in Industry in Latin America, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 300000,
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates. Places with more than 300,000 people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, the Dominican Republic had the region's largest share of workers in industry, about twenty eight percent."
+    },
+    {
+      "year": null,
+      "text": "Trinidad and Tobago and Argentina were close behind."
+    },
+    {
+      "year": 1993,
+      "text": "Through the 1990s, first place changed hands several times."
+    },
+    {
+      "year": 1999,
+      "text": "Trinidad and Tobago was first from 2000 until 2017, at its peak about thirty one percent in 2008."
+    },
+    {
+      "year": 2017,
+      "text": "By 2018, Suriname and Trinidad and Tobago were level, at about twenty six percent."
+    },
+    {
+      "year": 2021,
+      "text": "Guyana's share then climbed fast, from about twenty four percent in 2021 to about thirty one in 2025."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Guyana is first, five points ahead of Suriname."
+    },
+    {
+      "year": null,
+      "text": "In 1991, Guyana's share was about nineteen and a half percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-16T21:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Industry in Latin America, 1991 to 2025 #shorts",
+    "description": "Which countries in Latin America and the Caribbean have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: Trinidad and Tobago first for most of the 2000s and 2010s, then Suriname and Guyana.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. World Bank Latin America and Caribbean region, places with more than 300,000 people in each year.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "Latin America",
+      "Caribbean",
+      "employment by sector",
+      "ILO",
+      "Guyana",
+      "Trinidad and Tobago",
+      "Suriname",
+      "Mexico",
+      "bar chart race"
+    ]
+  }
+}

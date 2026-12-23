@@ -1,0 +1,73 @@
+{
+  "slug": "487-farmjobs-seasia",
+  "format": "short",
+  "title": "Most Farming Jobs in Southeast Asia, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates. Timor-Leste's estimate jumps by ten points in 2022",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, about nine in ten workers in Laos worked in farming, forestry or fishing, the highest share in Southeast Asia."
+    },
+    {
+      "year": 2006,
+      "text": "Vietnam's share fell below fifty percent in 2007, from about seventy four in 1991."
+    },
+    {
+      "year": 2012,
+      "text": "Myanmar moved into second place in 2013, as Cambodia's share fell."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Timor-Leste's estimate jumped by ten points in one year, to second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Laos is first, at about sixty nine percent. Thailand's share has almost halved since 1991, to about twenty nine."
+    },
+    {
+      "year": null,
+      "text": "In Singapore, farming has been under one percent of jobs every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-25T13:00:00Z",
+  "youtube": {
+    "title": "Most Farming Jobs in Southeast Asia, 1991 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Laos first every year, as Vietnam's and Thailand's shares fall.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Timor-Leste's estimate jumps by about ten points from 2021 to 2022. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "Southeast Asia",
+      "ASEAN",
+      "employment by sector",
+      "ILO",
+      "Laos",
+      "Vietnam",
+      "Myanmar",
+      "bar chart race"
+    ]
+  }
+}

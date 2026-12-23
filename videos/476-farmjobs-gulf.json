@@ -1,0 +1,67 @@
+{
+  "slug": "476-farmjobs-gulf",
+  "format": "short",
+  "title": "The Most Jobs in Farming in the Gulf, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, Oman had the Gulf's largest share of workers in farming, about ten percent. In Saudi Arabia it was about eight."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999 and 2000, Saudi Arabia and Oman were level, at about six and a half percent."
+    },
+    {
+      "year": 2005,
+      "text": "Oman's share rose again, to about eight and a half percent in 2008."
+    },
+    {
+      "year": 2017,
+      "text": "It fell to about four and a half percent in 2018, then rose to about six by 2021."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Oman is still first, at about six percent. In the other five, the share is under three percent."
+    },
+    {
+      "year": null,
+      "text": "In Saudi Arabia, it fell from about eight percent in 1991 to two and a half."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-22T17:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Farming in the Gulf, 1991 to 2025 #shorts",
+    "description": "Which Gulf countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Oman first in almost every year, and shares below ten percent across the region.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman and Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "Gulf",
+      "GCC",
+      "employment by sector",
+      "ILO",
+      "Oman",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

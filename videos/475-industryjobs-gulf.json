@@ -1,0 +1,76 @@
+{
+  "slug": "475-industryjobs-gulf",
+  "format": "short",
+  "title": "The Most Jobs in Industry in the Gulf, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, the UAE had the Gulf's largest share of workers in industry, about forty three percent."
+    },
+    {
+      "year": null,
+      "text": "Industry here includes building work, oil and gas."
+    },
+    {
+      "year": 2002,
+      "text": "Qatar moved ahead of the UAE in 2003."
+    },
+    {
+      "year": 2006,
+      "text": "Its share jumped to almost sixty percent in 2008."
+    },
+    {
+      "year": 2010,
+      "text": "Oman, last in 1991 at about seven percent, was second by 2011."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Qatar's share fell to about forty two percent."
+    },
+    {
+      "year": 2021,
+      "text": "Oman moved into first place in 2022, at about forty percent, and has stayed there."
+    },
+    {
+      "year": null,
+      "text": "Oman's share is now more than five times its 1991 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-22T13:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Industry in the Gulf, 1991 to 2025 #shorts",
+    "description": "Which Gulf countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: the UAE, then Qatar, then Oman in first place.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities, including oil and gas. Some estimates change sharply from one year to the next, such as Qatar's in 2007, 2008 and 2020. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman and Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "Gulf",
+      "GCC",
+      "employment by sector",
+      "ILO",
+      "Qatar",
+      "Oman",
+      "UAE",
+      "Bahrain",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "497-industryjobs-southasia",
+  "format": "short",
+  "title": "The Most Jobs in Industry in South Asia, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, the Maldives had South Asia's largest share of workers in industry, about twenty seven percent by the ILO's estimate. Nepal had about twenty five."
+    },
+    {
+      "year": 1998,
+      "text": "By 1999, Nepal was clearly first, and it has stayed first every year since."
+    },
+    {
+      "year": 2006,
+      "text": "By 2007, the Maldives had fallen to sixth."
+    },
+    {
+      "year": 2010,
+      "text": "India's share rose from about fifteen percent in 1991 to about twenty five by 2012."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Nepal is at about thirty one percent. Sri Lanka, India and Pakistan follow, all at about twenty five or twenty six."
+    },
+    {
+      "year": null,
+      "text": "Bhutan's share has more than tripled since 1991, from about five percent to about sixteen."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-27T21:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Industry in South Asia, 1991 to 2025 #shorts",
+    "description": "Which South Asian countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: the Maldives first in the early 1990s, then Nepal every year since.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "South Asia",
+      "employment by sector",
+      "ILO",
+      "Nepal",
+      "India",
+      "Pakistan",
+      "Sri Lanka",
+      "Bhutan",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "418-farmjobs-asia",
+  "format": "short",
+  "title": "The Most Jobs in Farming in Asia, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, Laos had Asia's largest share of workers in farming, about ninety percent. In Cambodia and Vietnam it was about three in four."
+    },
+    {
+      "year": 2006,
+      "text": "China, seventh in 1991 at about sixty percent, left the top ten in 2007."
+    },
+    {
+      "year": 2012,
+      "text": "From 2013, North Korea was second, its share steady at fifty two to fifty five percent."
+    },
+    {
+      "year": 2015,
+      "text": "Cambodia, second in 1991, fell below forty percent in 2016."
+    },
+    {
+      "year": 2022,
+      "text": "Vietnam left the top ten in 2023, at about twenty seven percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Laos is still first, as it has been every year, at about sixty nine percent."
+    },
+    {
+      "year": null,
+      "text": "China's share is now about twenty two percent, just over a third of its 1991 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-08T09:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Farming in Asia, 1991 to 2025 #shorts",
+    "description": "Which Asian countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Laos first every year, while China and Vietnam leave the top ten.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "Asia",
+      "employment by sector",
+      "ILO",
+      "Laos",
+      "China",
+      "Vietnam",
+      "North Korea",
+      "bar chart race"
+    ]
+  }
+}

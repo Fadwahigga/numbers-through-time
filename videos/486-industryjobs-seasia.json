@@ -1,0 +1,77 @@
+{
+  "slug": "486-industryjobs-seasia",
+  "format": "short",
+  "title": "Most Industry Jobs in Southeast Asia, 1991 to 2025",
+  "subtitle": "Share of workers in factories, mining, building and energy",
+  "indicator": "SL.IND.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SL.IND.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Singapore had Southeast Asia's largest share of workers in industry, about thirty five percent by the ILO's estimate. Malaysia had about thirty three."
+    },
+    {
+      "year": 1993,
+      "text": "Malaysia moved ahead in 1994, and stayed first for twenty five years."
+    },
+    {
+      "year": 2008,
+      "text": "Vietnam, ninth in 1991 at about seven percent, was third by 2009."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Vietnam passed Malaysia for first place."
+    },
+    {
+      "year": 2022,
+      "text": "By 2023, Cambodia was clearly second, at about twenty eight percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Vietnam is first, at about thirty five percent. Singapore is ninth, at about fourteen."
+    },
+    {
+      "year": null,
+      "text": "Indonesia's share rose from about fourteen percent to about twenty three, now fourth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-25T09:00:00Z",
+  "youtube": {
+    "title": "Most Industry Jobs in Southeast Asia, 1991 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the biggest share of workers in industry: factories, mining, building and energy? From 1991 to 2025, by the ILO's modelled estimates: Singapore, then Malaysia for twenty five years, then Vietnam.\n\nData: World Bank, Employment in industry (% of total employment) (modeled ILO estimate) (SL.IND.EMPL.ZS). Modelled estimates from the International Labour Organization. Industry covers manufacturing, mining, construction and utilities. Timor-Leste's estimate drops sharply in 2022. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry jobs",
+      "manufacturing jobs",
+      "Southeast Asia",
+      "ASEAN",
+      "employment by sector",
+      "ILO",
+      "Vietnam",
+      "Malaysia",
+      "Cambodia",
+      "bar chart race"
+    ]
+  }
+}

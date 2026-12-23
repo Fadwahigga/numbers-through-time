@@ -1,0 +1,98 @@
+{
+  "slug": "442-farmjobs-europe",
+  "format": "short",
+  "title": "The Most Jobs in Farming in Europe, 1991 to 2025",
+  "subtitle": "Share of workers in farming, forestry and fishing",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "exclude": [
+    "UKR"
+  ],
+  "source": "Source: World Bank (SL.AGR.EMPL.ZS). ILO modelled estimates. Ukraine left out: no estimate after 2021",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, by the ILO's estimate, Serbia had Europe's largest share of workers in farming, about thirty nine percent. Romania was second, at about thirty one."
+    },
+    {
+      "year": 1994,
+      "text": "Estonia, seventh in 1991 at about twenty percent, left the top ten in 1995, at about eleven."
+    },
+    {
+      "year": 1999,
+      "text": "Romania's share rose to about thirty four percent in 2000, then fell to about twenty by 2006."
+    },
+    {
+      "year": 2012,
+      "text": "By 2013, Poland's share was less than half its 1991 level of about twenty six percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Serbia is still first, at about eighteen percent. Romania and Greece follow, at about eleven."
+    },
+    {
+      "year": null,
+      "text": "Lithuania's share fell from about twenty three percent in 1991 to under five."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-14T09:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Farming in Europe, 1991 to 2025 #shorts",
+    "description": "Which European countries have the biggest share of workers in farming, forestry and fishing? From 1991 to 2025, by the ILO's modelled estimates: Serbia first every year, as farm work shrinks across the region.\n\nData: World Bank, Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS). Modelled estimates from the International Labour Organization. Ukraine is left out: there is no estimate after 2021. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "agriculture jobs",
+      "farming",
+      "Europe",
+      "employment by sector",
+      "ILO",
+      "Serbia",
+      "Romania",
+      "Poland",
+      "Greece",
+      "bar chart race"
+    ]
+  }
+}
