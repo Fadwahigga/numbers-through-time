@@ -1,0 +1,62 @@
+{
+  "slug": "211-ports-world",
+  "format": "short",
+  "title": "The World's Busiest Container Ports, 2010 to 2024",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). All ports of each country; hubs count containers that only change ships",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, China's ports handled about a hundred and thirty six million containers, counted in twenty-foot units, all its ports together."
+    },
+    {
+      "year": null,
+      "text": "That was more than three times the United States. Singapore was third, though most of its containers only change ships there."
+    },
+    {
+      "year": 2012,
+      "text": "Hong Kong slid down the list. South Korea passed it in 2013, Malaysia in 2014, and Japan in 2015."
+    },
+    {
+      "year": 2016,
+      "text": "India joined the top ten in 2017."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Vietnam jumped to seventh, passing India, the UAE and Hong Kong."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China handled about three hundred million, five times the United States, and more than the next nine countries combined."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's ports handled almost four times as much as in 2010."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-15T13:00:00Z",
+  "youtube": {
+    "title": "The World's Busiest Container Ports, 2010 to 2024 #shorts",
+    "description": "The countries whose ports handle the most containers, 2010 to 2024: China far ahead, Singapore's hub, and Vietnam and India climbing.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "shipping",
+      "TEU",
+      "China ports",
+      "Singapore port",
+      "global trade",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

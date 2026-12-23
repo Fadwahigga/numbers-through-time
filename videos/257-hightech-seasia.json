@@ -1,0 +1,79 @@
+{
+  "slug": "257-hightech-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Top High-Tech Exporters, 2010 to 2023",
+  "subtitle": "Exports of high-tech goods, US dollars",
+  "indicator": "TX.VAL.TECH.CD",
+  "unit": "usd",
+  "first_year": 2010,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (TX.VAL.TECH.CD). Not adjusted for inflation. Singapore includes re-exports. No Philippines data before 2017",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Singapore was Southeast Asia's biggest exporter of high-tech goods, at about a hundred and thirty two billion dollars, counting re-exports."
+    },
+    {
+      "year": null,
+      "text": "Malaysia was second, at sixty six billion. Vietnam sold just six billion."
+    },
+    {
+      "year": 2011,
+      "text": "Vietnam passed Indonesia in 2011, and Thailand in 2015."
+    },
+    {
+      "year": 2016,
+      "text": "The Philippines appears in 2017, the first year with its figures, in fifth place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Vietnam passed Malaysia for second."
+    },
+    {
+      "year": 2021,
+      "text": "Malaysia took second back in 2022, by about one billion dollars, and Vietnam passed it again in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Singapore exported about a hundred and ninety seven billion dollars, and Vietnam about a hundred and thirty three billion."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's high-tech exports grew about twenty two times in thirteen years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-26T21:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Top High-Tech Exporters, 2010 to 2023 #shorts",
+    "description": "Southeast Asia's biggest exporters of high-tech goods from 2010 to 2023: Singapore first, and Vietnam's race with Malaysia for second.\n\nData: World Bank, High-technology exports (current US$) (TX.VAL.TECH.CD): products with high research and development intensity, such as aerospace, computers, pharmaceuticals, scientific instruments and electrical machinery. Not adjusted for inflation. Singapore's figures include re-exports of goods made elsewhere. Starts in 2010, the first year with a figure for Indonesia; no figures for the Philippines before 2017. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "high-tech exports",
+      "Southeast Asia",
+      "Vietnam exports",
+      "Singapore",
+      "Malaysia",
+      "electronics",
+      "ASEAN",
+      "bar chart race"
+    ]
+  }
+}

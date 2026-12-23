@@ -1,0 +1,97 @@
+{
+  "slug": "237-ports-europe",
+  "format": "short",
+  "title": "Europe's Busiest Container Ports, 2010 to 2024",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). All ports of each country; hubs count containers that only change ships",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Germany's ports handled about thirteen million containers, counted in twenty-foot units, the most in Europe."
+    },
+    {
+      "year": null,
+      "text": "Spain was just behind, then the Netherlands, Belgium and Italy."
+    },
+    {
+      "year": 2011,
+      "text": "Greece joined the top ten in 2011, and its traffic grew five times by 2019."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Spain passed Germany for first place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, the Netherlands passed Germany too."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Spain handled about eighteen million, the Netherlands about fourteen and a half, and Germany about thirteen, the same as in 2010."
+    },
+    {
+      "year": null,
+      "text": "Spain's lead comes partly from Algeciras and Valencia, where many containers only change ships."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-21T21:00:00Z",
+  "youtube": {
+    "title": "Europe's Busiest Container Ports, 2010 to 2024 #shorts",
+    "description": "Europe's busiest container ports by country, 2010 to 2024: Spain passes Germany, the Netherlands follows, and Greece climbs.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Europe shipping",
+      "TEU",
+      "Spain ports",
+      "Rotterdam",
+      "Hamburg",
+      "Piraeus",
+      "bar chart race"
+    ]
+  }
+}

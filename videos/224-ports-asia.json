@@ -1,0 +1,86 @@
+{
+  "slug": "224-ports-asia",
+  "format": "short",
+  "title": "Asia's Busiest Container Ports, 2010 to 2024",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). All ports of each country; hubs count containers that only change ships",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, China's ports handled about a hundred and thirty six million containers, counted in twenty-foot units."
+    },
+    {
+      "year": null,
+      "text": "Singapore was second, though most of its containers only change ships there. Hong Kong was third."
+    },
+    {
+      "year": 2012,
+      "text": "Then Hong Kong slipped. South Korea passed it in 2013, Malaysia in 2014, and Japan in 2015."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Vietnam and India passed it too."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Vietnam passed India and Japan for fifth, and Indonesia passed Hong Kong."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China handled about three hundred million, more than the rest of Asia combined."
+    },
+    {
+      "year": null,
+      "text": "India's port traffic grew about two and a half times, from nine million in 2010 to twenty four million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-18T17:00:00Z",
+  "youtube": {
+    "title": "Asia's Busiest Container Ports, 2010 to 2024 #shorts",
+    "description": "Asia's busiest container ports by country, 2010 to 2024: China's lead, Hong Kong's slide, and Vietnam and India climbing.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Asia shipping",
+      "TEU",
+      "China ports",
+      "Hong Kong port",
+      "Vietnam",
+      "India ports",
+      "bar chart race"
+    ]
+  }
+}

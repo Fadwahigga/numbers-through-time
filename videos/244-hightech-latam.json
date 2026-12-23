@@ -1,0 +1,66 @@
+{
+  "slug": "244-hightech-latam",
+  "format": "short",
+  "title": "Latin America's Top High-Tech Exporters, 2009 to 2023",
+  "subtitle": "Exports of high-tech goods, US dollars",
+  "indicator": "TX.VAL.TECH.CD",
+  "unit": "usd",
+  "first_year": 2009,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "CUB"
+  ],
+  "source": "Source: World Bank (TX.VAL.TECH.CD). Not adjusted for inflation. Cuba left out: data only for 2016 to 2022",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2009,
+      "text": "In 2009, Mexico was Latin America's biggest exporter of high-tech goods by far, at about thirty nine billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Brazil was second, at about eight and a half billion, and Costa Rica third, at almost two billion."
+    },
+    {
+      "year": 2014,
+      "text": "Argentina passed Costa Rica for third in 2015, and Costa Rica took the place back in 2018."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, the Dominican Republic's high-tech exports more than doubled, and it climbed to seventh."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, Mexico sold about ninety one billion dollars, almost twelve times as much as Brazil."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Mexico alone made more than four of every five dollars of the region's high-tech exports."
+    },
+    {
+      "year": null,
+      "text": "Costa Rica, with about five million people, was third, ahead of Chile and Colombia."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-23T17:00:00Z",
+  "youtube": {
+    "title": "Latin America's Top High-Tech Exporters, 2009 to 2023 #shorts",
+    "description": "Latin America's ten biggest exporters of high-tech goods from 2009 to 2023: Mexico far ahead, then Brazil and Costa Rica.\n\nData: World Bank, High-technology exports (current US$) (TX.VAL.TECH.CD): products with high research and development intensity, such as aerospace, computers, pharmaceuticals, scientific instruments and electrical machinery. Not adjusted for inflation. Countries: the World Bank's Latin America & Caribbean region, where data exists. Cuba is left out: it has figures only for 2016 to 2022.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "high-tech exports",
+      "Latin America",
+      "Mexico exports",
+      "Costa Rica",
+      "Brazil",
+      "technology trade",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

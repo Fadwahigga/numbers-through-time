@@ -1,0 +1,63 @@
+{
+  "slug": "250-ports-latam",
+  "format": "short",
+  "title": "Latin America's Busiest Container Ports, 2010 to 2024",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). All ports of each country; hubs count containers that only change ships",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Brazil's ports handled about seven million containers, counted in twenty-foot units, the most in Latin America."
+    },
+    {
+      "year": null,
+      "text": "Panama was second, at five and a half million. Many of its containers only change ships near the canal."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Mexico passed Panama for second, but Panama took the place back a year later."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Colombia passed Chile for fourth."
+    },
+    {
+      "year": 2022,
+      "text": "Guatemala joined the top ten in 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil handled almost fourteen million, nearly twice its 2010 figure."
+    },
+    {
+      "year": null,
+      "text": "Panama, with about four and a half million people, handled more than two containers for every person."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-25T09:00:00Z",
+  "youtube": {
+    "title": "Latin America's Busiest Container Ports, 2010 to 2024 #shorts",
+    "description": "Latin America's busiest container ports by country, 2010 to 2024: Brazil first, Panama's canal hub, and Mexico close behind.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. Countries: the World Bank's Latin America & Caribbean region, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Latin America",
+      "TEU",
+      "Panama Canal",
+      "Brazil ports",
+      "Mexico",
+      "shipping",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "231-hightech-europe",
+  "format": "short",
+  "title": "The Biggest High-Tech Exporters in Europe, 2009 to 2023",
+  "subtitle": "Exports of high-tech goods, US dollars",
+  "indicator": "TX.VAL.TECH.CD",
+  "unit": "usd",
+  "first_year": 2009,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (TX.VAL.TECH.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2009,
+      "text": "In 2009, Germany was Europe's biggest exporter of high-tech goods, at about a hundred and sixty billion dollars."
+    },
+    {
+      "year": null,
+      "text": "France was second, at eighty eight billion, ahead of the Netherlands and the United Kingdom."
+    },
+    {
+      "year": 2010,
+      "text": "The Czech Republic joined the top ten in 2010, and by 2018 it had passed Italy."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, the Netherlands passed France for second, but France took the place back a year later."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Ireland's high-tech exports almost doubled, and it passed the United Kingdom for fourth."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Germany sold about two hundred and fifty eight billion dollars, more than France and the Netherlands combined."
+    },
+    {
+      "year": null,
+      "text": "And Ireland, with about five million people, more than tripled its high-tech exports from 2009."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-20T13:00:00Z",
+  "youtube": {
+    "title": "The Biggest High-Tech Exporters in Europe, 2009 to 2023 #shorts",
+    "description": "Europe's ten biggest exporters of high-tech goods from 2009 to 2023: Germany always first, and Ireland's climb to fourth.\n\nData: World Bank, High-technology exports (current US$) (TX.VAL.TECH.CD): products with high research and development intensity, such as aerospace, computers, pharmaceuticals, scientific instruments and electrical machinery. Not adjusted for inflation. Some one-year jumps (Switzerland in 2017 and 2022, Ireland in 2022) are as reported. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "high-tech exports",
+      "Europe trade",
+      "Germany exports",
+      "Ireland",
+      "pharmaceuticals",
+      "technology",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

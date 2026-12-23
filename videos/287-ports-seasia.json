@@ -1,0 +1,71 @@
+{
+  "slug": "287-ports-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Busiest Container Ports, 2010 to 2024",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). All ports of each country; hubs count containers that only change ships",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Singapore handled about twenty eight million containers, counted in twenty-foot units, the most in Southeast Asia."
+    },
+    {
+      "year": null,
+      "text": "Most of them only changed ships there. Malaysia, another hub, was second at eighteen million."
+    },
+    {
+      "year": 2013,
+      "text": "Vietnam passed Thailand in 2014, and Indonesia in 2015, for third place."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Vietnam's traffic jumped by about a fifth, to almost twenty million."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Singapore handled about forty one million, Malaysia almost thirty one, and Vietnam about twenty four."
+    },
+    {
+      "year": null,
+      "text": "Together, Singapore and Malaysia handled more than half of the region's containers."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-06T13:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Busiest Container Ports, 2010 to 2024 #shorts",
+    "description": "Southeast Asia's busiest container ports by country, 2010 to 2024: Singapore's hub, Malaysia second, and Vietnam's climb.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Southeast Asia",
+      "TEU",
+      "Singapore port",
+      "Malaysia",
+      "Vietnam",
+      "ASEAN",
+      "bar chart race"
+    ]
+  }
+}

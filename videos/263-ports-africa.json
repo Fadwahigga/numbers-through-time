@@ -1,0 +1,120 @@
+{
+  "slug": "263-ports-africa",
+  "format": "short",
+  "title": "Africa's Busiest Container Ports, 2010 to 2023",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "DZA"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). Hubs count containers that only change ships. Algeria left out: no 2021 figure. Ends 2023: no Nigeria figure after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Egypt's ports handled almost seven million containers, counted in twenty-foot units, the most in Africa."
+    },
+    {
+      "year": null,
+      "text": "South Africa was second, at four million, and Morocco third, at about three million."
+    },
+    {
+      "year": 2014,
+      "text": "Togo joined the top ten in 2015, and by 2017 it had passed Kenya and Ghana."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Morocco passed South Africa."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Morocco passed Egypt for first place. Much of its traffic is at Tanger Med, where containers change ships."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Morocco handled about ten million, more than three times its 2010 figure."
+    },
+    {
+      "year": null,
+      "text": "Togo, a country of about eight million people, now handles more containers than Nigeria."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-28T13:00:00Z",
+  "youtube": {
+    "title": "Africa's Busiest Container Ports, 2010 to 2023 #shorts",
+    "description": "Africa's busiest container ports by country, 2010 to 2023: Morocco passes South Africa and Egypt, and Togo climbs.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. Algeria is left out: its series has no figure for 2021. Ends in 2023, the last year with a figure for Nigeria. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia and Zimbabwe, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Africa trade",
+      "TEU",
+      "Morocco",
+      "Tanger Med",
+      "Egypt",
+      "Togo",
+      "bar chart race"
+    ]
+  }
+}

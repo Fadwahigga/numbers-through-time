@@ -1,0 +1,79 @@
+{
+  "slug": "270-hightech-mideast",
+  "format": "short",
+  "title": "The Middle East's Top High-Tech Exporters, 2013 to 2023",
+  "subtitle": "Exports of high-tech goods, US dollars",
+  "indicator": "TX.VAL.TECH.CD",
+  "unit": "usd",
+  "first_year": 2013,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (TX.VAL.TECH.CD). Not adjusted for inflation. Starts in 2013: UAE, Iran, Qatar and Kuwait have gaps before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2013,
+      "text": "In 2013, Israel was the Middle East's biggest exporter of high-tech goods, at about twelve billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Turkey was second, at almost four billion, and no other country here reached half a billion."
+    },
+    {
+      "year": 2014,
+      "text": "The UAE rose to about one and a half billion in 2014, then fell back for two years."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, the UAE's high-tech exports more than doubled, to almost three billion dollars."
+    },
+    {
+      "year": 2021,
+      "text": "Egypt, ninth in 2013, was fourth by 2021."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Israel sold about nineteen billion dollars of high-tech goods, more than twice Turkey, at eight and a half billion."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia sold about a quarter of a billion, less than Egypt or Oman."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-02T09:00:00Z",
+  "youtube": {
+    "title": "The Middle East's Top High-Tech Exporters, 2013 to 2023 #shorts",
+    "description": "The Middle East's biggest exporters of high-tech goods from 2013 to 2023: Israel far ahead, then Turkey and the UAE.\n\nData: World Bank, High-technology exports (current US$) (TX.VAL.TECH.CD): products with high research and development intensity, such as aerospace, computers, pharmaceuticals, scientific instruments and electrical machinery. Not adjusted for inflation. Starts in 2013: the UAE, Iran, Qatar and Kuwait have gaps before. Figures for the smaller exporters swing a lot from year to year. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "high-tech exports",
+      "Middle East",
+      "Israel tech",
+      "Turkey exports",
+      "UAE",
+      "technology trade",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

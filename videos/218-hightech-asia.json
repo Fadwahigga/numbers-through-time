@@ -1,0 +1,120 @@
+{
+  "slug": "218-hightech-asia",
+  "format": "short",
+  "title": "The Biggest High-Tech Exporters in Asia, 2010 to 2023",
+  "subtitle": "Exports of high-tech goods, US dollars",
+  "indicator": "TX.VAL.TECH.CD",
+  "unit": "usd",
+  "first_year": 2010,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "drop": [
+    [
+      "HKG",
+      2009
+    ],
+    [
+      "HKG",
+      2010
+    ],
+    [
+      "HKG",
+      2011
+    ],
+    [
+      "HKG",
+      2012
+    ],
+    [
+      "HKG",
+      2013
+    ],
+    [
+      "HKG",
+      2014
+    ],
+    [
+      "HKG",
+      2015
+    ],
+    [
+      "HKG",
+      2016
+    ]
+  ],
+  "source": "Source: World Bank (TX.VAL.TECH.CD). Not adjusted for inflation. Hong Kong shown from 2017 (with re-exports); no Philippines data before 2017",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, China was Asia's biggest exporter of high-tech goods, at about four hundred and seventy five billion dollars."
+    },
+    {
+      "year": null,
+      "text": "South Korea, Singapore and Japan were almost level, at about a hundred and thirty billion each."
+    },
+    {
+      "year": 2011,
+      "text": "Vietnam started at just six billion dollars. It passed India in 2012, and Thailand in 2015."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Hong Kong appears in second. From then on, its figures count re-exports of goods made elsewhere."
+    },
+    {
+      "year": 2018,
+      "text": "Vietnam kept climbing. It passed Malaysia in 2019, and Japan in 2021."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China exported about eight hundred and twenty five billion dollars of high-tech goods, more than twice Hong Kong."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's high-tech exports grew about twenty two times, from six billion dollars in 2010 to a hundred and thirty three billion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-17T09:00:00Z",
+  "youtube": {
+    "title": "The Biggest High-Tech Exporters in Asia, 2010 to 2023 #shorts",
+    "description": "Asia's ten biggest exporters of high-tech goods from 2010 to 2023: China's lead, and Vietnam's climb past Thailand, Malaysia and Japan.\n\nData: World Bank, High-technology exports (current US$) (TX.VAL.TECH.CD): products with high research and development intensity, such as aerospace, computers, pharmaceuticals, scientific instruments and electrical machinery. Not adjusted for inflation. Starts in 2010, the first year with a figure for Indonesia. Hong Kong is shown from 2017: before that its figures counted only goods made in Hong Kong, and from 2017 they include re-exports. Singapore's figures also include re-exports. No figures for the Philippines before 2017. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "high-tech exports",
+      "Asia trade",
+      "China exports",
+      "Vietnam exports",
+      "Hong Kong",
+      "Singapore",
+      "electronics",
+      "bar chart race"
+    ]
+  }
+}

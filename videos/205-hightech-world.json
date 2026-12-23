@@ -1,0 +1,96 @@
+{
+  "slug": "205-hightech-world",
+  "format": "short",
+  "title": "The Biggest High-Tech Exporters, 2009 to 2023",
+  "subtitle": "Exports of high-tech goods, US dollars",
+  "indicator": "TX.VAL.TECH.CD",
+  "unit": "usd",
+  "first_year": 2009,
+  "last_year": 2023,
+  "top_n": 10,
+  "drop": [
+    [
+      "HKG",
+      2009
+    ],
+    [
+      "HKG",
+      2010
+    ],
+    [
+      "HKG",
+      2011
+    ],
+    [
+      "HKG",
+      2012
+    ],
+    [
+      "HKG",
+      2013
+    ],
+    [
+      "HKG",
+      2014
+    ],
+    [
+      "HKG",
+      2015
+    ],
+    [
+      "HKG",
+      2016
+    ]
+  ],
+  "source": "Source: World Bank (TX.VAL.TECH.CD). Not adjusted for inflation. Hong Kong shown from 2017, when its figures start to include re-exports",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2009,
+      "text": "In 2009, China was the world's biggest exporter of high-tech goods, at about three hundred and sixty billion dollars."
+    },
+    {
+      "year": null,
+      "text": "That was more than twice Germany, in second place. The United States was third."
+    },
+    {
+      "year": 2015,
+      "text": "In 2017, Hong Kong appears in second. From then on, its figures count re-exports of goods made elsewhere."
+    },
+    {
+      "year": 2018,
+      "text": "Vietnam joined the top ten in 2019, and by 2021 it had passed France and Japan."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Malaysia passed Japan too. Japan ended near where it started, about a hundred billion dollars."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China sold about eight hundred and twenty five billion dollars of high-tech goods, more than Germany, the United States and Singapore combined."
+    },
+    {
+      "year": null,
+      "text": "China's high-tech exports more than doubled from 2009 to 2023."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-13T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest High-Tech Exporters, 2009 to 2023 #shorts",
+    "description": "The world's ten biggest exporters of high-tech goods from 2009 to 2023: China far ahead, Hong Kong's re-exports, and Vietnam and Malaysia passing Japan.\n\nData: World Bank, High-technology exports (current US$) (TX.VAL.TECH.CD): products with high research and development intensity, such as aerospace, computers, pharmaceuticals, scientific instruments and electrical machinery. Not adjusted for inflation. Hong Kong is shown from 2017: before that its figures counted only goods made in Hong Kong, and from 2017 they include re-exports. Singapore's figures also include re-exports.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "high-tech exports",
+      "technology exports",
+      "China exports",
+      "Vietnam electronics",
+      "semiconductors",
+      "world trade",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

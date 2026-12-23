@@ -1,0 +1,82 @@
+{
+  "slug": "276-ports-mideast",
+  "format": "short",
+  "title": "The Middle East's Busiest Container Ports, 2010 to 2023",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2023,
+  "top_n": 7,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "exclude": [
+    "IRN"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). Hubs count containers that only change ships. Iran left out: no data 2019 to 2023. Ends 2023 (see description)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, the UAE's ports handled about fifteen million containers, counted in twenty-foot units, the most in the Middle East."
+    },
+    {
+      "year": null,
+      "text": "That was more than Egypt and Turkey combined."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Turkey and Saudi Arabia both passed Egypt."
+    },
+    {
+      "year": 2013,
+      "text": "Egypt took third back in 2014, but Saudi Arabia passed it again in 2015."
+    },
+    {
+      "year": 2017,
+      "text": "Qatar joined the top seven in 2018."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the UAE handled about twenty one and a half million, and Turkey about twelve and a half, more than twice its 2010 figure."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia's traffic more than doubled too, from five million to eleven."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-03T17:00:00Z",
+  "youtube": {
+    "title": "The Middle East's Busiest Container Ports, 2010 to 2023 #shorts",
+    "description": "The Middle East's busiest container ports by country, 2010 to 2023: the UAE always first, with Turkey and Saudi Arabia growing fast.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. Iran is left out: its series has no figures for 2019 to 2023. Ends in 2023: the 2024 figure for Saudi Arabia falls by almost a third in one year and could not be checked. Countries: Saudi Arabia, UAE, Israel, Turkey, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Middle East",
+      "TEU",
+      "UAE",
+      "Jebel Ali",
+      "Turkey",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}
