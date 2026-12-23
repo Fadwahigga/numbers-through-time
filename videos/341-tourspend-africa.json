@@ -1,0 +1,116 @@
+{
+  "slug": "341-tourspend-africa",
+  "format": "short",
+  "title": "Biggest Tourist Spenders in Africa, 2006 to 2019",
+  "subtitle": "What a country's travellers spend abroad",
+  "indicator": "ST.INT.XPND.CD",
+  "unit": "usd",
+  "first_year": 2006,
+  "last_year": 2019,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "LBY"
+  ],
+  "source": "Source: World Bank (ST.INT.XPND.CD). US dollars of each year. Starts 2006: gaps for Nigeria before. Libya left out: gaps",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2006,
+      "text": "In 2006, travellers from South Africa spent the most abroad in Africa, about five billion dollars, ahead of Nigeria and Egypt."
+    },
+    {
+      "year": 2007,
+      "text": "By the World Bank's count, Nigeria's spending tripled in two years, to about eleven billion dollars in 2008."
+    },
+    {
+      "year": 2011,
+      "text": "Morocco's spending almost tripled from 2006, to about three billion dollars in 2019."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, as the naira fell, Nigeria's spending dropped by half in dollars."
+    },
+    {
+      "year": 2018,
+      "text": "Then it climbed to about sixteen billion dollars in 2019, almost three times South Africa."
+    },
+    {
+      "year": null,
+      "text": "South Africa's spending in 2019, about five point nine billion dollars, was only about twelve percent more than in 2006."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-19T21:00:00Z",
+  "youtube": {
+    "title": "Biggest Tourist Spenders in Africa, 2006 to 2019 #shorts",
+    "description": "Which African countries' travellers spend the most abroad? International tourism spending from 2006 to 2019: South Africa and Nigeria at the top.\n\nData: World Bank, International tourism, expenditures (current US$) (ST.INT.XPND.CD). US dollars of each year, not adjusted for inflation, so currency moves change the figures. Starts in 2006 because Nigeria's figures have a gap in 2004 and an outlying 2005 value; Libya is left out (no figures for 2011 or 2019). All countries in Africa with figures.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "tourism spending",
+      "Africa",
+      "Nigeria",
+      "South Africa",
+      "Egypt",
+      "Morocco",
+      "travel spending",
+      "bar chart race"
+    ]
+  }
+}

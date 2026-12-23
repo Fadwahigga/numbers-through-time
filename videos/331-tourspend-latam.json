@@ -1,0 +1,70 @@
+{
+  "slug": "331-tourspend-latam",
+  "format": "short",
+  "title": "Biggest Tourist Spenders in Latin America, 1995 to 2019",
+  "subtitle": "What a country's travellers spend abroad",
+  "indicator": "ST.INT.XPND.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2019,
+  "top_n": 8,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN"
+  ],
+  "source": "Source: World Bank (ST.INT.XPND.CD). US dollars of each year. Venezuela left out: no data after 2016",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, travellers from Argentina and Brazil each spent about four billion dollars abroad, the most in Latin America."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, as Brazil's currency fell, its spending dropped by about two fifths in dollars."
+    },
+    {
+      "year": 1999,
+      "text": "Mexico was first from 2000 to 2006."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, after Argentina's peso was devalued, its spending fell by more than two fifths in dollars."
+    },
+    {
+      "year": 2007,
+      "text": "By 2008, Brazil was first, and in 2014 it spent about thirty billion dollars."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, as the real fell, Brazil's spending dropped by about a third in dollars."
+    },
+    {
+      "year": 2019,
+      "text": "In 2019, Brazil spent about twenty one billion dollars, Mexico about twelve."
+    },
+    {
+      "year": null,
+      "text": "That is more than five times what Brazil spent in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-17T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Tourist Spenders in Latin America, 1995 to 2019 #shorts",
+    "description": "Which Latin American countries' travellers spend the most abroad? International tourism spending from 1995 to 2019: Argentina, Brazil and Mexico, and the currency swings that moved them.\n\nData: World Bank, International tourism, expenditures (current US$) (ST.INT.XPND.CD). US dollars of each year, not adjusted for inflation, so currency moves change the figures. Venezuela is left out (no figures after 2016, and an official exchange rate far from the market rate). World Bank region Latin America & Caribbean.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "tourism spending",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Argentina",
+      "travel spending",
+      "currency",
+      "bar chart race"
+    ]
+  }
+}

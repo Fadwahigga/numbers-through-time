@@ -1,0 +1,82 @@
+{
+  "slug": "314-unemploy-asia",
+  "format": "short",
+  "title": "Highest Unemployment in Asia, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Sri Lanka had the highest unemployment rate in Asia by the ILO's estimate, about fifteen percent. Nepal was next, at about ten."
+    },
+    {
+      "year": 1995,
+      "text": "In 1996, Kazakhstan took first place, then traded it with Uzbekistan, both peaking near thirteen percent."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Nepal moved to first, at about ten and a half percent, and it has stayed first every year since."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the first year of the pandemic, Nepal's rate rose to about thirteen percent, its highest here."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Nepal is at about ten and a half percent, about twice Pakistan and Mongolia."
+    },
+    {
+      "year": null,
+      "text": "Sri Lanka, first in 1991 at about fifteen percent, is at about four percent in 2025."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-13T09:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in Asia, 1991 to 2025 #shorts",
+    "description": "Which Asian countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates: Sri Lanka first, then Kazakhstan and Uzbekistan, and Nepal every year since 2002.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "Asia",
+      "Nepal",
+      "Sri Lanka",
+      "Kazakhstan",
+      "ILO",
+      "jobs",
+      "bar chart race"
+    ]
+  }
+}

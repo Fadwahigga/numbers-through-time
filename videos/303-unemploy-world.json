@@ -1,0 +1,68 @@
+{
+  "slug": "303-unemploy-world",
+  "format": "short",
+  "title": "Highest Unemployment in the World, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates. Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, among countries of over twenty million, South Africa had the highest unemployment rate, about twenty three percent by the ILO's estimate."
+    },
+    {
+      "year": 1992,
+      "text": "Algeria was first from 1992, peaking at almost thirty two percent in 1995."
+    },
+    {
+      "year": 2003,
+      "text": "By 2004, South Africa was first again."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, after the 2008 financial crisis, Spain's rate jumped to about eighteen percent."
+    },
+    {
+      "year": 2012,
+      "text": "Spain was first in 2013, then South Africa from 2014 on."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, South Africa's rate reached about thirty four percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, it is about thirty two percent, almost twice Yemen, in second place."
+    },
+    {
+      "year": null,
+      "text": "That is more than nine points above South Africa's rate in 1991."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-10T13:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in the World, 1991 to 2025 #shorts",
+    "description": "Which large countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates: Algeria's lead in the 1990s, Spain after 2008, and South Africa in first place since 2014.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. Countries with more than 20 million people in each year, so smaller countries are not shown.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "unemployment by country",
+      "ILO",
+      "South Africa unemployment",
+      "Spain unemployment",
+      "Algeria",
+      "jobs",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

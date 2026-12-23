@@ -1,0 +1,158 @@
+{
+  "slug": "349-unemploy-southasia",
+  "format": "short",
+  "title": "Highest Unemployment in South Asia, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "drop": [
+    [
+      "PAK",
+      1991
+    ],
+    [
+      "PAK",
+      1992
+    ],
+    [
+      "PAK",
+      1993
+    ],
+    [
+      "PAK",
+      1994
+    ],
+    [
+      "PAK",
+      1995
+    ],
+    [
+      "PAK",
+      1996
+    ],
+    [
+      "PAK",
+      1997
+    ],
+    [
+      "PAK",
+      1998
+    ],
+    [
+      "PAK",
+      1999
+    ],
+    [
+      "PAK",
+      2000
+    ],
+    [
+      "PAK",
+      2001
+    ],
+    [
+      "PAK",
+      2002
+    ],
+    [
+      "PAK",
+      2003
+    ],
+    [
+      "PAK",
+      2004
+    ],
+    [
+      "PAK",
+      2005
+    ],
+    [
+      "PAK",
+      2006
+    ],
+    [
+      "PAK",
+      2007
+    ],
+    [
+      "PAK",
+      2008
+    ],
+    [
+      "PAK",
+      2009
+    ],
+    [
+      "PAK",
+      2010
+    ],
+    [
+      "PAK",
+      2011
+    ]
+  ],
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates. Pakistan from 2012: earlier estimates break with later ones",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Sri Lanka had the highest unemployment rate in South Asia by the ILO's estimate, about fifteen percent."
+    },
+    {
+      "year": 1996,
+      "text": "Its rate fell every year until 1998, when Nepal took first place, at about ten and a half percent."
+    },
+    {
+      "year": 2006,
+      "text": "The Maldives went from under one percent in 1991 to about twelve percent in 2009, the highest that year."
+    },
+    {
+      "year": 2016,
+      "text": "From 2017, Afghanistan and Nepal took turns in first place, both above ten percent."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Afghanistan rose to about fourteen percent, and it has been first since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Afghanistan is at about thirteen percent, Nepal at about ten and a half."
+    },
+    {
+      "year": null,
+      "text": "India's rate fell from almost eight percent in 2020 to about four percent in 2025."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-21T21:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in South Asia, 1991 to 2025 #shorts",
+    "description": "Which South Asian countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates: Sri Lanka, Nepal, the Maldives and Afghanistan.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. Pakistan is shown from 2012: its estimates for 1991 to 2011, under one percent, break sharply with the later ones. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "South Asia",
+      "Afghanistan",
+      "Nepal",
+      "Sri Lanka",
+      "India",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

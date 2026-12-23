@@ -1,0 +1,82 @@
+{
+  "slug": "339-unemploy-mideast",
+  "format": "short",
+  "title": "Highest Unemployment in the Middle East, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "exclude": [
+    "LBN"
+  ],
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates. Lebanon left out: no estimate after 2023",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Jordan had the highest unemployment rate in the Middle East by the ILO's estimate, about twenty one percent."
+    },
+    {
+      "year": 1993,
+      "text": "Jordan stayed first until the late 2000s."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, after the 2008 financial crisis, Turkey's rate rose to about fourteen percent, the highest that year."
+    },
+    {
+      "year": 2011,
+      "text": "Syria was first from 2012 to 2014, then Yemen, at about eighteen percent in 2015."
+    },
+    {
+      "year": 2015,
+      "text": "Since 2016, Yemen and Jordan have been the top two, often less than a point apart."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, both are at about seventeen percent, with Iraq third, at about fifteen and a half."
+    },
+    {
+      "year": null,
+      "text": "Israel, second in 1991 at about thirteen percent, is at about three and a half percent in 2025."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-19T13:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in the Middle East, 1991 to 2025 #shorts",
+    "description": "Which Middle Eastern countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates: Jordan for most of the period, and Yemen and Jordan at the top since 2016.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. Lebanon is left out (no estimate after 2023). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "Middle East",
+      "Jordan",
+      "Yemen",
+      "Iraq",
+      "Turkey",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

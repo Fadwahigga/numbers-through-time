@@ -1,0 +1,110 @@
+{
+  "slug": "329-unemploy-europe",
+  "format": "short",
+  "title": "Highest Unemployment in Europe, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "exclude": [
+    "UKR"
+  ],
+  "drop": [
+    [
+      "BLR",
+      1996
+    ]
+  ],
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates. Ukraine left out: no estimate after 2021. Belarus 1996 left out (one-year jump)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Spain had the highest unemployment rate in Europe by the ILO's estimate, about sixteen percent, with Ireland close behind."
+    },
+    {
+      "year": 1993,
+      "text": "Spain's rate passed twenty four percent in 1994."
+    },
+    {
+      "year": 1998,
+      "text": "From 1999, Slovakia, then Bulgaria, Poland and Serbia were first."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, after the 2008 financial crisis, Spain and Latvia both reached about eighteen percent."
+    },
+    {
+      "year": 2012,
+      "text": "Greece took first place in 2013, at almost twenty eight percent."
+    },
+    {
+      "year": 2021,
+      "text": "By 2022, Spain was first again, and its rate fell every year after."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Spain is at about ten percent, with Finland second, at about nine and a half."
+    },
+    {
+      "year": null,
+      "text": "Greece's rate fell from almost twenty eight percent in 2013 to under nine percent in 2025."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-16T21:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in Europe, 1991 to 2025 #shorts",
+    "description": "Which European countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates: Spain, Central and Eastern Europe, Greece after 2008, and Spain again.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. Ukraine is left out (no estimate after 2021), and Belarus's 1996 figure is left out (a one-year jump to 24% between 18% and 17%). Countries: Germany, UK, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "Europe",
+      "Spain unemployment",
+      "Greece unemployment",
+      "eurozone crisis",
+      "ILO",
+      "jobs",
+      "bar chart race"
+    ]
+  }
+}

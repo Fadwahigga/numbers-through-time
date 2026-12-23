@@ -1,0 +1,117 @@
+{
+  "slug": "323-unemploy-africa",
+  "format": "short",
+  "title": "Highest Unemployment in Africa, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, South Africa had the highest unemployment rate in Africa by the ILO's estimate, about twenty three percent."
+    },
+    {
+      "year": 1992,
+      "text": "Algeria took first place in 1992, and its rate reached almost thirty two percent in 1995."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Eswatini, with about one million people, moved to first, at about twenty six percent."
+    },
+    {
+      "year": 2013,
+      "text": "South Africa led from 2014 to 2019."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the first year of the pandemic, Eswatini was first again, at about thirty three percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Eswatini is at about thirty four percent, ahead of South Africa, at about thirty two."
+    },
+    {
+      "year": null,
+      "text": "Algeria, first for eleven years, is now at about twelve percent, outside the top ten."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-15T13:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in Africa, 1991 to 2025 #shorts",
+    "description": "Which African countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates: Algeria, Eswatini and South Africa take turns at the top.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. All countries in Africa with an estimate, including the smallest.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "Africa",
+      "South Africa unemployment",
+      "Eswatini",
+      "Algeria",
+      "Botswana",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

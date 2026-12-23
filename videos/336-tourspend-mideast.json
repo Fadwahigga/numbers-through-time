@@ -1,0 +1,78 @@
+{
+  "slug": "336-tourspend-mideast",
+  "format": "short",
+  "title": "Top Tourist Spenders in the Middle East, 2011 to 2018",
+  "subtitle": "What a country's travellers spend abroad",
+  "indicator": "ST.INT.XPND.CD",
+  "unit": "usd",
+  "first_year": 2011,
+  "last_year": 2018,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "exclude": [
+    "SYR"
+  ],
+  "source": "Source: World Bank (ST.INT.XPND.CD). US dollars of each year. Starts 2011: no Qatar data before. Ends 2018: no Iran data for 2019. Syria left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2011,
+      "text": "In 2011, travellers from Saudi Arabia spent the most abroad in the Middle East, about eighteen billion dollars, ahead of the UAE and Iran."
+    },
+    {
+      "year": 2012,
+      "text": "In 2012, Qatar's spending jumped by more than a third, to about ten and a half billion dollars."
+    },
+    {
+      "year": 2013,
+      "text": "Iraq's spending grew about four times, from under two billion dollars in 2011 to almost eight in 2016."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Iran's spending fell by about a quarter, to about nine billion dollars."
+    },
+    {
+      "year": 2018,
+      "text": "In 2018, the UAE and Saudi Arabia both spent about eighteen billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Israel's spending doubled over these years, from about five billion dollars to about ten."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-18T17:00:00Z",
+  "youtube": {
+    "title": "Top Tourist Spenders in the Middle East, 2011 to 2018 #shorts",
+    "description": "Which Middle Eastern countries' travellers spend the most abroad? International tourism spending from 2011 to 2018: Saudi Arabia and the UAE at the top.\n\nData: World Bank, International tourism, expenditures (current US$) (ST.INT.XPND.CD). US dollars of each year, not adjusted for inflation, so currency moves change the figures. Starts in 2011, the first year with figures for Qatar; ends in 2018, the last year with figures for Iran. Syria is left out (no figures after 2011). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Yemen, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "tourism spending",
+      "Middle East",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "Iraq",
+      "travel spending",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "334-unemploy-latam",
+  "format": "short",
+  "title": "Highest Unemployment in Latin America, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates. Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, among countries here of over a million people, Trinidad and Tobago had the highest rate, about eighteen and a half percent by the ILO's estimate."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, Argentina took first place, at almost nineteen percent."
+    },
+    {
+      "year": 1997,
+      "text": "Colombia was first from 1998, passing twenty percent in 1999 and 2000."
+    },
+    {
+      "year": 2004,
+      "text": "Haiti was first in most years from 2005, with Puerto Rico ahead from 2010 to 2014."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the first year of the pandemic, rates rose almost everywhere here, to about sixteen percent in Costa Rica and Colombia."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Haiti is at about fifteen percent, and every other country here is below nine."
+    },
+    {
+      "year": null,
+      "text": "Colombia, above twenty percent in 2000, is at about eight percent in 2025."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-18T09:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in Latin America, 1991 to 2025 #shorts",
+    "description": "Which countries in Latin America and the Caribbean have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates, among countries with more than a million people.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. World Bank region Latin America & Caribbean, countries with more than 1 million people in each year, so smaller Caribbean islands are not shown.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "Latin America",
+      "Caribbean",
+      "Haiti",
+      "Colombia",
+      "Argentina",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

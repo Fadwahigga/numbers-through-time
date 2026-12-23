@@ -1,0 +1,75 @@
+{
+  "slug": "344-unemploy-seasia",
+  "format": "short",
+  "title": "Highest Unemployment in Southeast Asia, 1991 to 2025",
+  "subtitle": "Share of workers without a job (ILO estimate)",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SL.UEM.TOTL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "Rates here are low. In 1991, Brunei had the highest, almost five percent, by the ILO's estimate."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, the year after the Asian financial crisis began, Indonesia moved to first, at about five and a half percent."
+    },
+    {
+      "year": 2005,
+      "text": "Indonesia's rate reached about eight percent in 2007."
+    },
+    {
+      "year": 2010,
+      "text": "By 2011, Brunei was back in first place, and it has stayed there since. Its rate passed nine percent in 2017."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Myanmar's rate rose to about four percent, from about one and a half the year before."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brunei is at about five percent, and Thailand is under one percent."
+    },
+    {
+      "year": null,
+      "text": "Indonesia's rate has fallen from about eight percent in 2007 to about three percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-20T17:00:00Z",
+  "youtube": {
+    "title": "Highest Unemployment in Southeast Asia, 1991 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the highest unemployment rates? From 1991 to 2025, by the ILO's modelled estimates, rates here stay low: Brunei and Indonesia take turns at the top.\n\nData: World Bank, Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS). Modelled estimates from the International Labour Organization. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "unemployment rate",
+      "Southeast Asia",
+      "ASEAN",
+      "Brunei",
+      "Indonesia",
+      "Thailand",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "346-tourspend-gulf",
+  "format": "short",
+  "title": "Biggest Tourist Spenders in the Gulf, 2011 to 2019",
+  "subtitle": "What a country's travellers spend abroad",
+  "indicator": "ST.INT.XPND.CD",
+  "unit": "usd",
+  "first_year": 2011,
+  "last_year": 2019,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (ST.INT.XPND.CD). US dollars of each year. Starts 2011: no Qatar data before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2011,
+      "text": "In 2011, travellers from Saudi Arabia spent the most abroad in the Gulf, about eighteen billion dollars, ahead of the UAE."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Saudi spending reached about twenty five billion dollars, its highest on this chart."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Kuwait passed Qatar for third place, and it stayed third."
+    },
+    {
+      "year": 2018,
+      "text": "By 2019, the UAE was first, at about eighteen billion dollars, ahead of Saudi Arabia at about sixteen and a half, with Kuwait close behind."
+    },
+    {
+      "year": null,
+      "text": "Kuwait's spending rose by more than three quarters from 2011 to 2019, the most of the four biggest spenders."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-21T09:00:00Z",
+  "youtube": {
+    "title": "Biggest Tourist Spenders in the Gulf, 2011 to 2019 #shorts",
+    "description": "Which Gulf countries' travellers spend the most abroad? International tourism spending from 2011 to 2019: Saudi Arabia first for most years, the UAE by 2019.\n\nData: World Bank, International tourism, expenditures (current US$) (ST.INT.XPND.CD). US dollars of each year, not adjusted for inflation, so currency moves change the figures. Starts in 2011, the first year with figures for Qatar. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "tourism spending",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Kuwait",
+      "Qatar",
+      "travel spending",
+      "bar chart race"
+    ]
+  }
+}
