@@ -6,8 +6,8 @@ Needs data/<indicator>.json and data/countries.json (World Bank API), out/<slug>
 Writes out/<slug>/<slug>.mp4.
 
 Config keys used here: "format" short (1080x1920, the default) or long (1920x1080); "unit" usd
-(the default), usd_small, people, percent, years, count, tons, mt_co2 (data in million tonnes), km2
-or density; optional "min_population" to leave out countries
+(the default), usd_small, people, percent, years, count, tons, mt_co2 (data in million tonnes), km2,
+density or decimal (one decimal place, for rates such as children per woman); optional "min_population" to leave out countries
 below that population in a year (needs data/SP.POP.TOTL.json, which fetch_data.py then downloads);
 optional "region" (a World Bank region name, e.g. "Sub-Saharan Africa") or "countries" (ISO3 codes)
 to show only those countries; optional "exclude" (ISO3 codes) to leave countries out; optional
@@ -122,6 +122,8 @@ def fmt(v, unit):
         return f"{v / 1e6:.2f}M km²" if v >= 1e6 else f"{v / 1e3:,.0f}K km²"
     if unit == "density":
         return f"{v:,.0f}/km²"
+    if unit == "decimal":  # small rates: children per woman, tonnes of CO2 per person (the subtitle says which)
+        return f"{v:.1f}"
     raise SystemExit(f"unknown unit {unit!r}")
 
 

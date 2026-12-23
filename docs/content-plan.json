@@ -231,6 +231,110 @@
    "last_year": 2024,
    "per_person_or_share": true,
    "phrase": "Most Crowded Countries"
+  },
+  "gdpppp": {
+   "code": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": false,
+   "phrase": "Biggest Economies by Purchasing Power"
+  },
+  "incppp": {
+   "code": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Highest Incomes by Purchasing Power"
+  },
+  "services": {
+   "code": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Service Economies"
+  },
+  "consumers": {
+   "code": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Consumer Markets"
+  },
+  "hightech": {
+   "code": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "per_person_or_share": false,
+   "phrase": "Biggest High-Tech Exporters"
+  },
+  "health": {
+   "code": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "per_person_or_share": true,
+   "phrase": "Most Spent on Health Per Person"
+  },
+  "young": {
+   "code": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Youngest Populations"
+  },
+  "renew": {
+   "code": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "per_person_or_share": true,
+   "phrase": "Most Renewable Energy"
+  },
+  "fertility": {
+   "code": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Most Children Per Woman"
+  },
+  "co2pc": {
+   "code": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Biggest CO2 Emitters Per Person"
+  },
+  "ports": {
+   "code": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Busiest Container Ports"
+  },
+  "industry": {
+   "code": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Industrial Economies"
+  },
+  "invest": {
+   "code": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Investment Spending"
   }
  },
  "scope_names": {
@@ -2338,6 +2442,1106 @@
    "last_year": 2025,
    "scope": "seasia",
    "publish_at": "2027-02-12T17:00:00Z"
+  },
+  {
+   "slug": "201-gdpppp-world",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in the World",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-02-12T21:00:00Z"
+  },
+  {
+   "slug": "202-incppp-world",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in the World",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-02-13T09:00:00Z"
+  },
+  {
+   "slug": "203-services-world",
+   "format": "short",
+   "topic": "The Biggest Service Economies in the World",
+   "indicator": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-13T13:00:00Z"
+  },
+  {
+   "slug": "204-consumers-world",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in the World",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-13T17:00:00Z"
+  },
+  {
+   "slug": "205-hightech-world",
+   "format": "short",
+   "topic": "The Biggest High-Tech Exporters in the World",
+   "indicator": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-02-13T21:00:00Z"
+  },
+  {
+   "slug": "206-health-world",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in the World",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-02-14T09:00:00Z"
+  },
+  {
+   "slug": "207-young-world",
+   "format": "short",
+   "topic": "The Youngest Populations in the World",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-02-14T13:00:00Z"
+  },
+  {
+   "slug": "208-renew-world",
+   "format": "short",
+   "topic": "The Most Renewable Energy in the World",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "world",
+   "publish_at": "2027-02-14T17:00:00Z"
+  },
+  {
+   "slug": "209-fertility-world",
+   "format": "short",
+   "topic": "The Most Children Per Woman in the World",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-14T21:00:00Z"
+  },
+  {
+   "slug": "210-co2pc-world",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in the World",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-15T09:00:00Z"
+  },
+  {
+   "slug": "211-ports-world",
+   "format": "short",
+   "topic": "The Busiest Container Ports in the World",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-15T13:00:00Z"
+  },
+  {
+   "slug": "212-industry-world",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in the World",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-15T17:00:00Z"
+  },
+  {
+   "slug": "213-invest-world",
+   "format": "short",
+   "topic": "The Biggest Investment Spending in the World",
+   "indicator": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-02-15T21:00:00Z"
+  },
+  {
+   "slug": "214-gdpppp-asia",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in Asia",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-02-16T09:00:00Z"
+  },
+  {
+   "slug": "215-incppp-asia",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in Asia",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-02-16T13:00:00Z"
+  },
+  {
+   "slug": "216-services-asia",
+   "format": "short",
+   "topic": "The Biggest Service Economies in Asia",
+   "indicator": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-16T17:00:00Z"
+  },
+  {
+   "slug": "217-consumers-asia",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in Asia",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-16T21:00:00Z"
+  },
+  {
+   "slug": "218-hightech-asia",
+   "format": "short",
+   "topic": "The Biggest High-Tech Exporters in Asia",
+   "indicator": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-02-17T09:00:00Z"
+  },
+  {
+   "slug": "219-health-asia",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in Asia",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-02-17T13:00:00Z"
+  },
+  {
+   "slug": "220-young-asia",
+   "format": "short",
+   "topic": "The Youngest Populations in Asia",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-02-17T17:00:00Z"
+  },
+  {
+   "slug": "221-renew-asia",
+   "format": "short",
+   "topic": "The Most Renewable Energy in Asia",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "asia",
+   "publish_at": "2027-02-17T21:00:00Z"
+  },
+  {
+   "slug": "222-fertility-asia",
+   "format": "short",
+   "topic": "The Most Children Per Woman in Asia",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-18T09:00:00Z"
+  },
+  {
+   "slug": "223-co2pc-asia",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in Asia",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-18T13:00:00Z"
+  },
+  {
+   "slug": "224-ports-asia",
+   "format": "short",
+   "topic": "The Busiest Container Ports in Asia",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-18T17:00:00Z"
+  },
+  {
+   "slug": "225-industry-asia",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in Asia",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-18T21:00:00Z"
+  },
+  {
+   "slug": "226-invest-asia",
+   "format": "short",
+   "topic": "The Biggest Investment Spending in Asia",
+   "indicator": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-02-19T09:00:00Z"
+  },
+  {
+   "slug": "227-gdpppp-africa",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in Africa",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-02-19T13:00:00Z"
+  },
+  {
+   "slug": "228-incppp-africa",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in Africa",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-02-19T17:00:00Z"
+  },
+  {
+   "slug": "229-services-europe",
+   "format": "short",
+   "topic": "The Biggest Service Economies in Europe",
+   "indicator": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-19T21:00:00Z"
+  },
+  {
+   "slug": "230-consumers-europe",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in Europe",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-20T09:00:00Z"
+  },
+  {
+   "slug": "231-hightech-europe",
+   "format": "short",
+   "topic": "The Biggest High-Tech Exporters in Europe",
+   "indicator": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-02-20T13:00:00Z"
+  },
+  {
+   "slug": "232-health-europe",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in Europe",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-02-20T17:00:00Z"
+  },
+  {
+   "slug": "233-young-africa",
+   "format": "short",
+   "topic": "The Youngest Populations in Africa",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-02-20T21:00:00Z"
+  },
+  {
+   "slug": "234-renew-africa",
+   "format": "short",
+   "topic": "The Most Renewable Energy in Africa",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "africa",
+   "publish_at": "2027-02-21T09:00:00Z"
+  },
+  {
+   "slug": "235-fertility-africa",
+   "format": "short",
+   "topic": "The Most Children Per Woman in Africa",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-21T13:00:00Z"
+  },
+  {
+   "slug": "236-co2pc-africa",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in Africa",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-21T17:00:00Z"
+  },
+  {
+   "slug": "237-ports-europe",
+   "format": "short",
+   "topic": "The Busiest Container Ports in Europe",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-21T21:00:00Z"
+  },
+  {
+   "slug": "238-industry-europe",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in Europe",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-22T09:00:00Z"
+  },
+  {
+   "slug": "239-invest-europe",
+   "format": "short",
+   "topic": "The Biggest Investment Spending in Europe",
+   "indicator": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-22T13:00:00Z"
+  },
+  {
+   "slug": "240-gdpppp-europe",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in Europe",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-22T17:00:00Z"
+  },
+  {
+   "slug": "241-incppp-europe",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in Europe",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-22T21:00:00Z"
+  },
+  {
+   "slug": "242-services-latam",
+   "format": "short",
+   "topic": "The Biggest Service Economies in Latin America",
+   "indicator": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-23T09:00:00Z"
+  },
+  {
+   "slug": "243-consumers-latam",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in Latin America",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-23T13:00:00Z"
+  },
+  {
+   "slug": "244-hightech-latam",
+   "format": "short",
+   "topic": "The Biggest High-Tech Exporters in Latin America",
+   "indicator": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-02-23T17:00:00Z"
+  },
+  {
+   "slug": "245-health-latam",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in Latin America",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-02-23T21:00:00Z"
+  },
+  {
+   "slug": "246-young-europe",
+   "format": "short",
+   "topic": "The Youngest Populations in Europe",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-02-24T09:00:00Z"
+  },
+  {
+   "slug": "247-renew-europe",
+   "format": "short",
+   "topic": "The Most Renewable Energy in Europe",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "europe",
+   "publish_at": "2027-02-24T13:00:00Z"
+  },
+  {
+   "slug": "248-fertility-europe",
+   "format": "short",
+   "topic": "The Most Children Per Woman in Europe",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-24T17:00:00Z"
+  },
+  {
+   "slug": "249-co2pc-europe",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in Europe",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-02-24T21:00:00Z"
+  },
+  {
+   "slug": "250-ports-latam",
+   "format": "short",
+   "topic": "The Busiest Container Ports in Latin America",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-25T09:00:00Z"
+  },
+  {
+   "slug": "251-industry-latam",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in Latin America",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-25T13:00:00Z"
+  },
+  {
+   "slug": "252-invest-latam",
+   "format": "short",
+   "topic": "The Biggest Investment Spending in Latin America",
+   "indicator": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-25T17:00:00Z"
+  },
+  {
+   "slug": "253-gdpppp-latam",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in Latin America",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-25T21:00:00Z"
+  },
+  {
+   "slug": "254-incppp-latam",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in Latin America",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-26T09:00:00Z"
+  },
+  {
+   "slug": "255-services-africa",
+   "format": "short",
+   "topic": "The Biggest Service Economies in Africa",
+   "indicator": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-26T13:00:00Z"
+  },
+  {
+   "slug": "256-consumers-africa",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in Africa",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-26T17:00:00Z"
+  },
+  {
+   "slug": "257-hightech-seasia",
+   "format": "short",
+   "topic": "The Biggest High-Tech Exporters in Southeast Asia",
+   "indicator": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "scope": "seasia",
+   "publish_at": "2027-02-26T21:00:00Z"
+  },
+  {
+   "slug": "258-health-africa",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in Africa",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-02-27T09:00:00Z"
+  },
+  {
+   "slug": "259-young-latam",
+   "format": "short",
+   "topic": "The Youngest Populations in Latin America",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-02-27T13:00:00Z"
+  },
+  {
+   "slug": "260-renew-latam",
+   "format": "short",
+   "topic": "The Most Renewable Energy in Latin America",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "latam",
+   "publish_at": "2027-02-27T17:00:00Z"
+  },
+  {
+   "slug": "261-fertility-latam",
+   "format": "short",
+   "topic": "The Most Children Per Woman in Latin America",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-27T21:00:00Z"
+  },
+  {
+   "slug": "262-co2pc-latam",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in Latin America",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-02-28T09:00:00Z"
+  },
+  {
+   "slug": "263-ports-africa",
+   "format": "short",
+   "topic": "The Busiest Container Ports in Africa",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-28T13:00:00Z"
+  },
+  {
+   "slug": "264-industry-africa",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in Africa",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-28T17:00:00Z"
+  },
+  {
+   "slug": "265-invest-africa",
+   "format": "short",
+   "topic": "The Biggest Investment Spending in Africa",
+   "indicator": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-02-28T21:00:00Z"
+  },
+  {
+   "slug": "266-gdpppp-mideast",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in the Middle East",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-01T09:00:00Z"
+  },
+  {
+   "slug": "267-incppp-mideast",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in the Middle East",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-01T13:00:00Z"
+  },
+  {
+   "slug": "268-services-mideast",
+   "format": "short",
+   "topic": "The Biggest Service Economies in the Middle East",
+   "indicator": "NV.SRV.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1982,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-01T17:00:00Z"
+  },
+  {
+   "slug": "269-consumers-mideast",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in the Middle East",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-01T21:00:00Z"
+  },
+  {
+   "slug": "270-hightech-mideast",
+   "format": "short",
+   "topic": "The Biggest High-Tech Exporters in the Middle East",
+   "indicator": "TX.VAL.TECH.CD",
+   "unit": "usd",
+   "first_year": 2009,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-03-02T09:00:00Z"
+  },
+  {
+   "slug": "271-health-mideast",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in the Middle East",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-03-02T13:00:00Z"
+  },
+  {
+   "slug": "272-young-mideast",
+   "format": "short",
+   "topic": "The Youngest Populations in the Middle East",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-03-02T17:00:00Z"
+  },
+  {
+   "slug": "273-renew-seasia",
+   "format": "short",
+   "topic": "The Most Renewable Energy in Southeast Asia",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "seasia",
+   "publish_at": "2027-03-02T21:00:00Z"
+  },
+  {
+   "slug": "274-fertility-mideast",
+   "format": "short",
+   "topic": "The Most Children Per Woman in the Middle East",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-03T09:00:00Z"
+  },
+  {
+   "slug": "275-co2pc-mideast",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in the Middle East",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-03T13:00:00Z"
+  },
+  {
+   "slug": "276-ports-mideast",
+   "format": "short",
+   "topic": "The Busiest Container Ports in the Middle East",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-03T17:00:00Z"
+  },
+  {
+   "slug": "277-industry-mideast",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in the Middle East",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-03T21:00:00Z"
+  },
+  {
+   "slug": "278-invest-mideast",
+   "format": "short",
+   "topic": "The Biggest Investment Spending in the Middle East",
+   "indicator": "NE.GDI.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-03-04T09:00:00Z"
+  },
+  {
+   "slug": "279-gdpppp-seasia",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in Southeast Asia",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-04T13:00:00Z"
+  },
+  {
+   "slug": "280-incppp-seasia",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in Southeast Asia",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-04T17:00:00Z"
+  },
+  {
+   "slug": "281-consumers-seasia",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in Southeast Asia",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-04T21:00:00Z"
+  },
+  {
+   "slug": "282-health-gulf",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in the Gulf",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "gulf",
+   "publish_at": "2027-03-05T09:00:00Z"
+  },
+  {
+   "slug": "283-young-seasia",
+   "format": "short",
+   "topic": "The Youngest Populations in Southeast Asia",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-03-05T13:00:00Z"
+  },
+  {
+   "slug": "284-renew-southasia",
+   "format": "short",
+   "topic": "The Most Renewable Energy in South Asia",
+   "indicator": "EG.FEC.RNEW.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "southasia",
+   "publish_at": "2027-03-05T17:00:00Z"
+  },
+  {
+   "slug": "285-fertility-gulf",
+   "format": "short",
+   "topic": "The Most Children Per Woman in the Gulf",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-05T21:00:00Z"
+  },
+  {
+   "slug": "286-co2pc-seasia",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in Southeast Asia",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-06T09:00:00Z"
+  },
+  {
+   "slug": "287-ports-seasia",
+   "format": "short",
+   "topic": "The Busiest Container Ports in Southeast Asia",
+   "indicator": "IS.SHP.GOOD.TU",
+   "unit": "count",
+   "first_year": 2010,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-06T13:00:00Z"
+  },
+  {
+   "slug": "288-industry-gulf",
+   "format": "short",
+   "topic": "The Biggest Industrial Economies in the Gulf",
+   "indicator": "NV.IND.TOTL.CD",
+   "unit": "usd",
+   "first_year": 1980,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-06T17:00:00Z"
+  },
+  {
+   "slug": "289-gdpppp-southasia",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in South Asia",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-03-06T21:00:00Z"
+  },
+  {
+   "slug": "290-incppp-southasia",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in South Asia",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-03-07T09:00:00Z"
+  },
+  {
+   "slug": "291-consumers-southasia",
+   "format": "short",
+   "topic": "The Biggest Consumer Markets in South Asia",
+   "indicator": "NE.CON.PRVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "southasia",
+   "publish_at": "2027-03-07T13:00:00Z"
+  },
+  {
+   "slug": "292-health-seasia",
+   "format": "short",
+   "topic": "The Most Spent on Health Per Person in Southeast Asia",
+   "indicator": "SH.XPD.CHEX.PC.CD",
+   "unit": "usd_small",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "seasia",
+   "publish_at": "2027-03-07T17:00:00Z"
+  },
+  {
+   "slug": "293-young-southasia",
+   "format": "short",
+   "topic": "The Youngest Populations in South Asia",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-03-07T21:00:00Z"
+  },
+  {
+   "slug": "294-fertility-seasia",
+   "format": "short",
+   "topic": "The Most Children Per Woman in Southeast Asia",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-03-08T09:00:00Z"
+  },
+  {
+   "slug": "295-co2pc-southasia",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in South Asia",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "southasia",
+   "publish_at": "2027-03-08T13:00:00Z"
+  },
+  {
+   "slug": "296-gdpppp-gulf",
+   "format": "short",
+   "topic": "The Biggest Economies by Purchasing Power in the Gulf",
+   "indicator": "NY.GDP.MKTP.PP.CD",
+   "unit": "usd",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-08T17:00:00Z"
+  },
+  {
+   "slug": "297-incppp-gulf",
+   "format": "short",
+   "topic": "The Highest Incomes by Purchasing Power in the Gulf",
+   "indicator": "NY.GNP.PCAP.PP.CD",
+   "unit": "usd_small",
+   "first_year": 1990,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-08T21:00:00Z"
+  },
+  {
+   "slug": "298-young-gulf",
+   "format": "short",
+   "topic": "The Youngest Populations in the Gulf",
+   "indicator": "SP.POP.0014.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-03-09T09:00:00Z"
+  },
+  {
+   "slug": "299-fertility-southasia",
+   "format": "short",
+   "topic": "The Most Children Per Woman in South Asia",
+   "indicator": "SP.DYN.TFRT.IN",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "southasia",
+   "publish_at": "2027-03-09T13:00:00Z"
+  },
+  {
+   "slug": "300-co2pc-gulf",
+   "format": "short",
+   "topic": "The Biggest CO2 Emitters Per Person in the Gulf",
+   "indicator": "EN.GHG.CO2.PC.CE.AR5",
+   "unit": "decimal",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-03-09T17:00:00Z"
   }
  ],
  "longs": [
@@ -6392,6 +7596,1291 @@
     ]
    ],
    "note": "One race per chapter with both regions together; compare latam and asia countries directly."
+  },
+  {
+   "slug": "L151",
+   "format": "long",
+   "publish_at": "2028-06-03T14:00:00Z",
+   "theme": "focus:COD",
+   "focus_country": "COD",
+   "chapters": [
+    [
+     "gdp",
+     "peers:COD:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:COD:gdppc"
+    ],
+    [
+     "pop",
+     "peers:COD:pop"
+    ],
+    [
+     "life",
+     "peers:COD:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L152",
+   "format": "long",
+   "publish_at": "2028-06-07T14:00:00Z",
+   "theme": "focus:MOZ",
+   "focus_country": "MOZ",
+   "chapters": [
+    [
+     "gdp",
+     "peers:MOZ:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:MOZ:gdppc"
+    ],
+    [
+     "pop",
+     "peers:MOZ:pop"
+    ],
+    [
+     "life",
+     "peers:MOZ:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L153",
+   "format": "long",
+   "publish_at": "2028-06-10T14:00:00Z",
+   "theme": "versus:europe:africa",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:europe+africa"
+    ],
+    [
+     "pop",
+     "union:europe+africa"
+    ],
+    [
+     "young",
+     "union:europe+africa"
+    ],
+    [
+     "co2pc",
+     "union:europe+africa"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and africa countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L154",
+   "format": "long",
+   "publish_at": "2028-06-14T14:00:00Z",
+   "theme": "focus:MDG",
+   "focus_country": "MDG",
+   "chapters": [
+    [
+     "gdp",
+     "peers:MDG:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:MDG:gdppc"
+    ],
+    [
+     "pop",
+     "peers:MDG:pop"
+    ],
+    [
+     "life",
+     "peers:MDG:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L155",
+   "format": "long",
+   "publish_at": "2028-06-17T14:00:00Z",
+   "theme": "focus:CIV",
+   "focus_country": "CIV",
+   "chapters": [
+    [
+     "gdp",
+     "peers:CIV:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:CIV:gdppc"
+    ],
+    [
+     "pop",
+     "peers:CIV:pop"
+    ],
+    [
+     "life",
+     "peers:CIV:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L156",
+   "format": "long",
+   "publish_at": "2028-06-21T14:00:00Z",
+   "theme": "versus:latam:mideast",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:latam+mideast"
+    ],
+    [
+     "pop",
+     "union:latam+mideast"
+    ],
+    [
+     "young",
+     "union:latam+mideast"
+    ],
+    [
+     "co2pc",
+     "union:latam+mideast"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare latam and mideast countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L157",
+   "format": "long",
+   "publish_at": "2028-06-24T14:00:00Z",
+   "theme": "focus:CMR",
+   "focus_country": "CMR",
+   "chapters": [
+    [
+     "gdp",
+     "peers:CMR:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:CMR:gdppc"
+    ],
+    [
+     "pop",
+     "peers:CMR:pop"
+    ],
+    [
+     "life",
+     "peers:CMR:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L158",
+   "format": "long",
+   "publish_at": "2028-06-28T14:00:00Z",
+   "theme": "focus:NER",
+   "focus_country": "NER",
+   "chapters": [
+    [
+     "gdp",
+     "peers:NER:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:NER:gdppc"
+    ],
+    [
+     "pop",
+     "peers:NER:pop"
+    ],
+    [
+     "life",
+     "peers:NER:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L159",
+   "format": "long",
+   "publish_at": "2028-07-01T14:00:00Z",
+   "theme": "focus:MLI",
+   "focus_country": "MLI",
+   "chapters": [
+    [
+     "gdp",
+     "peers:MLI:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:MLI:gdppc"
+    ],
+    [
+     "pop",
+     "peers:MLI:pop"
+    ],
+    [
+     "life",
+     "peers:MLI:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L160",
+   "format": "long",
+   "publish_at": "2028-07-05T14:00:00Z",
+   "theme": "versus:gulf:europe",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:gulf+europe"
+    ],
+    [
+     "pop",
+     "union:gulf+europe"
+    ],
+    [
+     "young",
+     "union:gulf+europe"
+    ],
+    [
+     "co2pc",
+     "union:gulf+europe"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and europe countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L161",
+   "format": "long",
+   "publish_at": "2028-07-08T14:00:00Z",
+   "theme": "focus:BFA",
+   "focus_country": "BFA",
+   "chapters": [
+    [
+     "gdp",
+     "peers:BFA:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:BFA:gdppc"
+    ],
+    [
+     "pop",
+     "peers:BFA:pop"
+    ],
+    [
+     "life",
+     "peers:BFA:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L162",
+   "format": "long",
+   "publish_at": "2028-07-12T14:00:00Z",
+   "theme": "focus:MWI",
+   "focus_country": "MWI",
+   "chapters": [
+    [
+     "gdp",
+     "peers:MWI:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:MWI:gdppc"
+    ],
+    [
+     "pop",
+     "peers:MWI:pop"
+    ],
+    [
+     "life",
+     "peers:MWI:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L163",
+   "format": "long",
+   "publish_at": "2028-07-15T14:00:00Z",
+   "theme": "versus:gulf:latam",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:gulf+latam"
+    ],
+    [
+     "pop",
+     "union:gulf+latam"
+    ],
+    [
+     "young",
+     "union:gulf+latam"
+    ],
+    [
+     "co2pc",
+     "union:gulf+latam"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and latam countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L164",
+   "format": "long",
+   "publish_at": "2028-07-19T14:00:00Z",
+   "theme": "focus:ZMB",
+   "focus_country": "ZMB",
+   "chapters": [
+    [
+     "gdp",
+     "peers:ZMB:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:ZMB:gdppc"
+    ],
+    [
+     "pop",
+     "peers:ZMB:pop"
+    ],
+    [
+     "life",
+     "peers:ZMB:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L165",
+   "format": "long",
+   "publish_at": "2028-07-22T14:00:00Z",
+   "theme": "focus:TCD",
+   "focus_country": "TCD",
+   "chapters": [
+    [
+     "gdp",
+     "peers:TCD:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:TCD:gdppc"
+    ],
+    [
+     "pop",
+     "peers:TCD:pop"
+    ],
+    [
+     "life",
+     "peers:TCD:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L166",
+   "format": "long",
+   "publish_at": "2028-07-26T14:00:00Z",
+   "theme": "versus:seasia:africa",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:seasia+africa"
+    ],
+    [
+     "pop",
+     "union:seasia+africa"
+    ],
+    [
+     "young",
+     "union:seasia+africa"
+    ],
+    [
+     "co2pc",
+     "union:seasia+africa"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare seasia and africa countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L167",
+   "format": "long",
+   "publish_at": "2028-07-29T14:00:00Z",
+   "theme": "focus:ROU",
+   "focus_country": "ROU",
+   "chapters": [
+    [
+     "gdp",
+     "peers:ROU:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:ROU:gdppc"
+    ],
+    [
+     "pop",
+     "peers:ROU:pop"
+    ],
+    [
+     "life",
+     "peers:ROU:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L168",
+   "format": "long",
+   "publish_at": "2028-08-02T14:00:00Z",
+   "theme": "focus:SEN",
+   "focus_country": "SEN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:SEN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:SEN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:SEN:pop"
+    ],
+    [
+     "life",
+     "peers:SEN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L169",
+   "format": "long",
+   "publish_at": "2028-08-05T14:00:00Z",
+   "theme": "focus:GTM",
+   "focus_country": "GTM",
+   "chapters": [
+    [
+     "gdp",
+     "peers:GTM:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:GTM:gdppc"
+    ],
+    [
+     "pop",
+     "peers:GTM:pop"
+    ],
+    [
+     "life",
+     "peers:GTM:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L170",
+   "format": "long",
+   "publish_at": "2028-08-09T14:00:00Z",
+   "theme": "versus:southasia:africa",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:southasia+africa"
+    ],
+    [
+     "pop",
+     "union:southasia+africa"
+    ],
+    [
+     "young",
+     "union:southasia+africa"
+    ],
+    [
+     "co2pc",
+     "union:southasia+africa"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare southasia and africa countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L171",
+   "format": "long",
+   "publish_at": "2028-08-12T14:00:00Z",
+   "theme": "focus:GIN",
+   "focus_country": "GIN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:GIN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:GIN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:GIN:pop"
+    ],
+    [
+     "life",
+     "peers:GIN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L172",
+   "format": "long",
+   "publish_at": "2028-08-16T14:00:00Z",
+   "theme": "focus:BEN",
+   "focus_country": "BEN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:BEN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:BEN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:BEN:pop"
+    ],
+    [
+     "life",
+     "peers:BEN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L173",
+   "format": "long",
+   "publish_at": "2028-08-19T14:00:00Z",
+   "theme": "versus:southasia:latam",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:southasia+latam"
+    ],
+    [
+     "pop",
+     "union:southasia+latam"
+    ],
+    [
+     "young",
+     "union:southasia+latam"
+    ],
+    [
+     "co2pc",
+     "union:southasia+latam"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare southasia and latam countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L174",
+   "format": "long",
+   "publish_at": "2028-08-23T14:00:00Z",
+   "theme": "focus:RWA",
+   "focus_country": "RWA",
+   "chapters": [
+    [
+     "gdp",
+     "peers:RWA:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:RWA:gdppc"
+    ],
+    [
+     "pop",
+     "peers:RWA:pop"
+    ],
+    [
+     "life",
+     "peers:RWA:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L175",
+   "format": "long",
+   "publish_at": "2028-08-26T14:00:00Z",
+   "theme": "focus:BDI",
+   "focus_country": "BDI",
+   "chapters": [
+    [
+     "gdp",
+     "peers:BDI:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:BDI:gdppc"
+    ],
+    [
+     "pop",
+     "peers:BDI:pop"
+    ],
+    [
+     "life",
+     "peers:BDI:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L176",
+   "format": "long",
+   "publish_at": "2028-08-30T14:00:00Z",
+   "theme": "versus:seasia:latam",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:seasia+latam"
+    ],
+    [
+     "pop",
+     "union:seasia+latam"
+    ],
+    [
+     "young",
+     "union:seasia+latam"
+    ],
+    [
+     "co2pc",
+     "union:seasia+latam"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare seasia and latam countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L177",
+   "format": "long",
+   "publish_at": "2028-09-02T14:00:00Z",
+   "theme": "focus:TUN",
+   "focus_country": "TUN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:TUN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:TUN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:TUN:pop"
+    ],
+    [
+     "life",
+     "peers:TUN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L178",
+   "format": "long",
+   "publish_at": "2028-09-06T14:00:00Z",
+   "theme": "focus:DOM",
+   "focus_country": "DOM",
+   "chapters": [
+    [
+     "gdp",
+     "peers:DOM:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:DOM:gdppc"
+    ],
+    [
+     "pop",
+     "peers:DOM:pop"
+    ],
+    [
+     "life",
+     "peers:DOM:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L179",
+   "format": "long",
+   "publish_at": "2028-09-09T14:00:00Z",
+   "theme": "focus:HND",
+   "focus_country": "HND",
+   "chapters": [
+    [
+     "gdp",
+     "peers:HND:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:HND:gdppc"
+    ],
+    [
+     "pop",
+     "peers:HND:pop"
+    ],
+    [
+     "life",
+     "peers:HND:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L180",
+   "format": "long",
+   "publish_at": "2028-09-13T14:00:00Z",
+   "theme": "versus:southasia:mideast",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:southasia+mideast"
+    ],
+    [
+     "pop",
+     "union:southasia+mideast"
+    ],
+    [
+     "young",
+     "union:southasia+mideast"
+    ],
+    [
+     "co2pc",
+     "union:southasia+mideast"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare southasia and mideast countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L181",
+   "format": "long",
+   "publish_at": "2028-09-16T14:00:00Z",
+   "theme": "focus:CZE",
+   "focus_country": "CZE",
+   "chapters": [
+    [
+     "gdp",
+     "peers:CZE:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:CZE:gdppc"
+    ],
+    [
+     "pop",
+     "peers:CZE:pop"
+    ],
+    [
+     "life",
+     "peers:CZE:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L182",
+   "format": "long",
+   "publish_at": "2028-09-20T14:00:00Z",
+   "theme": "focus:TJK",
+   "focus_country": "TJK",
+   "chapters": [
+    [
+     "gdp",
+     "peers:TJK:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:TJK:gdppc"
+    ],
+    [
+     "pop",
+     "peers:TJK:pop"
+    ],
+    [
+     "life",
+     "peers:TJK:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L183",
+   "format": "long",
+   "publish_at": "2028-09-23T14:00:00Z",
+   "theme": "versus:seasia:europe",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:seasia+europe"
+    ],
+    [
+     "pop",
+     "union:seasia+europe"
+    ],
+    [
+     "young",
+     "union:seasia+europe"
+    ],
+    [
+     "co2pc",
+     "union:seasia+europe"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare seasia and europe countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L184",
+   "format": "long",
+   "publish_at": "2028-09-27T14:00:00Z",
+   "theme": "focus:PNG",
+   "focus_country": "PNG",
+   "chapters": [
+    [
+     "gdp",
+     "peers:PNG:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:PNG:gdppc"
+    ],
+    [
+     "pop",
+     "peers:PNG:pop"
+    ],
+    [
+     "life",
+     "peers:PNG:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L185",
+   "format": "long",
+   "publish_at": "2028-09-30T14:00:00Z",
+   "theme": "focus:AZE",
+   "focus_country": "AZE",
+   "chapters": [
+    [
+     "gdp",
+     "peers:AZE:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:AZE:gdppc"
+    ],
+    [
+     "pop",
+     "peers:AZE:pop"
+    ],
+    [
+     "life",
+     "peers:AZE:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L186",
+   "format": "long",
+   "publish_at": "2028-10-04T14:00:00Z",
+   "theme": "versus:gulf:africa",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:gulf+africa"
+    ],
+    [
+     "pop",
+     "union:gulf+africa"
+    ],
+    [
+     "young",
+     "union:gulf+africa"
+    ],
+    [
+     "co2pc",
+     "union:gulf+africa"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and africa countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L187",
+   "format": "long",
+   "publish_at": "2028-10-07T14:00:00Z",
+   "theme": "focus:HUN",
+   "focus_country": "HUN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:HUN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:HUN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:HUN:pop"
+    ],
+    [
+     "life",
+     "peers:HUN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L188",
+   "format": "long",
+   "publish_at": "2028-10-11T14:00:00Z",
+   "theme": "focus:BLR",
+   "focus_country": "BLR",
+   "chapters": [
+    [
+     "gdp",
+     "peers:BLR:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:BLR:gdppc"
+    ],
+    [
+     "pop",
+     "peers:BLR:pop"
+    ],
+    [
+     "life",
+     "peers:BLR:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L189",
+   "format": "long",
+   "publish_at": "2028-10-14T14:00:00Z",
+   "theme": "focus:SLE",
+   "focus_country": "SLE",
+   "chapters": [
+    [
+     "gdp",
+     "peers:SLE:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:SLE:gdppc"
+    ],
+    [
+     "pop",
+     "peers:SLE:pop"
+    ],
+    [
+     "life",
+     "peers:SLE:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L190",
+   "format": "long",
+   "publish_at": "2028-10-18T14:00:00Z",
+   "theme": "versus:southasia:europe",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:southasia+europe"
+    ],
+    [
+     "pop",
+     "union:southasia+europe"
+    ],
+    [
+     "young",
+     "union:southasia+europe"
+    ],
+    [
+     "co2pc",
+     "union:southasia+europe"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare southasia and europe countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L191",
+   "format": "long",
+   "publish_at": "2028-10-21T14:00:00Z",
+   "theme": "focus:TGO",
+   "focus_country": "TGO",
+   "chapters": [
+    [
+     "gdp",
+     "peers:TGO:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:TGO:gdppc"
+    ],
+    [
+     "pop",
+     "peers:TGO:pop"
+    ],
+    [
+     "life",
+     "peers:TGO:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L192",
+   "format": "long",
+   "publish_at": "2028-10-25T14:00:00Z",
+   "theme": "focus:LAO",
+   "focus_country": "LAO",
+   "chapters": [
+    [
+     "gdp",
+     "peers:LAO:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:LAO:gdppc"
+    ],
+    [
+     "pop",
+     "peers:LAO:pop"
+    ],
+    [
+     "life",
+     "peers:LAO:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L193",
+   "format": "long",
+   "publish_at": "2028-10-28T14:00:00Z",
+   "theme": "versus:gulf:southasia",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:gulf+southasia"
+    ],
+    [
+     "pop",
+     "union:gulf+southasia"
+    ],
+    [
+     "young",
+     "union:gulf+southasia"
+    ],
+    [
+     "co2pc",
+     "union:gulf+southasia"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and southasia countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L194",
+   "format": "long",
+   "publish_at": "2028-11-01T14:00:00Z",
+   "theme": "focus:KGZ",
+   "focus_country": "KGZ",
+   "chapters": [
+    [
+     "gdp",
+     "peers:KGZ:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:KGZ:gdppc"
+    ],
+    [
+     "pop",
+     "peers:KGZ:pop"
+    ],
+    [
+     "life",
+     "peers:KGZ:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L195",
+   "format": "long",
+   "publish_at": "2028-11-04T14:00:00Z",
+   "theme": "focus:PRY",
+   "focus_country": "PRY",
+   "chapters": [
+    [
+     "gdp",
+     "peers:PRY:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:PRY:gdppc"
+    ],
+    [
+     "pop",
+     "peers:PRY:pop"
+    ],
+    [
+     "life",
+     "peers:PRY:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L196",
+   "format": "long",
+   "publish_at": "2028-11-08T14:00:00Z",
+   "theme": "versus:mideast:seasia",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:mideast+seasia"
+    ],
+    [
+     "pop",
+     "union:mideast+seasia"
+    ],
+    [
+     "young",
+     "union:mideast+seasia"
+    ],
+    [
+     "co2pc",
+     "union:mideast+seasia"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare mideast and seasia countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L197",
+   "format": "long",
+   "publish_at": "2028-11-11T14:00:00Z",
+   "theme": "focus:NIC",
+   "focus_country": "NIC",
+   "chapters": [
+    [
+     "gdp",
+     "peers:NIC:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:NIC:gdppc"
+    ],
+    [
+     "pop",
+     "peers:NIC:pop"
+    ],
+    [
+     "life",
+     "peers:NIC:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L198",
+   "format": "long",
+   "publish_at": "2028-11-15T14:00:00Z",
+   "theme": "focus:BOL",
+   "focus_country": "BOL",
+   "chapters": [
+    [
+     "gdp",
+     "peers:BOL:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:BOL:gdppc"
+    ],
+    [
+     "pop",
+     "peers:BOL:pop"
+    ],
+    [
+     "life",
+     "peers:BOL:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L199",
+   "format": "long",
+   "publish_at": "2028-11-18T14:00:00Z",
+   "theme": "focus:BGR",
+   "focus_country": "BGR",
+   "chapters": [
+    [
+     "gdp",
+     "peers:BGR:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:BGR:gdppc"
+    ],
+    [
+     "pop",
+     "peers:BGR:pop"
+    ],
+    [
+     "life",
+     "peers:BGR:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L200",
+   "format": "long",
+   "publish_at": "2028-11-22T14:00:00Z",
+   "theme": "versus:gulf:asia",
+   "chapters": [
+    [
+     "gdpppp",
+     "union:gulf+asia"
+    ],
+    [
+     "pop",
+     "union:gulf+asia"
+    ],
+    [
+     "young",
+     "union:gulf+asia"
+    ],
+    [
+     "co2pc",
+     "union:gulf+asia"
+    ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and asia countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
   }
  ]
 }

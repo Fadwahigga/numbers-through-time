@@ -46,7 +46,7 @@ Look at the facts output for artifacts before writing. Leave a period or a count
 
 - `title`: "Name, first to last". The part before the comma is the on-screen title; keep it under about 40 characters.
 - `subtitle`: what one bar measures, short (under about 45 characters).
-- `unit`: usd, usd_small (per person), people, percent, years, count, tons, mt_co2, km2, density.
+- `unit`: usd, usd_small (per person), people, percent, years, count, tons, mt_co2, km2, density, decimal (one decimal place: children per woman, tonnes of CO2 per person; the subtitle names the measure).
 - Filters: `drop` ([ISO3, year] pairs, for single bad points), `countries` (ISO3 list), `region` (World Bank region, e.g. "Sub-Saharan Africa", "Latin America & Caribbean", "East Asia & Pacific", "Europe & Central Asia", "South Asia"), `exclude`, `min_population` (for per-person and percent series, use 20000000 for world lists, smaller for regions).
 - `source`: "Source: World Bank (<code>)" plus any caveat. Long lists of countries go in the YouTube description, not here.
 
