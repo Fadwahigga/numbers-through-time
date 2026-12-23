@@ -1,0 +1,465 @@
+{
+  "slug": "L130-hong-kong",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-06-16T14:00:00Z",
+  "segments": [
+    {
+      "title": "Hong Kong and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COL",
+        "CZE",
+        "DNK",
+        "EGY",
+        "HKG",
+        "IRN",
+        "MYS",
+        "PAK",
+        "PHL",
+        "ROU",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Romania from 1987, Czechia 1990. No Iran 1980 to 1994, Bangladesh 1975",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Hong Kong in four races: the size of its economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to Hong Kong on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Hong Kong's economy was about one point three billion dollars, last of the ten with data. South Africa, first, was more than six and a half times bigger."
+        },
+        {
+          "year": null,
+          "text": "Romania's figures begin in 1987 and the Czech Republic's in 1990. Iran is left out from 1980 to 1994, when official exchange rates distort its dollar figures."
+        },
+        {
+          "year": 1961,
+          "text": "Hong Kong was last every year until 1970, but from 1960 to 1980 its economy grew almost twenty two times in dollars."
+        },
+        {
+          "year": 1971,
+          "text": "It passed Malaysia in 1971, and Pakistan in 1973."
+        },
+        {
+          "year": 1977,
+          "text": "In 1977, it passed Pakistan and Egypt again, and by 1980 its economy was about twenty nine billion dollars."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Hong Kong passed the Philippines, Colombia and Malaysia in a single year, and in 1987 Egypt. On this chart, only Denmark and South Africa were ahead."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, its economy passed one hundred billion dollars."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, the year Hong Kong returned to China, it passed Denmark and South Africa, and led this race, at about one hundred and seventy seven billion dollars."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, its economy shrank by about five percent in dollars in 1998, and Denmark moved ahead for two years."
+        },
+        {
+          "year": 2000,
+          "text": "Hong Kong led again in 2000 and 2001. Then it slipped: Denmark passed it in 2002, South Africa in 2003 and Iran in 2004."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Colombia, the Czech Republic and Malaysia passed it in a single year, and by 2013 Hong Kong was eighth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as seven of its rivals shrank in dollars, Hong Kong's economy grew by about six percent, and it passed four countries, for fourth."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Egypt, for third, at about three hundred and forty one billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its economy shrank by about five percent, and Hong Kong fell to sixth."
+        },
+        {
+          "year": 2022,
+          "text": "It shrank again in 2022, by almost three percent, and was ninth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Romania passed it. Hong Kong's economy is about four hundred and twenty seven billion dollars, ninth of twelve, about sixty billion behind the Philippines, first."
+        },
+        {
+          "year": null,
+          "text": "That is more than three hundred times its 1960 size in dollars, the biggest rise of the countries here with 1960 figures. Next, income per person."
+        }
+      ],
+      "drop": [
+        [
+          "IRN",
+          1980
+        ],
+        [
+          "IRN",
+          1981
+        ],
+        [
+          "IRN",
+          1982
+        ],
+        [
+          "IRN",
+          1983
+        ],
+        [
+          "IRN",
+          1984
+        ],
+        [
+          "IRN",
+          1985
+        ],
+        [
+          "IRN",
+          1986
+        ],
+        [
+          "IRN",
+          1987
+        ],
+        [
+          "IRN",
+          1988
+        ],
+        [
+          "IRN",
+          1989
+        ],
+        [
+          "IRN",
+          1990
+        ],
+        [
+          "IRN",
+          1991
+        ],
+        [
+          "IRN",
+          1992
+        ],
+        [
+          "IRN",
+          1993
+        ],
+        [
+          "IRN",
+          1994
+        ],
+        [
+          "BGD",
+          1975
+        ]
+      ]
+    },
+    {
+      "title": "Hong Kong's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUS",
+        "AUT",
+        "BEL",
+        "CAN",
+        "DEU",
+        "FIN",
+        "GBR",
+        "HKG",
+        "ISR",
+        "NZL",
+        "SWE"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. UAE from 1970",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Hong Kong's income per person was about four hundred and thirty dollars, last of eleven, and less than a fifth of New Zealand's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Australia and Israel to the United Kingdom and Germany. The UAE's figures begin in 1970."
+        },
+        {
+          "year": 1961,
+          "text": "Hong Kong was last every year until 1988, twenty nine years in a row, even as its figure grew almost twenty five times in dollars."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, it passed Israel, and in 1991 New Zealand."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, it passed Canada, the United Kingdom, Australia and Finland in a single year, for sixth, at about twenty thousand four hundred dollars."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, it passed four more, for third, at about twenty seven thousand three hundred dollars, its best place here."
+        },
+        {
+          "year": 1998,
+          "text": "Then the Asian financial crisis hit. Its figure fell in dollars in five of the next six years, and by 2004 Hong Kong was eleventh."
+        },
+        {
+          "year": 2005,
+          "text": "It stayed tenth or eleventh every year from 2004 to 2014, even as its figure grew by more than three fifths."
+        },
+        {
+          "year": 2015,
+          "text": "Then, as the euro and other currencies fell against the US dollar, to which Hong Kong's dollar is tied, it passed Germany, Belgium and New Zealand in 2015, and four more in 2016, for fourth."
+        },
+        {
+          "year": 2018,
+          "text": "It moved between fourth and sixth until 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, four countries passed it, and in 2022 the UAE did too. Hong Kong was eleventh, ahead of only the United Kingdom."
+        },
+        {
+          "year": 2023,
+          "text": "Then it climbed back: past the UAE and New Zealand in 2023, and Israel and Finland in 2024, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Hong Kong passed Canada, but Israel and the United Kingdom moved ahead. Its income per person is about fifty seven thousand dollars, eighth of twelve."
+        },
+        {
+          "year": null,
+          "text": "That is more than one hundred and thirty times its 1960 figure, the biggest rise here, and about twice Austria's, the next biggest."
+        },
+        {
+          "year": null,
+          "text": "Australia leads, at about sixty five thousand four hundred. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Hong Kong's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "COG",
+        "HKG",
+        "KGZ",
+        "LAO",
+        "LBY",
+        "NIC",
+        "PRY",
+        "SLE",
+        "SRB",
+        "TGO",
+        "TKM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Hong Kong had about three point one million people, third of these twelve, behind Bulgaria and Serbia."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries with populations closest to Hong Kong's today, from Sierra Leone and Togo to Libya, Laos and Paraguay."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, its population grew by more than a quarter, to almost four million by 1970."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979 alone, it grew by about two hundred and sixty thousand people."
+        },
+        {
+          "year": 1985,
+          "text": "Hong Kong was third every year from 1960 to 2012, fifty three years, while Bulgaria and Serbia barely changed."
+        },
+        {
+          "year": 1994,
+          "text": "It kept growing through the 1990s, passing six million people in 1994 and six and a half million in 1998."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Serbia and Bulgaria, both of them shrinking, and led this race, with about seven point two million people."
+        },
+        {
+          "year": 2018,
+          "text": "It led for five years. In 2018, Sierra Leone and Togo, both growing much faster, passed it."
+        },
+        {
+          "year": 2019,
+          "text": "Hong Kong's population reached about seven and a half million in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "Then it fell for three years, by about one hundred and sixty thousand people from 2019 to 2022, and Laos passed it in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it grew by about one hundred and ninety thousand, to about seven point five four million, its highest yet."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Turkmenistan passed it. Hong Kong has about seven and a half million people, fifth of twelve. Sierra Leone leads, at about eight point eight million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Hong Kong's population has grown almost two and a half times. Every rival except Bulgaria and Serbia grew faster."
+        },
+        {
+          "year": null,
+          "text": "Bulgaria, first in 1960 with almost eight million people, now has about six point four million."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Hong Kong's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "CHE",
+        "ESP",
+        "HKG",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KOR",
+        "KWT",
+        "NOR",
+        "SGP",
+        "SWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Israel shown from 1966, its first year of unbroken data",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Hong Kong could expect about sixty five point seven years, seventh of eleven. Norway led, at about seventy three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals are the eleven countries closest to it on this measure today, from Japan and Switzerland to Kuwait and the UAE. Israel is shown from 1966."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, its figure rose by more than five years."
+        },
+        {
+          "year": 1972,
+          "text": "In 1972 and 1973, it passed Israel and Italy, and in 1975 it was fifth."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, its figure dipped, and it fell back to eighth."
+        },
+        {
+          "year": 1980,
+          "text": "From 1980, it climbed steadily: fourth in 1985, third in 1988 and second in 1991, behind only Japan."
+        },
+        {
+          "year": 1996,
+          "text": "From 1996 to 2000, Hong Kong was second every year, within about six tenths of a year of Japan."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, it passed Japan and led for a single year, at about eighty one point four."
+        },
+        {
+          "year": 2006,
+          "text": "It led again in 2006, and from 2010 it led every year until 2021, twelve years in a row."
+        },
+        {
+          "year": 2015,
+          "text": "By 2015, a baby born in Hong Kong could expect more than eighty four years."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure kept rising, to about eighty five and a half."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, in a large wave of the pandemic, it fell by almost two years, to about eighty three point seven, and Japan moved ahead."
+        },
+        {
+          "year": 2023,
+          "text": "It rose by more than one and a half years in 2023, and Hong Kong was first again."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Hong Kong can expect about eighty five point four years, first of twelve, ahead of Kuwait, by the World Bank's count, and Switzerland."
+        },
+        {
+          "year": null,
+          "text": "Hong Kong has gained almost twenty years since 1960. Only Kuwait, South Korea and the UAE gained more here."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Hong Kong started last in the economy and in income per person, third in people and seventh in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "It led three of the four at some point. Today it is ninth in the economy, eighth in income per person, fifth in people, and first in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ],
+      "drop": [
+        [
+          "ISR",
+          1961
+        ],
+        [
+          "ISR",
+          1962
+        ]
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Hong Kong vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Hong Kong in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Hong Kong runs against the eleven countries closest to it on that measure today. From last in the economy and in income per person in 1960 to the longest lives on its chart.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Hong Kong with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, Romania has figures from 1987 and the Czech Republic from 1990; Iran is left out from 1980 to 1994 and Bangladesh in 1975, because official exchange rates distort those dollar figures. In the income race, the UAE has figures from 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Hong Kong",
+      "Hong Kong economy",
+      "Hong Kong GDP history",
+      "Hong Kong GDP per capita",
+      "Hong Kong population",
+      "Hong Kong life expectancy",
+      "longest life expectancy",
+      "Asian Tigers",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

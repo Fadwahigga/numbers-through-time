@@ -1,0 +1,401 @@
+{
+  "slug": "L128-lebanon",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-06-02T14:00:00Z",
+  "segments": [
+    {
+      "title": "Lebanon and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "BIH",
+        "CYP",
+        "GEO",
+        "GIN",
+        "HND",
+        "HTI",
+        "LBN",
+        "LBY",
+        "PNG",
+        "SEN",
+        "SLV",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990, the first year with all twelve",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Lebanon in four races: the size of its economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to Lebanon on that measure today."
+        },
+        {
+          "year": null,
+          "text": "The economy race starts in 1990, the last year of Lebanon's civil war and the first year with figures for all twelve."
+        },
+        {
+          "year": null,
+          "text": "That year, Lebanon's economy was about two point eight billion dollars, last of the twelve. Libya, first, was about ten times bigger."
+        },
+        {
+          "year": 1991,
+          "text": "Then it climbed fast. In 1991, Lebanon passed five countries in a single year, for seventh, and in 1992 it was fourth."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, it passed Senegal and Cyprus, for second, at about seven point nine billion dollars."
+        },
+        {
+          "year": 1995,
+          "text": "Lebanon then stayed second every year until 2014, twenty two years in a row, always behind Libya."
+        },
+        {
+          "year": 1998,
+          "text": "Its economy kept growing in dollars: about seventeen billion in 1998, about twenty one billion in 2004 and about twenty nine billion in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, while eight of its eleven rivals shrank in dollars, Lebanon's economy grew by more than a fifth."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Libya's economy fell by more than a third in dollars, but it stayed ahead of Lebanon."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as Libya's economy shrank again, Lebanon passed it by about one point two billion dollars, and led this race for two years, at about fifty billion."
+        },
+        {
+          "year": 2017,
+          "text": "Libya moved back ahead in 2017. In 2018, Lebanon's economy reached about fifty five billion dollars, its highest here, almost twenty times its 1990 size."
+        },
+        {
+          "year": 2020,
+          "text": "Then came a financial crisis that began in 2019, and the Lebanese pound lost most of its value. In 2020, Lebanon's economy fell by more than half in dollars, and it dropped to fifth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it shrank by almost another fifth, to about nineteen and a half billion, and six countries passed it. Lebanon was eleventh, ahead of only Georgia."
+        },
+        {
+          "year": 2022,
+          "text": "That was a little more than a third of its 2018 size, and Lebanon stayed eleventh for three years."
+        },
+        {
+          "year": 2024,
+          "text": "Then it climbed back. In 2024, it passed Bosnia and Herzegovina and Zambia, for ninth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Lebanon passed El Salvador and Papua New Guinea. Its economy is about thirty seven billion dollars, seventh of twelve, and about two thirds of its 2018 peak."
+        },
+        {
+          "year": null,
+          "text": "Libya leads again, at about forty four and a half billion. Next, what Lebanon's economy means per person."
+        }
+      ]
+    },
+    {
+      "title": "Lebanon's Income Per Person, 1990 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "DZA",
+        "ECU",
+        "GNQ",
+        "GTM",
+        "LBN",
+        "LBY",
+        "MNG",
+        "PRY",
+        "SLV",
+        "TKM",
+        "UKR",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1990, as above",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, Lebanon's income per person was about seven hundred and ninety dollars, eleventh of these twelve, and about an eighth of Libya's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Ecuador and Mongolia to Ukraine, South Africa and Turkmenistan."
+        },
+        {
+          "year": 1991,
+          "text": "In the early 1990s, Lebanon rose fast. It passed four countries in 1991, Ukraine in 1992, and three more in 1993, for third."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, it passed South Africa, for second, at about three thousand eight hundred dollars."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Libya's figure fell by more than two fifths in dollars, and Lebanon led for a single year, at about four thousand three hundred dollars."
+        },
+        {
+          "year": 2004,
+          "text": "South Africa and Equatorial Guinea passed it in 2004, and Lebanon was fourth every year until 2008."
+        },
+        {
+          "year": 2009,
+          "text": "From 2007 to 2012, Lebanon's figure grew by almost two thirds in dollars, to about eight thousand four hundred, and it was third in three of those years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Lebanon passed Libya, for second."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, it passed Equatorial Guinea, whose figure had fallen by more than half since 2012, and Lebanon led for a single year again, at about eight thousand dollars."
+        },
+        {
+          "year": 2018,
+          "text": "Libya moved ahead in 2017. In 2018, Lebanon's figure reached about nine thousand two hundred dollars, its highest here."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, as the crisis deepened, it fell by more than half in dollars, and five countries passed Lebanon in a single year."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, five more passed it, and Lebanon was last of the twelve, at about three thousand four hundred dollars."
+        },
+        {
+          "year": 2022,
+          "text": "It stayed last for four years, though its figure began to rise again in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "From 2021 to 2024, it grew by more than half in dollars, to about five thousand two hundred and fifty."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Lebanon's figure rose by about a fifth, and it passed four countries in a single year: Algeria, Libya, Ukraine and El Salvador."
+        },
+        {
+          "year": null,
+          "text": "Its income per person is about six thousand three hundred dollars, eighth of twelve. That is eight times its 1990 figure, but about a third below its 2018 peak."
+        },
+        {
+          "year": null,
+          "text": "Ecuador, fifth in 1990, now leads, at about seven thousand one hundred. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Lebanon's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "DNK",
+        "FIN",
+        "IRL",
+        "LBN",
+        "LBR",
+        "NOR",
+        "OMN",
+        "PSE",
+        "SGP",
+        "SLV",
+        "SVK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Lebanon had about one point eight million people, seventh of eleven. Denmark, first, had about four point six million."
+        },
+        {
+          "year": null,
+          "text": "The others here are the eleven countries with populations closest to Lebanon's today, from Denmark and Singapore to Liberia. The West Bank and Gaza appears from 1990."
+        },
+        {
+          "year": 1961,
+          "text": "Lebanon was seventh every year from 1960 to 1988."
+        },
+        {
+          "year": 1970,
+          "text": "By 1974, its population had grown by almost half, to about two point six million."
+        },
+        {
+          "year": 1975,
+          "text": "During the civil war, from 1975 to 1990, growth slowed. In 1976, Lebanon added only about thirty three thousand people."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, it passed Ireland, for sixth."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, it passed Norway, for fifth, with about four point six million people."
+        },
+        {
+          "year": 2010,
+          "text": "Singapore passed it in 2010, and Lebanon was sixth again."
+        },
+        {
+          "year": 2013,
+          "text": "Then, as refugees arrived from the war in Syria, Lebanon's population grew by about half a million in 2013, by the World Bank's count. It jumped from sixth to second."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, it grew by about six hundred thousand more, passed El Salvador, and led for three years."
+        },
+        {
+          "year": 2015,
+          "text": "Its population peaked in 2015, at about six point five million."
+        },
+        {
+          "year": 2017,
+          "text": "Then it fell. El Salvador moved back ahead in 2017, and Denmark passed Lebanon in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "From 2015 to 2020, Lebanon lost about seven hundred and seventy thousand people, almost one in eight."
+        },
+        {
+          "year": 2023,
+          "text": "It has grown slowly again since 2021. Singapore passed it in 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Lebanon has about five point eight million people, fourth of twelve, and about six hundred thousand fewer than in 2015. El Salvador leads, at about six point four million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Lebanon's population has grown about three and a quarter times, more than any European country here, but less than Singapore, Liberia and Oman."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Lebanon's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BIH",
+        "CHN",
+        "COL",
+        "CUB",
+        "ECU",
+        "IRN",
+        "JOR",
+        "LBN",
+        "LKA",
+        "PER",
+        "URY",
+        "XKX"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Lebanon could expect almost sixty four years, second of these twelve, about three and three quarter years behind Uruguay, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals are the eleven countries closest to it on this measure today. China was last that year, at about thirty three and a half, during a famine."
+        },
+        {
+          "year": 1964,
+          "text": "Cuba passed Lebanon in 1964, and Bosnia and Herzegovina in 1973. From 1960 to 1974, Lebanon's figure rose only about two and a half years."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975 and 1976, the first years of Lebanon's civil war, the estimate fell by about thirty years, to about thirty six and a half, and Lebanon was last."
+        },
+        {
+          "year": 1977,
+          "text": "It recovered to about sixty in 1977, but stayed in the bottom four for the rest of the war."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, the estimate fell again, to about forty seven, and Lebanon was last."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, the first year after the war, its figure rose by more than five years, to about seventy point nine, and Lebanon passed six countries in a single year, for fourth."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, it passed Bosnia and Herzegovina, for third, and it stayed third or fourth until 2006."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, it passed Bosnia and Herzegovina and Uruguay, for second, at about seventy six point seven."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Lebanon passed Cuba by less than a hundredth of a year, and led for seven years, at about seventy eight."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure fell by almost two years, and four countries passed it."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it fell by more than two and a half years more, to about seventy three point seven, and Lebanon was eighth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by more than four years, back to about seventy eight, and Lebanon was second, behind China."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, after Uruguay, Cuba, Kosovo, Bosnia and Herzegovina and Jordan moved ahead, a baby born in Lebanon can expect about seventy seven point nine years, seventh of twelve."
+        },
+        {
+          "year": null,
+          "text": "Lebanon has gained about fourteen years since 1960, the second smallest gain here, after Uruguay's."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Lebanon led each one at some point: the economy for two years, income per person twice, people for three years and life expectancy for seven."
+        },
+        {
+          "year": null,
+          "text": "In the latest figures, it is seventh in the economy, eighth in income per person, fourth in people and seventh in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Lebanon vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Lebanon in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Lebanon runs against the eleven countries closest to it on that measure today. Where Lebanon started, how the civil war, the refugee arrivals and the financial crisis moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Lebanon with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1990, the first year with figures for all twelve countries. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the World Bank's count for Lebanon includes refugees who arrived from Syria; the West Bank and Gaza has figures from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates, which include the years of war.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Lebanon",
+      "Lebanon economy",
+      "Lebanon GDP history",
+      "Lebanon GDP per capita",
+      "Lebanon population",
+      "Lebanon life expectancy",
+      "Lebanon financial crisis",
+      "Middle East",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

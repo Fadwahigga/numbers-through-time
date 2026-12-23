@@ -1,0 +1,549 @@
+{
+  "slug": "L129-singapore",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-06-09T14:00:00Z",
+  "segments": [
+    {
+      "title": "Singapore and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "ARG",
+        "AUT",
+        "BEL",
+        "IRL",
+        "ISR",
+        "NOR",
+        "PHL",
+        "SGP",
+        "SWE",
+        "THA",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. UAE from 1970; Vietnam 1989 and Argentina 1991 (exchange rates, inflation)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Singapore in four races: the size of its economy, income per person, population and life expectancy. Each race has its own eleven rivals, the countries closest to Singapore on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Singapore's economy was about seven hundred million dollars, last of the nine countries with data. Sweden, first, was more than twenty two times bigger."
+        },
+        {
+          "year": null,
+          "text": "The UAE's figures begin in 1970. Vietnam is shown from 1989 and Argentina from 1991, the first years their dollar figures can be compared."
+        },
+        {
+          "year": 1966,
+          "text": "Singapore became independent in 1965, and its economy passed one billion dollars the next year. It was still last."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, the UAE passed it, and Singapore was last of ten every year until 1988."
+        },
+        {
+          "year": 1980,
+          "text": "Even so, it grew fast. From 1960 to 1980, Singapore's economy grew almost seventeen times in dollars, to about twelve billion."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, it passed the UAE and Ireland, and in 1994 the Philippines, for eighth."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, its economy passed one hundred billion dollars."
+        },
+        {
+          "year": 1998,
+          "text": "Then, in the Asian financial crisis, it shrank by about a seventh in dollars in 1998, and Ireland passed it."
+        },
+        {
+          "year": 2000,
+          "text": "The UAE passed it in 2000, and Singapore was tenth every year until 2009."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, its economy grew by almost a quarter in dollars, to about two hundred and forty billion, and Singapore passed Israel and Ireland, for eighth."
+        },
+        {
+          "year": 2016,
+          "text": "Israel and Ireland moved back ahead in 2016 and 2017, and in 2020 the Philippines passed it too. Singapore was eleventh, ahead of only Vietnam."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its economy grew by about a quarter in dollars, and in 2022 Singapore was seventh, at about five hundred and fourteen billion."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Israel, Austria and Thailand, for sixth, its best place in this race, at about five hundred and seventy three billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Israel moved back ahead. Singapore's economy is about six hundred and four billion dollars, seventh of twelve."
+        },
+        {
+          "year": null,
+          "text": "That is more than eight hundred and fifty times its 1960 size in dollars, the biggest rise of any country here with 1960 figures."
+        },
+        {
+          "year": null,
+          "text": "Belgium leads. In 1960, its economy was almost seventeen times Singapore's. Now it is about a fifth bigger. Next, what that means per person."
+        }
+      ],
+      "drop": [
+        [
+          "ARG",
+          1960
+        ],
+        [
+          "ARG",
+          1961
+        ],
+        [
+          "ARG",
+          1962
+        ],
+        [
+          "ARG",
+          1963
+        ],
+        [
+          "ARG",
+          1964
+        ],
+        [
+          "ARG",
+          1965
+        ],
+        [
+          "ARG",
+          1966
+        ],
+        [
+          "ARG",
+          1967
+        ],
+        [
+          "ARG",
+          1968
+        ],
+        [
+          "ARG",
+          1969
+        ],
+        [
+          "ARG",
+          1970
+        ],
+        [
+          "ARG",
+          1971
+        ],
+        [
+          "ARG",
+          1972
+        ],
+        [
+          "ARG",
+          1973
+        ],
+        [
+          "ARG",
+          1974
+        ],
+        [
+          "ARG",
+          1975
+        ],
+        [
+          "ARG",
+          1976
+        ],
+        [
+          "ARG",
+          1977
+        ],
+        [
+          "ARG",
+          1978
+        ],
+        [
+          "ARG",
+          1979
+        ],
+        [
+          "ARG",
+          1980
+        ],
+        [
+          "ARG",
+          1981
+        ],
+        [
+          "ARG",
+          1982
+        ],
+        [
+          "ARG",
+          1983
+        ],
+        [
+          "ARG",
+          1984
+        ],
+        [
+          "ARG",
+          1985
+        ],
+        [
+          "ARG",
+          1986
+        ],
+        [
+          "ARG",
+          1987
+        ],
+        [
+          "ARG",
+          1988
+        ],
+        [
+          "ARG",
+          1989
+        ],
+        [
+          "ARG",
+          1990
+        ],
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ]
+      ]
+    },
+    {
+      "title": "Singapore's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "AUT",
+        "CHE",
+        "DEU",
+        "DNK",
+        "IRL",
+        "NLD",
+        "NOR",
+        "QAT",
+        "SGP",
+        "SWE",
+        "USA"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Qatar from 1970. Ireland's figure includes large profits of foreign firms",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Singapore's income per person was about four hundred and thirty dollars, last of eleven. The United States, first, had about seven times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Ireland and Switzerland to Germany and Australia. Qatar's figures begin in 1970."
+        },
+        {
+          "year": 1961,
+          "text": "Singapore stayed last every year until 1982, even as its figure grew more than fourteen times in dollars."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, it passed Ireland, but Ireland moved ahead again in 1986."
+        },
+        {
+          "year": 1991,
+          "text": "In the early 1990s, it climbed: past Ireland in 1991, and past Australia and Qatar in 1993, for ninth."
+        },
+        {
+          "year": 1997,
+          "text": "By 1997, its figure was about twenty six thousand four hundred dollars, less than two hundred behind Austria."
+        },
+        {
+          "year": 1998,
+          "text": "Then the Asian financial crisis cut it by more than a sixth in dollars, and by 2003 Singapore was last again."
+        },
+        {
+          "year": 2004,
+          "text": "It stayed last until 2009, though its figure grew by more than two thirds from 2003 to 2008."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, its figure grew by more than a fifth, and Singapore passed Austria and Germany. In 2011, it passed Ireland and the United States."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it passed the Netherlands, for seventh, and in 2016 Australia, for sixth."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Singapore passed the United States and Qatar, for fourth, at about sixty one thousand dollars."
+        },
+        {
+          "year": 2020,
+          "text": "The United States moved back ahead in 2020, during the pandemic."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Singapore's figure grew by more than thirty percent in dollars, to about eighty one thousand, and it was fourth again."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Norway, for third, at about ninety five thousand dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore's income per person is about ninety eight thousand eight hundred dollars, third of twelve, behind Ireland and Switzerland."
+        },
+        {
+          "year": null,
+          "text": "That is about two hundred and thirty times its 1960 figure, the biggest rise here. The United States, seven times ahead in 1960, is now about eight thousand eight hundred dollars behind."
+        },
+        {
+          "year": null,
+          "text": "Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Singapore's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "CAF",
+        "COG",
+        "DNK",
+        "FIN",
+        "LBN",
+        "LBR",
+        "NOR",
+        "OMN",
+        "SGP",
+        "SLV",
+        "SRB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Singapore had about one point six million people, ninth of these twelve. Bulgaria, first, had almost eight million."
+        },
+        {
+          "year": null,
+          "text": "The others here are the eleven countries with populations closest to Singapore's today, from Serbia and Bulgaria to Oman."
+        },
+        {
+          "year": 1964,
+          "text": "For two decades, it traded eighth and ninth place with the Central African Republic. From 1981, Singapore was eighth for twenty three years."
+        },
+        {
+          "year": 1990,
+          "text": "In the 1990s, its growth sped up. From 1990 to 2000, Singapore's population grew by about a third, to about four million."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, it dipped by about sixty thousand, and the Central African Republic passed it in 2004."
+        },
+        {
+          "year": 2006,
+          "text": "Then it grew fast again. Singapore passed the Central African Republic in 2006, Norway in 2008 and Lebanon in 2010, for sixth."
+        },
+        {
+          "year": 2009,
+          "text": "From 2005 to 2010, it added more than eight hundred thousand people."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, as Lebanon's population jumped, Lebanon moved back ahead, but Singapore passed Finland in 2014 and stayed sixth for six years."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Congo passed it."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, as many foreign residents left, Singapore's population fell by about two hundred and thirty thousand, about four percent, and Finland passed it too."
+        },
+        {
+          "year": 2022,
+          "text": "Then it grew again: by about one hundred and eighty thousand in 2022, and about two hundred and eighty thousand in 2023, when it passed Lebanon."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Denmark, for fifth, and its population passed six million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore has about six point one million people, fifth of twelve. Serbia leads, at about six point five five million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Singapore's population has grown almost three and three quarter times. Only Oman, Congo and Liberia grew faster here."
+        },
+        {
+          "year": null,
+          "text": "Bulgaria, first for fifty three years, now has fewer people than in 1960, and is third."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Singapore's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "AUS",
+        "ESP",
+        "FRA",
+        "IRL",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KOR",
+        "NOR",
+        "SGP",
+        "SWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Israel shown from 1966, its first year of unbroken data",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Singapore could expect about sixty five and a half years, ninth of eleven, and about eight years less than in Norway, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Japan and South Korea to Sweden, Spain and Italy. Israel is shown from 1966."
+        },
+        {
+          "year": 1966,
+          "text": "Once Israel appears in 1966, Singapore was tenth, and it stayed tenth every year until 1984, ahead of only South Korea and the UAE."
+        },
+        {
+          "year": 1975,
+          "text": "Its figure rose steadily, by about a third of a year each year, from about sixty seven and a half in 1966 to about seventy three in 1983."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Singapore passed Ireland, for ninth, and in 1988 it passed Israel for a single year."
+        },
+        {
+          "year": 1990,
+          "text": "Through the 1990s, it stayed ninth, about three to three and a half years behind Japan, first."
+        },
+        {
+          "year": 2002,
+          "text": "The UAE passed it in 2002, and Singapore was tenth again for five years."
+        },
+        {
+          "year": 2007,
+          "text": "Then it sped up. Singapore passed Norway in 2007, and in 2012 it passed France, the UAE and Sweden in a single year, for fifth, at about eighty two."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it was fourth, and in 2015 third, behind Japan and Spain."
+        },
+        {
+          "year": 2016,
+          "text": "From 2015 to 2019, it moved between third and fourth, trading places with Italy."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Singapore's figure barely changed, while Spain's and Italy's fell by more than a year. Singapore was second, behind only Japan."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its own figure fell by about half a year, and four countries passed it. Singapore was sixth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, South Korea, Italy and Israel moved ahead, and it was seventh."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Singapore can expect about eighty three point three years, sixth of twelve, about seven tenths of a year behind Sweden, first."
+        },
+        {
+          "year": null,
+          "text": "Singapore has gained almost eighteen years since 1960. Only the UAE and South Korea gained more here."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Singapore started last in the economy and in income per person, and ninth in people and in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Today it is seventh in the economy, third in income per person, fifth in people and sixth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ],
+      "drop": [
+        [
+          "ISR",
+          1961
+        ],
+        [
+          "ISR",
+          1962
+        ]
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Singapore vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Singapore in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Singapore runs against the eleven countries closest to it on that measure today. How it went from last or near last in every race in 1960 to third in income per person.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Singapore with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, the UAE has figures from 1970; Vietnam is shown from 1989 and Argentina from 1991, because their earlier dollar figures rest on official exchange rates and very high inflation. In the income race, Qatar has figures from 1970, and Ireland's figure includes large profits of foreign companies. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel is shown from 1966.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Singapore",
+      "Singapore economy",
+      "Singapore GDP history",
+      "Singapore GDP per capita",
+      "Singapore population",
+      "Singapore life expectancy",
+      "Asian Tigers",
+      "Southeast Asia",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
