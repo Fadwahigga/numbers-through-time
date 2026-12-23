@@ -1,0 +1,487 @@
+{
+  "slug": "L025-asia-in-data",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Asia's Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Philippines from 1981, Vietnam from 1986. Middle East not included",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Asia in data: five races, from exports and factories to cities, mobile phones and military budgets."
+        },
+        {
+          "year": 1971,
+          "text": "First, exports. In 1970, Japan sold about twenty two billion dollars of goods and services abroad, more than half of everything on this chart."
+        },
+        {
+          "year": 1973,
+          "text": "Hong Kong, a trading port, was second, and it stayed second almost every year until 1997."
+        },
+        {
+          "year": 1976,
+          "text": "South Korea, ninth in 1970, climbed to third by 1978."
+        },
+        {
+          "year": 1979,
+          "text": "Through the 1970s, Japan alone sold more than all the other countries here combined."
+        },
+        {
+          "year": 1985,
+          "text": "After 1985, as the yen rose, Japan's exports in dollars grew by half in three years."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Japan still sold more than Hong Kong, South Korea, Singapore and China together."
+        },
+        {
+          "year": 1997,
+          "text": "In the Asian financial crisis, Singapore's exports fell by about a sixth in 1998, and China moved up to second."
+        },
+        {
+          "year": 2004,
+          "text": "In 2005, China passed Japan. Its exports had grown about forty times since 1980."
+        },
+        {
+          "year": 2008,
+          "text": "Then the 2009 crisis cut the total on this chart by about a sixth, and Japan's exports by a quarter."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam passed Indonesia in 2016 and Malaysia in 2017. Its exports are now about two hundred and fifty times its first figure, from 1986."
+        },
+        {
+          "year": 2018,
+          "text": "Japan's exports have hardly grown in dollars since 2008: about eight hundred and eighty billion then, about nine hundred and twenty billion in 2024."
+        },
+        {
+          "year": 2021,
+          "text": "China's share peaked in 2021, at about two fifths of everything on this chart."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Singapore passed Japan. Japan moved back ahead in 2023, by about one billion dollars, and Singapore passed it again in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "India's exports grew almost fourteen times from 2000 to 2024, and it now trades places with South Korea for fourth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China sells about three point eight trillion dollars abroad. Japan, once more than half of this chart, is now less than a tenth."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Manufacturers, 2004 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2004,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. No China data before 2004, no Japan data for 2025. Vietnam from 2005",
+      "lines": [
+        {
+          "year": 2004,
+          "text": "Next, factories. In 2004, Japan's manufacturing was worth about one trillion dollars a year, and China's about six hundred and twenty five billion."
+        },
+        {
+          "year": 2005,
+          "text": "Below them, the order never changed: South Korea third, India fourth, Indonesia fifth and Thailand sixth, in every year of this race."
+        },
+        {
+          "year": 2006,
+          "text": "By 2006, China was within a tenth of Japan."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, it passed Japan for first place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, the Philippines passed Singapore. The two would swap places three more times."
+        },
+        {
+          "year": 2009,
+          "text": "In the 2009 recession, Japan's and South Korea's figures fell in dollars, but China's still grew, by about a tenth."
+        },
+        {
+          "year": 2012,
+          "text": "By 2012, China's factories added more value than all the other countries on this chart combined."
+        },
+        {
+          "year": 2016,
+          "text": "Bangladesh passed Pakistan in 2016. Its figure has grown about ten times since 2004, taking it from eleventh place to eighth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Vietnam passed Malaysia and Singapore, for seventh."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, China's figure jumped by about a quarter, to about four point eight trillion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, as the yen weakened, Japan's figure fell below nine hundred billion dollars for the first time in this race."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China leads at about four point seven trillion, almost six times Japan. India is about seven billion dollars behind South Korea."
+        },
+        {
+          "year": null,
+          "text": "Singapore, tenth here, is second in exports: it sells abroad more than ten times what its factories add."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now cities. In 1960, about one hundred and thirty two million people lived in China's cities and towns, seventy eight million in India's, and fifty nine million in Japan's."
+        },
+        {
+          "year": 1961,
+          "text": "Japan was already mostly urban: almost two in three of its people lived in cities. In China and India, it was about one in five."
+        },
+        {
+          "year": 1962,
+          "text": "After the famine of the early 1960s, China sent millions of city dwellers back to the countryside. Its urban population fell by about seventeen million by 1963."
+        },
+        {
+          "year": 1966,
+          "text": "It took until 1967 to climb back above its 1960 level."
+        },
+        {
+          "year": 1978,
+          "text": "Bangladesh joined the top twelve in 1968, and climbed to eighth by 1980."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, China's urban share was still about one in five, no higher than in 1960."
+        },
+        {
+          "year": 1981,
+          "text": "Then it climbed fast. China passed two hundred million city dwellers in 1981, three hundred million in 1991, and five hundred million in 2002."
+        },
+        {
+          "year": 1995,
+          "text": "South Korea changed even faster: under three in ten of its people lived in cities in 1960, and four in five by 2000."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Indonesia passed Japan for third place."
+        },
+        {
+          "year": 2016,
+          "text": "China passed eight hundred million in 2016."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Thailand passed South Korea. Twelfth in 1960, it is now eighth, and its urban share has risen from about one in eight to more than three in five."
+        },
+        {
+          "year": 2023,
+          "text": "India passed five hundred million in 2023, a mark China had reached in 2002."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's cities hold about nine hundred and thirty million people, two in three of its population."
+        },
+        {
+          "year": null,
+          "text": "India's hold about five hundred and twenty million, about one in three, and Pakistan's have just passed one hundred million."
+        },
+        {
+          "year": null,
+          "text": "Across this chart, cities grew from about three hundred and forty million people in 1960 to more than two point two billion."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Asia, 1990 to 2023",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2023,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2023: no 2024 figure for Japan. Middle East not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, mobile phones. In 1990, Japan had about eight hundred and seventy thousand subscriptions, and Hong Kong, a single city, was second."
+        },
+        {
+          "year": 1991,
+          "text": "All twenty two countries in this race had about one point three million between them."
+        },
+        {
+          "year": 1993,
+          "text": "China moved into second place in 1993, and passed Japan in 2000, with about eighty five million."
+        },
+        {
+          "year": 2005,
+          "text": "India started late. It passed one hundred million subscriptions in 2006, and five hundred million in 2009."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010 alone, it added more than two hundred million."
+        },
+        {
+          "year": 2011,
+          "text": "China passed one billion in 2012, and India in 2015."
+        },
+        {
+          "year": 2014,
+          "text": "Bangladesh had about two hundred and eighty thousand subscriptions in 2000. In 2015, it passed Pakistan and Vietnam for fifth place."
+        },
+        {
+          "year": 2016,
+          "text": "By 2017, there was more than one subscription for every person in these twenty two countries."
+        },
+        {
+          "year": 2017,
+          "text": "In 2018, Indonesia's count fell by more than a quarter, by this data, but it stayed third."
+        },
+        {
+          "year": 2019,
+          "text": "From 2015 to 2023, Bangladesh and Pakistan swapped places five times."
+        },
+        {
+          "year": 2020,
+          "text": "India's count has hardly moved since 2016, at about one point one five billion."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, China leads with about one point eight billion subscriptions, about one point three for every person. India has about four for every five people."
+        },
+        {
+          "year": null,
+          "text": "Across the race, the count grew more than three thousand times over, to about four point seven billion."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Military Budgets, 1995 to 2025",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "MMR"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar left out (official exchange rate). Middle East not included",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Last, military budgets. In 1995, Japan spent about fifty billion dollars, almost half of all the spending on this chart."
+        },
+        {
+          "year": 1996,
+          "text": "South Korea was second, at about sixteen billion, and China third, at about twelve billion."
+        },
+        {
+          "year": 1997,
+          "text": "China moved up to second in 1997, and India to third in 1998."
+        },
+        {
+          "year": 2001,
+          "text": "From 2001 to 2011, Japan's budget stayed between about forty and sixty billion dollars, while China's grew more than four and a half times."
+        },
+        {
+          "year": 2005,
+          "text": "In 2006, China passed Japan for first place."
+        },
+        {
+          "year": 2006,
+          "text": "India and South Korea swapped third place in 2006 and 2007."
+        },
+        {
+          "year": 2013,
+          "text": "In 2014, India passed Japan for second place."
+        },
+        {
+          "year": 2015,
+          "text": "From 2015, China alone has spent more than all the other countries on this chart combined."
+        },
+        {
+          "year": 2016,
+          "text": "Pakistan was fifth in most years from 2015 to 2021."
+        },
+        {
+          "year": 2021,
+          "text": "Vietnam's figures start in 2003, at under one billion dollars. By 2025, it spends about ten and a half billion."
+        },
+        {
+          "year": 2023,
+          "text": "Indonesia passed Pakistan in 2023, for sixth place. Its budget is about six times its 1995 level, in dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China spends about three hundred and thirty six billion dollars, about twenty seven times its 1995 budget, in dollars of each year."
+        },
+        {
+          "year": null,
+          "text": "Across these five races, Japan led four at the start: exports, factories, phones and military budgets. Today, China leads all five."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-06-12T14:00:00Z",
+  "youtube": {
+    "title": "Asia in Data: Exports, Factories, Cities, Mobile Phones and Military Budgets, 1960 to 2025",
+    "description": "Five bar chart races across Asia: who sells the most abroad, who makes the most, where the biggest cities are, who has the most mobile phones and who spends the most on the military. Japan led four of the five at the start; China leads all five today.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL), mobile cellular subscriptions (IT.CEL.SETS) and military expenditure (MS.MIL.XPND.CD, from SIPRI). Money is in US dollars of each year, not adjusted for inflation, so currency swings move the bars. Countries in every chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Exports: the Philippines from 1981, Vietnam from 1986, Kazakhstan from 1992. Manufacturing: starts in 2004, the first year with China data, and ends in 2024, the last year with Japan data; Vietnam from 2005. Mobile phones: subscriptions, not people; ends in 2023, as Japan has no 2024 figure. Military budgets: Myanmar left out because of its official exchange rate; Vietnam from 2003.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Asia in data",
+      "Asia economy",
+      "biggest exporters in Asia",
+      "Asia manufacturing",
+      "China vs Japan",
+      "Asia urban population",
+      "mobile phones in Asia",
+      "Asia military spending",
+      "China rise",
+      "bar chart race"
+    ]
+  }
+}

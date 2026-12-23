@@ -1,0 +1,529 @@
+{
+  "slug": "L027-europe-in-data",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Biggest Economies in Europe, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1990, when Russia and Poland are both in the data. Turkey not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Europe in data: five races, from economies and populations to long lives, the internet and carbon dioxide."
+        },
+        {
+          "year": 1991,
+          "text": "First, economies. This race starts in 1990, when Russia and Poland are both in the data. Germany led, at about one point eight trillion dollars, and Russia was sixth, just behind Spain."
+        },
+        {
+          "year": 1993,
+          "text": "In dollars, Russia's economy then shrank, from about five hundred and twenty billion in 1991 to under two hundred billion in 1999, smaller than Belgium's."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Britain passed France for second place, and it has held second in most years since."
+        },
+        {
+          "year": 2000,
+          "text": "Poland entered the top twelve in 2000, at about one hundred and seventy billion dollars."
+        },
+        {
+          "year": 2003,
+          "text": "From 2002 to 2008, as the euro and the pound rose against the dollar, the total on this chart more than doubled in dollars."
+        },
+        {
+          "year": 2008,
+          "text": "Russia, with high oil and gas prices, reached fifth in 2008, passing Spain."
+        },
+        {
+          "year": 2009,
+          "text": "Then the 2009 crisis cut the total by about an eighth."
+        },
+        {
+          "year": 2012,
+          "text": "From 2012, Russia and Italy swapped fourth place five times."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the euro and the ruble fell against the dollar, the total dropped by about a seventh."
+        },
+        {
+          "year": 2018,
+          "text": "Poland passed Sweden in 2018, and in 2025 its economy passed one trillion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "Ireland joined the top twelve in 2020, and passed Sweden in 2025. Its GDP includes large profits of foreign companies based there."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany leads at about five point one trillion dollars, with Britain second at about four trillion, and France third."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, Germany's economy in dollars has grown almost three times, and Poland's almost sixteen times."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Countries within today's borders. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, the land that is now Russia had about one hundred and twenty million people, and Germany about seventy three million."
+        },
+        {
+          "year": 1961,
+          "text": "Britain, Italy and France followed, each with around fifty million."
+        },
+        {
+          "year": 1979,
+          "text": "Italy passed Britain in 1979, and France passed both in 1985."
+        },
+        {
+          "year": 1981,
+          "text": "Hungary's population peaked in 1981, at about ten point seven million. It is now about nine and a half million."
+        },
+        {
+          "year": 1990,
+          "text": "Romania's population peaked in 1990, Russia's in 1992, Ukraine's in 1993, and Poland's in 1998."
+        },
+        {
+          "year": 2000,
+          "text": "As Hungary and the Czech Republic slipped down the list, Greece, Portugal and Belgium moved into the top twelve."
+        },
+        {
+          "year": 2003,
+          "text": "From 2000 to 2025, Britain grew by more than ten million people, Spain by almost nine million, and France by about eight million."
+        },
+        {
+          "year": 2010,
+          "text": "Greece's population peaked in 2010, and Italy's in 2014."
+        },
+        {
+          "year": 2022,
+          "text": "After the full scale invasion in 2022, Ukraine's count fell from about forty four million in 2021 to about thirty nine million in 2025."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Britain passed France for third."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany, Britain, France, Spain and the Netherlands are at their highest in this data, while Russia, Ukraine, Poland and Romania are below their peaks."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, the whole chart has grown by less than four percent."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Europe, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries over 1 million people, so not Luxembourg or Iceland. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, long lives. In 1960, among European countries with more than one million people, Norway led, at about seventy three and a half years."
+        },
+        {
+          "year": 1961,
+          "text": "The Czech Republic, Slovakia and Lithuania were all in the top twelve, at about seventy years."
+        },
+        {
+          "year": 1964,
+          "text": "Through the 1960s, Bulgaria, Ukraine, Latvia and Belarus also moved in and out of the top twelve."
+        },
+        {
+          "year": 1974,
+          "text": "From 1974, no country from Central or Eastern Europe made the top twelve, for almost fifty years."
+        },
+        {
+          "year": 1976,
+          "text": "At the top, Norway, Sweden and the Netherlands traded first place until the mid 1980s."
+        },
+        {
+          "year": 1985,
+          "text": "Then Switzerland joined in: from 1985, it swapped first place with Sweden until 1999."
+        },
+        {
+          "year": 1992,
+          "text": "In the early 1990s, the gap between the top and the bottom of this list grew from about nine years to more than fourteen."
+        },
+        {
+          "year": 2000,
+          "text": "Italy led for one year, in 2000, and Switzerland led most years after that."
+        },
+        {
+          "year": 2013,
+          "text": "Spain led in 2013 and 2014."
+        },
+        {
+          "year": 2015,
+          "text": "Portugal, last among these countries in 1960, joined the top twelve in 2015."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Covid shortened lives across Europe. Norway's figure still rose, and it led for one year."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Slovenia became the first country from Central or Eastern Europe in the top twelve since 1973."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Switzerland leads at about eighty four point four years, and the whole top twelve is within about two years of it."
+        },
+        {
+          "year": null,
+          "text": "The bottom of this list is still about eleven years behind."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Europe, 1995 to 2015",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2015,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Countries over 1 million people. Ends 2015, before most bunched near 100 percent",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Next, the internet. In 1995, Finland led, with about fourteen percent of its people online. In most countries here, it was under five percent."
+        },
+        {
+          "year": 1996,
+          "text": "Norway took first place in 1996, and Sweden in 1997."
+        },
+        {
+          "year": 1998,
+          "text": "Estonia, independent since 1991, was ninth by 1998, ahead of Germany and France."
+        },
+        {
+          "year": 1999,
+          "text": "Italy entered the top twelve in 1999, but by 2006 it had fallen to twenty third."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Norway became the first country here with more than half its people online."
+        },
+        {
+          "year": 2004,
+          "text": "By 2004, Sweden and Denmark both had more than four in five people online."
+        },
+        {
+          "year": 2007,
+          "text": "Norway took first place again in 2007, and held it through 2015."
+        },
+        {
+          "year": 2008,
+          "text": "France rose from sixteenth in 2005 to tenth in 2008."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, Norway, the Netherlands and Sweden were all at ninety percent or more."
+        },
+        {
+          "year": 2012,
+          "text": "Estonia, twelfth in 2012 at about seventy eight percent, was the highest of the former Soviet countries."
+        },
+        {
+          "year": 2014,
+          "text": "Ireland entered the top twelve in 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Norway leads at about ninety seven percent, with Denmark second and Britain third."
+        },
+        {
+          "year": null,
+          "text": "After 2015, the race closed up. By 2024, every country in this race had at least four in five people online, and Denmark almost everyone."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Russia and Ukraine before 1992: their present territory. Turkey not included",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, carbon dioxide. In 1970, the land that is now Russia emitted about one point three billion tons, Germany about one point one billion, and Britain about six hundred and seventy million."
+        },
+        {
+          "year": 1971,
+          "text": "France and Ukraine swapped fourth place four times in the early 1970s."
+        },
+        {
+          "year": 1973,
+          "text": "Britain's and France's emissions peaked in 1973."
+        },
+        {
+          "year": 1979,
+          "text": "Germany, Belgium and the Czech Republic peaked in 1979."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Ukraine passed Britain for third."
+        },
+        {
+          "year": 1987,
+          "text": "Poland peaked in 1987, and Romania in 1988."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, emissions on this chart reached their highest, about seven point eight billion tons. Russia and Ukraine peaked that year too."
+        },
+        {
+          "year": 1992,
+          "text": "Within eight years, Ukraine's emissions fell by more than half."
+        },
+        {
+          "year": 2005,
+          "text": "Italy peaked in 2005, and Spain in 2007."
+        },
+        {
+          "year": 2018,
+          "text": "From 2018, Italy, Britain, Poland and France swapped places ten times."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the Netherlands passed Ukraine, whose emissions are now about a quarter of its 1970 level."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia emits about two billion tons, more than Germany, Italy, Britain, Poland, France and Spain combined."
+        },
+        {
+          "year": null,
+          "text": "Per person, that is about fourteen tons in Russia, about seven in Germany, and about four in Britain and France."
+        },
+        {
+          "year": null,
+          "text": "Across these races, Germany's economy is about twice Russia's in dollars, with about sixty percent of its people and less than a third of its emissions."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-06-26T14:00:00Z",
+  "youtube": {
+    "title": "Europe in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
+    "description": "Five bar chart races across Europe: the biggest economies since 1990, the most populated countries, the longest lives, who got online first and the biggest carbon dioxide emitters. Germany leads the economy race every year, Russia has the most people and the most emissions, and Switzerland now has the longest lives.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN), individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Economies: not adjusted for inflation; starts in 1990, the first year with both Russia and Poland in the data. Population and CO2: countries within today's borders, so Russia and Ukraine before 1992 are their present territory. Life expectancy and internet: countries with more than 1 million people, so not Luxembourg or Iceland. Internet: ends in 2015, before most countries bunched near 100 percent. Per person figures use World Bank population data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe in data",
+      "biggest economies in Europe",
+      "Europe population",
+      "life expectancy Europe",
+      "internet users Europe",
+      "Europe CO2 emissions",
+      "Germany economy",
+      "Russia population",
+      "Switzerland life expectancy",
+      "bar chart race"
+    ]
+  }
+}

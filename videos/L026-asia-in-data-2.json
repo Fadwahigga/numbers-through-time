@@ -1,0 +1,596 @@
+{
+  "slug": "L026-asia-in-data-2",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Richest in Asia Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "min_population": 1000000,
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ],
+        [
+          "MNG",
+          1980
+        ],
+        [
+          "MNG",
+          1981
+        ],
+        [
+          "MNG",
+          1982
+        ],
+        [
+          "MNG",
+          1983
+        ],
+        [
+          "MNG",
+          1984
+        ],
+        [
+          "MNG",
+          1985
+        ],
+        [
+          "MNG",
+          1986
+        ],
+        [
+          "MNG",
+          1987
+        ],
+        [
+          "MNG",
+          1988
+        ],
+        [
+          "MNG",
+          1989
+        ],
+        [
+          "MNG",
+          1990
+        ],
+        [
+          "MNG",
+          1991
+        ],
+        [
+          "MNG",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 1 million people. Middle East not included. Not adjusted for inflation. Some early years left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Asia in data, part two: wealth per person, ageing, air travel, grain and foreign reserves."
+        },
+        {
+          "year": 1961,
+          "text": "First, wealth. In 1960, among Asian countries with more than one million people, Japan was the richest per person, at about five hundred and twenty dollars, with Singapore and Hong Kong close behind."
+        },
+        {
+          "year": 1962,
+          "text": "The Philippines was fourth, at about two hundred and seventy dollars, well ahead of South Korea, at about one hundred and sixty."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965, South Korea was only tenth. It was fifth by 1970, and fourth by 1985."
+        },
+        {
+          "year": 1970,
+          "text": "China was twelfth in 1970, at about one hundred and thirteen dollars a person, just behind India."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan reached about forty five thousand dollars a person, more than seventy times China's figure."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Singapore passed Japan. Japan took first place back for two years, and from 2010 Singapore has led every year."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, with a mining boom, Mongolia passed Indonesia and Sri Lanka."
+        },
+        {
+          "year": 2012,
+          "text": "Japan's figure in dollars peaked in 2012, at almost fifty thousand dollars. By 2025, it was about thirty six thousand."
+        },
+        {
+          "year": 2013,
+          "text": "The Philippines, fourth in 1960, dropped out of the top twelve in 2013."
+        },
+        {
+          "year": 2016,
+          "text": "China passed Kazakhstan in 2016 and Malaysia in 2020, reaching fifth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, South Korea passed Japan for third, and in 2024 Kazakhstan passed China."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Vietnam edged past Indonesia, by about six dollars a person. Its figure is about fifty times its first one here, from 1989."
+        },
+        {
+          "year": null,
+          "text": "Singapore leads at almost ninety nine thousand dollars a person, more than two and a half times Japan."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, ageing. In 1960, Japan had the oldest population on this chart, but only about one person in seventeen was sixty five or older."
+        },
+        {
+          "year": 1961,
+          "text": "Mongolia took first place in 1961, and held it for three years."
+        },
+        {
+          "year": 1970,
+          "text": "In 1970, Japan passed seven percent, a common mark for an ageing society."
+        },
+        {
+          "year": 1984,
+          "text": "It passed ten percent in 1984, and fourteen in 1994. Going from seven to fourteen took it twenty four years."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, South Korea and China both passed seven percent."
+        },
+        {
+          "year": 2004,
+          "text": "Thailand followed in 2004."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Japan passed one in five."
+        },
+        {
+          "year": 2013,
+          "text": "Hong Kong passed fourteen percent in 2013, thirty years after it passed seven."
+        },
+        {
+          "year": 2018,
+          "text": "South Korea went from seven to fourteen percent in just eighteen years, by 2018."
+        },
+        {
+          "year": 2022,
+          "text": "Thailand did the same in eighteen years, by 2022, and China in twenty three, by 2023."
+        },
+        {
+          "year": 2024,
+          "text": "Singapore reached fourteen percent in 2025, twenty years after passing seven."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan is at about thirty percent, almost one in three, and South Korea has just passed one in five."
+        },
+        {
+          "year": null,
+          "text": "Japan, Hong Kong and South Korea are in the top four for both wealth per person and age."
+        },
+        {
+          "year": null,
+          "text": "Thailand, fourth here, is only eighth in wealth per person."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Asia, 1980 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1980,
+      "last_year": 2023,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "drop": [
+        [
+          "KAZ",
+          1992
+        ],
+        [
+          "UZB",
+          1992
+        ],
+        [
+          "HKG",
+          1997
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Many counts jump in 2010. Hong Kong from 1998. Middle East not included",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "Next, flying. In 1980, Japan's airlines carried about forty five million passengers, and all the countries here together about eighty two million."
+        },
+        {
+          "year": 1981,
+          "text": "India's airlines were second, with about six and a half million, and China's only ninth."
+        },
+        {
+          "year": 1985,
+          "text": "China climbed to third in 1985, and second in 1988."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Thailand was fourth, ahead of India."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, during the SARS outbreak, the counts of Singapore and Hong Kong fell by about a sixth."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, China passed Japan for first place."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, many counts in this data jump at once, so changes across that year are partly a change in counting."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, India passed Japan for second. It now carries about half again as many."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, the countries here carried about one and a half billion passengers, more than eighteen times the total of 1980."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the pandemic cut that total by more than half. Singapore's airlines lost more than four fifths of their passengers."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, China's count fell again, by more than two fifths, while most others recovered."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, China's airlines are back above six hundred million, and India's carry about one hundred and eighty million."
+        },
+        {
+          "year": null,
+          "text": "Per person, Singapore, the richest country in the first race, flies the most: its airlines carried about eight passengers for every person living there."
+        },
+        {
+          "year": null,
+          "text": "China's carried fewer than one for every two people."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Grain Producers, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT). Middle East not included. Kazakhstan from 1992",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Next, food. In 1961, at the end of a famine, China harvested about one hundred and seven million tons of grain, and India about eighty seven million."
+        },
+        {
+          "year": 1962,
+          "text": "Japan was third, with about twenty million tons."
+        },
+        {
+          "year": 1964,
+          "text": "In 1965, a drought cut India's harvest by about a seventh."
+        },
+        {
+          "year": 1967,
+          "text": "Then new high yield seeds spread, and India's harvest grew by more than a quarter from 1966 to 1968."
+        },
+        {
+          "year": 1970,
+          "text": "By 1971, China's harvest had almost doubled from 1961."
+        },
+        {
+          "year": 1973,
+          "text": "Japan's harvest kept shrinking, and it slid down the list: sixth in 1973, tenth by 1991."
+        },
+        {
+          "year": 1990,
+          "text": "China's harvest passed four hundred million tons in 1990."
+        },
+        {
+          "year": 1992,
+          "text": "Kazakhstan's figures begin in 1992, in fourth place, with about thirty million tons. By 1995, its harvest had fallen by about two thirds."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Vietnam passed Bangladesh for fourth place."
+        },
+        {
+          "year": 1999,
+          "text": "From 1998 to 2003, China's harvest fell by almost a fifth, then climbed again."
+        },
+        {
+          "year": 2009,
+          "text": "Cambodia joined the top twelve in 2009, and passed Japan in 2018."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Pakistan passed Vietnam for fifth. Japan, third in 1961, is now twelfth, at about twelve million tons."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China harvests about six hundred and fifty million tons, and India about three hundred and ninety million."
+        },
+        {
+          "year": null,
+          "text": "Per person, that is about four hundred and sixty kilograms in China, and about two hundred and seventy in India."
+        },
+        {
+          "year": null,
+          "text": "Kazakhstan, tenth, grows the most per person on this chart, about one point two tons."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Foreign Reserves, 1970 to 2025",
+      "subtitle": "Foreign reserves including gold, US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "HKG"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Not adjusted for inflation. Hong Kong left out: its series has gaps. Middle East not included",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, foreign reserves: the foreign currency and gold that central banks hold. In 1970, Japan held about five billion dollars."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, as fixed exchange rates broke down, Japan's reserves more than tripled in one year."
+        },
+        {
+          "year": 1977,
+          "text": "China's figures start in 1977, in third place."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, India held only about five and a half billion dollars, eighth on this chart, as it headed into a balance of payments crisis."
+        },
+        {
+          "year": 1992,
+          "text": "Singapore passed China in 1992, and Malaysia did too in 1993. China passed them back in 1994 and 1995."
+        },
+        {
+          "year": 1997,
+          "text": "In the 1997 crisis, South Korea's reserves fell by about two fifths in one year, to about twenty billion dollars."
+        },
+        {
+          "year": 1998,
+          "text": "Then it rebuilt them: by 2000, it held almost five times as much."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, China passed Japan, at about one point one trillion dollars. Japan crossed one trillion in 2008."
+        },
+        {
+          "year": 2010,
+          "text": "China's reserves grew more than three and a half times from 2006 to 2014, to a peak of about three point nine trillion, almost three fifths of everything on this chart."
+        },
+        {
+          "year": 2017,
+          "text": "India and South Korea swapped third place in 2017, 2018 and 2019."
+        },
+        {
+          "year": 2021,
+          "text": "Japan's reserves peaked in 2021, at about one point four trillion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Kazakhstan passed Uzbekistan. In 2025, the two are almost exactly level, at about sixty six billion dollars each."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China holds about three point seven trillion dollars, about half of everything on this chart."
+        },
+        {
+          "year": null,
+          "text": "Singapore, with about six million people, holds almost as much as South Korea, with more than fifty million."
+        },
+        {
+          "year": null,
+          "text": "Across these five races, Japan led four at the start. Today it leads only one, ageing, and China leads three: air travel, grain and reserves."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-06-19T14:00:00Z",
+  "youtube": {
+    "title": "Asia in Data: Wealth Per Person, Ageing, Air Travel, Grain and Foreign Reserves, 1960 to 2025",
+    "description": "Five more bar chart races across Asia: the richest countries per person, the oldest populations, the busiest airlines, the biggest grain harvests and the largest foreign reserves. Japan led four of the five at the start; today China leads three, Singapore is the richest per person, and Japan is the oldest.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita (NY.GDP.PCAP.CD), population aged 65 and over (SP.POP.65UP.TO.ZS), air passengers carried (IS.AIR.PSGR), cereal production (AG.PRD.CREL.MT) and total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Wealth chapter: countries with more than 1 million people; Vietnam before 1989, Laos before 1988 and Mongolia before 1993 left out (official exchange rates). Air travel: passengers of airlines registered in each country; many counts jump in 2010; Hong Kong from 1998. Grain: Kazakhstan from 1992. Reserves: Hong Kong left out because its series has gaps. Per person figures use World Bank population data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Asia in data",
+      "richest countries in Asia",
+      "GDP per capita Asia",
+      "ageing population Asia",
+      "Japan ageing",
+      "Asia air passengers",
+      "Asia grain production",
+      "foreign reserves",
+      "China foreign reserves",
+      "bar chart race"
+    ]
+  }
+}
