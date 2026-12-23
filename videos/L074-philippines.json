@@ -1,0 +1,628 @@
+{
+  "slug": "L074-philippines",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-05-20T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Philippines and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COL",
+        "DNK",
+        "HKG",
+        "IRN",
+        "MYS",
+        "NOR",
+        "PHL",
+        "ROU",
+        "THA",
+        "VNM",
+        "ZAF"
+      ],
+      "drop": [
+        [
+          "IRN",
+          1980
+        ],
+        [
+          "IRN",
+          1981
+        ],
+        [
+          "IRN",
+          1982
+        ],
+        [
+          "IRN",
+          1983
+        ],
+        [
+          "IRN",
+          1984
+        ],
+        [
+          "IRN",
+          1985
+        ],
+        [
+          "IRN",
+          1986
+        ],
+        [
+          "IRN",
+          1987
+        ],
+        [
+          "IRN",
+          1988
+        ],
+        [
+          "IRN",
+          1989
+        ],
+        [
+          "IRN",
+          1990
+        ],
+        [
+          "IRN",
+          1991
+        ],
+        [
+          "IRN",
+          1992
+        ],
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No Iran 1980 to 1992 or Vietnam before 1989 (exchange rates)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the Philippines against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1960, the Philippines' economy was about seven and a half billion dollars, second here behind South Africa, and almost three times the size of Thailand's."
+        },
+        {
+          "year": 1962,
+          "text": "In 1962, the peso was devalued, and the economy fell by about two fifths in dollars. The Philippines dropped from second to sixth."
+        },
+        {
+          "year": 1963,
+          "text": "From 1963 to 1982, it was between fourth and sixth every year."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, during a debt crisis, Thailand and Colombia passed it. From 1982 to 1986, its economy shrank by about a fifth in dollars."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Malaysia and Colombia passed it, and with Iran back on the chart, it was ninth."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the Asian financial crisis, its economy fell by about a fifth in dollars. Thailand's and Malaysia's fell by more, and it passed Malaysia."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007 and 2008, the Philippines was tenth, ahead of only Bangladesh and Vietnam, its lowest place in this race."
+        },
+        {
+          "year": 2009,
+          "text": "Then it grew steadily. From 2008 to 2019, its economy more than doubled in dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Denmark, Malaysia and Colombia, for sixth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed four countries in a single year, Malaysia, Hong Kong, Iran and Denmark, for fourth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021 and 2022, others grew faster in dollars, and it slipped to eighth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it passed Vietnam, Malaysia and South Africa, for fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it passed Iran. The Philippines' economy is about four hundred and eighty seven billion dollars, fourth of twelve, behind Thailand, Norway and Vietnam."
+        },
+        {
+          "year": null,
+          "text": "Thailand leads, at about five hundred and seventy seven billion. In 1960, the Philippines' economy was almost three times Thailand's. Now Thailand's is almost a fifth bigger."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person, against a very different group of countries."
+        }
+      ]
+    },
+    {
+      "title": "The Philippines' Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "DJI",
+        "HND",
+        "IRN",
+        "IRQ",
+        "LKA",
+        "MAR",
+        "NAM",
+        "PHL",
+        "SWZ",
+        "TUN",
+        "UZB",
+        "VEN"
+      ],
+      "drop": [
+        [
+          "VEN",
+          2008
+        ],
+        [
+          "VEN",
+          2009
+        ],
+        [
+          "VEN",
+          2010
+        ],
+        [
+          "VEN",
+          2011
+        ],
+        [
+          "VEN",
+          2012
+        ],
+        [
+          "VEN",
+          2013
+        ],
+        [
+          "VEN",
+          2014
+        ],
+        [
+          "VEN",
+          2015
+        ],
+        [
+          "VEN",
+          2016
+        ],
+        [
+          "VEN",
+          2017
+        ],
+        [
+          "VEN",
+          2018
+        ],
+        [
+          "VEN",
+          2019
+        ],
+        [
+          "VEN",
+          2020
+        ],
+        [
+          "VEN",
+          2021
+        ],
+        [
+          "VEN",
+          2022
+        ],
+        [
+          "VEN",
+          2023
+        ],
+        [
+          "VEN",
+          2024
+        ],
+        [
+          "VEN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995 (exchange rates). Venezuela until 2007",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, income per person in the Philippines was about one thousand two hundred dollars, seventh of these twelve, and about a third of Venezuela's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Iran and Iraq to Honduras and Sri Lanka. The race starts in 1995, after years when official exchange rates distort some of them."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the Asian financial crisis, its figure fell by almost a quarter in dollars, and Honduras passed it."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Iraq and Honduras had passed it, and it was ninth."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, its figure was about one thousand two hundred and twenty dollars, almost exactly where it had been in 1995."
+        },
+        {
+          "year": 2008,
+          "text": "From 2008, Venezuela is left out, because its figures from then on use official exchange rates. That year, Sri Lanka passed the Philippines."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Uzbekistan passed it too, by less than a dollar."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Uzbekistan's currency was devalued and its figure fell by about a sixth, and the Philippines passed it back."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the Philippines' figure fell by about five percent, but Iran's fell by a fifth, and it passed Iran, for seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, during Sri Lanka's economic crisis, it passed Sri Lanka and Morocco, for sixth, its best place in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, both took their places back, and in 2024, Eswatini passed it by about six dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Uzbekistan passed it. Income per person in the Philippines is about four thousand one hundred and seventy dollars, ninth of the eleven here."
+        },
+        {
+          "year": null,
+          "text": "That is about three and a half times its 1995 figure in dollars. Uzbekistan, with less than half the Philippines' figure in 1995, grew almost eight times."
+        },
+        {
+          "year": null,
+          "text": "It is a close race. Sri Lanka leads, at about five thousand dollars, and the Philippines is about eight hundred and thirty dollars behind."
+        },
+        {
+          "year": null,
+          "text": "Next, population."
+        }
+      ]
+    },
+    {
+      "title": "The Philippines' Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COD",
+        "DEU",
+        "EGY",
+        "ETH",
+        "IRN",
+        "JPN",
+        "MEX",
+        "PHL",
+        "RUS",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, the Philippines had about twenty eight million people, eighth of these twelve, less than half a million behind Turkey."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Japan and Germany to Ethiopia and Egypt."
+        },
+        {
+          "year": 1964,
+          "text": "In 1964, it passed Turkey, for seventh."
+        },
+        {
+          "year": 1976,
+          "text": "From 1976 to 2020, the Philippines added more than a million people every year, and in some years almost two million."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, it passed Vietnam, which had about four and a half million more people in 1960."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, the Philippines passed Germany, for fifth. In 1960, Germany had more than two and a half times as many people."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, by the World Bank's count, it passed one hundred million people."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Ethiopia passed it."
+        },
+        {
+          "year": 2021,
+          "text": "From 2021, by the World Bank's count, its growth slowed to under one percent a year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt passed it too, by about seven hundred thousand people."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the Philippines has about one hundred and seventeen million people, seventh of twelve, and more than four times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Only DR Congo, Ethiopia, Egypt and Iran grew faster here."
+        },
+        {
+          "year": null,
+          "text": "Japan, more than three times the Philippines' size in 1960, now has only about six and a half million more people."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "The Philippines' Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BOL",
+        "BWA",
+        "ERI",
+        "KHM",
+        "LAO",
+        "LBY",
+        "NPL",
+        "PHL",
+        "PSE",
+        "SEN",
+        "TKM",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Palestine from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in the Philippines could expect about fifty nine years, first here, and seven years more than in Turkmenistan, second."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Bolivia and Botswana to Cambodia, Laos and Nepal."
+        },
+        {
+          "year": 1961,
+          "text": "But its figure rose slowly. From 1960 to 1974, it gained about one and a half years, while Libya's rose by about twenty."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, Libya passed it, and the Philippines never led again."
+        },
+        {
+          "year": 1976,
+          "text": "From 1975 to 1978, under the Khmer Rouge, Cambodia's figure fell to about twelve years."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Botswana passed the Philippines too."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, as Botswana's figure fell, the Philippines was second again."
+        },
+        {
+          "year": 1990,
+          "text": "Palestine's figures start in 1990, in second place. The Philippines was third every year from 1990 to 2015, and gained about five years."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Cambodia passed it."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, it was third again, at about seventy point one years, its highest figure."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, it fell by almost three and a half years, and the Philippines dropped to ninth, its lowest place."
+        },
+        {
+          "year": 2022,
+          "text": "It recovered most of that in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in the Philippines can expect almost seventy years, fifth of twelve, a little more than a year behind Libya, first."
+        },
+        {
+          "year": null,
+          "text": "That is almost eleven years more than in 1960, the smallest gain here. Yemen, last in 1960, gained thirty six years."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within about two and a half years. In 1960, they were almost twenty six years apart."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "The Philippines' Exports, 1990 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ARG",
+        "CHL",
+        "FIN",
+        "GRC",
+        "IRN",
+        "IRQ",
+        "PER",
+        "PHL",
+        "PRT",
+        "ROU",
+        "SVK",
+        "ZAF"
+      ],
+      "drop": [
+        [
+          "IRQ",
+          1991
+        ],
+        [
+          "IRQ",
+          1992
+        ],
+        [
+          "IRQ",
+          1993
+        ],
+        [
+          "IRQ",
+          1994
+        ],
+        [
+          "IRQ",
+          1995
+        ],
+        [
+          "IRQ",
+          1996
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 1990, the first year with all twelve. Iraq 1991 to 1996 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, the Philippines sold about ten billion dollars of goods and services abroad, ninth of these twelve, and less than a third as much as Finland, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Finland and Portugal to Chile, Peru and Iraq."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, it passed Chile. From 1994 to 1997, its exports grew by a fifth or more every year, and it passed Greece, Iran, Portugal and Argentina."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, they reached about thirty three billion dollars, more than three times their 1990 figure, and the Philippines was third."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the Asian financial crisis, they fell by about a seventh, and it dropped to fifth."
+        },
+        {
+          "year": 2003,
+          "text": "From 2002 to 2008, its exports grew by about four fifths, while Slovakia's grew more than fivefold."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, the Philippines was tenth, its lowest place in this race."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as many of the others' exports fell in dollars, it passed six countries in a single year, and rose from ninth to third."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it was second, at about one hundred and seven billion dollars, about one and a half billion behind Finland."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its exports fell by about a seventh."
+        },
+        {
+          "year": 2021,
+          "text": "From 2021 to 2024, it was sixth every year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the Philippines sold about one hundred and nineteen billion dollars abroad, sixth of twelve, and about twelve times its 1990 figure."
+        },
+        {
+          "year": null,
+          "text": "Only Slovakia, Romania and Peru grew faster here. Portugal leads, at about one hundred and forty four billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, the Philippines started near the top in 1960: second in the economy and first in life expectancy. Others grew faster, but in population and exports it climbed."
+        },
+        {
+          "year": null,
+          "text": "Today it is fourth in the economy, fifth in life expectancy, sixth in exports, seventh in population and ninth in income per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Philippines vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "The Philippines in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, the Philippines runs against the eleven countries closest to it on that measure today. Where it started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares the Philippines with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; Iran 1980 to 1992 and Vietnam before 1989 are left out because official exchange rates distort them in dollars, and Romania starts in 1987. GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, not adjusted for inflation; it starts in 1995 because earlier official exchange rates distort Iran and Iraq, and Venezuela is shown only until 2007 for the same reason. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Palestine from 1990. Exports of goods and services (NE.EXP.GNFS.CD), 1990 to 2024, not adjusted for inflation; Iraq 1991 to 1996 is left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Philippines",
+      "Philippines economy",
+      "Philippines GDP history",
+      "Philippines GDP per capita",
+      "Philippines population",
+      "Philippines life expectancy",
+      "Philippines exports",
+      "Southeast Asia",
+      "Philippines vs Thailand",
+      "bar chart race"
+    ]
+  }
+}

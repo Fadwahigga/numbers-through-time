@@ -1,0 +1,458 @@
+{
+  "slug": "L073-poland",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-05-13T14:00:00Z",
+  "segments": [
+    {
+      "title": "Poland and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "ARG",
+        "BEL",
+        "CHE",
+        "IDN",
+        "IRL",
+        "ISR",
+        "NLD",
+        "POL",
+        "SAU",
+        "SWE",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990, Poland's first year in dollars",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Poland against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Poland on that measure today."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1990, the first year with World Bank figures for Poland's economy in dollars."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Poland's economy was about sixty six billion dollars, ninth of twelve, and about a fifth the size of the Netherlands, first."
+        },
+        {
+          "year": 1991,
+          "text": "By 1995, it had more than doubled in dollars, but Poland was still ninth, behind Saudi Arabia and Indonesia."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Poland passed Saudi Arabia by about two billion dollars, then lost the place the next year."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the Asian financial crisis, Indonesia's economy fell by more than half in dollars. Poland passed it and Saudi Arabia, for seventh."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, during Argentina's crisis, its economy fell by almost two thirds in dollars, and Poland rose to sixth."
+        },
+        {
+          "year": 2003,
+          "text": "For the next five years, Poland traded places with Indonesia and Saudi Arabia, seventh or eighth."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its economy reached about five hundred and thirty six billion dollars, and Poland passed Belgium, Sweden and Indonesia, for fourth, its best place in this race."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, the zloty lost value, and Poland's economy fell by almost a fifth in dollars. Measured in zloty, it still grew."
+        },
+        {
+          "year": 2012,
+          "text": "By 2012, it had slipped to ninth, and it was ninth again in 2013 and 2016."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Poland passed Sweden and Argentina, for sixth, and it has been sixth every year since."
+        },
+        {
+          "year": 2022,
+          "text": "From 2022 to 2025, its economy grew by about half in dollars. Only Turkey grew faster here."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Poland's economy passed one trillion dollars for the first time. It is sixth of twelve, less than two and a half billion dollars behind Switzerland."
+        },
+        {
+          "year": null,
+          "text": "That is almost sixteen times its 1990 figure in dollars, the most growth in this race. Ireland is next, at almost fourteen times."
+        },
+        {
+          "year": null,
+          "text": "The Netherlands, almost five times Poland's size in 1990, is now about a quarter bigger. Turkey leads, at about one point six trillion dollars."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person, where Poland's rivals are mostly in Europe and the Gulf."
+        }
+      ]
+    },
+    {
+      "title": "Poland's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BHR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "KWT",
+        "LTU",
+        "LVA",
+        "POL",
+        "PRT",
+        "SAU",
+        "SVK",
+        "URY"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, the first year with all twelve",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Poland's income per person was about three thousand seven hundred dollars, tenth of these twelve, and less than a quarter of Kuwait's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: seven in Europe, three in the Gulf, and Uruguay."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Poland passed Slovakia, for ninth."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Latvia and Lithuania, the two lowest here in 1995, both passed Poland, and it fell to eleventh."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Poland was last, at about thirteen thousand six hundred dollars, just over a quarter of Kuwait's figure."
+        },
+        {
+          "year": 2016,
+          "text": "It was last again in 2016."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Kuwait's figure fell by about a fifth, while Poland's rose slightly, and it passed Uruguay, for tenth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Poland's figure grew by about seventeen percent in dollars, yet it was last again, sixty four dollars behind Hungary."
+        },
+        {
+          "year": null,
+          "text": "The field was that close: the bottom seven were within about two and a half thousand dollars of each other."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Poland passed five countries in one year, Greece, Croatia, Uruguay, Latvia and Hungary, and rose from last to seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it passed Slovakia by about fifty dollars. Poland's income per person is about twenty eight thousand six hundred dollars, sixth of twelve."
+        },
+        {
+          "year": null,
+          "text": "That is more than seven and a half times its 1995 figure in dollars. Only Lithuania and Latvia grew faster here."
+        },
+        {
+          "year": null,
+          "text": "Since 2022, Poland's figure has grown by about half, the most in this group, while Kuwait's and Saudi Arabia's fell."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia leads, at about thirty four thousand four hundred dollars, and Poland is at about five sixths of it."
+        },
+        {
+          "year": null,
+          "text": "Next, population, where Poland runs against a very different group."
+        }
+      ]
+    },
+    {
+      "title": "Poland's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "GHA",
+        "MAR",
+        "MDG",
+        "MOZ",
+        "MYS",
+        "PER",
+        "POL",
+        "SAU",
+        "UKR",
+        "UZB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Poland had about twenty nine and a half million people, second of these twelve behind Ukraine, and about two and a half times as many as Morocco, third."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: six in Africa, three in Asia, Peru and Ukraine."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s and 1970s, Poland added about six million people, and stayed far ahead of everyone but Ukraine."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, it had about thirty eight million, almost fourteen million more than Morocco."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Poland's count peaked, at about thirty eight point seven million. It has not been that high since."
+        },
+        {
+          "year": 1999,
+          "text": "The others kept growing. From 1990 to 2020, Morocco added about twelve million people, and Poland's lead over it shrank to less than one million."
+        },
+        {
+          "year": 2021,
+          "text": "Poland was second in every year from 1960 to 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Morocco passed it. In 2023, Angola did too, with fewer than a fifth of Poland's people in 1960."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Morocco took first place. Ukraine's count had fallen by more than six million in 2022 and 2023, during the war."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Uzbekistan and Saudi Arabia passed Poland. It has about thirty six point four million people, sixth of twelve, and about one and a half million fewer than in 2019."
+        },
+        {
+          "year": null,
+          "text": "Malaysia is now less than half a million behind it."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia, last in 1960 with about two and a half million people, has about fifteen times as many now."
+        },
+        {
+          "year": null,
+          "text": "Poland has about a quarter more than in 1960. Only Ukraine, now with fewer people than in 1960, grew less."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Poland's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARM",
+        "BIH",
+        "CHN",
+        "CUB",
+        "JOR",
+        "LBN",
+        "PER",
+        "POL",
+        "SVK",
+        "URY",
+        "USA",
+        "XKX"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Poland could expect almost sixty eight years, fourth of these twelve, level with Uruguay, and about two and a half years behind Slovakia, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from the United States and China to Kosovo and Lebanon."
+        },
+        {
+          "year": null,
+          "text": "China was last, at about thirty three years, during its great famine."
+        },
+        {
+          "year": 1968,
+          "text": "In 1968, at about seventy point two years, Poland was second, ahead of the United States. It was second again in 1970 and from 1972 to 1975."
+        },
+        {
+          "year": 1980,
+          "text": "Then its progress stalled. From 1968 to 1991, Poland's figure rose by less than half a year, while the United States gained more than five."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Poland was seventh, its lowest place in this race."
+        },
+        {
+          "year": 1992,
+          "text": "From then on, it rose in most years. From 1991 to 2019, Poland gained more than seven years, to almost seventy eight."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, it was third, behind the United States and Lebanon."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, Poland's figure fell by about two and a half years."
+        },
+        {
+          "year": 2023,
+          "text": "By 2023, it had recovered all of it, and more: about seventy eight point three years, second of twelve, a tenth of a year behind the United States."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Poland can expect about seventy eight point four years, still second, and about half a year behind the United States."
+        },
+        {
+          "year": null,
+          "text": "Slovakia is less than a tenth of a year behind Poland. All twelve are now within about one year. In 1960, they were almost thirty seven years apart."
+        },
+        {
+          "year": null,
+          "text": "Poland gained almost eleven years since 1960. China, last then, gained more than forty four."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Poland's Exports, 1995 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "AUS",
+        "BEL",
+        "BRA",
+        "CAN",
+        "ESP",
+        "MEX",
+        "POL",
+        "RUS",
+        "SAU",
+        "THA",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 1995, Poland's first year",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Poland sold about thirty three billion dollars of goods and services abroad, eleventh of these twelve, and less than a sixth as much as Canada, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. The race starts in 1995, the first year with World Bank figures for Poland's exports."
+        },
+        {
+          "year": 1996,
+          "text": "For eleven years, Poland was eleventh, ahead of only Vietnam, except in 1998, when it passed Saudi Arabia for one year."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003, Poland's exports grew by more than a fifth every year for six years."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, it passed Turkey, for tenth."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its exports reached about two hundred billion dollars, more than six times their 1995 figure."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, they fell by about a fifth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015 and 2016, Poland passed Saudi Arabia, Australia and Brazil, for seventh."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, only Poland and Vietnam sold more abroad than the year before. Poland passed Thailand, for seventh."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its exports jumped by almost a quarter, and it passed Australia, for sixth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Poland passed Russia and Saudi Arabia, for fifth, its best place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Poland sold about four hundred and seventy nine billion dollars abroad, fifth of twelve, about one billion ahead of Russia."
+        },
+        {
+          "year": null,
+          "text": "That is almost fifteen times its 1995 figure in dollars. Only Vietnam grew faster here, more than sixty times."
+        },
+        {
+          "year": null,
+          "text": "Canada leads, at about seven hundred and thirty seven billion dollars. In 1995, it sold almost seven times as much as Poland. Now it sells about one and a half times as much."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Poland climbed in every money race: ninth to sixth in the economy, tenth to sixth in income per person, eleventh to fifth in exports."
+        },
+        {
+          "year": null,
+          "text": "In life expectancy, it rose from fourth to second. Only in population did it fall, from second to sixth."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Poland vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Poland in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Poland runs against the eleven countries closest to it on that measure today. Where Poland started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Poland with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1990 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; GDP starts in 1990, the first year with figures for Poland in dollars, and income per person in 1995, the first year with figures for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, not adjusted for inflation; it starts in 1995, the first year with figures for Poland.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Poland",
+      "Poland economy",
+      "Poland GDP history",
+      "Poland GDP per capita",
+      "Poland population",
+      "Poland life expectancy",
+      "Poland exports",
+      "Central Europe",
+      "Poland vs Turkey",
+      "bar chart race"
+    ]
+  }
+}
