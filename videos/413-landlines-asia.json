@@ -1,0 +1,94 @@
+{
+  "slug": "413-landlines-asia",
+  "format": "short",
+  "title": "The Most Landlines in Asia, 1975 to 2023",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1975,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "exclude": [
+    "VNM"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Starts 1975, when China's data begins. Vietnam left out: gaps. Ends 2023: no 2024 figure for Japan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1975,
+      "text": "In 1975, Japan had about thirty two million landlines, more than four times all the other countries here combined."
+    },
+    {
+      "year": 1978,
+      "text": "South Korea took second place in 1979, and held it until 1993."
+    },
+    {
+      "year": 1993,
+      "text": "Then China grew fast. In 1997, it passed Japan, with about seventy million lines."
+    },
+    {
+      "year": 2005,
+      "text": "China peaked in 2006, at about three hundred and sixty eight million, more than six times Japan."
+    },
+    {
+      "year": 2007,
+      "text": "As mobile phones spread, China lost about half of those lines by 2023."
+    },
+    {
+      "year": 2019,
+      "text": "India fell every year from 2006 to 2020, then rose again, taking third place in 2021."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, China has about one hundred and seventy nine million, Japan fifty nine million, and India thirty one million."
+    },
+    {
+      "year": null,
+      "text": "Japan has been in the top two every year on this chart."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-06T21:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines in Asia, 1975 to 2023 #shorts",
+    "description": "Which Asian countries have the most fixed telephone lines? From 1975 to 2023: Japan's early lead, China's rise and fall, and India's recent comeback.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Starts in 1975, the first year with data for China. Vietnam is left out because its series has gaps (no data for 1975 to 1981 and 2005). Indonesia's count falls sharply in 2015. Ends in 2023 because Japan has no figure for 2024. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos (those with data).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Asia",
+      "China",
+      "Japan",
+      "India",
+      "South Korea",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "472-landline100-gulf",
+  "format": "short",
+  "title": "Most Landlines Per Person in the Gulf, 1975 to 2013",
+  "subtitle": "Landlines per 100 people",
+  "indicator": "IT.MLT.MAIN.P2",
+  "unit": "decimal",
+  "first_year": 1975,
+  "last_year": 2013,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN.P2). Starts 1975, when UAE data begins. Ends 2013: no 2014 figure for Saudi Arabia",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1975,
+      "text": "In 1975, Kuwait had about eight landlines for every hundred people, the most in the Gulf. Qatar was second, with about six."
+    },
+    {
+      "year": 1978,
+      "text": "The UAE took first place in 1979, and Qatar in 1981."
+    },
+    {
+      "year": 1989,
+      "text": "Qatar led for ten years. In 1991, Kuwait was first for one year, as its population dropped."
+    },
+    {
+      "year": 1991,
+      "text": "From 1992, the UAE led every year, peaking at about thirty in 1998."
+    },
+    {
+      "year": 2005,
+      "text": "As mobile phones spread, most Gulf figures fell. Kuwait's went from about twenty four in 1999 to about fourteen and a half by 2013."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, the UAE has about twenty seven lines per hundred people, and Bahrain about twenty three."
+    },
+    {
+      "year": null,
+      "text": "That makes twenty two years in a row with the UAE in first place."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-21T17:00:00Z",
+  "youtube": {
+    "title": "Most Landlines Per Person in the Gulf, 1975 to 2013 #shorts",
+    "description": "Which Gulf countries have the most fixed telephone lines per person? From 1975 to 2013: Kuwait, the UAE and Qatar trade the lead, then the UAE stays first from 1992.\n\nData: World Bank, Fixed telephone subscriptions (per 100 people) (IT.MLT.MAIN.P2). Starts in 1975, the first year with data for the UAE. Ends in 2013 because Saudi Arabia has no figure for 2014, and Kuwait has none for 2021 and 2024. Kuwait's figure jumps in 1991, when its population fell. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines per person",
+      "fixed telephone lines",
+      "Gulf",
+      "UAE",
+      "Qatar",
+      "Kuwait",
+      "Bahrain",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

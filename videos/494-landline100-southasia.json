@@ -1,0 +1,76 @@
+{
+  "slug": "494-landline100-southasia",
+  "format": "short",
+  "title": "Most Landlines Per Person in South Asia, 1981 to 2020",
+  "subtitle": "Landlines per 100 people",
+  "indicator": "IT.MLT.MAIN.P2",
+  "unit": "decimal",
+  "first_year": 1981,
+  "last_year": 2020,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "AFG"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN.P2). Afghanistan left out: no data 2004 to 2008. Ends 2020: no 2021 figure for Bangladesh",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, the Maldives had almost one landline for every hundred people, the most in South Asia, about twice Sri Lanka."
+    },
+    {
+      "year": 1990,
+      "text": "The Maldives kept growing, to about ten and a half per hundred people by 2005."
+    },
+    {
+      "year": 2005,
+      "text": "Then Sri Lanka's figure more than doubled in two years, and in 2007 it took first place."
+    },
+    {
+      "year": 2009,
+      "text": "Sri Lanka reached about seventeen in 2010 and 2011, its highest."
+    },
+    {
+      "year": 2011,
+      "text": "As mobile phones spread, the Maldives fell from about fourteen in 2008 to under three by 2020."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Sri Lanka has about eleven and a half lines per hundred people, almost four times Bhutan, in second place."
+    },
+    {
+      "year": null,
+      "text": "India, with by far the most lines, has fewer than one and a half per hundred people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-27T09:00:00Z",
+  "youtube": {
+    "title": "Most Landlines Per Person in South Asia, 1981 to 2020 #shorts",
+    "description": "Which South Asian countries have the most fixed telephone lines per person? From 1981 to 2020: the Maldives' early lead, then Sri Lanka in first place from 2007.\n\nData: World Bank, Fixed telephone subscriptions (per 100 people) (IT.MLT.MAIN.P2). Starts in 1981 because the Maldives has no figure for 1980. Afghanistan is left out because it has no figures for 2004 to 2008. Ends in 2020 because Bangladesh has no figures for 2021 to 2023. The Maldives' figure jumps in 2008 and drops in 2009. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines per person",
+      "fixed telephone lines",
+      "South Asia",
+      "Sri Lanka",
+      "Maldives",
+      "Bhutan",
+      "India",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

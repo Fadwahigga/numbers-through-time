@@ -1,0 +1,67 @@
+{
+  "slug": "471-landlines-gulf",
+  "format": "short",
+  "title": "The Most Landlines in the Gulf, 1975 to 2013",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1975,
+  "last_year": 2013,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Starts 1975, when UAE data begins. Ends 2013: no 2014 figure for Saudi Arabia",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1975,
+      "text": "In 1975, Saudi Arabia had about one hundred and forty thousand landlines, the most in the Gulf, ahead of Kuwait."
+    },
+    {
+      "year": 1980,
+      "text": "From 1980 to 1984, Saudi Arabia's count almost tripled. In 1987, it passed one million lines."
+    },
+    {
+      "year": 1987,
+      "text": "In 1988, the UAE passed Kuwait for second place, and held it every year after that on this chart."
+    },
+    {
+      "year": 2007,
+      "text": "Even as mobile phones spread, most Gulf landline counts kept growing. The UAE's rose by half from 2007 to 2013."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Saudi Arabia has about four point nine million landlines, more than twice the UAE."
+    },
+    {
+      "year": null,
+      "text": "That is about thirty six times Saudi Arabia's count in 1975."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-21T13:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines in the Gulf, 1975 to 2013 #shorts",
+    "description": "Which Gulf countries have the most fixed telephone lines? From 1975 to 2013: Saudi Arabia's lead throughout, and the UAE in second place since 1988.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Starts in 1975, the first year with data for the UAE. Ends in 2013 because Saudi Arabia has no figure for 2014, and Kuwait has none for 2021 and 2024. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Kuwait",
+      "Qatar",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

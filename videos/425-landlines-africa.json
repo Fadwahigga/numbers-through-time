@@ -1,0 +1,122 @@
+{
+  "slug": "425-landlines-africa",
+  "format": "short",
+  "title": "The Most Landlines in Africa, 1981 to 2022",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1981,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "LBY",
+    "ETH"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Libya and Ethiopia left out: no 2018 data. Ends 2022: later years miss countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, South Africa had about one point eight million landlines, more than the rest of Africa's top ten combined."
+    },
+    {
+      "year": 1998,
+      "text": "South Africa peaked in 1999, at about five and a half million. In 2000, Egypt took first place."
+    },
+    {
+      "year": 2002,
+      "text": "Egypt kept growing, to almost twelve million lines in 2008, more than twice South Africa."
+    },
+    {
+      "year": 2008,
+      "text": "Then, as mobile phones spread, Egypt's count fell by almost half, to about six million in 2016."
+    },
+    {
+      "year": 2016,
+      "text": "After that, it rose again. Algeria took second place in 2018, as South Africa kept falling."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Egypt has about eleven and a half million lines, close to its 2008 high, and Algeria about five and a half million."
+    },
+    {
+      "year": null,
+      "text": "South Africa is down to less than a quarter of its 1999 peak."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-09T21:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines in Africa, 1981 to 2022 #shorts",
+    "description": "Which African countries have the most fixed telephone lines? From 1981 to 2022: South Africa's early lead, Egypt's rise, fall and return, and Algeria in second place.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Starts in 1981 because earlier years are missing Egypt, Nigeria and others in some years. Libya and Ethiopia are left out because neither has a figure for 2018. Ends in 2022 because later years are missing several countries. Countries: Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Rep., Chad, Comoros, Congo, DR Congo, Egypt, Equatorial Guinea, Eritrea, Eswatini, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Tanzania, Togo, Tunisia, Uganda, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Africa",
+      "Egypt",
+      "South Africa",
+      "Algeria",
+      "Morocco",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

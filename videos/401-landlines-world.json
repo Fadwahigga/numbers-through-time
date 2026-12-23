@@ -1,0 +1,67 @@
+{
+  "slug": "401-landlines-world",
+  "format": "short",
+  "title": "The Most Landlines, 1960 to 2023",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1960,
+  "last_year": 2023,
+  "top_n": 10,
+  "source": "Source: World Bank (IT.MLT.MAIN). China and Russia from 1975, no Soviet Union series. Ends 2023: no 2024 figure for Japan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the United States had about forty nine million landlines, almost twice the next nine countries combined."
+    },
+    {
+      "year": 1964,
+      "text": "In 1965, Japan took second place, and held it for more than thirty years."
+    },
+    {
+      "year": 1992,
+      "text": "China entered the top ten in 1993, and passed Japan four years later."
+    },
+    {
+      "year": 1999,
+      "text": "The United States peaked in 2000, at about one hundred and ninety three million."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, China took first place."
+    },
+    {
+      "year": 2005,
+      "text": "China peaked in 2006, at about three hundred and sixty eight million. As mobile phones spread, both leaders kept losing lines."
+    },
+    {
+      "year": 2022,
+      "text": "By 2023, China is down to about one hundred and seventy nine million, and the United States to eighty five million."
+    },
+    {
+      "year": null,
+      "text": "That is fewer landlines in the United States than in 1977."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-03T21:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines, 1960 to 2023 #shorts",
+    "description": "Which countries have the most fixed telephone lines? From 1960 to 2023: the long American lead, China's rise to first place in 2002, and the fall of landlines in both.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Figures before 1975 are reported in five year steps. China and Russia start in 1975; there is no Soviet Union series. Japan's figure jumps in 2009. The video ends in 2023 because Japan has no figure for 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "telephone history",
+      "United States",
+      "China",
+      "Japan",
+      "telecom",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

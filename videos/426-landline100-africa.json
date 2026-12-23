@@ -1,0 +1,126 @@
+{
+  "slug": "426-landline100-africa",
+  "format": "short",
+  "title": "Most Landlines Per Person in Africa, 1981 to 2022",
+  "subtitle": "Landlines per 100 people",
+  "indicator": "IT.MLT.MAIN.P2",
+  "unit": "decimal",
+  "first_year": 1981,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "LBY"
+  ],
+  "min_population": 600000,
+  "source": "Source: World Bank (IT.MLT.MAIN.P2). Over 600,000 people. Libya left out: no 2018 data. Ends 2022: later years miss countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, South Africa had about six landlines for every hundred people, the most in Africa. Namibia was second, with about three."
+    },
+    {
+      "year": 1992,
+      "text": "In 1993, Mauritius took first place, and it has led every year since."
+    },
+    {
+      "year": 1996,
+      "text": "By 1999, Mauritius had more than twenty one, and South Africa peaked at almost twelve."
+    },
+    {
+      "year": 2000,
+      "text": "From 2001, Tunisia and Egypt traded second place."
+    },
+    {
+      "year": 2016,
+      "text": "As mobile phones spread, South Africa's figure kept falling, to about two point four by 2021, a fifth of its peak."
+    },
+    {
+      "year": 2019,
+      "text": "Mauritius reached a record of about thirty seven in 2020."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Mauritius has about thirty six lines per hundred people, more than twice Tunisia, at about fifteen."
+    },
+    {
+      "year": null,
+      "text": "That makes thirty years in a row with Mauritius in first place."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-10T09:00:00Z",
+  "youtube": {
+    "title": "Most Landlines Per Person in Africa, 1981 to 2022 #shorts",
+    "description": "Which African countries have the most fixed telephone lines per person? From 1981 to 2022, for countries with more than 600,000 people: South Africa's early lead, then thirty years of Mauritius in first place.\n\nData: World Bank, Fixed telephone subscriptions (per 100 people) (IT.MLT.MAIN.P2). Only countries with more than 600,000 people are shown, so Seychelles, Cabo Verde and Sao Tome and Principe are left out. Starts in 1981 because earlier years have gaps. Libya is left out because it has no figure for 2018. Ends in 2022 because later years are missing several countries. Countries: Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Rep., Chad, Comoros, Congo, DR Congo, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Tanzania, Togo, Tunisia, Uganda, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines per person",
+      "fixed telephone lines",
+      "Africa",
+      "Mauritius",
+      "South Africa",
+      "Tunisia",
+      "Egypt",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

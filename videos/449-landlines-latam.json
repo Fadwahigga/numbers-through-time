@@ -1,0 +1,64 @@
+{
+  "slug": "449-landlines-latam",
+  "format": "short",
+  "title": "Latin America's Most Landlines, 1981 to 2024",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1981,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (IT.MLT.MAIN). Starts 1981: earlier years have gaps for Cuba and others",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, Brazil had about five point three million landlines, more than Mexico and Argentina combined."
+    },
+    {
+      "year": 1996,
+      "text": "From 1996 to 2001, Brazil's count more than doubled, to about thirty seven million."
+    },
+    {
+      "year": 2012,
+      "text": "Brazil peaked in 2013, at about forty five million."
+    },
+    {
+      "year": 2014,
+      "text": "Then, as mobile phones spread, Brazil lost lines every year. Mexico's count went the other way, rising every year after 2017."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Mexico took first place, with about twenty nine million lines."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Mexico has about thirty one million, and Brazil about twenty three million."
+    },
+    {
+      "year": null,
+      "text": "Since its 2013 peak, Brazil has lost almost half of its landlines."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-15T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Landlines, 1981 to 2024 #shorts",
+    "description": "Which countries in Latin America and the Caribbean have the most fixed telephone lines? From 1981 to 2024: Brazil's long lead and its fall, and Mexico taking first place in 2023.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Countries in the World Bank's Latin America & Caribbean region. Starts in 1981 because earlier years have gaps for Cuba, and Puerto Rico and the Dominican Republic start later.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Argentina",
+      "Colombia",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

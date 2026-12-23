@@ -1,0 +1,76 @@
+{
+  "slug": "493-landlines-southasia",
+  "format": "short",
+  "title": "The Most Landlines in South Asia, 1981 to 2020",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1981,
+  "last_year": 2020,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "AFG"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Afghanistan left out: no data 2004 to 2008. Ends 2020: no 2021 figure for Bangladesh",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, India had about two point three million landlines, about seven times as many as Pakistan."
+    },
+    {
+      "year": 1994,
+      "text": "From 1995 to 2005, India's count more than quadrupled, to about fifty million."
+    },
+    {
+      "year": 2005,
+      "text": "That was India's peak. As mobile phones spread, it lost lines every year until 2020."
+    },
+    {
+      "year": 2006,
+      "text": "Sri Lanka's count almost tripled from 2005 to 2008."
+    },
+    {
+      "year": 2012,
+      "text": "Pakistan peaked in 2013, at about six point four million, then lost more than half by 2020."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, India has about twenty million lines, Pakistan about two point nine million, and Sri Lanka about two point six million."
+    },
+    {
+      "year": null,
+      "text": "India's 2020 count is about forty percent of its 2005 peak."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-26T21:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines in South Asia, 1981 to 2020 #shorts",
+    "description": "Which South Asian countries have the most fixed telephone lines? From 1981 to 2020: India far ahead, its rise to a 2005 peak and long fall, and Pakistan and Sri Lanka behind.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Starts in 1981, the first year with data for all countries shown. Afghanistan is left out because it has no figures for 2004 to 2008. Ends in 2020 because Bangladesh has no figures for 2021 to 2023. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "South Asia",
+      "India",
+      "Pakistan",
+      "Sri Lanka",
+      "Bangladesh",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

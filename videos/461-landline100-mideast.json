@@ -1,0 +1,80 @@
+{
+  "slug": "461-landline100-mideast",
+  "format": "short",
+  "title": "Middle East's Most Landlines Per Person, 1982 to 2013",
+  "subtitle": "Landlines per 100 people",
+  "indicator": "IT.MLT.MAIN.P2",
+  "unit": "decimal",
+  "first_year": 1982,
+  "last_year": 2013,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN.P2). Starts 1982 and ends 2013: other years miss Lebanon, Saudi Arabia and others",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1982,
+      "text": "In 1982, Israel had about twenty five landlines for every hundred people, the most in the Middle East. Qatar was second, with about seventeen."
+    },
+    {
+      "year": 1997,
+      "text": "Israel peaked in 2000, at almost forty nine."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, Turkey moved into second place."
+    },
+    {
+      "year": 2002,
+      "text": "Then Iran almost doubled its figure in five years, and took second place in 2005."
+    },
+    {
+      "year": 2007,
+      "text": "As mobile phones spread, Turkey's figure fell, from about twenty eight and a half in 2001 to under eighteen by 2013."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Israel has about forty four lines per hundred people, and Iran a record of about thirty seven."
+    },
+    {
+      "year": null,
+      "text": "In the World Bank data, Israel led every year from 1960 to 2022."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-18T21:00:00Z",
+  "youtube": {
+    "title": "Middle East's Most Landlines Per Person, 1982 to 2013 #shorts",
+    "description": "Which Middle Eastern countries have the most fixed telephone lines per person? From 1982 to 2013: Israel's lead throughout, Turkey's rise and fall, and Iran climbing to second place.\n\nData: World Bank, Fixed telephone subscriptions (per 100 people) (IT.MLT.MAIN.P2). Starts in 1982, the first year with data for Lebanon, and ends in 2013 because Saudi Arabia has no figure for 2014 and later years miss Kuwait, Lebanon and Iraq in some years. Kuwait's figure jumps in 1991, when its population fell. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines per person",
+      "fixed telephone lines",
+      "Middle East",
+      "Israel",
+      "Iran",
+      "Turkey",
+      "UAE",
+      "Qatar",
+      "bar chart race"
+    ]
+  }
+}

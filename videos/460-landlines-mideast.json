@@ -1,0 +1,80 @@
+{
+  "slug": "460-landlines-mideast",
+  "format": "short",
+  "title": "Most Landlines in the Middle East, 1982 to 2013",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1982,
+  "last_year": 2013,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Starts 1982 and ends 2013: other years miss Lebanon, Saudi Arabia and others",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1982,
+      "text": "In 1982, Turkey had about one and a half million landlines, the most in the Middle East, ahead of Iran and Israel."
+    },
+    {
+      "year": 1986,
+      "text": "Then Turkey's count took off. From 1986 to 1996, it grew more than five times, to about fourteen million."
+    },
+    {
+      "year": 1999,
+      "text": "Iran grew even faster, adding almost seven million lines from 2000 to 2004."
+    },
+    {
+      "year": 2003,
+      "text": "Turkey peaked in 2004, at about nineteen million. In 2005, Iran took first place."
+    },
+    {
+      "year": 2007,
+      "text": "As mobile phones spread, Turkey and Egypt lost lines, while Iran kept adding them."
+    },
+    {
+      "year": 2012,
+      "text": "By 2013, Iran has about thirty million landlines, more than twice Turkey."
+    },
+    {
+      "year": null,
+      "text": "Iran's count grew about twenty eight times from 1982 to 2013."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-18T17:00:00Z",
+  "youtube": {
+    "title": "Most Landlines in the Middle East, 1982 to 2013 #shorts",
+    "description": "Which Middle Eastern countries have the most fixed telephone lines? From 1982 to 2013: Turkey's fast growth and long lead, then Iran taking first place in 2005.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Starts in 1982, the first year with data for Lebanon, and ends in 2013 because Saudi Arabia has no figure for 2014 and later years miss Yemen, Kuwait and Iraq in some years. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Middle East",
+      "Iran",
+      "Turkey",
+      "Egypt",
+      "Israel",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "414-landline100-asia",
+  "format": "short",
+  "title": "Most Landlines Per Person in Asia, 1975 to 2023",
+  "subtitle": "Landlines per 100 people",
+  "indicator": "IT.MLT.MAIN.P2",
+  "unit": "decimal",
+  "first_year": 1975,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": ["CHN", "JPN", "IND", "KOR", "IDN", "THA", "MYS", "SGP", "PHL", "VNM", "BGD", "PAK", "HKG", "LKA", "MMR", "KAZ", "UZB", "NPL", "KHM", "MNG", "PRK", "LAO"],
+  "exclude": ["VNM"],
+  "source": "Source: World Bank (IT.MLT.MAIN.P2). Vietnam left out: gaps. Mongolia from 1982, North Korea from 1983. Ends 2023: no 2024 figure for Japan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1975,
+      "text": "In 1975, Japan had about twenty nine landlines for every hundred people, the most in Asia. Hong Kong was second, with about nineteen."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, Hong Kong passed Japan, and led for the next thirty three years."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, South Korea moved up to second place."
+    },
+    {
+      "year": 2009,
+      "text": "Hong Kong peaked in 2010, and South Korea in 2012, both at about sixty one lines per hundred people."
+    },
+    {
+      "year": 2013,
+      "text": "As mobile phones spread, both lost lines, while Japan stayed near fifty. Japan passed South Korea in 2019."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Japan is first again, for the first time since 1989, with about forty eight."
+    },
+    {
+      "year": null,
+      "text": "China peaked in 2006 at about twenty eight. By 2023, it is down to less than half that."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-07T09:00:00Z",
+  "youtube": {
+    "title": "Most Landlines Per Person in Asia, 1975 to 2023 #shorts",
+    "description": "Which Asian countries have the most fixed telephone lines per person? From 1975 to 2023: Japan's early lead, Hong Kong's thirty three years on top, and Japan back in first place.\n\nData: World Bank, Fixed telephone subscriptions (per 100 people) (IT.MLT.MAIN.P2). Starts in 1975, the first year with data for China, Kazakhstan and Uzbekistan. Mongolia starts in 1982 and North Korea in 1983. Vietnam is left out because its series has gaps (no data for 1975 to 1981 and 2005). Japan's figure jumps in 2009. Ends in 2023 because Japan has no figure for 2024. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos (those with data).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines per person",
+      "fixed telephone lines",
+      "Asia",
+      "Hong Kong",
+      "Japan",
+      "South Korea",
+      "Singapore",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

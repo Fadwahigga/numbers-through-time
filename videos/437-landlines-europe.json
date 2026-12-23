@@ -1,0 +1,102 @@
+{
+  "slug": "437-landlines-europe",
+  "format": "short",
+  "title": "The Most Landlines in Europe, 1975 to 2024",
+  "subtitle": "Fixed telephone lines",
+  "indicator": "IT.MLT.MAIN",
+  "unit": "count",
+  "first_year": 1975,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IT.MLT.MAIN). Starts 1975, when Russia's data begins; no Soviet Union series",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1975,
+      "text": "In 1975, the United Kingdom had the most landlines in Europe, about thirteen million, just ahead of Germany."
+    },
+    {
+      "year": 1976,
+      "text": "In 1976, Germany moved ahead, and it has been first every year since."
+    },
+    {
+      "year": 1981,
+      "text": "In 1982, France passed the United Kingdom for second place."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Russia moved up to second."
+    },
+    {
+      "year": 2004,
+      "text": "Germany peaked in 2005 at almost fifty five million, and Russia in 2008 at about forty five and a half million."
+    },
+    {
+      "year": 2010,
+      "text": "Then, as mobile phones spread, Russia's count fell by more than half. In 2024, Italy passed it."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Germany has about thirty eight million lines, and France almost thirty seven million."
+    },
+    {
+      "year": null,
+      "text": "The United Kingdom lost about a quarter of its landlines in just five years, from 2019 to 2024."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-12T21:00:00Z",
+  "youtube": {
+    "title": "The Most Landlines in Europe, 1975 to 2024 #shorts",
+    "description": "Which European countries have the most fixed telephone lines? From 1975 to 2024: Germany's long lead, Russia's rise to second and its fall, and the decline of landlines everywhere.\n\nData: World Bank, Fixed telephone subscriptions (IT.MLT.MAIN). Starts in 1975, the first year with data for Russia; there is no Soviet Union series. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "landlines",
+      "fixed telephone lines",
+      "Europe",
+      "Germany",
+      "France",
+      "Russia",
+      "United Kingdom",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}
