@@ -1,0 +1,653 @@
+{
+  "slug": "L021-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-05-15T14:00:00Z",
+  "segments": [
+    {
+      "title": "Africa's Biggest Economies, 2013 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2013,
+      "last_year": 2025,
+      "exclude": [
+        "ZWE"
+      ],
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Nigeria revised upward in 2019. Zimbabwe left out (break). From 2013 (Ghana break)",
+      "lines": [
+        {
+          "year": 2013,
+          "text": "This is Africa in five races: its biggest economies, its people, how long they live, who got online, and carbon dioxide."
+        },
+        {
+          "year": null,
+          "text": "In 2013, Nigeria had the biggest economy here, at about five hundred and twenty billion dollars, ahead of South Africa, at about four hundred billion, and Egypt."
+        },
+        {
+          "year": 2014,
+          "text": "Kenya rose to seventh in 2014, and to sixth in 2016."
+        },
+        {
+          "year": 2015,
+          "text": "Angola, fifth in 2014, saw its economy in dollars shrink by about three fifths by 2016, as oil prices fell, and dropped to eighth."
+        },
+        {
+          "year": 2016,
+          "text": "From 2014 to 2017, Nigeria's economy in dollars fell by about a third. In 2016, Egypt passed South Africa for second."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, after Egypt floated its pound, its economy in dollars fell by a quarter, and South Africa passed both Egypt and Nigeria for first."
+        },
+        {
+          "year": 2018,
+          "text": "Nigeria took first place back in 2018, ahead of South Africa by only about two billion dollars."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Nigeria's figures were revised upward, by the World Bank's count, so its bar jumps by more than half that year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, South Africa's economy in dollars shrank by about an eighth, and Egypt passed it for second. The two swapped places every year until 2023."
+        },
+        {
+          "year": 2021,
+          "text": "DR Congo joined the top twelve in 2021, and has stayed twelfth since."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Angola's economy in dollars rose by almost two thirds, back to sixth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, South Africa was ahead of Egypt by only about three billion dollars, and Ethiopia rose to sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, as the naira lost value, Nigeria's economy in dollars fell by about half, from first to fourth. South Africa took the lead."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria passed Algeria back for third, and Ghana's economy in dollars grew by more than a third."
+        },
+        {
+          "year": null,
+          "text": "Ethiopia's economy in dollars fell after its currency was floated, and Kenya passed it for sixth."
+        },
+        {
+          "year": null,
+          "text": "South Africa leads at about four hundred and fifty billion dollars. DR Congo and Ethiopia have both grown more than two and a half times in dollars since 2013, the most in this top twelve."
+        },
+        {
+          "year": null,
+          "text": "Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, the twelve most populated countries in Africa had about one hundred and ninety million people together. Nigeria, first, had about forty five million."
+        },
+        {
+          "year": 1961,
+          "text": "Ghana was twelfth, with about seven million, and it stayed twelfth for fifty seven years."
+        },
+        {
+          "year": 1972,
+          "text": "Tanzania passed Algeria in 1972, and Morocco in 1983."
+        },
+        {
+          "year": 1986,
+          "text": "Morocco, sixth in 1960, kept slipping: eighth by 1986, and tenth by 2002."
+        },
+        {
+          "year": 1992,
+          "text": "Nigeria passed one hundred million people in 1992."
+        },
+        {
+          "year": 1996,
+          "text": "South Africa, fourth since 1960, fell to fifth in 1996, when DR Congo passed it."
+        },
+        {
+          "year": 2001,
+          "text": "Kenya passed Algeria in 2001."
+        },
+        {
+          "year": 2009,
+          "text": "Ethiopia passed Egypt in 2009 for second place, and the gap has grown to about seventeen million."
+        },
+        {
+          "year": 2014,
+          "text": "Ethiopia passed one hundred million people in 2014, Egypt in 2016, and DR Congo in 2022."
+        },
+        {
+          "year": 2017,
+          "text": "Nigeria passed two hundred million in 2017. That year, Angola entered the top twelve, and Ghana left it."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Tanzania passed South Africa, and Uganda passed Algeria."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Angola passed Morocco, which is now twelfth. Angola had about five million people in 1960, and has about thirty nine million today."
+        },
+        {
+          "year": null,
+          "text": "Together, today's top twelve have about one billion people, more than five times the top twelve of 1960."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Africa, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). All countries, including small island nations",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This time every country counts, even the smallest. In 1960, the island nation of Seychelles had the longest lives, at about sixty and a half years, ahead of Mauritius, another island."
+        },
+        {
+          "year": 1961,
+          "text": "Until 1993, every leader was one of those two islands."
+        },
+        {
+          "year": 1967,
+          "text": "Libya entered the top twelve in 1967, and by 1972 it was third."
+        },
+        {
+          "year": 1976,
+          "text": "Tunisia, which entered in 1970, reached fourth by 1976."
+        },
+        {
+          "year": 1982,
+          "text": "Algeria entered in 1982, and passed South Africa in 1984."
+        },
+        {
+          "year": 1988,
+          "text": "As the AIDS epidemic spread, lives in southern Africa got shorter. Zimbabwe, third in 1960, left the top twelve in 1988, and Botswana in 1990."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Libya became the first leader that is not an island."
+        },
+        {
+          "year": 1997,
+          "text": "Tunisia took first place in 1997, and Seychelles took it back in 1999."
+        },
+        {
+          "year": 2002,
+          "text": "Then Tunisia led from 2002 to 2011, and Algeria from 2012 to 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Seychelles jumped to first, at about seventy seven years, then fell by almost four years in 2021."
+        },
+        {
+          "year": 2021,
+          "text": "Algeria led again in 2021 and 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the year of the floods in Derna, Libya's figure fell by about five years."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Tunisia leads at about seventy six point seven, just ahead of Algeria. The top six are three North African countries and three island nations."
+        },
+        {
+          "year": null,
+          "text": "Botswana, fifth in 1960, is back in the top twelve, in tenth. Next, the internet."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Africa, 2005 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2005,
+      "last_year": 2024,
+      "min_population": 4000000,
+      "exclude": [
+        "SDN",
+        "TUN",
+        "GHA",
+        "CIV"
+      ],
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Countries over 4 million people. Sudan, Tunisia, Ghana, Ivory Coast left out (gaps or breaks)",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "Among countries with more than four million people, Morocco had the highest share online in 2005, about fifteen percent, ahead of Egypt."
+        },
+        {
+          "year": null,
+          "text": "Sudan, Tunisia, Ghana and Ivory Coast are left out of this race, because their data has gaps or sudden breaks."
+        },
+        {
+          "year": 2006,
+          "text": "Morocco's share more than doubled from 2005 to 2008, to about a third, and it passed half in 2010."
+        },
+        {
+          "year": 2009,
+          "text": "Rwanda climbed to seventh in 2009."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, South Africa passed Egypt for second."
+        },
+        {
+          "year": 2012,
+          "text": "Nigeria, Africa's most populous country, reached fifth in 2012, its highest place here."
+        },
+        {
+          "year": 2014,
+          "text": "Angola, which entered in 2012, jumped to fifth in 2014."
+        },
+        {
+          "year": 2017,
+          "text": "Libya passed Egypt in 2017, and South Africa in 2019, for second."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Morocco's share reached about eighty four percent."
+        },
+        {
+          "year": 2020,
+          "text": "Senegal passed half in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Congo and Mauritania rose fast, and by 2022 both had passed Nigeria."
+        },
+        {
+          "year": 2023,
+          "text": "Kenya, eighth in 2005, has been out of the top twelve since 2017."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Morocco leads at about ninety one percent. Five countries here are above seventy percent: Morocco, Libya, South Africa, Algeria and Egypt."
+        },
+        {
+          "year": null,
+          "text": "Nigeria is eleventh, at about forty one percent. Last, carbon dioxide."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest CO2 Emitters, 1990 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, South Africa emitted about three hundred and fourteen million tonnes of carbon dioxide, more than the next six countries combined."
+        },
+        {
+          "year": 1991,
+          "text": "That was about forty four percent of all the countries in this race together."
+        },
+        {
+          "year": 1998,
+          "text": "Ghana joined the top twelve in 1998. By 2024, its emissions had grown almost four times, and it was ninth."
+        },
+        {
+          "year": 2003,
+          "text": "Zimbabwe, seventh in 1990, saw its emissions fall by more than half by 2009, during its economic crisis. It left the top twelve in 2015."
+        },
+        {
+          "year": 2005,
+          "text": "Algeria passed Nigeria for third in 2006, and has stayed ahead."
+        },
+        {
+          "year": 2008,
+          "text": "From 1990 to 2008, South Africa's emissions rose by more than half, and Egypt's more than doubled."
+        },
+        {
+          "year": 2013,
+          "text": "Angola rose to seventh in 2013 and 2014."
+        },
+        {
+          "year": 2020,
+          "text": "Ghana passed Sudan and Angola in 2020, rising to eighth."
+        },
+        {
+          "year": 2022,
+          "text": "At the bottom, Kenya, Sudan and Tanzania have traded places every year since 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, South Africa still leads, at about four hundred and forty million tonnes, but its share of this race has fallen from about forty four percent to under thirty."
+        },
+        {
+          "year": null,
+          "text": "Egypt, Algeria and Nigeria together now emit about six hundred and ten million tonnes, more than South Africa."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, South Africa leads in the economy and in emissions, Nigeria in people, and North Africa in long lives and in getting online."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Africa in Data: Economies, Population, Life Expectancy, Internet and CO2",
+    "description": "Five bar chart races across Africa: the biggest economies, the most populated countries, the longest lives, who got online first, and the biggest carbon dioxide emitters, from Nigeria and South Africa trading first place to Ethiopia's growth and Morocco's lead online.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), 2013 to 2025, not adjusted for inflation; Nigeria's figures revised upward from 2019 (the series rises by more than half that year), Zimbabwe left out (2017 break), and the race starts in 2013 because of a break in Ghana's series. Total population (SP.POP.TOTL), 1960 to 2025. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, all countries including small island nations. Individuals using the internet, percent of population (IT.NET.USER.ZS), 2005 to 2024, countries with more than 4 million people; Sudan (sparse data), Tunisia (no data for 2022 and 2023), Ghana (2019 outlier) and Ivory Coast (2015 break) left out. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), 1990 to 2024. Africa here means the 53 countries of the African mainland and islands in the World Bank data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa in data",
+      "Africa economy",
+      "biggest economies in Africa",
+      "Africa population",
+      "life expectancy Africa",
+      "internet users Africa",
+      "CO2 emissions Africa",
+      "South Africa Egypt economy",
+      "Nigeria population",
+      "bar chart race"
+    ]
+  }
+}
