@@ -1,0 +1,62 @@
+{
+  "slug": "451-workingage-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Working-Age Share, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS). Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Latin American countries with more than one million people, Uruguay had the biggest working-age share, about sixty four percent."
+    },
+    {
+      "year": 1965,
+      "text": "Argentina and Uruguay traded first place until 1982, when Cuba took the lead."
+    },
+    {
+      "year": 1999,
+      "text": "Trinidad and Tobago led from 2000, and its share peaked at about seventy three and a half percent in 2009."
+    },
+    {
+      "year": 2013,
+      "text": "Jamaica climbed from last place in 1971 to first in 2019."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Jamaica is first at about seventy three percent, ahead of Colombia at about seventy."
+    },
+    {
+      "year": null,
+      "text": "Cuba, first for almost twenty years, is now seventh."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-16T13:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Working-Age Share, 1960 to 2025 #shorts",
+    "description": "Which Latin American and Caribbean countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Uruguay and Argentina, Cuba, Trinidad and Tobago, and Jamaica since 2019.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Latin America and Caribbean countries with more than one million people in each year, so the smallest island states and territories are not shown.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Latin America",
+      "Caribbean",
+      "Jamaica",
+      "Cuba",
+      "Trinidad and Tobago",
+      "Uruguay",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

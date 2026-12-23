@@ -1,0 +1,87 @@
+{
+  "slug": "419-servicejobs-asia",
+  "format": "short",
+  "title": "Most Jobs in Services in Asia, 1991 to 2025",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Singapore had the biggest share of workers in services in Asia, about sixty five percent by the ILO's estimate, just ahead of Hong Kong."
+    },
+    {
+      "year": 1992,
+      "text": "Hong Kong took first place in 1992, and held it for more than thirty years."
+    },
+    {
+      "year": 2001,
+      "text": "By 2002, more than eight in ten workers in Hong Kong were in services."
+    },
+    {
+      "year": 2014,
+      "text": "Kazakhstan climbed past Malaysia into fifth place in 2015."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Singapore moved back into first place, just ahead of Hong Kong."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, both are at about eighty six percent. Japan is third, at about seventy four."
+    },
+    {
+      "year": null,
+      "text": "Singapore's share has risen by more than twenty points since 1991."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-08T13:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Services in Asia, 1991 to 2025 #shorts",
+    "description": "Which Asian countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2025, by the ILO's modelled estimates: Hong Kong for more than thirty years, then Singapore.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "Asia",
+      "Hong Kong",
+      "Singapore",
+      "Japan",
+      "Kazakhstan",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

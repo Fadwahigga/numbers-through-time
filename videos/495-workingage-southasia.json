@@ -1,0 +1,73 @@
+{
+  "slug": "495-workingage-southasia",
+  "format": "short",
+  "title": "Biggest Working-Age Share in South Asia, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the Maldives had the biggest working-age share in South Asia, about fifty nine percent."
+    },
+    {
+      "year": 1964,
+      "text": "Nepal led from 1965, then Sri Lanka from 1970, for almost forty years."
+    },
+    {
+      "year": 1966,
+      "text": "By 1967, the Maldives had fallen to last place."
+    },
+    {
+      "year": 2003,
+      "text": "Then it climbed fast, and took first place back in 2008."
+    },
+    {
+      "year": 2012,
+      "text": "Bhutan moved up to second place in 2013."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the Maldives is first at about seventy six percent, ahead of Bhutan at seventy three."
+    },
+    {
+      "year": null,
+      "text": "Sri Lanka, first for almost forty years, is now fourth, at about sixty six percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-27T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Working-Age Share in South Asia, 1960 to 2025 #shorts",
+    "description": "Which South Asian countries have the biggest share of people aged 15 to 64? From 1960 to 2025: the Maldives, Nepal, Sri Lanka for almost forty years, and the Maldives again since 2008.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "South Asia",
+      "Maldives",
+      "Bhutan",
+      "Sri Lanka",
+      "India",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

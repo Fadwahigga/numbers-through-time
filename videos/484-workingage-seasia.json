@@ -1,0 +1,81 @@
+{
+  "slug": "484-workingage-seasia",
+  "format": "short",
+  "title": "Biggest Working-Age Share in Southeast Asia, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Indonesia had the biggest working-age share in Southeast Asia, about fifty eight percent."
+    },
+    {
+      "year": 1961,
+      "text": "Timor-Leste led from 1961, and Singapore from 1970."
+    },
+    {
+      "year": 1975,
+      "text": "Singapore's share rose fast, from about fifty eight percent in 1970 to seventy three in 1990."
+    },
+    {
+      "year": 1982,
+      "text": "Thailand was second from 1983 to 2005."
+    },
+    {
+      "year": 2011,
+      "text": "Singapore peaked at almost seventy nine percent in 2012."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Malaysia passed Thailand for third place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Singapore is first at about seventy four percent, ahead of Brunei at seventy two."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's share rose from about fifty two percent in 1970 to almost seventy in 2012, and has edged down since."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-24T17:00:00Z",
+  "youtube": {
+    "title": "Biggest Working-Age Share in Southeast Asia, 1960 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Indonesia, Timor-Leste, then Singapore every year since 1970.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Brunei",
+      "Thailand",
+      "Vietnam",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

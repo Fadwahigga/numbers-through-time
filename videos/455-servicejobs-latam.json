@@ -1,0 +1,61 @@
+{
+  "slug": "455-servicejobs-latam",
+  "format": "short",
+  "title": "Most Jobs in Services in Latin America, 1991 to 2025",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates. Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Puerto Rico had the biggest share of workers in services in Latin America, about seventy two percent by the ILO's estimate."
+    },
+    {
+      "year": 1992,
+      "text": "It has been first every year since."
+    },
+    {
+      "year": 2008,
+      "text": "The Dominican Republic climbed from tenth place in 1991 to second in 2013."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Venezuela moved up to second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Puerto Rico is at about eighty four percent, almost ten points ahead of Venezuela."
+    },
+    {
+      "year": null,
+      "text": "Brazil's share has risen by more than thirteen points since 1991, to about seventy two percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-17T13:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Services in Latin America, 1991 to 2025 #shorts",
+    "description": "Which Latin American and Caribbean countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2025, by the ILO's modelled estimates: Puerto Rico first every year.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization. Latin America and Caribbean countries and territories with more than one million people, so smaller island states such as the Bahamas and Barbados are not shown. Puerto Rico is a US territory.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "Latin America",
+      "Puerto Rico",
+      "Venezuela",
+      "Dominican Republic",
+      "Brazil",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

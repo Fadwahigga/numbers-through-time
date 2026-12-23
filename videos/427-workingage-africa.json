@@ -1,0 +1,119 @@
+{
+  "slug": "427-workingage-africa",
+  "format": "short",
+  "title": "Biggest Working-Age Share in Africa, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 500000,
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS). Countries with more than 500,000 people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among African countries with more than half a million people, Gabon had the biggest working-age share, about sixty one percent of its people."
+    },
+    {
+      "year": 1968,
+      "text": "Mauritius rose from thirty third place in 1960 to first in 1973, and it has never lost the lead."
+    },
+    {
+      "year": 2008,
+      "text": "In 2010, four North African countries held the next four places: Tunisia, Algeria, Libya and Morocco."
+    },
+    {
+      "year": 2013,
+      "text": "Mauritius peaked at about seventy two percent in 2015."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Cabo Verde moved up to second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Mauritius is first at about seventy one percent, ahead of Cabo Verde and Libya at about sixty eight."
+    },
+    {
+      "year": null,
+      "text": "Tunisia, second in most years from 1991 to 2019, is now fifth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-10T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Working-Age Share in Africa, 1960 to 2025 #shorts",
+    "description": "Which African countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Gabon first, then Mauritius every year since 1973, with North Africa close behind.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Countries with more than 500,000 people in each year, so Seychelles and Sao Tome and Principe are not shown, and Cabo Verde appears in 2008.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Africa",
+      "Mauritius",
+      "Cabo Verde",
+      "Tunisia",
+      "Gabon",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

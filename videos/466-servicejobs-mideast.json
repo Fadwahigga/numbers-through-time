@@ -1,0 +1,75 @@
+{
+  "slug": "466-servicejobs-mideast",
+  "format": "short",
+  "title": "Most Jobs in Services in the Middle East, 1991 to 2023",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates. Ends in 2023: no Lebanon estimate after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Oman had the biggest share of workers in services in the Middle East, about eighty three percent by the ILO's estimate."
+    },
+    {
+      "year": 2002,
+      "text": "Kuwait took first place in 2003, and Israel in 2004. Israel has been first every year since."
+    },
+    {
+      "year": 2005,
+      "text": "Oman's share fell fast. By 2010, it was under sixty percent, and Oman was ninth."
+    },
+    {
+      "year": 2011,
+      "text": "Jordan was second in most years from 2012."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Israel is first, with about eighty four percent of workers in services. Jordan is second, at about eighty."
+    },
+    {
+      "year": null,
+      "text": "Israel's share has risen by more than twelve points since 1991."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-20T09:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Services in the Middle East, 1991 to 2023 #shorts",
+    "description": "Which Middle Eastern countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2023, by the ILO's modelled estimates: Oman, then Israel every year since 2004.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization. The video ends in 2023 because Lebanon, third that year, has no estimate for 2024 or 2025. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "Middle East",
+      "Israel",
+      "Jordan",
+      "Oman",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

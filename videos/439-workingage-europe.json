@@ -1,0 +1,98 @@
+{
+  "slug": "439-workingage-europe",
+  "format": "short",
+  "title": "Biggest Working-Age Share in Europe, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Luxembourg had the biggest working-age share in Europe, about sixty eight percent of its people."
+    },
+    {
+      "year": 1968,
+      "text": "Serbia took first place in 1969, and kept it, with one short break, until 1992."
+    },
+    {
+      "year": 1991,
+      "text": "From 1992, the lead passed between Italy, Slovenia, Russia, the Czech Republic and Slovakia."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, Slovakia reached about seventy two percent, the highest share on this list in any year."
+    },
+    {
+      "year": 2016,
+      "text": "Then shares fell across Europe, and in 2017 Luxembourg was first again."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Luxembourg is first, at about sixty eight percent."
+    },
+    {
+      "year": null,
+      "text": "That is the lowest share for a country in first place since 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-13T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Working-Age Share in Europe, 1960 to 2025 #shorts",
+    "description": "Which European countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Luxembourg, Serbia, then Central and Eastern Europe, and Luxembourg again as shares fall across the continent.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Russia and Ukraine are shown on their present borders before 1992.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Europe",
+      "Luxembourg",
+      "Serbia",
+      "Slovakia",
+      "ageing population",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

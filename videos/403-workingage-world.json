@@ -1,0 +1,68 @@
+{
+  "slug": "403-workingage-world",
+  "format": "short",
+  "title": "The Biggest Working-Age Share, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 1000000,
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS). Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among countries of over one million people, Germany had the biggest share of people aged fifteen to sixty four, about sixty seven percent."
+    },
+    {
+      "year": 1962,
+      "text": "Japan led from 1963, at almost seventy percent by 1970."
+    },
+    {
+      "year": 1979,
+      "text": "The UAE passed one million people in 1980, and joined in first place."
+    },
+    {
+      "year": 1981,
+      "text": "Singapore led from 1982, and the UAE again from 1997."
+    },
+    {
+      "year": 2005,
+      "text": "Qatar passed one million people in 2006, and took first place a year later."
+    },
+    {
+      "year": null,
+      "text": "Many adults in the Gulf states are workers from abroad, which keeps these shares high."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Qatar is first at about eighty three percent, and Gulf states hold five of the top six places."
+    },
+    {
+      "year": null,
+      "text": "Singapore, first for fifteen years, is now fifth, at about seventy four percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-04T13:00:00Z",
+  "youtube": {
+    "title": "The Biggest Working-Age Share, 1960 to 2025 #shorts",
+    "description": "Which countries have the biggest share of people aged 15 to 64? From 1960 to 2025, for countries with more than one million people: Germany and Japan first, then Singapore, the UAE and Qatar.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Countries appear once they pass one million people (the UAE in 1980, Qatar in 2006), so the smallest states and territories are not shown. Many adults in the Gulf states are workers from abroad.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Qatar",
+      "UAE",
+      "Singapore",
+      "Japan",
+      "demographics",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

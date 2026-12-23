@@ -1,0 +1,80 @@
+{
+  "slug": "462-workingage-mideast",
+  "format": "short",
+  "title": "Middle East's Biggest Working-Age Share, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Kuwait had the biggest working-age share in the Middle East, about sixty percent, just ahead of the UAE and Israel."
+    },
+    {
+      "year": 1961,
+      "text": "The UAE led from 1961, and Qatar from 1982."
+    },
+    {
+      "year": null,
+      "text": "In both, many of the adults are workers from abroad, which lifts the share of people aged fifteen to sixty four."
+    },
+    {
+      "year": 1994,
+      "text": "The two swapped first place again in 1995 and 2007."
+    },
+    {
+      "year": 2001,
+      "text": "Iran climbed from twelfth place in 1997 to fifth in 2002."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the six Gulf states hold the first six places, led by Qatar at about eighty three percent."
+    },
+    {
+      "year": null,
+      "text": "Iran, the highest outside the Gulf, is at about sixty nine percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-19T09:00:00Z",
+  "youtube": {
+    "title": "Middle East's Biggest Working-Age Share, 1960 to 2025 #shorts",
+    "description": "Which Middle Eastern countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Kuwait, then the UAE and Qatar, with all six Gulf states on top today.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Middle East",
+      "Qatar",
+      "UAE",
+      "Kuwait",
+      "Iran",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

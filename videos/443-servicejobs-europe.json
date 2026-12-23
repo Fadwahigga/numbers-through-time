@@ -1,0 +1,93 @@
+{
+  "slug": "443-servicejobs-europe",
+  "format": "short",
+  "title": "Most Jobs in Services in Europe, 1991 to 2025",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, the Netherlands had the biggest share of workers in services in Europe, about seventy one percent by the ILO's estimate."
+    },
+    {
+      "year": 1995,
+      "text": "Luxembourg took first place in 1996, and it has kept it every year since."
+    },
+    {
+      "year": 2003,
+      "text": "The United Kingdom climbed from eighth place in 1991 to second in 2005."
+    },
+    {
+      "year": 2004,
+      "text": "That same year, Luxembourg's share passed eighty percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, more than nine in ten workers in Luxembourg are in services. The Netherlands is second, at almost eighty five percent."
+    },
+    {
+      "year": null,
+      "text": "In 1991, no country here was above seventy one percent. Now the whole top ten is above seventy eight."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-14T13:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Services in Europe, 1991 to 2025 #shorts",
+    "description": "Which European countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2025, by the ILO's modelled estimates: the Netherlands, then Luxembourg every year since 1996.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization. Ukraine has no estimate after 2021.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "Europe",
+      "Luxembourg",
+      "Netherlands",
+      "United Kingdom",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

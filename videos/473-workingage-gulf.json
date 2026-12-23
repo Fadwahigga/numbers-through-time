@@ -1,0 +1,72 @@
+{
+  "slug": "473-workingage-gulf",
+  "format": "short",
+  "title": "Biggest Working-Age Share in the Gulf, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Kuwait had the biggest working-age share in the Gulf, about sixty percent, just ahead of the UAE."
+    },
+    {
+      "year": 1961,
+      "text": "The UAE took first place in 1961, and passed seventy percent in 1972."
+    },
+    {
+      "year": 1981,
+      "text": "Qatar led from 1982 to 1994, the UAE again until 2006, and Qatar ever since."
+    },
+    {
+      "year": null,
+      "text": "Many adults in the Gulf came from abroad to work, which keeps these shares far above the world's sixty five percent."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Kuwait passed Bahrain for third place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Qatar is first at about eighty three percent, just ahead of the UAE at about eighty two."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia's share has risen from about fifty three percent in 1960 to seventy three."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-21T21:00:00Z",
+  "youtube": {
+    "title": "Biggest Working-Age Share in the Gulf, 1960 to 2025 #shorts",
+    "description": "Which Gulf countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Kuwait, then the UAE and Qatar taking turns, and Qatar first since 2007.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS). The world figure is the World Bank world aggregate. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Gulf",
+      "GCC",
+      "Qatar",
+      "UAE",
+      "Kuwait",
+      "Saudi Arabia",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "477-servicejobs-gulf",
+  "format": "short",
+  "title": "Most Jobs in Services in the Gulf, 1991 to 2025",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Oman had the Gulf's biggest share of workers in services, about eighty three percent by the ILO's estimate."
+    },
+    {
+      "year": 1996,
+      "text": "Its share peaked at about eighty five percent in 1996, then fell, and Kuwait took first place in 2003."
+    },
+    {
+      "year": 2006,
+      "text": "Qatar's share dropped to about thirty nine percent in 2008, the lowest on this list in any year."
+    },
+    {
+      "year": 2018,
+      "text": "Saudi Arabia passed Kuwait in 2019, and it has been first every year since."
+    },
+    {
+      "year": 2021,
+      "text": "It reached about eighty percent in 2022, then fell back to about seventy four."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia is still just ahead of Kuwait."
+    },
+    {
+      "year": null,
+      "text": "Oman, first for twelve years, is now last, at about fifty five percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-22T21:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Services in the Gulf, 1991 to 2025 #shorts",
+    "description": "Which Gulf countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2025, by the ILO's modelled estimates: Oman, then Kuwait, then Saudi Arabia from 2019.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "Gulf",
+      "GCC",
+      "Saudi Arabia",
+      "Kuwait",
+      "Oman",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}

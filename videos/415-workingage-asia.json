@@ -1,0 +1,87 @@
+{
+  "slug": "415-workingage-asia",
+  "format": "short",
+  "title": "Biggest Working-Age Share in Asia, 1960 to 2025",
+  "subtitle": "Share of people aged 15 to 64",
+  "indicator": "SP.POP.1564.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.POP.1564.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Japan had the biggest working-age share in Asia. About sixty four percent of its people were fifteen to sixty four."
+    },
+    {
+      "year": 1965,
+      "text": "Japan's share reached almost seventy percent by 1969."
+    },
+    {
+      "year": 1978,
+      "text": "Singapore passed Japan in 1979, and it has been first every year since."
+    },
+    {
+      "year": 2014,
+      "text": "South Korea was second from 2015 to 2023, at about seventy three percent at its peak."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Malaysia moved up to second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Singapore is first at about seventy four percent, ahead of Malaysia at about seventy one."
+    },
+    {
+      "year": null,
+      "text": "South Korea, second as recently as 2023, is now fifth, as its share falls."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-07T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Working-Age Share in Asia, 1960 to 2025 #shorts",
+    "description": "Which Asian countries have the biggest share of people aged 15 to 64? From 1960 to 2025: Japan first, then Singapore from 1979, with South Korea and Malaysia close behind.\n\nData: World Bank, Population ages 15-64 (% of total population) (SP.POP.1564.TO.ZS).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "working-age population",
+      "population aged 15 to 64",
+      "Asia",
+      "Singapore",
+      "Japan",
+      "South Korea",
+      "Malaysia",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "431-servicejobs-africa",
+  "format": "short",
+  "title": "Most Jobs in Services in Africa, 1991 to 2025",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 500000,
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates. Countries with more than 500,000 people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Botswana had Africa's biggest share of workers in services, about sixty six percent by the ILO's estimate, just ahead of South Africa."
+    },
+    {
+      "year": 1996,
+      "text": "South Africa took first place in 1997. The two swapped again in 2001 and 2003, and then South Africa led for over twenty years."
+    },
+    {
+      "year": 2016,
+      "text": "Mauritius climbed from eleventh place in 1991 to second in 2018."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, it passed South Africa for first place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, about three in four workers in Mauritius are in services, just ahead of South Africa."
+    },
+    {
+      "year": null,
+      "text": "Mauritius's share has risen by almost thirty points since 1991."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-11T13:00:00Z",
+  "youtube": {
+    "title": "Most Jobs in Services in Africa, 1991 to 2025 #shorts",
+    "description": "Which African countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2025, by the ILO's modelled estimates: Botswana, South Africa, and Mauritius from 2024.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization. Countries with more than 500,000 people in each year, so Seychelles and Sao Tome and Principe are not shown, and Cabo Verde appears in 2009.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "Africa",
+      "Mauritius",
+      "South Africa",
+      "Botswana",
+      "ILO",
+      "bar chart race"
+    ]
+  }
+}
