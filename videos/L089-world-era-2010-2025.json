@@ -1,0 +1,299 @@
+{
+  "slug": "L089-world-era-2010-2025",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The World's Biggest Economies, 2010 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2010,
+      "last_year": 2025,
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "This is the world from 2010 to 2025, told in four races: the biggest economies, the most populated countries, the biggest exporters, and the biggest military budgets."
+        },
+        {
+          "year": 2011,
+          "text": "In 2010, the United States produced about fifteen trillion dollars, almost two and a half times as much as China in second place."
+        },
+        {
+          "year": 2012,
+          "text": "Japan's economy in dollars peaked in 2012. Then the yen weakened, and by 2015 it had shrunk by almost three tenths."
+        },
+        {
+          "year": 2013,
+          "text": "Russia rose to eighth place in 2012 and 2013. When oil prices and the ruble fell, its economy in dollars lost about two fifths by 2015, and it dropped to twelfth."
+        },
+        {
+          "year": 2014,
+          "text": "Lower down, Australia joined the top twelve in 2012, pushing out Spain, and South Korea joined in 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, the dollar was strong. Measured in dollars, the economies of Germany, France, Italy, Canada and Brazil all shrank that year, while America's grew."
+        },
+        {
+          "year": 2016,
+          "text": "India passed France in 2017, fell back behind it in 2018, and passed it for good in 2019."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic year, the US economy in dollars shrank slightly, while China's still grew."
+        },
+        {
+          "year": 2021,
+          "text": "Then, in 2021 alone, China's economy in dollars grew by more than three trillion. Since then, it has barely moved, staying between about eighteen and nineteen and a half trillion."
+        },
+        {
+          "year": 2022,
+          "text": "The United States kept growing. From 2020 to 2025, its economy in dollars added more than nine trillion, almost as much as Germany and Japan combined."
+        },
+        {
+          "year": 2023,
+          "text": "Japan, third since 2010, was passed by Germany in 2023. By 2025, Japan's economy in dollars was about a quarter smaller than in 2010."
+        },
+        {
+          "year": 2024,
+          "text": "In 2025, Spain came back into the top twelve, for the first time since 2011."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the United States produced about thirty one trillion dollars, double its size in 2010. China's economy had more than tripled."
+        },
+        {
+          "year": null,
+          "text": "Behind every economy are people. Next, the most populated countries."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries, 2010 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 2010,
+      "last_year": 2025,
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, China had about one point three four billion people, and India about one point two four billion, a gap of about ninety four million."
+        },
+        {
+          "year": 2011,
+          "text": "Much of this chart hardly moved. The United States was third every year, Indonesia fourth, Pakistan fifth, Bangladesh eighth, and Russia ninth."
+        },
+        {
+          "year": 2012,
+          "text": "The same twelve countries made the top twelve in every year until 2017."
+        },
+        {
+          "year": 2014,
+          "text": "Japan was the only one of them whose population shrank in this era, by almost five million people."
+        },
+        {
+          "year": 2016,
+          "text": "In 2017, Ethiopia entered the top twelve, pushing out the Philippines."
+        },
+        {
+          "year": 2018,
+          "text": "Nigeria passed Brazil in 2019. In these fifteen years, it grew by about seventy one million people, more than the whole population of Britain or France."
+        },
+        {
+          "year": 2019,
+          "text": "Mexico passed Japan in 2020."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, by the World Bank's count, India became the most populated country on Earth. United Nations estimates put that moment in 2023."
+        },
+        {
+          "year": 2021,
+          "text": "China's population peaked that same year, at about one point four one billion. By 2025, it had about six million fewer people."
+        },
+        {
+          "year": 2022,
+          "text": "Ethiopia grew by half in fifteen years. It passed Japan in 2022, and Mexico in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "Pakistan added about fifty six million people. Only India, Nigeria and China added more."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, about fifty seven million more than China."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, the world grew from about seven billion people to about eight point two billion. India alone added about two hundred and twenty million."
+        },
+        {
+          "year": null,
+          "text": "Next, what these countries sold to the rest of the world."
+        }
+      ]
+    },
+    {
+      "title": "The World's Biggest Exporters, 2010 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2010,
+      "last_year": 2024,
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Ends in 2024: 2025 is missing many countries",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, the United States sold about one point nine trillion dollars of goods and services abroad, ahead of China at about one point seven."
+        },
+        {
+          "year": 2011,
+          "text": "Russia, selling mostly oil and gas, joined the top twelve in 2011, and reached ninth place in 2012."
+        },
+        {
+          "year": 2012,
+          "text": "First place changed hands three times: to China in 2013, back to the United States in 2016, and to China again in 2017."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell, Russia's exports dropped by more than two fifths from 2013 to 2016. It left the top twelve in 2014, and did not come back."
+        },
+        {
+          "year": 2015,
+          "text": "Measured in dollars, exports across all countries fell in 2015 and 2016, by about an eighth in total."
+        },
+        {
+          "year": 2017,
+          "text": "Singapore, a city of about six million people, more than doubled its exports in this era, to about one trillion dollars in 2024."
+        },
+        {
+          "year": 2019,
+          "text": "Ireland's exports almost quadrupled, from about two hundred and thirty billion dollars to about eight hundred and ninety billion, much of it sold by large multinational companies based there."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the pandemic year, US exports fell by about a seventh, while China's still grew."
+        },
+        {
+          "year": 2021,
+          "text": "Then, in 2021, China's exports jumped by about eight hundred billion dollars in a single year."
+        },
+        {
+          "year": 2022,
+          "text": "India's exports more than doubled over the era, to about eight hundred and thirty billion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "Japan's barely changed in dollars: about eight hundred and sixty billion in 2010, and about nine hundred and twenty billion in 2024. It slipped from fourth place to eighth."
+        },
+        {
+          "year": 2024,
+          "text": "Hong Kong and Canada, both in the top twelve in 2010, were out of it by 2024."
+        },
+        {
+          "year": null,
+          "text": "In 2024, China sold about three point eight trillion dollars abroad, about two and a third times its 2010 total. Germany was third in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Last, what countries spent on their armed forces."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Military Budgets, 2010 to 2025",
+      "subtitle": "Military spending in US dollars of each year",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 2010,
+      "last_year": 2025,
+      "exclude": [
+        "MMR"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar left out (official exchange rate)",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, the United States spent about seven hundred and forty billion dollars on its military, more than the next twenty three countries combined."
+        },
+        {
+          "year": 2011,
+          "text": "China was second, at about one hundred and five billion, about a seventh of the American total. Britain was third."
+        },
+        {
+          "year": 2012,
+          "text": "After 2011, as American troops left Iraq and budget caps took effect, US spending fell four years in a row, by about a sixth in total."
+        },
+        {
+          "year": 2013,
+          "text": "Japan's budget in dollars fell too, from about sixty one billion in 2011 to forty two in 2015, mostly because the yen weakened."
+        },
+        {
+          "year": 2015,
+          "text": "By 2015, the next ten countries together spent more than the United States. Australia joined the top twelve that year."
+        },
+        {
+          "year": 2017,
+          "text": "China's budget kept rising. Over this era, it more than tripled, to about three hundred and thirty six billion dollars in 2025."
+        },
+        {
+          "year": 2018,
+          "text": "India's grew in every year but one, and doubled over the era."
+        },
+        {
+          "year": 2019,
+          "text": "Brazil, tenth in 2010, left the top twelve in 2020. In dollars, its budget had fallen by almost half since 2011."
+        },
+        {
+          "year": 2021,
+          "text": "After Russia invaded Ukraine in 2022, Russia rose to third, and Ukraine entered the top twelve, spending about forty one billion dollars that year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, South Korea outspent Japan for the first time in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2024, Israel's budget rose by about two thirds, and it joined the top twelve."
+        },
+        {
+          "year": 2024,
+          "text": "Germany's budget doubled from 2021 to 2025, and it rose from eighth place to fourth. Britain, third in 2010, was sixth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the United States spent about nine hundred and fifty billion dollars. In 2010, it took twenty four other countries to outspend it. Now it takes seven."
+        },
+        {
+          "year": null,
+          "text": "Fifteen years, four races: the United States still led in money and in military spending, India took the lead in people, and China in trade."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-09-02T14:00:00Z",
+  "youtube": {
+    "title": "The World from 2010 to 2025: Economies, People, Exports and Military Budgets",
+    "description": "The world from 2010 to 2025 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest military budgets, with China's tripling economy, the weak yen, India passing China in people, Ireland's and Singapore's exports, and the rise in military spending after 2022.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Military expenditure in current US dollars (MS.MIL.XPND.CD, from SIPRI). Money is not adjusted for inflation, so currency changes move the bars. Exports end in 2024 because 2025 is missing many countries, including the United States. Myanmar is left out of the military chapter because its official exchange rate is far from the market rate. The United Nations dates India passing China in population to 2023; the World Bank to 2021.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "world 2010 to 2025",
+      "world history in data",
+      "biggest economies 2025",
+      "India passes China population",
+      "biggest exporters",
+      "military spending by country",
+      "China economy growth",
+      "2010s 2020s data",
+      "bar chart race"
+    ]
+  }
+}

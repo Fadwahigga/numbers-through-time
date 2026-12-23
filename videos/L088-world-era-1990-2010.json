@@ -1,0 +1,310 @@
+{
+  "slug": "L088-world-era-1990-2010",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Longest Lives, 1990 to 2010",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1990,
+      "last_year": 2010,
+      "min_population": 12000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 12 million people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the world from 1990 to 2010, told in four races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters, and the most mobile phones."
+        },
+        {
+          "year": 1991,
+          "text": "This chart shows countries with more than twelve million people. In 1990, Japan led, at almost seventy nine years, ahead of Canada and Australia."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Germany, reunited two years earlier, passed the United States."
+        },
+        {
+          "year": 1993,
+          "text": "Australia moved up to second in 1993, for one year. It took second place again in 2003 and in 2005, each time for just one year."
+        },
+        {
+          "year": 1994,
+          "text": "Behind Japan, five countries stayed within about a year of each other for the whole era: Australia, Italy, Canada, Spain and France."
+        },
+        {
+          "year": 1995,
+          "text": "Japan stayed more than a year ahead of all five through 2009. In 1996, it became the first country on this chart to pass eighty years."
+        },
+        {
+          "year": 1998,
+          "text": "In 1999, Chile passed the United States. A baby born in Chile could now expect a slightly longer life than one born in America."
+        },
+        {
+          "year": 2001,
+          "text": "South Korea climbed the fastest. It joined the top twelve in 1991, at about seventy two years, and passed the United States in 2003."
+        },
+        {
+          "year": 2004,
+          "text": "From 2003 to 2010, the United States was twelfth, last on this chart. In 1990, it had been ninth."
+        },
+        {
+          "year": 2006,
+          "text": "South Korea kept going. It passed Chile in 2006, and Germany in 2009."
+        },
+        {
+          "year": 2008,
+          "text": "Over these twenty years, South Korea gained about eight and a half years, the most of any country on this chart. The United States gained about three and a third, the least."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Japan led at almost eighty three years. It was first in every year of this era."
+        },
+        {
+          "year": null,
+          "text": "In 1990, no country on this chart had reached seventy nine years. By 2010, eleven of the twelve had."
+        },
+        {
+          "year": null,
+          "text": "And the gap between first and twelfth place shrank, from about seven years to about four."
+        },
+        {
+          "year": null,
+          "text": "Next, where people lived: the race for city dwellers."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations, 1990 to 2010",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2010,
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban. Russia within today's borders",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, only about one in four people in China lived in a city or town. That was still almost three hundred million people, the most in the world."
+        },
+        {
+          "year": 1991,
+          "text": "Four of the top twelve were in Western Europe: Germany, Britain, France and Italy."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Pakistan pushed Italy out of the top twelve."
+        },
+        {
+          "year": 1993,
+          "text": "Indonesia's cities grew even faster. In 1993, it passed Germany and Mexico for seventh place."
+        },
+        {
+          "year": 1995,
+          "text": "Nigeria entered in 1995, and passed Germany in 2005. In 1990, about a third of Nigerians lived in cities and towns. By 2010, about half did."
+        },
+        {
+          "year": 1996,
+          "text": "Brazil held fourth place in every year of this era."
+        },
+        {
+          "year": 1998,
+          "text": "China's cities grew the most of all. From 1995 to 2010, they added more than three hundred million people, more than the whole urban population of the United States."
+        },
+        {
+          "year": 2001,
+          "text": "Britain and France swapped twelfth place in the early 2000s, and in 2006, Iran pushed both of them out."
+        },
+        {
+          "year": 2003,
+          "text": "Russia was the only country in the top twelve whose cities lost people in these twenty years, from about a hundred and nine million to about a hundred and five."
+        },
+        {
+          "year": 2004,
+          "text": "Japan passed it in 2004, and Indonesia in 2005."
+        },
+        {
+          "year": 2007,
+          "text": "India's cities added about one hundred and sixty million people in this era. Yet the share of Indians living in them rose only from about a quarter to under a third."
+        },
+        {
+          "year": 2009,
+          "text": "Pakistan passed Germany in 2009. By 2010, Germany was the only Western European country left in the top twelve."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China's cities and towns held about six hundred and sixty million people. About half of all Chinese now lived in them, up from a quarter in 1990."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, the number of city dwellers grew from about two and a quarter billion to about three point six billion. More than a quarter of that growth was in China."
+        },
+        {
+          "year": null,
+          "text": "Next, the race that grew alongside them: carbon dioxide."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest CO2 Emitters, 1990 to 2010",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1990,
+      "last_year": 2010,
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use. Russia and Ukraine within today's borders",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, the United States emitted about five billion tonnes of carbon dioxide, about twice as much as Russia or China."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, China passed Russia for second place. Russia and Ukraine are shown within today's borders, though they were part of the Soviet Union until that year."
+        },
+        {
+          "year": 1992,
+          "text": "After the Soviet Union broke up, Russia's emissions fell by about a third by 1997. Ukraine, sixth in 1990, left the top twelve in 1998."
+        },
+        {
+          "year": 1994,
+          "text": "Poland dropped out in 1994, as South Korea came in."
+        },
+        {
+          "year": 1997,
+          "text": "In 1998, during the Asian financial crisis, South Korea's emissions fell by about a seventh, and Italy and France passed it again."
+        },
+        {
+          "year": 2000,
+          "text": "India's emissions nearly tripled over the era, from about six hundred million tonnes to about one point seven billion. By 2010, it was level with Russia."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002, China's emissions surged. By 2010, they had risen by about five billion tonnes, about nine tenths of everything the United States emitted that year."
+        },
+        {
+          "year": 2003,
+          "text": "Iran joined the top twelve in 2003, and passed Italy, Britain and Canada by 2009."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, China passed the United States for first place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2009, during the global recession, American emissions were about a tenth lower than in 2007. China's still rose by more than half a billion tonnes that year."
+        },
+        {
+          "year": 2009,
+          "text": "Saudi Arabia joined the top twelve in 2010. Its emissions, like Iran's, almost tripled over these twenty years."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China emitted about nine billion tonnes, more than a quarter of the total for all countries. In 1990, its share had been about one ninth."
+        },
+        {
+          "year": null,
+          "text": "Still, the average American emitted more than two and a half times as much as the average person in China."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, emissions grew by about half in these twenty years."
+        },
+        {
+          "year": null,
+          "text": "Last, the fastest growing race of this era: mobile phones."
+        }
+      ]
+    },
+    {
+      "title": "The Most Mobile Phones, 1990 to 2010",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2010,
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Counts subscriptions, not people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, there were about eleven million mobile phone subscriptions across all countries in this data, and almost half of them were in the United States."
+        },
+        {
+          "year": 1991,
+          "text": "The Nordic countries started early. In 1990, Sweden, Finland, Norway and Denmark, with about twenty three million people between them, were all in the top twelve."
+        },
+        {
+          "year": 1993,
+          "text": "China entered the top twelve in 1993. By 1997, all four Nordic countries had dropped out."
+        },
+        {
+          "year": 1994,
+          "text": "Japan's count more than doubled in 1995, and again in 1996, to about twenty seven million."
+        },
+        {
+          "year": 1996,
+          "text": "Across all countries, subscriptions passed one hundred million in 1996, and reached more than seven hundred million by 2000."
+        },
+        {
+          "year": 1999,
+          "text": "In 2000, Germany's count doubled in a single year, to about forty eight million."
+        },
+        {
+          "year": 2001,
+          "text": "China took the lead in 2001. By 2010, it had about six times as many subscriptions as it had that year."
+        },
+        {
+          "year": 2003,
+          "text": "In 2004, Italy became the first country on this chart with more mobile subscriptions than people."
+        },
+        {
+          "year": 2005,
+          "text": "Brazil passed Germany in 2005 and Japan in 2006. Indonesia passed Japan and Germany in 2008."
+        },
+        {
+          "year": 2006,
+          "text": "Pakistan's count grew about five times in two years, from about thirteen million in 2005 to sixty three million in 2007, when it joined the top twelve."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, India passed the United States for second place. In 2009 alone, it added about one hundred and eighty million subscriptions."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Russia had about five subscriptions for every three people, more than any other country on this chart."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, there were about five point three billion subscriptions, about three for every four people on Earth."
+        },
+        {
+          "year": null,
+          "text": "Twenty years, four races: Japan led in long lives every year, and China in city dwellers. By the end, China also led in emissions and in mobile phones."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-08-26T14:00:00Z",
+  "youtube": {
+    "title": "The World from 1990 to 2010: Lives, Cities, CO2 and Mobile Phones",
+    "description": "The world from 1990 to 2010 in four bar chart races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters and the most mobile phones, with South Korea's climb, China's cities, the fall in emissions after the Soviet Union broke up, China's rise to first in CO2, and the mobile phone boom.\n\nChapters:\n{chapters}\n\nData: World Bank, Life expectancy at birth, total (SP.DYN.LE00.IN), Urban population (SP.URB.TOTL, from UN estimates), Carbon dioxide (CO2) emissions excluding land use in million tonnes (EN.GHG.CO2.MT.CE.AR5), and Mobile cellular subscriptions (IT.CEL.SETS, from the ITU). The life expectancy chapter shows countries with more than 12 million people. Each country uses its own definition of urban. Russia and Ukraine are shown within today's borders in 1990 and 1991. Mobile data counts subscriptions, not people, so one person can have several.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "world 1990 to 2010",
+      "world history in data",
+      "life expectancy 1990s 2000s",
+      "urban population growth",
+      "CO2 emissions history",
+      "China overtakes US emissions",
+      "mobile phone history",
+      "South Korea life expectancy",
+      "bar chart race",
+      "1990s 2000s data"
+    ]
+  }
+}

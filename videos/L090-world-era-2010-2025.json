@@ -1,0 +1,294 @@
+{
+  "slug": "L090-world-era-2010-2025",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Longest Lives, 2010 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 2010,
+      "last_year": 2024,
+      "min_population": 20000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 20 million people. Data ends in 2024",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "This is the world from 2010 to 2025, told in four races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters, and the most mobile phones."
+        },
+        {
+          "year": 2011,
+          "text": "This chart shows countries with more than twenty million people. In 2010, Japan led, at almost eighty three years, ahead of Italy, Australia and France."
+        },
+        {
+          "year": 2012,
+          "text": "China joined the top twelve in 2012, and Saudi Arabia in 2013."
+        },
+        {
+          "year": 2013,
+          "text": "Spain was second in every year from 2011 to 2019, never more than about a year behind Japan."
+        },
+        {
+          "year": 2016,
+          "text": "In 2017, Saudi Arabia passed the United States."
+        },
+        {
+          "year": 2018,
+          "text": "South Korea kept climbing. It passed Australia and France in 2019, and it was second in 2020 and 2021."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic year, life expectancy in Spain fell by about one and a half years, and in Italy by about one and a quarter."
+        },
+        {
+          "year": 2020,
+          "text": "That year, the United States dropped off this chart for two years, and Thailand joined it. Turkey followed in 2022."
+        },
+        {
+          "year": 2022,
+          "text": "Japan's own figure peaked in 2020, at about eighty four and a half, and it has been about eighty four since 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2024, Italy rose to second, less than a tenth of a year behind Japan."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Japan still led, at about eighty four years. It was first in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "South Korea gained about three and a half years over the era, and Saudi Arabia almost as much, the most on this chart. The United States gained about a third of a year."
+        },
+        {
+          "year": null,
+          "text": "The leader has slowed down. From 1990 to 2010, Japan gained about four years. From 2010 to 2024, it gained about one."
+        },
+        {
+          "year": null,
+          "text": "Next, where people lived: the race for city dwellers."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations, 2010 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 2010,
+      "last_year": 2025,
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, about half of China's people lived in cities and towns, about six hundred and sixty million, the most in the world."
+        },
+        {
+          "year": 2011,
+          "text": "India was second, with about three hundred and eighty million, and the United States third, with about two hundred and fifty million."
+        },
+        {
+          "year": 2012,
+          "text": "From 2012 to 2019, China's cities and towns added more than twenty million people every year."
+        },
+        {
+          "year": 2013,
+          "text": "Turkey entered the top twelve in 2013, pushing Iran out."
+        },
+        {
+          "year": 2016,
+          "text": "Nigeria's cities added about sixty five million people in this era, the third most after China and India. By 2018, it had passed Russia and Japan."
+        },
+        {
+          "year": 2018,
+          "text": "Japan's urban population shrank slightly in these years, and Russia's barely grew."
+        },
+        {
+          "year": 2020,
+          "text": "Then China's growth slowed sharply. In 2022, its cities added fewer than seven million people, and in each year since, fewer than five million."
+        },
+        {
+          "year": 2021,
+          "text": "Iran came back in 2022. It pushed out Germany, which had been in the top twelve in every year since this data begins, in 1960."
+        },
+        {
+          "year": 2022,
+          "text": "Since 2022, India's cities have grown faster than China's, by about eight to nine million people a year."
+        },
+        {
+          "year": 2023,
+          "text": "Indonesia's cities added about forty seven million people in this era, and now hold about six in ten Indonesians."
+        },
+        {
+          "year": 2024,
+          "text": "In 2025, Pakistan's cities passed one hundred million people."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's cities and towns hold about nine hundred and thirty million people, about two in every three Chinese."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, about four point seven billion people now live in cities and towns, almost six in ten of everyone on Earth."
+        },
+        {
+          "year": null,
+          "text": "Next, carbon dioxide."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest CO2 Emitters, 2010 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 2010,
+      "last_year": 2024,
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use. Data ends in 2024",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, China emitted about nine billion tonnes of carbon dioxide, far ahead of the United States, at about five and a half."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, India passed Russia for third place, and Britain, tenth in 2010, dropped out of the top twelve."
+        },
+        {
+          "year": 2012,
+          "text": "Then China's emissions almost stopped growing. From 2013 to 2016, they stayed close to ten point eight billion tonnes."
+        },
+        {
+          "year": 2013,
+          "text": "Japan's peaked in 2013, after its nuclear power plants were shut down following the Fukushima accident. By 2024, they were about a quarter lower, under one billion tonnes."
+        },
+        {
+          "year": 2014,
+          "text": "Iran and South Korea swapped places five times between 2014 and 2019. Then Iran pulled ahead, and in 2019 it passed Germany for sixth."
+        },
+        {
+          "year": 2017,
+          "text": "From 2017, China's emissions rose again, by more than two billion tonnes by 2024."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic year, emissions across all countries fell by about four percent. By 2021, they were higher than before."
+        },
+        {
+          "year": 2021,
+          "text": "Indonesia's emissions grew by more than four fifths in this era. Since 2022, it has been seventh."
+        },
+        {
+          "year": 2023,
+          "text": "Germany, sixth in 2010, fell to tenth by 2024, with its emissions down by almost three tenths."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China emitted about thirteen point one billion tonnes, about forty four percent more than in 2010."
+        },
+        {
+          "year": null,
+          "text": "American emissions fell by about a sixth over the era, while India's almost doubled, to about three point two billion tonnes."
+        },
+        {
+          "year": null,
+          "text": "Per person, Saudi Arabia emitted the most on this chart, about eighteen and a half tonnes. The average person in India emitted about two."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, emissions rose from about thirty two and a half billion tonnes to about thirty eight billion."
+        },
+        {
+          "year": null,
+          "text": "Last, mobile phones."
+        }
+      ]
+    },
+    {
+      "title": "The Most Mobile Phones, 2010 to 2023",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 2010,
+      "last_year": 2023,
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Counts subscriptions, not people. Ends 2023: later years miss many countries",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, China had about eight hundred and sixty million mobile subscriptions, and India about seven hundred and fifty million."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Germany dropped out of the top twelve, and Italy followed in 2012. Since then, no country in Western Europe has made it back."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, China passed one billion subscriptions, while India's count fell for the first time in this data."
+        },
+        {
+          "year": 2013,
+          "text": "Bangladesh joined the top twelve in 2013. Its count almost tripled over the era, to about one hundred and ninety million."
+        },
+        {
+          "year": 2014,
+          "text": "Brazil's count peaked in 2014, at about two hundred and eighty million, then fell by more than a quarter by 2019."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, India's count jumped by more than one hundred and twenty million. After that, it barely moved, staying close to one point one five billion through 2023."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, for the first time, subscriptions across all countries outnumbered the people on Earth."
+        },
+        {
+          "year": 2018,
+          "text": "Japan's count rose in every year of this era, by about four fifths in total."
+        },
+        {
+          "year": 2020,
+          "text": "Iran joined the top twelve in 2021. Its count almost tripled over the era."
+        },
+        {
+          "year": 2021,
+          "text": "Nigeria's grew about two and a half times, from about eighty seven million to about two hundred and twenty four million."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, China had about one point eight billion subscriptions, more than twice as many as in 2010."
+        },
+        {
+          "year": null,
+          "text": "Russia had the most per person on this chart, about nine subscriptions for every five people."
+        },
+        {
+          "year": null,
+          "text": "Fifteen years, four races: Japan still lived longest, and China led in city dwellers, emissions and phones. But India's cities now grow faster than China's, and its emissions almost doubled."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-09-09T14:00:00Z",
+  "youtube": {
+    "title": "The World from 2010 to 2025: Lives, Cities, CO2 and Mobile Phones",
+    "description": "The world from 2010 to 2025 in four bar chart races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters and the most mobile phones, with South Korea's climb, the pandemic years, China's slowing city growth, India's rising emissions, and the year mobile subscriptions outnumbered people.\n\nChapters:\n{chapters}\n\nData: World Bank, Life expectancy at birth, total (SP.DYN.LE00.IN), Urban population (SP.URB.TOTL, from UN estimates), Carbon dioxide (CO2) emissions excluding land use in million tonnes (EN.GHG.CO2.MT.CE.AR5), and Mobile cellular subscriptions (IT.CEL.SETS, from the ITU). The life expectancy chapter shows countries with more than 20 million people. Life expectancy and CO2 data end in 2024. Each country uses its own definition of urban. Mobile data counts subscriptions, not people, and ends in 2023 because later years are missing many countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "world 2010 to 2025",
+      "world history in data",
+      "life expectancy 2024",
+      "urban population growth",
+      "CO2 emissions by country",
+      "India emissions",
+      "mobile phone subscriptions",
+      "China urbanization",
+      "bar chart race",
+      "2010s 2020s data"
+    ]
+  }
+}
