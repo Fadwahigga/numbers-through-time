@@ -27,7 +27,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
+      # The branch tip when the job starts, not the commit the run was started from: a run queued
+      # behind another (concurrency) must see the uploads that run recorded.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Find due videos
         id: due
