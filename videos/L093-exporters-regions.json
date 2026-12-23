@@ -1,0 +1,372 @@
+{
+  "slug": "L093-exporters-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-30T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America's Biggest Exporters, 1990 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2024,
+      "top_n": 12,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the race of the biggest exporters in four regions: Latin America, Southeast Asia, South Asia and Asia as a whole. First, Latin America, where Mexico sold about forty nine billion dollars abroad in 1990."
+        },
+        {
+          "year": 1991,
+          "text": "Brazil was second, at about thirty two billion, and Puerto Rico, a US territory that the World Bank counts in this region, was third."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Argentina passed Puerto Rico for third place. In 1999, as Argentina's exports fell by about a tenth, Puerto Rico took it back."
+        },
+        {
+          "year": 1999,
+          "text": "Mexico's exports almost quadrupled in the 1990s."
+        },
+        {
+          "year": 2004,
+          "text": "From 2003 to 2008, Peru's exports more than tripled, to about thirty six billion dollars."
+        },
+        {
+          "year": 2006,
+          "text": "As copper prices soared, Chile's exports grew by more than a third in 2006, and it passed Puerto Rico."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Brazil came closer to Mexico than in any other year of this race, selling about four fifths as much."
+        },
+        {
+          "year": 2012,
+          "text": "Brazil's exports did not get back above their 2011 level, about three hundred billion dollars, until 2021."
+        },
+        {
+          "year": 2016,
+          "text": "Puerto Rico climbed back to third place in 2016, for one year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, as tourism stopped, the Dominican Republic's exports fell by more than a quarter."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Peru passed Puerto Rico. Its exports have grown more than twenty times since 1990, the most of anyone in today's top twelve."
+        },
+        {
+          "year": 2022,
+          "text": "Argentina's exports passed one hundred billion dollars in 2022. In 2023, they fell by about a fifth."
+        },
+        {
+          "year": 2023,
+          "text": "Costa Rica's exports have grown almost nineteen times since 1990, to about thirty six billion dollars in 2024."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mexico sells about six hundred and eighty three billion dollars abroad, about fourteen times its 1990 figure."
+        },
+        {
+          "year": null,
+          "text": "And Puerto Rico, third in 1990, is now seventh."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Biggest Exporters, 1970 to 1997",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 1997,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "drop": [
+        [
+          "KHM",
+          1970
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Myanmar data; Philippines from 1981, Vietnam from 1986",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Next, Southeast Asia, from 1970 to 1997. In 1970, Singapore, a trading port, sold about two point four billion dollars abroad, ahead of Malaysia."
+        },
+        {
+          "year": 1971,
+          "text": "Indonesia was third and Thailand fourth. Figures for the Philippines start only in 1981, and for Vietnam in 1986."
+        },
+        {
+          "year": 1973,
+          "text": "Then oil prices jumped. Indonesia, an oil exporter, saw its exports more than double in 1974, to about seven and a half billion dollars."
+        },
+        {
+          "year": 1974,
+          "text": "Brunei, a small oil producer, appears that year, with about one billion dollars."
+        },
+        {
+          "year": 1977,
+          "text": "In 1977, Indonesia came within about eleven million dollars of Singapore, but never passed it."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Singapore sold about twenty four billion dollars abroad, and Indonesia about twenty two."
+        },
+        {
+          "year": 1981,
+          "text": "The Philippines appears in 1981, in fifth place, at about six and a half billion."
+        },
+        {
+          "year": 1983,
+          "text": "As oil prices fell, Indonesia's exports shrank from about twenty four billion dollars in 1981 to about sixteen billion in 1986. Brunei has no figures from 1984 to 1988."
+        },
+        {
+          "year": 1987,
+          "text": "Malaysia passed Indonesia in 1987, and Thailand did in 1989."
+        },
+        {
+          "year": 1988,
+          "text": "Singapore's exports almost doubled from 1986 to 1989, to about fifty five billion dollars."
+        },
+        {
+          "year": 1990,
+          "text": "Vietnam passed Brunei for sixth place in 1990."
+        },
+        {
+          "year": 1994,
+          "text": "Among the big four, Malaysia grew fastest in the 1990s. Its exports almost tripled from 1990 to 1997, and Vietnam's grew about five times."
+        },
+        {
+          "year": 1995,
+          "text": "Singapore's exports grew by about thirty percent in 1995 alone, to about one hundred and fifty nine billion dollars."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Singapore sold about one hundred and seventy billion dollars abroad, more than Malaysia and Thailand together."
+        },
+        {
+          "year": null,
+          "text": "That is about seventy times its 1970 figure, in dollars. That same year, the Asian financial crisis began."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest Exporters, 1980 to 2009",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1980,
+      "last_year": 2009,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No data for the Maldives and Afghanistan in these years",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "Third, South Asia, from 1980 to 2009, years with no gaps in Sri Lanka's figures. In 1980, India sold about eleven billion dollars of goods and services abroad."
+        },
+        {
+          "year": 1981,
+          "text": "Pakistan was second, at about three billion, followed by Sri Lanka and Bangladesh. The Maldives and Afghanistan have no figures for these years."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, Bangladesh's exports fell by about a third, to about six hundred and forty million dollars, less than half of Sri Lanka's."
+        },
+        {
+          "year": 1989,
+          "text": "India's exports passed twenty billion dollars in 1989."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Pakistan's exports grew by about thirty percent."
+        },
+        {
+          "year": 1995,
+          "text": "Nepal's exports passed one billion dollars in 1995."
+        },
+        {
+          "year": 1997,
+          "text": "Pakistan's exports stayed between about nine and a half and eleven billion dollars a year from 1995 to 2001."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Bangladesh passed Sri Lanka for third place."
+        },
+        {
+          "year": 2003,
+          "text": "The two swapped once more: Sri Lanka moved ahead in 2004, and Bangladesh passed it again in 2005, staying ahead through 2009."
+        },
+        {
+          "year": 2004,
+          "text": "India's exports grew by almost forty percent in 2004 alone."
+        },
+        {
+          "year": 2005,
+          "text": "Bhutan's exports about tripled from 2004 to 2007."
+        },
+        {
+          "year": 2007,
+          "text": "India's exports passed a quarter of a trillion dollars in 2007."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, India sold about two hundred and ninety billion dollars abroad, about twelve times as much as Pakistan."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Sri Lanka's exports fell by more than a tenth, while Bangladesh's still grew. India sold about two hundred and seventy four billion dollars, twenty four times its 1980 figure."
+        },
+        {
+          "year": null,
+          "text": "In 1980, India's exports were about twice all the others here combined. By 2009, they were more than five times."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Exporters, 2000 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2024,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Middle East not included",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "Last, Asia as a whole, not counting the Middle East, from 2000. That year, Japan sold about five hundred and twenty billion dollars abroad, about twice as much as China."
+        },
+        {
+          "year": 2001,
+          "text": "Hong Kong was third, South Korea fourth, and Singapore fifth."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, South Korea passed Hong Kong for third place."
+        },
+        {
+          "year": 2005,
+          "text": "China took first place in 2005, and by 2007 it sold more than half again as much as Japan."
+        },
+        {
+          "year": 2008,
+          "text": "Kazakhstan, an oil and gas seller, climbed to tenth place in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its exports fell by more than a third, and it dropped back to twelfth."
+        },
+        {
+          "year": 2010,
+          "text": "Singapore and Hong Kong, two trading cities, swapped places five times from 2008 to 2019."
+        },
+        {
+          "year": 2015,
+          "text": "When oil prices fell, Kazakhstan's exports dropped by about two fifths in 2015, and the Philippines passed it."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Singapore passed South Korea and Hong Kong for third place."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, China's exports jumped by about twenty nine percent, to about three and a half trillion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "Hong Kong, third in 2000, slipped to sixth in 2022, behind India."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China sells about three point eight trillion dollars abroad, about fifteen times its 2000 figure."
+        },
+        {
+          "year": null,
+          "text": "That is more than twice as much as all the Latin American countries in the first race combined."
+        },
+        {
+          "year": null,
+          "text": "In the other three races, the first year's leader still led at the end. Only here did first place change hands, when China passed Japan."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Biggest Exporters: Latin America, Southeast Asia, South Asia and Asia, 1970 to 2024",
+    "description": "Who sells the most abroad? Four bar chart races of exports: Mexico, Brazil and Chile in Latin America since 1990, Singapore, Indonesia and Malaysia in Southeast Asia from 1970 to 1997, India, Pakistan and Bangladesh in South Asia from 1980 to 2009, and China passing Japan in Asia since 2000.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services in current US dollars (NE.EXP.GNFS.CD), used in all four chapters. Not adjusted for inflation, so currency and price changes move the bars. Latin America chapter: World Bank Latin America and Caribbean region; Venezuela (no data 1991 to 2011) and Cuba (official exchange rate) left out. Southeast Asia chapter: ends in 1997; no data for Myanmar, the Philippines from 1981, Vietnam from 1986, Laos from 1984, Cambodia from 1993, and no Brunei data from 1984 to 1988. South Asia chapter: India, Pakistan, Bangladesh, Sri Lanka, Nepal and Bhutan; the Maldives and Afghanistan have no data for these years, and the chapter ends in 2009 because Sri Lanka's data has a gap from 2010 to 2014. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). The Gulf is not in this video: its export figures cover all six countries only from 2001 to 2022.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest exporters",
+      "exports by country",
+      "Latin America exports",
+      "Mexico exports",
+      "Southeast Asia exports",
+      "Singapore exports",
+      "South Asia exports",
+      "India exports",
+      "China vs Japan exports",
+      "bar chart race",
+      "world trade history"
+    ]
+  }
+}

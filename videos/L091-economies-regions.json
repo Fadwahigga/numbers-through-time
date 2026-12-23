@@ -1,0 +1,365 @@
+{
+  "slug": "L091-economies-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-16T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Biggest Economies in the Gulf, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is the race of the biggest economies in four parts of Asia since 2000. First, the Gulf. In 2000, Saudi Arabia's economy was about one hundred and ninety billion dollars, almost twice the UAE's."
+        },
+        {
+          "year": 2001,
+          "text": "Kuwait was third, at about thirty eight billion. Oman was fourth, and Qatar fifth, at about eighteen billion."
+        },
+        {
+          "year": 2003,
+          "text": "Then oil prices climbed. From 2002 to 2008, Saudi Arabia's economy grew about two and three quarter times in dollars, to about five hundred and twenty billion."
+        },
+        {
+          "year": 2004,
+          "text": "Qatar passed Oman in 2004, when both were around thirty billion dollars. Ten years later, Qatar's economy was more than twice Oman's."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Kuwait's economy was about one hundred and forty seven billion dollars, still ahead of Qatar's one hundred and fifteen."
+        },
+        {
+          "year": 2009,
+          "text": "Then, in 2009, Kuwait's economy fell by more than a quarter in dollars, and Qatar's by about fifteen percent."
+        },
+        {
+          "year": 2010,
+          "text": "Qatar passed Kuwait for third place in 2010. By 2014, its economy was more than eleven times its size in 2000."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011 alone, Saudi Arabia's economy grew by more than a quarter in dollars, and Qatar's by about a third."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Saudi Arabia's economy shrank by about twelve percent in 2015, and Qatar's by more than a fifth."
+        },
+        {
+          "year": 2018,
+          "text": "Saudi Arabia's economy grew by about a fifth in 2018, to about eight hundred and ninety billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the pandemic year, the UAE's economy fell by more than a sixth in dollars, and Saudi Arabia's by about fourteen percent."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Oman's economy passed one hundred billion dollars, and the UAE's passed half a trillion."
+        },
+        {
+          "year": 2023,
+          "text": "Qatar's economy peaked in 2022, at about two hundred and thirty eight billion dollars, and has shrunk a little in dollars every year since."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia's economy is about one point three trillion dollars, almost seven times its size in 2000. The UAE's is about six times."
+        },
+        {
+          "year": null,
+          "text": "Kuwait grew the least of the six, about four times, while Bahrain, the smallest every year, grew more than five times."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Biggest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "Next, Southeast Asia. In 2000, Indonesia had the biggest economy here, at about one hundred and sixty five billion dollars, ahead of Thailand at about one hundred and twenty six."
+        },
+        {
+          "year": 2001,
+          "text": "Singapore, Malaysia and the Philippines followed, all between about eighty and one hundred billion. Vietnam was sixth, at about thirty one billion."
+        },
+        {
+          "year": 2003,
+          "text": "Thailand held second place every year from 2000 to 2021."
+        },
+        {
+          "year": 2008,
+          "text": "In 2009, Malaysia's economy shrank by about an eighth in dollars, while Indonesia's and Vietnam's still grew."
+        },
+        {
+          "year": 2009,
+          "text": "Vietnam passed one hundred billion dollars in 2009. Myanmar's economy more than doubled in dollars from 2007 to 2010."
+        },
+        {
+          "year": 2012,
+          "text": "From 2013 to 2015, Indonesia's economy shrank in dollars three years in a row, but it stayed more than twice the size of Thailand's."
+        },
+        {
+          "year": 2013,
+          "text": "Lower down, Cambodia passed Brunei for good in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell, Brunei's economy shrank by about a quarter in 2015. Its highest point was in 2012, at about nineteen billion dollars."
+        },
+        {
+          "year": 2016,
+          "text": "From 2015 to 2023, Singapore, the Philippines, Malaysia and Vietnam traded places in the middle of the chart, with more than a dozen passes."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic year, Thailand's economy fell by about eight percent in dollars, while Vietnam's still grew."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Myanmar's economy fell by about a sixth in dollars. It got back above its 2020 size only in 2025."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Laos' economy shrank by about a sixth in dollars, and the next year Laos passed Brunei for good."
+        },
+        {
+          "year": 2024,
+          "text": "Singapore took second place from Thailand in 2022 and again in 2024. In 2025, it is about twenty seven billion dollars ahead."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia's economy is about one point four trillion dollars, almost nine times its size in 2000."
+        },
+        {
+          "year": null,
+          "text": "Vietnam grew the most here, about sixteen and a half times, to fourth place. Cambodia grew almost fourteen times."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest Economies, 2000 to 2024",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2024,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Ends 2024: no 2025 figure for Afghanistan",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "Third, South Asia, this time with Afghanistan, whose figures run from 2000 to 2024. In 2000, India's economy was about four hundred and seventy billion dollars."
+        },
+        {
+          "year": 2001,
+          "text": "Pakistan was second, at about one hundred billion, almost twice Bangladesh's."
+        },
+        {
+          "year": 2003,
+          "text": "India's economy more than doubled in dollars from 2002 to 2007, to about one point two trillion."
+        },
+        {
+          "year": 2006,
+          "text": "Afghanistan's economy grew almost six times from 2000 to 2014, to about twenty billion dollars."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it came within about one hundred and fifty million dollars of Nepal, but Nepal kept fifth place."
+        },
+        {
+          "year": 2015,
+          "text": "Sri Lanka's economy grew about five times from 2000 to 2015, to about eighty five billion dollars."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, Bangladesh's economy was about thirty billion dollars bigger than Pakistan's. In 2000, it had been about half the size."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, India's economy shrank by almost six percent in dollars."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Afghanistan's economy fell by more than a quarter in dollars, to about fourteen billion."
+        },
+        {
+          "year": 2022,
+          "text": "Pakistan's economy peaked in 2022, at about three hundred and seventy five billion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Bangladesh's economy shrank in dollars for the only time in this race, by about five percent."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India's economy is about three point eight trillion dollars, eight times its size in 2000."
+        },
+        {
+          "year": null,
+          "text": "The Maldives grew the most here, more than eleven times, and Pakistan the least, less than four times."
+        },
+        {
+          "year": null,
+          "text": "India's share of all the economies on this chart rose from about seventy two percent in 2000 to about seventy nine percent."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Middle East not included",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "Last, Asia as a whole, not counting the Middle East. In 2000, Japan's economy was about five trillion dollars, more than four times China's."
+        },
+        {
+          "year": 2001,
+          "text": "South Korea was third and India fourth. Hong Kong, a single city, was fifth."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Indonesia, the leader of Southeast Asia, passed Hong Kong for fifth place. It has been fifth every year since."
+        },
+        {
+          "year": 2006,
+          "text": "Kazakhstan, an oil exporter, joined the top twelve in 2006, and stayed until 2013."
+        },
+        {
+          "year": 2008,
+          "text": "India took third place from South Korea in 2008. In 2000, South Korea's economy had been about a quarter bigger."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China passed Japan. By 2014, its economy was more than twice Japan's."
+        },
+        {
+          "year": 2013,
+          "text": "Japan's economy shrank in dollars by about a sixth in 2013, as the yen fell."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, China's economy grew by about a fifth in dollars, to about eighteen trillion."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the yen fell again, and Japan's economy shrank by about fifteen percent in dollars."
+        },
+        {
+          "year": 2023,
+          "text": "Pakistan, eighth in 2000, left the top twelve in 2023. Hong Kong, fifth in 2000, is now twelfth."
+        },
+        {
+          "year": 2024,
+          "text": "Since 2000, India's economy has grown about eight times in dollars, and China's about sixteen times."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan's economy, about four point four trillion dollars, is smaller in dollars than it was in 2000."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf economies from the first race add up to about two point four trillion dollars, about three fifths of India's."
+        },
+        {
+          "year": null,
+          "text": "Across all four races, the leader of 2000 still led in 2025, except in Asia as a whole, where China took Japan's place."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Biggest Economies Since 2000: the Gulf, Southeast Asia, South Asia and Asia",
+    "description": "How the biggest economies changed since 2000 in four parts of Asia: Saudi Arabia, the UAE and Qatar in the Gulf, Indonesia, Singapore and Vietnam in Southeast Asia, India, Bangladesh and Pakistan in South Asia, and China passing Japan in Asia as a whole.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), used in all four chapters. Not adjusted for inflation, so currency changes move the bars. Gulf chapter: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia chapter: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia chapter: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; ends in 2024 because Afghanistan has no 2025 figure. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest economies",
+      "GDP by country",
+      "Gulf economies",
+      "Saudi Arabia economy",
+      "Southeast Asia economy",
+      "Indonesia economy",
+      "South Asia economy",
+      "India economy",
+      "China vs Japan economy",
+      "bar chart race",
+      "GDP since 2000"
+    ]
+  }
+}

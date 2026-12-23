@@ -1,0 +1,373 @@
+{
+  "slug": "L092-population-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-23T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Most Populated in the Gulf, 1990 to 2025",
+      "subtitle": "Total population, including foreign residents",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Everyone living in each country, including foreign residents",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the race of the most populated countries in four parts of Asia since 1990. First, the Gulf, where Saudi Arabia had about ten point six million people in 1990."
+        },
+        {
+          "year": 1991,
+          "text": "In 1990, the UAE, Oman and Kuwait were close together, each with between about one point seven and one point nine million."
+        },
+        {
+          "year": 1995,
+          "text": "From 1990 to 2000, Saudi Arabia's population grew by about half, to about sixteen million."
+        },
+        {
+          "year": 2000,
+          "text": "The UAE grew faster. Its population rose by more than four fifths in the 1990s, to about three and a half million in 2000."
+        },
+        {
+          "year": 2001,
+          "text": "Kuwait got back above two million people in 2001."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Qatar and Bahrain both had fewer than one million people. Ten years later, Qatar had about one million more than Bahrain."
+        },
+        {
+          "year": 2012,
+          "text": "Oman passed Kuwait in 2012, and it has stayed ahead since. In 2023, it passed five million people."
+        },
+        {
+          "year": 2015,
+          "text": "The six countries together passed fifty million people in 2015, about twice as many as in 2000."
+        },
+        {
+          "year": 2017,
+          "text": "The UAE passed nine million people in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the UAE's population fell slightly, its only drop in this race."
+        },
+        {
+          "year": 2022,
+          "text": "It grew again after that, and passed ten million in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "From 2022 to 2025, Saudi Arabia added about one point six million people a year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2025, Qatar's population fell by almost nine percent, to about two point nine million, by this data."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia has about thirty seven million people, three and a half times as many as in 1990."
+        },
+        {
+          "year": null,
+          "text": "Qatar grew the most of the six since 1990, almost seven times, and the UAE about six times. Kuwait grew the least, almost three times."
+        }
+      ]
+    },
+    {
+      "title": "Most Populated in Southeast Asia, 1990 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, Southeast Asia. In 1990, Indonesia had about one hundred and eighty three million people, almost three times as many as Vietnam, then second."
+        },
+        {
+          "year": 1991,
+          "text": "The Philippines was just behind Vietnam, and Thailand fourth, with about fifty five million."
+        },
+        {
+          "year": 1993,
+          "text": "Cambodia's population grew by more than half from 1990 to 1997, the fastest growth here in those years."
+        },
+        {
+          "year": 1996,
+          "text": "In the 1990s, the Philippines added about seventeen million people, and Vietnam about twelve million."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the Philippines moved into second place. Its lead over Vietnam has grown every year since, to about fifteen million people."
+        },
+        {
+          "year": 2004,
+          "text": "Malaysia passed twenty five million people in 2004."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, the Philippines had about twenty five million more people than Thailand. In 1990, the gap was about eight million."
+        },
+        {
+          "year": 2013,
+          "text": "Cambodia passed fifteen million people in 2013, more than twice its 1990 population."
+        },
+        {
+          "year": 2017,
+          "text": "Laos passed seven million people in 2017."
+        },
+        {
+          "year": 2019,
+          "text": "Myanmar, fifth in every year of this race, has grown by about two fifths since 1990, to about fifty five million."
+        },
+        {
+          "year": 2022,
+          "text": "Thailand's share of the region has slipped, from about one in eight people in 1990 to about one in ten."
+        },
+        {
+          "year": 2024,
+          "text": "Malaysia and Singapore have both doubled since 1990, to about thirty six million and six million people."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about two hundred and eighty six million people. Since 1990, it has added about one hundred and two million, about as many as live in Vietnam."
+        },
+        {
+          "year": null,
+          "text": "And the Philippines is now about forty five million people ahead of Thailand."
+        },
+        {
+          "year": null,
+          "text": "Cambodia grew the most here, almost two and a half times, and Thailand the least, by about a third."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Most Populated, 1990 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Third, South Asia. In 1990, about one point one four billion people lived in these eight countries, and about eight hundred and sixty five million of them in India."
+        },
+        {
+          "year": 1991,
+          "text": "Pakistan was second, with about one hundred and sixteen million, only about four and a half million ahead of Bangladesh."
+        },
+        {
+          "year": 1993,
+          "text": "Nepal was fourth and Sri Lanka fifth. Afghanistan, sixth, had about twelve million people in 1990."
+        },
+        {
+          "year": 1997,
+          "text": "Afghanistan's population grew by more than half from 1990 to 1997, and that year it passed Sri Lanka."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Pakistan had about twenty million more people than Bangladesh."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Afghanistan passed Nepal for fourth place, and Bangladesh passed one hundred and fifty million people."
+        },
+        {
+          "year": 2012,
+          "text": "Afghanistan passed thirty million people in 2012, two and a half times its 1990 population."
+        },
+        {
+          "year": 2016,
+          "text": "The Maldives, last on the chart, has more than doubled since 1990, to about half a million people."
+        },
+        {
+          "year": 2020,
+          "text": "India passed one point four billion people in 2020."
+        },
+        {
+          "year": 2021,
+          "text": "Afghanistan passed forty million people in 2021."
+        },
+        {
+          "year": 2024,
+          "text": "Pakistan passed two hundred and fifty million people in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, and Pakistan about eighty million more than Bangladesh."
+        },
+        {
+          "year": null,
+          "text": "Afghanistan grew the fastest here, more than three and a half times since 1990, to about forty four million. Sri Lanka grew the least, by about a third."
+        },
+        {
+          "year": null,
+          "text": "Together, these eight countries have added about eight hundred and fifty million people since 1990."
+        },
+        {
+          "year": null,
+          "text": "India alone now has more than twice as many people as all eleven Southeast Asian countries from the last race."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Most Populated Countries, 1990 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Middle East not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, Asia as a whole, not counting the Middle East. In 1990, China had about one point one four billion people, and India about eight hundred and sixty five million."
+        },
+        {
+          "year": 1991,
+          "text": "Indonesia was third, Japan fourth, and Pakistan fifth, just ahead of Bangladesh."
+        },
+        {
+          "year": 1996,
+          "text": "Japan's population grew by only about three million in the 1990s, and by 1997 Pakistan and Bangladesh had both passed it."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, India had about two hundred million fewer people than China."
+        },
+        {
+          "year": 2002,
+          "text": "Indonesia, first in Southeast Asia, has been third here in every year of this race."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, the gap was down to about ninety four million."
+        },
+        {
+          "year": 2015,
+          "text": "Lower down, Myanmar moved ahead of South Korea in 2015."
+        },
+        {
+          "year": 2019,
+          "text": "By 2020, the gap was under ten million."
+        },
+        {
+          "year": 2020,
+          "text": "South Korea's population peaked in 2020, at almost fifty two million."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, by the World Bank's count, India passed China for first place."
+        },
+        {
+          "year": 2023,
+          "text": "China's share of everyone on this chart has fallen, from almost two in five in 1990 to about one in three today."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about fifty seven million more people than China."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, India has added about six hundred million people, more than twice as many as China."
+        },
+        {
+          "year": null,
+          "text": "Pakistan added about one hundred and thirty nine million, more than all of Japan, which now has slightly fewer people than in 1990."
+        },
+        {
+          "year": null,
+          "text": "So the Gulf, Southeast Asia and South Asia kept the same leader from 1990 to 2025, while across Asia, first place passed from China to India."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Most Populated Countries Since 1990: the Gulf, Southeast Asia, South Asia and Asia",
+    "description": "How populations changed since 1990 in four parts of Asia: Saudi Arabia, the UAE and Qatar in the Gulf, Indonesia, the Philippines and Vietnam in Southeast Asia, India, Pakistan and Afghanistan in South Asia, and India passing China in Asia as a whole.\n\nChapters:\n{chapters}\n\nData: World Bank, total population (SP.POP.TOTL), used in all four chapters, based on UN estimates. Gulf figures count everyone living in each country, including foreign residents. Gulf chapter: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia chapter: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia chapter: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). The year India passed China differs by source: World Bank 2021, United Nations 2023.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "most populated countries",
+      "population by country",
+      "Gulf population",
+      "Saudi Arabia population",
+      "Southeast Asia population",
+      "Philippines population",
+      "South Asia population",
+      "Pakistan population",
+      "India vs China population",
+      "bar chart race",
+      "population since 1990"
+    ]
+  }
+}

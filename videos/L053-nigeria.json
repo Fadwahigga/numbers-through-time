@@ -1,0 +1,132 @@
+{
+  "slug": "L053-nigeria",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-12-25T14:00:00Z",
+  "segments": [
+    {
+      "title": "Nigeria and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["CHL", "DZA", "EGY", "FIN", "GRC", "HUN", "IRQ", "KAZ", "NGA", "NZL", "PER", "PRT"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Nigeria revised up from 2019",
+      "lines": [
+        {"year": 2000, "text": "This is Nigeria against its closest rivals in four races: the economy, income per person, population and life expectancy. Each race has its own eleven rivals, the countries closest to Nigeria on that measure."},
+        {"year": null, "text": "The economy race starts in 2000, after Nigeria dropped its old official exchange rate, which had made its economy look much bigger in dollars."},
+        {"year": null, "text": "In 2000, Nigeria's economy was about sixty nine billion dollars, sixth of twelve, and about fifty five percent of Finland's, first."},
+        {"year": 2001, "text": "Nigeria passed Chile in 2001, and Egypt in 2002, for fourth."},
+        {"year": 2004, "text": "From 2000 to 2014, its economy grew more than eight times in dollars."},
+        {"year": 2006, "text": "In 2006, Nigeria passed Finland and Portugal in a single year, for second, behind Greece."},
+        {"year": 2008, "text": "In 2008, it came within about three percent of Greece."},
+        {"year": 2010, "text": "In 2010, as Greece's figure fell, Nigeria took first place."},
+        {"year": 2014, "text": "By 2014, Nigeria's economy was about five hundred and seventy four billion dollars, almost twice Egypt's, in second."},
+        {"year": 2015, "text": "After oil prices fell in 2014, Nigeria's economy shrank by about a third in dollars by 2017, but it stayed first."},
+        {"year": 2019, "text": "By the World Bank's count, Nigeria's figures from 2019 on were revised upward, so its bar jumps by more than half that year, to more than twice Egypt's."},
+        {"year": 2023, "text": "Nigeria led every year from 2010 to 2023, fourteen years in a row."},
+        {"year": 2024, "text": "Then, in 2024, as the naira lost value, Nigeria's economy fell by almost half in dollars, and it dropped from first to eleventh in a single year."},
+        {"year": 2025, "text": "In 2025, it recovered to seventh, at about two hundred and ninety one billion dollars, passing Algeria, Greece, New Zealand and Iraq."},
+        {"year": null, "text": "Egypt leads at about three hundred and sixty five billion dollars, and Nigeria's economy is about four fifths of Egypt's."},
+        {"year": null, "text": "Next, income per person, against a very different group of countries."}
+      ]
+    },
+    {
+      "title": "Nigeria's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["BFA", "GNB", "LSO", "MLI", "NGA", "RWA", "SDN", "TGO", "TLS", "TZA", "UGA", "ZMB"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000 (exchange rates). Nigeria revised up from 2019",
+      "lines": [
+        {"year": 2000, "text": "In 2000, Nigeria's income per person was about five hundred and fifty dollars, first of these twelve, just ahead of Timor-Leste."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today. Ten of them are in Africa."},
+        {"year": 2001, "text": "Timor-Leste passed Nigeria for a single year, in 2001. From 2002 to 2023, Nigeria was first every year."},
+        {"year": 2004, "text": "From 2000 to 2014, Nigeria's figure grew more than five and a half times in dollars, to about three thousand one hundred."},
+        {"year": 2014, "text": "In 2014, it was about one point eight times Zambia's, in second."},
+        {"year": 2015, "text": "Then it fell for three years in a row, to about one thousand nine hundred dollars in 2017."},
+        {"year": 2019, "text": "With the 2019 revision, its figure jumped to about three thousand two hundred dollars, its highest, and more than twice Timor-Leste's."},
+        {"year": 2021, "text": "In 2021, Timor-Leste came within about four percent of Nigeria."},
+        {"year": 2023, "text": "In 2023, Nigeria's figure fell by about a quarter in dollars."},
+        {"year": 2024, "text": "In 2024, it fell by about half again, and Nigeria dropped from first to sixth, behind Timor-Leste, Togo, Tanzania, Zambia and Mali."},
+        {"year": 2025, "text": "In 2025, Nigeria's income per person is about one thousand two hundred dollars, fifth of twelve."},
+        {"year": null, "text": "That is a little more than twice its 2000 figure in dollars, but less than two fifths of its 2019 peak."},
+        {"year": null, "text": "The whole chart now spans only about three hundred and sixty dollars, from Zambia, first, at about one thousand four hundred and thirty, to Lesotho at about one thousand and seventy."},
+        {"year": null, "text": "Next, population, where Nigeria races some of the biggest countries on Earth."}
+      ]
+    },
+    {
+      "title": "Nigeria's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BGD", "BRA", "EGY", "ETH", "IDN", "JPN", "MEX", "NGA", "PAK", "PHL", "RUS", "USA"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Nigeria had about forty five million people, eighth of these twelve, and about a quarter as many as the United States."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from the United States to Egypt and the Philippines."},
+        {"year": 1961, "text": "In the 1960s, Nigeria added about eleven million people. In every decade since, it has added more than in the decade before."},
+        {"year": 1975, "text": "For forty one years, from 1960 to 2000, Nigeria stayed eighth, behind Bangladesh and Pakistan."},
+        {"year": 1990, "text": "By 1990, it had about ninety seven million people, more than twice its 1960 figure."},
+        {"year": 2001, "text": "In 2001, Nigeria passed Japan, its first move up the chart."},
+        {"year": 2005, "text": "In 2005, it passed Bangladesh and Russia in a single year, for fifth."},
+        {"year": 2011, "text": "In the 2010s, Nigeria added about forty seven million people, more than any other country here."},
+        {"year": 2019, "text": "In 2019, it passed Brazil for fourth place."},
+        {"year": 2021, "text": "Pakistan, in third, was about thirty three million people ahead of Nigeria in 2010. By 2025, the gap was under eighteen million."},
+        {"year": 2025, "text": "In 2025, Nigeria has about two hundred and thirty eight million people, fourth of twelve, and more than five times as many as in 1960."},
+        {"year": null, "text": "Since 2000, it has added about one hundred and eleven million people, the most of any country here, ahead of Pakistan's one hundred million."},
+        {"year": null, "text": "It grows by about two percent a year, second here only to Ethiopia, at about two and a half."},
+        {"year": null, "text": "Nigeria now has about seven tenths as many people as the United States, up from a quarter in 1960. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Nigeria's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BEN", "BFA", "CAF", "GIN", "LSO", "MLI", "NER", "NGA", "SLE", "SOM", "SSD", "TCD"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Nigeria could expect about thirty seven years, sixth of these twelve, and about thirteen years less than in Lesotho, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, all of them in Africa."},
+        {"year": 1967, "text": "In 1967, the year Nigeria's civil war began, its figure dropped by almost a year, and it fell to eighth."},
+        {"year": 1975, "text": "By 1975, Nigeria had climbed to fifth, passing Chad."},
+        {"year": 1980, "text": "Then its progress stopped. From 1980 to 1998, Nigeria's figure stayed between about forty five and a half and forty six and a half years."},
+        {"year": 1987, "text": "Others kept rising. Guinea passed Nigeria in 1987, Mali in 1989, and Niger in 1996, when Nigeria was tenth."},
+        {"year": 2000, "text": "From 2000, Nigeria's figure rose again, by almost half a year every year until 2008."},
+        {"year": 2009, "text": "Some bars here, like the Central African Republic's, drop sharply for a single year, then recover."},
+        {"year": 2013, "text": "Niger, eighth in 1960, two places below Nigeria, rose to second by 2013."},
+        {"year": 2020, "text": "In 2020, Chad passed Nigeria, leaving it eleventh."},
+        {"year": 2023, "text": "In 2023, Nigeria fell to last of the twelve."},
+        {"year": 2024, "text": "In 2024, a baby born in Nigeria can expect about fifty five years, about seventeen more than in 1960, and almost seven years less than in Niger."},
+        {"year": null, "text": "Of the twelve, only Lesotho, Somalia and Chad gained less. Sierra Leone, tenth in 1960, now leads, at about sixty two."},
+        {"year": null, "text": "Across the four races, Nigeria led its economic rivals for fourteen years and its income rivals for more than twenty. Today it is seventh in the economy, fifth in income per person, fourth in population, and last in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Nigeria vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Nigeria in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Nigeria runs against the eleven countries closest to it on that measure today. Where Nigeria started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Nigeria with the 11 countries closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates distort Nigeria, Iraq and Sudan in dollars. Nigeria's figures were revised upward from 2019, so its bars jump that year. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Nigeria",
+      "Nigeria economy",
+      "Nigeria GDP history",
+      "Nigeria GDP per capita",
+      "Nigeria population",
+      "Nigeria life expectancy",
+      "naira",
+      "Africa economy",
+      "Nigeria vs Egypt",
+      "bar chart race"
+    ]
+  }
+}
