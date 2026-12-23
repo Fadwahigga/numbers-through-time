@@ -1,0 +1,515 @@
+{
+  "slug": "L096-richest-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Gulf's Richest Per Person, 1970 to 2000",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2000,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts 1970: no earlier data for the UAE, Qatar and Bahrain",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of the richest countries per person in four parts of Asia, from 1960 to 2000. First, the Gulf. In 1970, all six were between about four hundred and three and a half thousand dollars a person."
+        },
+        {
+          "year": 1971,
+          "text": "Saudi Arabia, fifth in 1970, passed Bahrain in 1971."
+        },
+        {
+          "year": 1972,
+          "text": "The UAE passed Qatar in 1972 and Kuwait in 1973. It then led every year until 2002."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Qatar's figure almost tripled, and it moved up to second."
+        },
+        {
+          "year": 1975,
+          "text": "Oman's figure quadrupled from 1973 to 1975, in dollars of each year."
+        },
+        {
+          "year": 1976,
+          "text": "Saudi Arabia was third every year from 1976 to 1986."
+        },
+        {
+          "year": 1978,
+          "text": "From 1978 to 1980, as oil prices rose again, the UAE's figure grew by almost half."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Qatar reached about twenty eight thousand dollars a person, almost eleven times its 1970 figure."
+        },
+        {
+          "year": 1982,
+          "text": "Then oil prices fell. From 1981 to 1986, Qatar's figure fell by more than half, while Bahrain's fell by only about a quarter."
+        },
+        {
+          "year": 1985,
+          "text": "In 1986 alone, Oman's figure fell by almost a third."
+        },
+        {
+          "year": 1987,
+          "text": "By 1988, Bahrain was within about four hundred dollars of Saudi Arabia, and it passed it in 1993."
+        },
+        {
+          "year": 1992,
+          "text": "After the war, Kuwait's figure more than doubled from 1991 to 1996."
+        },
+        {
+          "year": 1994,
+          "text": "Qatar was second every year from 1974 to 2000, except 1996, when Kuwait passed it."
+        },
+        {
+          "year": 1997,
+          "text": "Oman, last in 1970, was last in every year of this race."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the UAE was first at about thirty thousand dollars a person, with Qatar just behind. Saudi Arabia, at about eleven thousand seven hundred, was fifth."
+        },
+        {
+          "year": null,
+          "text": "In dollars of each year, both the UAE and Saudi Arabia were lower than in 1980."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Richest Per Person, 1960 to 1990",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 1990,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Vietnam's and Laos's first years left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, Southeast Asia, from 1960. Singapore led at about four hundred and thirty dollars a person, ahead of the Philippines at about two hundred and seventy."
+        },
+        {
+          "year": 1961,
+          "text": "Myanmar was last, at less than a tenth of the Philippines' figure. It stayed last every year in this race."
+        },
+        {
+          "year": 1962,
+          "text": "In 1962, the Philippines' figure fell by about two fifths in dollars, and Malaysia passed it."
+        },
+        {
+          "year": 1965,
+          "text": "Brunei's figures begin in 1965, at about one thousand dollars a person, twice Singapore's. It led every year after that."
+        },
+        {
+          "year": 1967,
+          "text": "Indonesia's begin in 1967, at about fifty dollars, ahead of only Myanmar."
+        },
+        {
+          "year": 1970,
+          "text": "Singapore's figure almost tripled from 1960 to 1972."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Malaysia's jumped by almost half."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, as oil prices jumped, Brunei's figure grew more than five times, to about fifteen thousand dollars."
+        },
+        {
+          "year": 1975,
+          "text": "Cambodia's figures begin in 1975, at about one hundred and fourteen dollars a person."
+        },
+        {
+          "year": 1979,
+          "text": "By 1980, it was about fifty eight thousand dollars, almost twelve times Singapore's."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Thailand passed the Philippines, whose figure fell by more than a quarter from 1982 to 1986."
+        },
+        {
+          "year": 1985,
+          "text": "When oil prices fell in 1986, Brunei's figure dropped by more than two fifths in a single year."
+        },
+        {
+          "year": 1987,
+          "text": "Singapore's grew by about seventy percent from 1985 to 1990."
+        },
+        {
+          "year": 1988,
+          "text": "Laos's figures begin in 1988, and Vietnam's in 1989, both under two hundred dollars a person."
+        },
+        {
+          "year": 1989,
+          "text": "Thailand's grew by about three fifths from 1987 to 1990."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Singapore's figure was almost twenty eight times its 1960 level, in dollars of each year."
+        },
+        {
+          "year": null,
+          "text": "Myanmar, last again, was at about fifty dollars a person."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Richest Per Person, 1960 to 1999",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 1999,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "drop": [
+        [
+          "BGD",
+          1975
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Ends 1999: Pakistan's series breaks. Bangladesh 1975 left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now South Asia, from 1960. Sri Lanka led at about one hundred and forty six dollars a person. India, Bangladesh and Pakistan were all between eighty and eighty five."
+        },
+        {
+          "year": 1961,
+          "text": "Nepal was last, at about fifty dollars, and it stayed last every year in this race."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, as the rupee lost value, India's figure fell by a quarter in dollars, and Pakistan and Bangladesh passed it."
+        },
+        {
+          "year": 1970,
+          "text": "Bhutan and the Maldives have figures from 1970. Bhutan went straight to first, at about two hundred dollars."
+        },
+        {
+          "year": 1972,
+          "text": "In 1973, Pakistan's figure fell by about a third in dollars, and it dropped from fourth to sixth."
+        },
+        {
+          "year": 1974,
+          "text": "From 1970 to 1984, first place changed hands eight times, among Sri Lanka, Bhutan, the Maldives and Pakistan."
+        },
+        {
+          "year": 1975,
+          "text": "The Maldives led for a single year, in 1974, and by 1976 it was fifth."
+        },
+        {
+          "year": 1977,
+          "text": "In 1978, Sri Lanka's figure fell by about a third in dollars, and Pakistan took first place."
+        },
+        {
+          "year": 1981,
+          "text": "Pakistan led again in 1981 and 1982."
+        },
+        {
+          "year": 1983,
+          "text": "In 1984, by the World Bank's figures, the Maldives' figure almost doubled, and it took first place for good."
+        },
+        {
+          "year": 1986,
+          "text": "In 1987, Bhutan's figure jumped by more than a fifth, and it passed Sri Lanka for second."
+        },
+        {
+          "year": 1990,
+          "text": "Sri Lanka took second back in 1990, and kept it through 1999."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, India's figure fell by about a sixth in dollars, and Pakistan passed it again."
+        },
+        {
+          "year": 1995,
+          "text": "From 1990 to 1999, the Maldives' figure more than doubled."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, India passed Pakistan for fourth place, and the Maldives passed two thousand dollars a person."
+        },
+        {
+          "year": null,
+          "text": "Nepal was still last, at about two hundred dollars a person."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Richest Per Person, 1960 to 1990",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 1990,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "min_population": 1000000,
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ],
+        [
+          "MNG",
+          1980
+        ],
+        [
+          "MNG",
+          1981
+        ],
+        [
+          "MNG",
+          1982
+        ],
+        [
+          "MNG",
+          1983
+        ],
+        [
+          "MNG",
+          1984
+        ],
+        [
+          "MNG",
+          1985
+        ],
+        [
+          "MNG",
+          1986
+        ],
+        [
+          "MNG",
+          1987
+        ],
+        [
+          "MNG",
+          1988
+        ],
+        [
+          "MNG",
+          1989
+        ],
+        [
+          "MNG",
+          1990
+        ],
+        [
+          "BGD",
+          1975
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 1 million people. Middle East not included. Not adjusted for inflation. Some early years left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, Asia as a whole, not counting the Middle East, for countries of more than one million people. In 1960, Japan led at about five hundred and twenty dollars a person, almost six times China."
+        },
+        {
+          "year": 1961,
+          "text": "In 1961, China's figure fell by about a seventh, and India, Pakistan and Bangladesh passed it."
+        },
+        {
+          "year": 1962,
+          "text": "Hong Kong passed Singapore for second place in 1962."
+        },
+        {
+          "year": 1964,
+          "text": "Japan's figure passed one thousand dollars a person in 1965."
+        },
+        {
+          "year": 1966,
+          "text": "From 1960 to 1977, China's figure stayed under two hundred dollars a person."
+        },
+        {
+          "year": 1970,
+          "text": "China and India swapped places seven times from 1961 to 1977."
+        },
+        {
+          "year": 1973,
+          "text": "In 1974, as oil prices jumped, Indonesia's figure grew by more than half, and it passed India and China."
+        },
+        {
+          "year": 1975,
+          "text": "From 1970 to 1980, South Korea's figure grew more than six times."
+        },
+        {
+          "year": 1977,
+          "text": "In 1978, as the yen rose, Japan's figure jumped by almost two fifths in dollars."
+        },
+        {
+          "year": 1980,
+          "text": "Malaysia passed South Korea back in 1980, but only for one year."
+        },
+        {
+          "year": 1981,
+          "text": "Japan passed ten thousand dollars a person in 1981."
+        },
+        {
+          "year": 1986,
+          "text": "South Korea's figure more than doubled from 1986 to 1989."
+        },
+        {
+          "year": 1987,
+          "text": "Uzbekistan's figures begin in 1987, while it was part of the Soviet Union, in eighth place, at about four hundred and fifty dollars."
+        },
+        {
+          "year": 1988,
+          "text": "Hong Kong passed ten thousand dollars a person in 1988."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Japan was at about twenty six thousand dollars a person, about twice Hong Kong and more than eighty times China, which had dropped out of the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Across these four races, Kuwait, Singapore, Sri Lanka and Japan led at the start. Only Japan was still first at the end."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-10-21T14:00:00Z",
+  "youtube": {
+    "title": "Richest Per Person in Asia 1960 to 2000: the Gulf, Southeast Asia and South Asia",
+    "description": "Who was richest per person before the year 2000? Four bar chart races of GDP per person: the UAE's long lead in the Gulf, Brunei's oil boom in Southeast Asia, eight changes at the top in South Asia, and Japan far ahead across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Money is in US dollars of each year, not adjusted for inflation, so currency moves change the bars. Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, from 1970, as there is no earlier data for the UAE, Qatar and Bahrain. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, 1960 to 1990; Vietnam's 1985 to 1988 and Laos's 1984 to 1987 figures left out (exchange rate jumps). South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, 1960 to 1999, ending before Pakistan's series breaks in 2000; Bangladesh's 1975 figure left out; no data for Afghanistan before 2000. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, countries over 1 million people only (Middle East not included); the same early Vietnam and Laos years and Mongolia's 1980 to 1990 figures left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita history",
+      "richest countries per person",
+      "Gulf GDP per capita",
+      "UAE Qatar Kuwait wealth",
+      "Brunei Singapore GDP per capita",
+      "South Asia GDP per capita",
+      "Maldives Sri Lanka Bhutan",
+      "Japan GDP per capita 1960 to 1990",
+      "Asia economic history",
+      "bar chart race"
+    ]
+  }
+}

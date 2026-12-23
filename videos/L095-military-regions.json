@@ -1,0 +1,451 @@
+{
+  "slug": "L095-military-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Africa's Biggest Military Budgets, 1970 to 1995",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 1995,
+      "top_n": 12,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "LBY"
+      ],
+      "drop": [
+        [
+          "SDN",
+          1990
+        ],
+        [
+          "SDN",
+          1991
+        ],
+        [
+          "COD",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Libya left out (gaps); Sudan 1990 to 1991, DR Congo 1993 too",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of the biggest military budgets in four races between 1960 and 2005: Africa, Southeast Asia, South Asia and Asia. First, Africa. In 1970, Egypt spent about one point one billion dollars."
+        },
+        {
+          "year": 1971,
+          "text": "That was more than Nigeria and South Africa combined."
+        },
+        {
+          "year": 1974,
+          "text": "Morocco's budget tripled from 1974 to 1977, during the conflict over Western Sahara."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, Nigeria's budget more than doubled, to about three billion dollars, and it took first place."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978, as it went to war with its neighbour to the north, Tanzania's budget more than doubled, and it rose to sixth."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Egypt's budget fell by more than half in dollars, and South Africa passed it for second."
+        },
+        {
+          "year": 1981,
+          "text": "Two years later, South Africa took first place, with about three billion dollars."
+        },
+        {
+          "year": 1982,
+          "text": "Nigeria's budget fell in every year but one from 1977 to 1987. In dollars, it lost more than nine tenths, and Nigeria dropped to tenth."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Algeria passed Morocco for fourth place."
+        },
+        {
+          "year": 1984,
+          "text": "Egypt took first place in 1984, and led for five years, peaking at about four point eight billion dollars in 1987."
+        },
+        {
+          "year": 1985,
+          "text": "During its civil war, Angola was third every year from 1985 to 1990."
+        },
+        {
+          "year": 1989,
+          "text": "South Africa took first place back in 1989, and it led every year after that."
+        },
+        {
+          "year": 1990,
+          "text": "Ethiopia's budget peaked in 1990, at about seven hundred and eighty five million dollars. After its civil war ended in 1991, it fell by more than four fifths by 1995."
+        },
+        {
+          "year": 1991,
+          "text": "From 1988 to 1991, Egypt's budget fell by about seventy percent in dollars."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Angola, at war again, passed Egypt for second place. By 1995, it had fallen to eighth."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, South Africa spent about three point three billion dollars, almost as much as Egypt and Morocco combined."
+        },
+        {
+          "year": null,
+          "text": "All the countries on this chart together spent almost four times as much as in 1970."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Biggest Military Budgets, 1976 to 2002",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1976,
+      "last_year": 2002,
+      "top_n": 8,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "exclude": [
+        "MMR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar (official exchange rate) and Vietnam (data gaps) left out",
+      "lines": [
+        {
+          "year": 1976,
+          "text": "Next, Southeast Asia, from 1976. Indonesia spent about one point three billion dollars, more than the Philippines and Thailand combined."
+        },
+        {
+          "year": 1977,
+          "text": "Thailand's budget more than doubled from 1976 to 1979, and it passed the Philippines for second place in 1978."
+        },
+        {
+          "year": 1980,
+          "text": "Indonesia's budget reached about two point seven billion dollars in 1981 and 1982. By 1987, as the rupiah lost value, it had fallen by about half in dollars."
+        },
+        {
+          "year": 1981,
+          "text": "Malaysia passed Thailand for second place in 1981, and Thailand took it back a year later."
+        },
+        {
+          "year": 1983,
+          "text": "In 1984, the Philippines' budget fell by more than a third in dollars, and Singapore passed it."
+        },
+        {
+          "year": 1984,
+          "text": "Brunei's figures begin in 1984, in sixth place."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Thailand took first place."
+        },
+        {
+          "year": 1988,
+          "text": "Singapore, with under three million people, rose to second in 1989."
+        },
+        {
+          "year": 1990,
+          "text": "Its budget more than tripled from 1989 to 1997, to about four and a half billion dollars."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Singapore passed Thailand for first place, and it was still first in 2002."
+        },
+        {
+          "year": 1997,
+          "text": "Then came the Asian financial crisis. From 1996 to 1998, Thailand's budget fell by almost half in dollars."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Indonesia dropped from third to fifth."
+        },
+        {
+          "year": 2001,
+          "text": "Malaysia passed Thailand for second place in 2001."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Singapore spent about four and a half billion dollars, about twice Malaysia and more than three times Indonesia."
+        },
+        {
+          "year": null,
+          "text": "All eight countries here together spent about eleven and a half billion dollars, less than in 1997."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest Military Budgets, 1960 to 1995",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 1995,
+      "top_n": 5,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "exclude": [
+        "AFG"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. No data for Bhutan or the Maldives. Afghanistan left out (gaps)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now South Asia, from 1960. India spent about six hundred and eighty million dollars, more than three times Pakistan."
+        },
+        {
+          "year": 1961,
+          "text": "Sri Lanka spent less than twenty million dollars a year, under three percent of India's budget."
+        },
+        {
+          "year": 1962,
+          "text": "After a border war in 1962, India's budget almost tripled from 1960 to 1964, to about two billion dollars."
+        },
+        {
+          "year": 1964,
+          "text": "India and Pakistan went to war in 1965. Pakistan's budget more than doubled from 1964 to 1966."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, as the rupee lost value, India's budget fell by about a fifth in dollars."
+        },
+        {
+          "year": 1970,
+          "text": "Nepal's figures begin in 1970, at about five million dollars."
+        },
+        {
+          "year": 1971,
+          "text": "After another war in 1971, Pakistan's budget fell by more than a third in dollars in 1972."
+        },
+        {
+          "year": 1973,
+          "text": "Bangladesh, independent since 1971, has figures from 1973, at about fifty million dollars, already third."
+        },
+        {
+          "year": 1976,
+          "text": "From 1970 to 1980, India's budget almost tripled, to about five point four billion dollars."
+        },
+        {
+          "year": 1983,
+          "text": "After Sri Lanka's civil war began in 1983, its budget quadrupled in two years."
+        },
+        {
+          "year": 1985,
+          "text": "India's jumped by more than two fifths from 1985 to 1987, to about eleven billion dollars."
+        },
+        {
+          "year": 1990,
+          "text": "In 1991, as the rupee lost value again, India's budget fell in dollars, by about a fifth over two years."
+        },
+        {
+          "year": 1993,
+          "text": "Pakistan's kept growing. In 1960, India spent more than three times as much as Pakistan. By 1995, it was less than three times."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Sri Lanka's budget rose by about three quarters, to about seven hundred and sixty million dollars, and it passed Bangladesh for third place."
+        },
+        {
+          "year": null,
+          "text": "India spent about nine point eight billion dollars, more than fourteen times its 1960 budget."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Military Budgets, 1989 to 2005",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1989,
+      "last_year": 2005,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "MMR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Middle East not included. Myanmar and Vietnam left out. China from 1989",
+      "lines": [
+        {
+          "year": 1989,
+          "text": "Last, Asia as a whole, not counting the Middle East, from 1989, the first year with figures for China. Japan spent about twenty eight billion dollars, about two fifths of this chart's total."
+        },
+        {
+          "year": 1990,
+          "text": "Behind it, China, India and South Korea were close. In 1990, India took second place, and China fell to fourth."
+        },
+        {
+          "year": 1991,
+          "text": "Second place changed hands five times among those three from 1990 to 1997."
+        },
+        {
+          "year": 1992,
+          "text": "China took it in 1992, and in 1993 South Korea passed China again, by less than twenty million dollars."
+        },
+        {
+          "year": 1993,
+          "text": "As the yen rose, Japan's budget in dollars grew by about four fifths from 1989 to 1995, to about fifty billion."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, the year China devalued its currency, its budget fell by about a fifth in dollars."
+        },
+        {
+          "year": 1995,
+          "text": "Singapore climbed from seventh in 1994 to fifth in 1996, passing Pakistan and Thailand."
+        },
+        {
+          "year": 1998,
+          "text": "By 1998, as the yen weakened, Japan's budget had fallen by about a quarter in dollars."
+        },
+        {
+          "year": 2000,
+          "text": "China's budget almost doubled from 2000 to 2005."
+        },
+        {
+          "year": 2003,
+          "text": "Behind it, India and South Korea ended this race less than one billion dollars apart."
+        },
+        {
+          "year": 2004,
+          "text": "Pakistan, fifth in 1989, was sixth by 2005, behind Singapore."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Japan still led, but only by about one and a half billion dollars."
+        },
+        {
+          "year": null,
+          "text": "China's budget was almost four times its 1989 level."
+        },
+        {
+          "year": null,
+          "text": "Across these four races, only India and Japan led from start to finish. First place changed hands four times in Africa, and twice in Southeast Asia."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-10-14T14:00:00Z",
+  "youtube": {
+    "title": "Biggest Military Budgets 1960 to 2005: Africa, Southeast Asia, South Asia and Asia",
+    "description": "Who spent the most on their military before today's budgets? Four bar chart races: Egypt, Nigeria and South Africa taking turns at the top in Africa, Singapore rising to first in Southeast Asia, India's lead in South Asia from 1960, and Japan holding off China in Asia until 2005.\n\nChapters:\n{chapters}\n\nData: World Bank, military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI. Money is in US dollars of each year, not adjusted for inflation, so currency moves change the bars. The Gulf was planned as a chapter, but its figures miss the UAE and Qatar for most years, so Africa takes its place. Africa: 1970 to 1995; Libya left out (no data from 1983 to 1996); Sudan's 1990 and 1991 figures and DR Congo's 1993 figure left out (exchange rate distortions). Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Cambodia, Laos and Brunei, 1976 to 2002; Myanmar (official exchange rate) and Vietnam (long gaps) left out. South Asia: India, Pakistan, Bangladesh, Sri Lanka and Nepal, 1960 to 1995; no data for Bhutan or the Maldives; Afghanistan left out (figures for a few 1970s years only). Asia: 1989 to 2005, starting with the first year of figures for China; Middle East not included; Myanmar and Vietnam left out; no data for North Korea.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending by country",
+      "defense budget history",
+      "Africa military spending",
+      "Egypt South Africa Nigeria military",
+      "Southeast Asia defense spending",
+      "Singapore defense budget",
+      "India Pakistan military spending",
+      "Japan China military budget",
+      "Cold War era spending",
+      "bar chart race"
+    ]
+  }
+}

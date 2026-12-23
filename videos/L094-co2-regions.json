@@ -1,0 +1,420 @@
+{
+  "slug": "L094-co2-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Gulf's Biggest CO2 Emitters, 1970 to 2000",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2000,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "drop": [
+        [
+          "OMN",
+          1970
+        ],
+        [
+          "OMN",
+          1971
+        ],
+        [
+          "OMN",
+          1972
+        ],
+        [
+          "OMN",
+          1973
+        ],
+        [
+          "OMN",
+          1974
+        ],
+        [
+          "OMN",
+          1975
+        ],
+        [
+          "OMN",
+          1976
+        ],
+        [
+          "OMN",
+          1977
+        ],
+        [
+          "OMN",
+          1978
+        ],
+        [
+          "OMN",
+          1979
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Oman from 1980: its 1970s figures look inconsistent",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of the biggest carbon dioxide emitters from 1970 to 2000, in four races across Asia. First, the Gulf. In 1970, Saudi Arabia led with about fifty two million tons, ahead of Kuwait at about forty."
+        },
+        {
+          "year": 1971,
+          "text": "Saudi emissions more than doubled in three years, to about one hundred and eight million tons in 1973."
+        },
+        {
+          "year": 1973,
+          "text": "Kuwait's went the other way. They fell by more than a third from 1972 to 1975, and in 1974 the UAE passed Kuwait for second place."
+        },
+        {
+          "year": 1975,
+          "text": "Saudi emissions dipped in 1975, then more than doubled again by 1980, to about one hundred and ninety three million tons."
+        },
+        {
+          "year": 1977,
+          "text": "Qatar's fell too, by more than half from 1973 to 1983, to about eleven million tons."
+        },
+        {
+          "year": 1980,
+          "text": "Oman's figures start in 1980, in fifth place, at about thirteen million tons. Its earlier figures look inconsistent, so they are left out."
+        },
+        {
+          "year": 1981,
+          "text": "Oman and Qatar then swapped fourth place six times between 1981 and 1994."
+        },
+        {
+          "year": 1983,
+          "text": "Saudi emissions fell in the mid 1980s, and did not get back to their 1980 level until 1993."
+        },
+        {
+          "year": 1987,
+          "text": "Kuwait climbed back to second place in 1988, and held it for two years, until 1990."
+        },
+        {
+          "year": 1990,
+          "text": "Since 1990, the UAE has been second every year."
+        },
+        {
+          "year": 1992,
+          "text": "In the 1990s, Saudi Arabia's emissions grew by more than half, and so did the UAE's."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Qatar passed Oman for fourth place, and by 2000 its emissions had grown by more than half."
+        },
+        {
+          "year": 1998,
+          "text": "Bahrain, the smallest country here, emitted more than five times as much in 2000 as in 1970, about eighteen million tons."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the six emitted about four hundred and eighty six million tons. Saudi Arabia's share rose from about two fifths in 1970 to more than half."
+        },
+        {
+          "year": null,
+          "text": "Even leaving out Oman, the Gulf emitted about three and a half times as much as in 1970."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Biggest CO2 Emitters, 1972 to 2000",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1972,
+      "last_year": 2000,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Starts 1972: Malaysia's 1970 and 1971 figures look inconsistent",
+      "lines": [
+        {
+          "year": 1972,
+          "text": "Next, Southeast Asia, from 1972. Indonesia led with about thirty seven million tons, ahead of the Philippines at about twenty eight."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, all eleven countries together emitted about one hundred and fifty million tons, less than the six Gulf countries."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Malaysia passed Vietnam for fourth place."
+        },
+        {
+          "year": 1976,
+          "text": "In 1977, Indonesia's emissions jumped by more than a third, and by 1979 they were almost twice their 1975 level."
+        },
+        {
+          "year": 1978,
+          "text": "The Philippines was second every year until 1979, when its emissions reached about forty million tons."
+        },
+        {
+          "year": 1981,
+          "text": "From 1979 to 1986, they fell by about a quarter, and the Philippines slipped to fourth."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, Southeast Asia's total passed the Gulf's, and it stayed ahead in every year after."
+        },
+        {
+          "year": 1986,
+          "text": "Then Thailand's emissions took off. They more than tripled in ten years, from about fifty million tons in 1986 to about one hundred and eighty four million in 1996."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, Singapore passed Vietnam for fifth place."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990 alone, Singapore's emissions rose by about a third, and Indonesia's by a fifth."
+        },
+        {
+          "year": 1991,
+          "text": "Lower down, Brunei and Myanmar swapped seventh place in 1991, and again in 1994."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Cambodia's emissions almost tripled, to about one and a half million tons."
+        },
+        {
+          "year": 1996,
+          "text": "By 1996, Thailand emitted almost three quarters as much as Indonesia, up from less than half in 1980."
+        },
+        {
+          "year": 1999,
+          "text": "Malaysia's emissions grew almost nine times from 1972 to 2000, the fastest of the six biggest here."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Indonesia emitted about three hundred million tons, eight times its 1972 level, and the eleven together about eight hundred million."
+        },
+        {
+          "year": null,
+          "text": "The Philippines, second in 1972, was fourth in 2000, with about a quarter of Indonesia's emissions."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest CO2 Emitters, 1970 to 2000",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2000,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Now South Asia. In 1970, India emitted about two hundred and thirteen million tons, more than all six Gulf countries combined."
+        },
+        {
+          "year": 1971,
+          "text": "From 1970 to 2000, India's share of the region's emissions stayed between about eighty six and eighty nine percent."
+        },
+        {
+          "year": 1973,
+          "text": "Its emissions fell in only two of these thirty years, 1973 and 1978, and only slightly."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, Bangladesh's emissions rose by about a fifth, to about five million tons."
+        },
+        {
+          "year": 1980,
+          "text": "India passed three hundred million tons in 1980, and its emissions doubled in the 1980s alone, to about six hundred million in 1990."
+        },
+        {
+          "year": 1983,
+          "text": "Sri Lanka's barely moved for two decades, staying between about three and five million tons a year until 1991."
+        },
+        {
+          "year": 1990,
+          "text": "Pakistan, second in every year, grew faster than India. Its emissions were about one twelfth of India's in 1970, and about one eighth in 1993."
+        },
+        {
+          "year": 1995,
+          "text": "Nepal's emissions grew about ten times from 1970 to 2000, to about three and a half million tons."
+        },
+        {
+          "year": 1997,
+          "text": "India emitted more than all eleven Southeast Asian countries combined, in every year of these three decades."
+        },
+        {
+          "year": 1999,
+          "text": "Bangladesh grew the fastest of the three biggest, about eight times since 1970, to about twenty seven million tons in 2000."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, India emitted almost one billion tons, almost five times its 1970 level."
+        },
+        {
+          "year": null,
+          "text": "Pakistan emitted about one hundred and twelve million tons, more than six times its 1970 level."
+        },
+        {
+          "year": null,
+          "text": "Only Afghanistan emitted less in 2000 than in 1970."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest CO2 Emitters, 1970 to 2000",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2000,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "drop": [
+        [
+          "MYS",
+          1970
+        ],
+        [
+          "MYS",
+          1971
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Middle East not included. Malaysia from 1972",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, Asia as a whole, not counting the Middle East. In 1970, China and Japan together emitted more than two thirds of this chart's total."
+        },
+        {
+          "year": 1971,
+          "text": "India was third, with about a quarter of Japan's emissions."
+        },
+        {
+          "year": 1973,
+          "text": "Japan's emissions passed one billion tons in 1973. Then they barely moved: in 1987, they were still a little below their 1973 level."
+        },
+        {
+          "year": 1976,
+          "text": "From 1976 to 1978, China's emissions jumped by more than a quarter, to about one point six billion tons."
+        },
+        {
+          "year": 1978,
+          "text": "Indonesia and Uzbekistan swapped seventh place three times between 1978 and 1985."
+        },
+        {
+          "year": 1979,
+          "text": "China's emissions fell slightly in 1980 and 1981, the only time in these three decades they fell two years in a row."
+        },
+        {
+          "year": 1987,
+          "text": "Japan's started rising again in 1988, and by 1996 they were about a quarter above their 1987 level."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, India emitted about half as much as Japan. By 2000, it was four fifths."
+        },
+        {
+          "year": 1991,
+          "text": "From 1990 to 1998, North Korea's emissions fell by more than half, and five countries passed it from 1991 to 1997."
+        },
+        {
+          "year": 1993,
+          "text": "China passed three billion tons in 1994."
+        },
+        {
+          "year": 1997,
+          "text": "In 1998, during the Asian financial crisis, South Korea's emissions fell by about a seventh."
+        },
+        {
+          "year": 1999,
+          "text": "By 2000, North Korea, seventh in 1990, was twelfth."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, China emitted about three point six billion tons, four times its 1970 level and almost three times Japan's."
+        },
+        {
+          "year": null,
+          "text": "That was almost half of this chart's total."
+        },
+        {
+          "year": null,
+          "text": "And in every year of these three decades, China alone emitted more than the Gulf, Southeast Asia and South Asia combined."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-10-07T14:00:00Z",
+  "youtube": {
+    "title": "Biggest CO2 Emitters in Asia 1970 to 2000: the Gulf, Southeast Asia and South Asia",
+    "description": "Who emitted the most carbon dioxide before the big boom of the 2000s? Four bar chart races from 1970 to 2000: Saudi Arabia pulling ahead in the Gulf, Thailand closing in on Indonesia in Southeast Asia, India's steady lead in South Asia, and China and Japan across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, not counting land use, in million tons (EN.GHG.CO2.MT.CE.AR5). Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain; Oman shown from 1980, as its 1970s figures look inconsistent. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; starts in 1972, as Malaysia's 1970 and 1971 figures look inconsistent. South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); Malaysia from 1972.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "CO2 emissions by country",
+      "Asia CO2 emissions history",
+      "Gulf CO2 emissions",
+      "Saudi Arabia emissions",
+      "Southeast Asia emissions",
+      "Indonesia Thailand emissions",
+      "India CO2 emissions",
+      "China Japan emissions",
+      "carbon dioxide 1970 to 2000",
+      "bar chart race"
+    ]
+  }
+}
