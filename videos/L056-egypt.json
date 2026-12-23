@@ -1,0 +1,504 @@
+{
+  "slug": "L056-egypt",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-01-15T14:00:00Z",
+  "segments": [
+    {
+      "title": "Egypt and Its Economic Peers, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "CHL",
+        "CZE",
+        "EGY",
+        "FIN",
+        "HKG",
+        "IRN",
+        "KAZ",
+        "PAK",
+        "PER",
+        "PRT",
+        "ROU",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1995: earlier Iran figures use official exchange rates",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Egypt against its peers in five races: the economy, income per person, population, life expectancy and exports. In each one, Egypt races the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Egypt's economy was about sixty billion dollars, ninth of twelve, and about a third the size of South Africa's, first."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1995, because earlier dollar figures for Iran rest on official exchange rates."
+        },
+        {
+          "year": 1996,
+          "text": "Egypt passed Pakistan, the Czech Republic and Chile in three years, and by 1998 it was sixth."
+        },
+        {
+          "year": 2001,
+          "text": "Then the Egyptian pound lost value. From 2000 to 2004, Egypt's economy shrank by about a fifth in dollars, and by 2005 it was tenth."
+        },
+        {
+          "year": 2005,
+          "text": "From 2004 to 2008, it more than doubled in dollars, but it stayed tenth, as the others grew too."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Egypt passed Pakistan, Romania and Chile, for seventh, and the Czech Republic in 2010."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it passed Chile, Hong Kong, Finland and Portugal in one year, and jumped to third."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Egypt passed South Africa for second, at about three hundred and thirty billion dollars."
+        },
+        {
+          "year": 2017,
+          "text": "After the pound was floated in late 2016, Egypt's economy shrank by about a quarter in dollars in 2017, and it fell to seventh."
+        },
+        {
+          "year": 2019,
+          "text": "It recovered fast. By 2019 it was fifth, and in 2020 it passed South Africa, Hong Kong, Pakistan and Iran, and led this chart for the first time."
+        },
+        {
+          "year": 2021,
+          "text": "South Africa took first place back in 2021, but Egypt led again in 2022, at about four hundred and seventy seven billion dollars, its highest so far."
+        },
+        {
+          "year": 2023,
+          "text": "Then the pound fell again. From 2022 to 2025, Egypt's economy shrank by almost a quarter in dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Romania, Pakistan and the Czech Republic passed it. Egypt is seventh, at about three hundred and sixty five billion dollars, about six times its 1995 size in dollars."
+        },
+        {
+          "year": null,
+          "text": "The race is tight: all twelve are between about three hundred and four hundred and fifty billion dollars, and Egypt is about four fifths of South Africa, first. Next, what that means per person."
+        }
+      ]
+    },
+    {
+      "title": "Egypt's Income Per Person, 1990 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "EGY",
+        "GHA",
+        "GIN",
+        "KGZ",
+        "KHM",
+        "NIC",
+        "PNG",
+        "PSE",
+        "VEN",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "VEN",
+          2008
+        ],
+        [
+          "VEN",
+          2009
+        ],
+        [
+          "VEN",
+          2010
+        ],
+        [
+          "VEN",
+          2011
+        ],
+        [
+          "VEN",
+          2012
+        ],
+        [
+          "VEN",
+          2013
+        ],
+        [
+          "VEN",
+          2014
+        ],
+        [
+          "VEN",
+          2015
+        ],
+        [
+          "VEN",
+          2016
+        ],
+        [
+          "VEN",
+          2017
+        ],
+        [
+          "VEN",
+          2018
+        ],
+        [
+          "VEN",
+          2019
+        ],
+        [
+          "VEN",
+          2020
+        ],
+        [
+          "VEN",
+          2021
+        ],
+        [
+          "VEN",
+          2022
+        ],
+        [
+          "VEN",
+          2023
+        ],
+        [
+          "VEN",
+          2024
+        ],
+        [
+          "VEN",
+          2025
+        ],
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1990 (official rates before). Venezuela until 2007. No Zimbabwe 2017",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, Egypt's income per person was about seven hundred and forty dollars, sixth of the eleven countries with data, and less than a third of Venezuela's, first."
+        },
+        {
+          "year": 1991,
+          "text": "This race starts in 1990, as some earlier figures here use official exchange rates. For the same reason, Venezuela is shown only until 2007."
+        },
+        {
+          "year": 1993,
+          "text": "Egypt climbed to fourth by 1993, and in 1997 it passed Ivory Coast and Papua New Guinea, for third."
+        },
+        {
+          "year": 1998,
+          "text": "It stayed third until 2002, behind Venezuela and the West Bank and Gaza."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003 and 2004, as the pound lost value, Egypt's figure fell to under a thousand dollars, and it dropped to sixth."
+        },
+        {
+          "year": 2006,
+          "text": "It was back in fourth by 2006, and third from 2008, once Venezuela leaves the chart."
+        },
+        {
+          "year": 2008,
+          "text": "Angola, an oil exporter, led from 2008 to 2015."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Egypt passed the West Bank and Gaza, for second."
+        },
+        {
+          "year": 2017,
+          "text": "After the pound was floated in late 2016, Egypt's figure fell by more than a quarter in dollars in 2017, and it dropped to fourth."
+        },
+        {
+          "year": 2019,
+          "text": "It was second again in 2019, and in 2020 it led this chart for the first time, at about three thousand five hundred dollars."
+        },
+        {
+          "year": 2021,
+          "text": "Egypt led for three years in a row, and reached about four thousand two hundred dollars in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, as the pound fell again, the West Bank and Gaza moved ahead. Egypt was first once more in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, four countries passed Egypt in one year: Ghana, Nicaragua, the West Bank and Gaza, and Angola. Egypt is fifth, at about three thousand and ninety dollars."
+        },
+        {
+          "year": null,
+          "text": "That is more than four times its 1990 figure in dollars. Ghana, now first, grew more than eight times."
+        },
+        {
+          "year": null,
+          "text": "Only about four hundred and fifty dollars separate first from last, and Egypt is at about ninety five percent of Ghana. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Egypt's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COD",
+        "DEU",
+        "EGY",
+        "ETH",
+        "IRN",
+        "JPN",
+        "MEX",
+        "PHL",
+        "RUS",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Egypt had about twenty seven million people, ninth of these twelve, and less than a quarter as many as Russia, first."
+        },
+        {
+          "year": 1961,
+          "text": "Japan, second, had more than three times as many people as Egypt."
+        },
+        {
+          "year": 1985,
+          "text": "Egypt passed Turkey in 1985, for eighth."
+        },
+        {
+          "year": 1990,
+          "text": "Through the 1990s, it added about one and a half million people a year."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Egypt passed Vietnam, and in 2006 Germany, for sixth."
+        },
+        {
+          "year": 2009,
+          "text": "Ethiopia, which had fewer people than Egypt in 1960, passed it in 2009."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Egypt passed one hundred million people."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed the Philippines, and took sixth place back."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Egypt has about one hundred and eighteen million people, sixth of twelve, and more than four times its 1960 count."
+        },
+        {
+          "year": null,
+          "text": "It is still adding almost two million people a year. Japan, just ahead with about one hundred and twenty three million, has been shrinking since 2010."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh leads, with about one hundred and seventy six million, followed by Russia, Ethiopia and Mexico."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, only DR Congo and Ethiopia have grown faster than Egypt in this group. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Egypt's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "EGY",
+        "IDN",
+        "IND",
+        "IRQ",
+        "JAM",
+        "KGZ",
+        "LBY",
+        "MDA",
+        "MNG",
+        "SLV",
+        "TJK",
+        "UZB"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Egypt could expect about forty four years, eleventh of these twelve. Jamaica led, at almost sixty four."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and most of the 1970s, Egypt was tenth or eleventh every year."
+        },
+        {
+          "year": 1979,
+          "text": "Then it climbed. Egypt passed El Salvador in 1979, Mongolia in 1980 and Iraq in 1986."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, it was seventh, at about sixty two and a half years."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995 and 1996, it passed Iraq, Uzbekistan and Indonesia, for fifth."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Egypt passed Kyrgyzstan for fourth, its highest place on this chart, and held it until 2006."
+        },
+        {
+          "year": 2007,
+          "text": "Then its gains slowed to less than a quarter of a year each year, and others moved ahead. By 2012, Egypt was eighth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, its figure reached about seventy one point two."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, it fell by more than two years, to about sixty nine in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Egypt recovered to about seventy one, but the others recovered faster, and it was eleventh, its lowest place since 1978."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it passed Jamaica, Moldova and Libya, and was eighth again."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt is eighth, at about seventy one point eight, less than a year behind Uzbekistan, first. Jamaica, first for most of this chart, is ninth."
+        },
+        {
+          "year": null,
+          "text": "Egypt has gained more than twenty seven years since 1960. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Egypt's Exports, 1995 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "BGR",
+        "COL",
+        "EGY",
+        "KAZ",
+        "KWT",
+        "LTU",
+        "MAR",
+        "NZL",
+        "OMN",
+        "PRI",
+        "SRB",
+        "SVN"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. 1995 to 2024, the years with data for all twelve",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Egypt sold about thirteen and a half billion dollars of goods and services abroad, fourth of these twelve, and more than half as much as Puerto Rico, first."
+        },
+        {
+          "year": 1996,
+          "text": "Egypt's exports include services, such as tourism and Suez Canal fees. From 1995 to 2010, it was fourth or fifth every year."
+        },
+        {
+          "year": 2004,
+          "text": "From 2003 to 2008, its exports about tripled in dollars, to about fifty four billion."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009 to 2018, they stayed below fifty billion dollars, and from 2011 Egypt slipped to seventh."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, they fell to about thirty four billion, and by 2017 Egypt was ninth."
+        },
+        {
+          "year": 2018,
+          "text": "Then they recovered, and in 2020 Egypt was fourth again."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, as most of the others grew, Egypt's exports fell, and it dropped to eleventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, they jumped by three fifths, to about seventy two billion dollars. Egypt passed eight countries in one year, and was third."
+        },
+        {
+          "year": 2023,
+          "text": "It stayed third in 2023, at about seventy six billion, its highest so far."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt's exports fell by about a sixth, and six countries passed it. It is ninth, at about sixty four billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Sixth to tenth are within three billion dollars of each other, so a small change moves Egypt far on this chart. Kazakhstan leads, at about ninety one billion."
+        },
+        {
+          "year": null,
+          "text": "Egypt led two of these races in recent years: the economy in 2020 and 2022, and income per person from 2020 to 2022 and in 2024. A falling pound pulled it back in both."
+        },
+        {
+          "year": null,
+          "text": "Today it is fifth in income, sixth in people, seventh in the economy, eighth in life expectancy and ninth in exports."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Egypt vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Egypt's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Egypt started, whom it passed and when, how the falling pound moved it in dollars, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Egypt with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1995 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, in US dollars of each year, not adjusted for inflation; the GDP race starts in 1995 because earlier Iran figures use official exchange rates, and the GDP per capita race starts in 1990 for the same reason. Venezuela's GDP per capita is shown until 2007 (official exchange rates after), and Zimbabwe's 2017 figure is left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1995 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Egypt",
+      "Egypt economy",
+      "Egypt GDP history",
+      "Egypt GDP per capita",
+      "Egypt population",
+      "Egypt life expectancy",
+      "Egypt exports",
+      "Egyptian pound",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

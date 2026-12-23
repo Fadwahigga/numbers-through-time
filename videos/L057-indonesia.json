@@ -1,0 +1,414 @@
+{
+  "slug": "L057-indonesia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-01-22T14:00:00Z",
+  "segments": [
+    {
+      "title": "Indonesia and Its Economic Peers, 1967 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1967,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "BRA",
+        "CAN",
+        "CHE",
+        "ESP",
+        "IDN",
+        "KOR",
+        "MEX",
+        "NLD",
+        "POL",
+        "SAU",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1967, Indonesia's first year with data. Poland from 1990",
+      "lines": [
+        {
+          "year": 1967,
+          "text": "This is Indonesia against its peers in five races: the economy, income per person, population, life expectancy and exports. Each race pits Indonesia against the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1967, the first year with Indonesian figures, its economy was about five point seven billion dollars, ninth of eleven, and less than a tenth the size of Canada's, first."
+        },
+        {
+          "year": 1968,
+          "text": "Poland's figures begin in 1990."
+        },
+        {
+          "year": 1973,
+          "text": "Then came the oil boom. From 1972 to 1981, Indonesia's economy grew almost eight times in dollars, to about eighty six billion."
+        },
+        {
+          "year": 1978,
+          "text": "Even so, it was last of the eleven in 1978 and 1979."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, it passed Turkey and South Korea, for ninth."
+        },
+        {
+          "year": 1983,
+          "text": "From 1983 it slipped again, and from 1987 to 1992 Indonesia was last or second to last."
+        },
+        {
+          "year": 1993,
+          "text": "In the mid 1990s it climbed, to about two hundred and twenty seven billion dollars in 1996."
+        },
+        {
+          "year": 1998,
+          "text": "Then the Asian financial crisis hit. In 1998, Indonesia's economy fell by more than half in dollars, to about ninety five billion, and it was last of twelve."
+        },
+        {
+          "year": 1999,
+          "text": "It was last until 2001, and again in 2005 and 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Then it pulled ahead. From 1998 to 2010, Indonesia's economy grew about eight times in dollars. It passed Switzerland in 2010, Turkey in 2011, and the Netherlands in 2012, for seventh."
+        },
+        {
+          "year": 2016,
+          "text": "From 2016 to 2024, Indonesia was seventh every year, and in 2017 its economy passed one trillion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it reached about sixty two percent of Canada's, first, its closest to the top."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Turkey passed it, and Indonesia is eighth, at about one point four five trillion dollars, more than two hundred and fifty times its 1967 size in dollars."
+        },
+        {
+          "year": null,
+          "text": "Indonesia has far more people than any other country in this group, about two hundred and eighty six million, so per person the picture is very different. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Indonesia's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BOL",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "JOR",
+        "LKA",
+        "MAR",
+        "NAM",
+        "SLV",
+        "TUN",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts 1995: earlier Iran and Iraq figures use official exchange rates",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Indonesia's income per person was about one thousand and ten dollars, seventh of twelve, and about two fifths of Namibia's, first."
+        },
+        {
+          "year": 1996,
+          "text": "This race starts in 1995, because earlier dollar figures for Iran and Iraq rest on official exchange rates."
+        },
+        {
+          "year": 1998,
+          "text": "In the 1998 crisis, Indonesia's figure fell to about four hundred and fifty five dollars, and it dropped to eleventh, ahead of only Vietnam."
+        },
+        {
+          "year": 1999,
+          "text": "It took until 2003 to get back above one thousand dollars, and back to seventh."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010 it passed El Salvador, and in 2011 Morocco, for sixth, at about three thousand five hundred and eighty dollars."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013 to 2018, Indonesia was eighth every year."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed Sri Lanka and Iran, for sixth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its figure dipped, but others fell further, and Indonesia was fifth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it was fourth, its highest place on this chart, at about four thousand seven hundred dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia's income per person is about five thousand and sixty dollars, fifth of twelve, and five times its 1995 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Vietnam passed it in 2025, by about six dollars. In 1995, Vietnam was last, with less than a third of Indonesia's figure. It has grown about seventeen and a half times, the most here."
+        },
+        {
+          "year": null,
+          "text": "El Salvador leads, at about five thousand seven hundred and seventy dollars, and the whole group is within about one thousand two hundred dollars. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Indonesia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "EGY",
+        "ETH",
+        "IDN",
+        "JPN",
+        "MEX",
+        "NGA",
+        "PAK",
+        "PHL",
+        "RUS",
+        "USA"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Indonesia had about eighty eight million people, fourth in this group, behind the United States, Russia and Japan."
+        },
+        {
+          "year": 1961,
+          "text": "Pakistan and Nigeria each had about half as many people as Indonesia."
+        },
+        {
+          "year": 1963,
+          "text": "Indonesia passed Japan in 1963, and Russia in 1976, for second."
+        },
+        {
+          "year": 1977,
+          "text": "In the 1970s and 1980s, Indonesia added more than three million people a year."
+        },
+        {
+          "year": 1990,
+          "text": "Then Pakistan began to close in. Since the 1990s, Pakistan has added more people each year than Indonesia."
+        },
+        {
+          "year": 1996,
+          "text": "Indonesia passed two hundred million people in 1996."
+        },
+        {
+          "year": 2012,
+          "text": "It passed two hundred and fifty million in 2012."
+        },
+        {
+          "year": 2020,
+          "text": "From 2020 to 2025, Indonesia added about two point two million people a year. Pakistan added about four million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about two hundred and eighty six million people, second of twelve, and more than three times its 1960 count."
+        },
+        {
+          "year": null,
+          "text": "It has added almost two hundred million people since 1960. Only Pakistan has added more."
+        },
+        {
+          "year": null,
+          "text": "Pakistan, with about half Indonesia's count in 1960, now has almost nine tenths of it, about two hundred and fifty five million."
+        },
+        {
+          "year": null,
+          "text": "The United States still leads, at about three hundred and forty two million. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Indonesia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "EGY",
+        "IDN",
+        "IND",
+        "JAM",
+        "KHM",
+        "LBY",
+        "MDA",
+        "MNG",
+        "NPL",
+        "SLV",
+        "TJK",
+        "TKM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Indonesia could expect about forty seven years, sixth of these twelve. Jamaica led, at almost sixty four, and Nepal was last, at under thirty nine."
+        },
+        {
+          "year": 1961,
+          "text": "In the early 1960s, Indonesia gained more than half a year each year."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965, its figure fell by more than six years, to about forty three, and Indonesia dropped to eleventh. By 1967 it was sixth again."
+        },
+        {
+          "year": 1980,
+          "text": "From 1967 to 1991, it was fifth or sixth every year."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Indonesia passed Turkmenistan for fourth, its highest place on this chart, and held it until 1995."
+        },
+        {
+          "year": 1996,
+          "text": "Egypt and El Salvador passed it in 1996."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, the year of the Indian Ocean tsunami, its figure fell by more than one and a half years, and Indonesia dropped to eighth."
+        },
+        {
+          "year": 2005,
+          "text": "It recovered the next year, and was sixth again until 2009."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Turkmenistan, Mongolia and Tajikistan passed it, and Indonesia was eighth or ninth for ten years."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, its figure fell by almost three years, to about sixty seven and a half in 2021, and it was eleventh."
+        },
+        {
+          "year": 2022,
+          "text": "It recovered to about seventy one in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Indonesia is eighth, at about seventy one point three, about a year behind Mongolia, first."
+        },
+        {
+          "year": null,
+          "text": "Indonesia has gained about twenty four and a half years since 1960. Nepal, last in 1960, has gained thirty two, the most here. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Indonesia's Exports, 1970 to 2025",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "AUT",
+        "BRA",
+        "CZE",
+        "DNK",
+        "IDN",
+        "MYS",
+        "NOR",
+        "SAU",
+        "SWE",
+        "THA",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Czech Republic from 1990",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Indonesia sold about one point two billion dollars of goods and services abroad, ninth of the eleven countries with data, and about a seventh as much as Sweden, first."
+        },
+        {
+          "year": 1971,
+          "text": "The Czech Republic's figures begin in 1990."
+        },
+        {
+          "year": 1974,
+          "text": "When oil prices jumped, Indonesia's exports more than quadrupled in dollars, from 1972 to 1974."
+        },
+        {
+          "year": 1981,
+          "text": "By 1981 they were about twenty four billion dollars, and Indonesia was sixth, its highest place on this chart. It was sixth again in 1983 and 1984."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, as oil prices fell, its exports dropped by about a fifth, and by 1989 Indonesia was tenth."
+        },
+        {
+          "year": 1998,
+          "text": "In the 1998 crisis, they fell by about a sixth in dollars."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003 to 2009, Indonesia was eleventh every year, ahead of only the Czech Republic."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, its exports jumped by about two fifths, and Indonesia passed Norway, Turkey and Denmark. In 2011 it was seventh, at about two hundred and thirty five billion dollars."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013 to 2021, it was ninth every year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its exports reached about three hundred and twenty three billion dollars, and Indonesia was seventh again."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Malaysia moved ahead, and Indonesia is eighth, at about three hundred and thirty billion dollars, about two hundred and eighty times its 1970 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Malaysia, with about an eighth as many people, sells slightly more abroad. Australia leads, at about four hundred and eighteen billion."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Indonesia is second in people and fifth in income per person, but eighth in the economy, in life expectancy and in exports."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Indonesia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Indonesia's path in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. Where Indonesia started, the oil boom and the 1998 crisis, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Indonesia with the 11 countries (over one million people) closest to it on that chapter's measure, so the groups differ by chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1967 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; Indonesia's GDP figures begin in 1967 and Poland's in 1990; the GDP per capita race starts in 1995 because earlier Iran and Iraq figures use official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, not adjusted for inflation; Czech Republic from 1990.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Indonesia",
+      "Indonesia economy",
+      "Indonesia GDP history",
+      "Indonesia GDP per capita",
+      "Indonesia population",
+      "Indonesia life expectancy",
+      "Indonesia exports",
+      "Asian financial crisis",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
