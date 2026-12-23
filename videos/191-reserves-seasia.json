@@ -1,0 +1,79 @@
+{
+  "slug": "191-reserves-seasia",
+  "format": "short",
+  "title": "The Biggest Reserves in Southeast Asia, 1995 to 2025",
+  "subtitle": "Foreign reserves including gold, US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "MMR"
+  ],
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Myanmar left out: its data ends in 2023",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Singapore had the biggest foreign reserves in Southeast Asia, about sixty nine billion dollars."
+    },
+    {
+      "year": 1996,
+      "text": "Thailand was second. In 1997, during the Asian financial crisis, its reserves fell by about thirty percent."
+    },
+    {
+      "year": 2003,
+      "text": "From 2003 to 2007, Malaysia held second place, then Thailand took it back in 2008."
+    },
+    {
+      "year": 2009,
+      "text": "Thailand's reserves kept growing, and passed two hundred billion dollars in 2017."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Singapore's reserves reached about four hundred and twenty five billion."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Singapore is at about four hundred and thirty billion dollars, with Thailand second at about two hundred and eighty billion."
+    },
+    {
+      "year": null,
+      "text": "That is more than six times Singapore's reserves in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-29T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Reserves in Southeast Asia, 1995 to 2025 #shorts",
+    "description": "The biggest foreign currency and gold reserves in Southeast Asia from 1995 to 2025: Singapore first throughout, and Thailand and Malaysia's fight for second.\n\nData: World Bank, Total reserves including gold, current US$ (FI.RES.TOTL.CD). Starts in 1995 because Vietnam's data starts then; Brunei's starts in 1999 and Timor-Leste's in 2002. Myanmar is left out because its data ends in 2023. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign reserves",
+      "central bank",
+      "gold reserves",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Thailand",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

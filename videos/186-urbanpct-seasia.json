@@ -1,0 +1,81 @@
+{
+  "slug": "186-urbanpct-seasia",
+  "format": "short",
+  "title": "The Most Urbanized in Southeast Asia, 1960 to 2025",
+  "subtitle": "Share of people living in cities and towns",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL.IN.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Singapore was the most urbanized country in Southeast Asia: the data counts everyone there as urban."
+    },
+    {
+      "year": 1961,
+      "text": "Brunei was second, at about forty three percent."
+    },
+    {
+      "year": 1969,
+      "text": "Cambodia's cities grew fast, and by 1973 a third of its people lived in them."
+    },
+    {
+      "year": 1974,
+      "text": "Then the Khmer Rouge emptied the cities, and in 1975 the share fell below five percent."
+    },
+    {
+      "year": 2010,
+      "text": "Malaysia kept climbing, and in 2019 it passed Brunei for second."
+    },
+    {
+      "year": 2017,
+      "text": "Thailand rose fast too. In 2018 it passed the Philippines, and in 2019 Indonesia."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Singapore is still at one hundred percent, and Malaysia is at about seventy seven."
+    },
+    {
+      "year": null,
+      "text": "Thailand's share is now more than five times what it was in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-26T21:00:00Z",
+  "youtube": {
+    "title": "The Most Urbanized in Southeast Asia, 1960 to 2025 #shorts",
+    "description": "The share of people living in cities and towns across Southeast Asia, 1960 to 2025: Singapore at the top, Cambodia's emptied cities in 1975, and Malaysia and Thailand's climb.\n\nData: World Bank, Urban population (% of total population) (SP.URB.TOTL.IN.ZS). Each country uses its own definition of urban areas. All 11 countries are included, Brunei too, though it has fewer than one million people; the top 10 are shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urbanization",
+      "urban population",
+      "cities",
+      "Southeast Asia",
+      "ASEAN",
+      "Malaysia",
+      "Thailand",
+      "Cambodia",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

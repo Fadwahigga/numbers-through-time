@@ -1,0 +1,79 @@
+{
+  "slug": "189-exports-seasia",
+  "format": "short",
+  "title": "The Biggest Exporters in Southeast Asia, 1990 to 2024",
+  "subtitle": "Exports of goods and services, US dollars",
+  "indicator": "NE.EXP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 9,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "LAO"
+  ],
+  "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No data for Myanmar; Laos left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Singapore was the biggest exporter in Southeast Asia, at about sixty four billion dollars."
+    },
+    {
+      "year": 1991,
+      "text": "Malaysia was second, with about thirty three billion, and kept that place for twenty years."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, during the Asian financial crisis, Singapore's exports fell by about sixteen percent."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Vietnam passed the Philippines, and in 2010 Thailand took second from Malaysia."
+    },
+    {
+      "year": 2015,
+      "text": "Then Vietnam surged. It passed Indonesia in 2016, Malaysia in 2017, and Thailand in 2020, for second."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Singapore exports about one trillion dollars, more than twice Vietnam's four hundred and thirty billion."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's exports are about one hundred and eighty five times their 1990 level, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-28T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Exporters in Southeast Asia, 1990 to 2024 #shorts",
+    "description": "The biggest exporters in Southeast Asia from 1990 to 2024: Singapore far ahead, and Vietnam's climb from sixth to second.\n\nData: World Bank, Exports of goods and services, current US$ (NE.EXP.GNFS.CD). Not adjusted for inflation. Singapore's figure includes goods it re-exports. Myanmar has no data in this series. Laos is left out because its data ends in 2016. Starts in 1990 because earlier years miss the Philippines, Vietnam or Brunei; Cambodia's data starts in 1993 and Timor-Leste's in 2000. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Cambodia, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "exports",
+      "biggest exporters",
+      "trade",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Vietnam exports",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

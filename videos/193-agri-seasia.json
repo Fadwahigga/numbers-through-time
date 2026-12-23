@@ -1,0 +1,76 @@
+{
+  "slug": "193-agri-seasia",
+  "format": "short",
+  "title": "Top Farm Economies in Southeast Asia, 2000 to 2025",
+  "subtitle": "Farming, forestry and fishing, US dollars",
+  "indicator": "NV.AGR.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2000,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NV.AGR.TOTL.CD). Not adjusted for inflation. Starts in 2000: earlier years miss countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Indonesia had the biggest farm economy in Southeast Asia, about twenty six billion dollars from farming, forestry and fishing."
+    },
+    {
+      "year": 2001,
+      "text": "The Philippines was second, just ahead of Thailand, and in 2002 Thailand passed it."
+    },
+    {
+      "year": 2005,
+      "text": "By 2011, Indonesia was at about one hundred and twenty one billion."
+    },
+    {
+      "year": 2014,
+      "text": "Vietnam passed the Philippines in 2015 and Thailand in 2016, though Thailand took second back in 2017."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Vietnam passed Thailand again, and has kept second place since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia is at about one hundred and eighty nine billion dollars, more than three times Vietnam."
+    },
+    {
+      "year": null,
+      "text": "That is more than seven times Indonesia's figure in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-30T15:00:00Z",
+  "youtube": {
+    "title": "Top Farm Economies in Southeast Asia, 2000 to 2025 #shorts",
+    "description": "The biggest farm economies in Southeast Asia from 2000 to 2025: Indonesia far ahead, and Vietnam and Thailand's fight for second.\n\nData: World Bank, Agriculture, forestry, and fishing, value added, current US$ (NV.AGR.TOTL.CD). Not adjusted for inflation. Starts in 2000 because earlier years miss Myanmar and Timor-Leste, and Vietnam's early figures swing with its exchange rate. Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "agriculture",
+      "farming",
+      "fishing",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Vietnam",
+      "Thailand",
+      "bar chart race"
+    ]
+  }
+}

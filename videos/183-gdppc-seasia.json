@@ -1,0 +1,76 @@
+{
+  "slug": "183-gdppc-seasia",
+  "format": "short",
+  "title": "The Richest Per Person in Southeast Asia, 1990 to 2025",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts in 1990: earlier years have exchange-rate jumps",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Brunei was the richest in Southeast Asia per person, at about twenty three thousand seven hundred dollars, twice Singapore's figure."
+    },
+    {
+      "year": 1991,
+      "text": "Singapore closed the gap fast, and in 1996 it took first place."
+    },
+    {
+      "year": 2005,
+      "text": "As oil prices climbed, Brunei took the lead back twice, in 2006 and in 2008."
+    },
+    {
+      "year": 2009,
+      "text": "Since 2009, Singapore has stayed first, and its lead has widened."
+    },
+    {
+      "year": 2017,
+      "text": "Lower down, Vietnam passed the Philippines in 2018, and in 2025 it passed Indonesia by about six dollars."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Singapore is at almost ninety nine thousand dollars per person, about three times Brunei."
+    },
+    {
+      "year": null,
+      "text": "That is more than eight times Singapore's figure in 1990, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-25T15:00:00Z",
+  "youtube": {
+    "title": "The Richest Per Person in Southeast Asia, 1990 to 2025 #shorts",
+    "description": "Which Southeast Asian countries are the richest per person? GDP per person from 1990 to 2025: Brunei's oil lead, Singapore's rise to first, and Vietnam's climb past the Philippines and Indonesia.\n\nData: World Bank, GDP per capita, current US$ (NY.GDP.PCAP.CD). In US dollars of each year, not adjusted for inflation. Starts in 1990 because earlier years have official exchange-rate jumps for Vietnam and Laos. All 11 countries are included, Brunei too, though it has fewer than one million people. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita",
+      "richest countries",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Brunei",
+      "Vietnam economy",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

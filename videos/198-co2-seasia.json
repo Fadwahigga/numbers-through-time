@@ -1,0 +1,76 @@
+{
+  "slug": "198-co2-seasia",
+  "format": "short",
+  "title": "Top CO2 Emitters in Southeast Asia, 1975 to 2024",
+  "subtitle": "Carbon dioxide emissions, per year",
+  "indicator": "EN.GHG.CO2.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1975,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Starts in 1975: earlier Malaysia data looks inconsistent",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1975,
+      "text": "In 1975, Indonesia emitted the most carbon dioxide in Southeast Asia, about forty nine million tons."
+    },
+    {
+      "year": 1976,
+      "text": "The Philippines was second, with about thirty three million."
+    },
+    {
+      "year": 1979,
+      "text": "Thailand passed the Philippines in 1980, and Malaysia did in 1982."
+    },
+    {
+      "year": 1996,
+      "text": "Vietnam's emissions climbed steeply. It passed Singapore in 1997, the Philippines in 2002, and Thailand and Malaysia in 2018."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Malaysia passed Thailand for third."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Indonesia emits about eight hundred and twelve million tons, almost twice Vietnam."
+    },
+    {
+      "year": null,
+      "text": "That is more than sixteen times Indonesia's emissions in 1975."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-01T21:00:00Z",
+  "youtube": {
+    "title": "Top CO2 Emitters in Southeast Asia, 1975 to 2024 #shorts",
+    "description": "The biggest carbon dioxide emitters in Southeast Asia from 1975 to 2024: Indonesia first throughout, and Vietnam's climb to second.\n\nData: World Bank, Carbon dioxide (CO2) emissions, excluding LULUCF, Mt CO2e (EN.GHG.CO2.MT.CE.AR5). Does not count land use or forest loss. Starts in 1975 because Malaysia's figure halves between 1971 and 1972, which looks like a change in counting. Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "CO2 emissions",
+      "carbon dioxide",
+      "climate",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Vietnam",
+      "Malaysia",
+      "bar chart race"
+    ]
+  }
+}

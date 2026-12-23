@@ -1,0 +1,77 @@
+{
+  "slug": "188-life-seasia",
+  "format": "short",
+  "title": "The Longest Lives in Southeast Asia, 1960 to 2024",
+  "subtitle": "Life expectancy at birth, in years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.DYN.LE00.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Singapore had the longest lives in Southeast Asia: about sixty five and a half years at birth."
+    },
+    {
+      "year": 1961,
+      "text": "The Philippines, Brunei and Vietnam followed, at about fifty eight or fifty nine."
+    },
+    {
+      "year": 1969,
+      "text": "In 1970, Laos and Cambodia were near the bottom, below forty five years."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007, Malaysia passed Brunei for second. Thailand passed both, and was second by 2012."
+    },
+    {
+      "year": 2020,
+      "text": "During the pandemic, in 2021 and 2022, life expectancy dipped in several countries, then rose again."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Singapore is first at about eighty three years, with Malaysia and Thailand near seventy seven."
+    },
+    {
+      "year": null,
+      "text": "Timor-Leste gained the most since 1960, about thirty five years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-27T21:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives in Southeast Asia, 1960 to 2024 #shorts",
+    "description": "Where do people live longest in Southeast Asia? Life expectancy at birth from 1960 to 2024: Singapore first throughout, and Malaysia and Thailand catching up with Brunei.\n\nData: World Bank, Life expectancy at birth, total (years) (SP.DYN.LE00.IN). All 11 countries are included, Brunei too, though it has fewer than one million people; the top 10 are shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "longest lives",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Thailand",
+      "Malaysia",
+      "Timor-Leste",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

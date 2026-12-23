@@ -1,0 +1,77 @@
+{
+  "slug": "199-forest-seasia",
+  "format": "short",
+  "title": "The Most Forest in Southeast Asia, 1990 to 2025",
+  "subtitle": "Forest area, in square kilometers",
+  "indicator": "AG.LND.FRST.K2",
+  "unit": "km2",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (AG.LND.FRST.K2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Indonesia had the most forest in Southeast Asia, about one point one six million square kilometers."
+    },
+    {
+      "year": 1991,
+      "text": "Myanmar was second, with about three hundred and ninety thousand."
+    },
+    {
+      "year": 1993,
+      "text": "By 2000, Indonesia had lost about two hundred and forty thousand square kilometers, more than all of Malaysia's forest."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Vietnam passed Cambodia, and in 2012 it passed Laos, as its forest area kept growing."
+    },
+    {
+      "year": 2015,
+      "text": "Cambodia's forest shrank fast, and in 2022 the Philippines passed it."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Myanmar has about two hundred and seventy thousand square kilometers, about thirty percent less than in 1990."
+    },
+    {
+      "year": null,
+      "text": "Cambodia has lost more than forty percent of its forest since 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-02T15:00:00Z",
+  "youtube": {
+    "title": "The Most Forest in Southeast Asia, 1990 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the most forest? Forest area from 1990 to 2025: Indonesia's losses in the 1990s, shrinking forests in Myanmar and Cambodia, and Vietnam's growing forest.\n\nData: World Bank, Forest area (sq. km) (AG.LND.FRST.K2), based on FAO estimates. Top 10 of the 11 countries shown; Singapore has the least. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "forest",
+      "deforestation",
+      "rainforest",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Myanmar",
+      "Cambodia",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}

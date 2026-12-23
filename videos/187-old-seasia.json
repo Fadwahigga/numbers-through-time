@@ -1,0 +1,77 @@
+{
+  "slug": "187-old-seasia",
+  "format": "short",
+  "title": "The Oldest Populations in Southeast Asia, 1980 to 2025",
+  "subtitle": "Share of people aged 65 and over",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1980,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Starts in 1980: earlier shares barely move",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1980,
+      "text": "In 1980, Vietnam had the oldest population in Southeast Asia, with about five percent of people aged sixty five or over."
+    },
+    {
+      "year": 1981,
+      "text": "Singapore was close behind, and in 1987 it took first place."
+    },
+    {
+      "year": 1995,
+      "text": "Thailand aged fastest. In 2001, it passed Singapore for first."
+    },
+    {
+      "year": 2010,
+      "text": "By 2010, more than eight and a half percent of Thais were sixty five or over."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Malaysia passed Indonesia for fourth place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Thailand is at about sixteen percent, ahead of Singapore at about fourteen."
+    },
+    {
+      "year": null,
+      "text": "That is almost five times Thailand's share in 1980, when it was seventh."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-27T15:00:00Z",
+  "youtube": {
+    "title": "The Oldest Populations in Southeast Asia, 1980 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the oldest populations? The share of people aged 65 and over, 1980 to 2025: Vietnam first, then Singapore, then Thailand from 2001.\n\nData: World Bank, Population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS). Starts in 1980: before that, the shares barely move. All 11 countries are included, Brunei too, though it has fewer than one million people; the top 10 are shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "elderly",
+      "population aged 65",
+      "Southeast Asia",
+      "ASEAN",
+      "Thailand",
+      "Singapore",
+      "Vietnam",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

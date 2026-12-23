@@ -1,0 +1,80 @@
+{
+  "slug": "184-pop-seasia",
+  "format": "short",
+  "title": "The Most Populated in Southeast Asia, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Indonesia had the most people in Southeast Asia, about eighty eight million."
+    },
+    {
+      "year": 1961,
+      "text": "Vietnam was a distant second, with about thirty two and a half million."
+    },
+    {
+      "year": 1974,
+      "text": "In the late 1970s, under the Khmer Rouge, Cambodia's population fell by about one point seven million."
+    },
+    {
+      "year": 1996,
+      "text": "In 1998, the Philippines passed Vietnam for second place."
+    },
+    {
+      "year": 2019,
+      "text": "Thailand's population stopped growing at about seventy two million, and has edged down since 2022."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Vietnam passed one hundred million people."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia has about two hundred and eighty six million people, more than the Philippines and Vietnam together."
+    },
+    {
+      "year": null,
+      "text": "That is more than three times Indonesia's population in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-25T21:00:00Z",
+  "youtube": {
+    "title": "The Most Populated in Southeast Asia, 1960 to 2025 #shorts",
+    "description": "The most populated countries in Southeast Asia from 1960 to 2025: Indonesia far ahead, the Philippines passing Vietnam in 1998, and Thailand's population starting to shrink.\n\nData: World Bank, Population, total (SP.POP.TOTL). Top 10 of the 11 countries shown; Brunei is the smallest. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia population",
+      "Philippines population",
+      "Vietnam population",
+      "Thailand population",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

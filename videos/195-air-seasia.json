@@ -1,0 +1,76 @@
+{
+  "slug": "195-air-seasia",
+  "format": "short",
+  "title": "Most Air Passengers in Southeast Asia, 2010 to 2023",
+  "subtitle": "Passengers carried by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (IS.AIR.PSGR). Starts in 2010: the counts jump that year. No data for Timor-Leste",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Indonesia's airlines carried the most passengers in Southeast Asia, about fifty nine million."
+    },
+    {
+      "year": 2011,
+      "text": "Malaysia was second, with about thirty four million, ahead of Thailand."
+    },
+    {
+      "year": 2014,
+      "text": "Thailand took second in 2015, while Vietnam passed Singapore in 2016 and the Philippines in 2017."
+    },
+    {
+      "year": 2019,
+      "text": "Then the pandemic hit, and in 2020 Vietnam passed Thailand for second."
+    },
+    {
+      "year": 2020,
+      "text": "By 2021, Singapore's airlines carried about two point three million passengers, down from forty three million in 2019."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Indonesia is back at about ninety seven million, with Vietnam second at about fifty five million."
+    },
+    {
+      "year": null,
+      "text": "And Singapore's airlines carried more passengers in 2023 than in 2019."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-31T15:00:00Z",
+  "youtube": {
+    "title": "Most Air Passengers in Southeast Asia, 2010 to 2023 #shorts",
+    "description": "Which Southeast Asian countries' airlines carry the most passengers? From 2010 to 2023: Indonesia first, Vietnam's rise to second, and the pandemic crash and recovery.\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR), counted by the country where each airline is registered. Starts in 2010 because the counts for most countries jump in that year, when the source changed. Timor-Leste has no data. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air travel",
+      "airlines",
+      "air passengers",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Vietnam",
+      "Singapore",
+      "bar chart race"
+    ]
+  }
+}

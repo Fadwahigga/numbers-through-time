@@ -1,0 +1,83 @@
+{
+  "slug": "200-mobile-seasia",
+  "format": "short",
+  "title": "The Most Mobile Phones in Southeast Asia, 2000 to 2025",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 2000,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "LAO"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS). Laos left out: its data ends in 2023",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, the Philippines had the most mobile phone subscriptions in Southeast Asia, about six and a half million."
+    },
+    {
+      "year": 2001,
+      "text": "Thailand and the Philippines swapped first place, until Indonesia took it in 2005."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Vietnam passed the Philippines and Thailand for second."
+    },
+    {
+      "year": 2013,
+      "text": "Myanmar jumped from about seven million subscriptions in 2013 to fifty one million in 2016, as new networks opened."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Indonesia's count fell by more than one hundred million, as unregistered SIM cards were cut off."
+    },
+    {
+      "year": 2019,
+      "text": "In 2019, the Philippines passed Vietnam for second."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia has about three hundred and twenty three million subscriptions, more than its population."
+    },
+    {
+      "year": null,
+      "text": "That is almost ninety times Indonesia's count in 2000."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-02T21:00:00Z",
+  "youtube": {
+    "title": "The Most Mobile Phones in Southeast Asia, 2000 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the most mobile phone subscriptions? From 2000 to 2025: the Philippines and Thailand early on, then Indonesia, and Myanmar's jump after 2014.\n\nData: World Bank, Mobile cellular subscriptions (IT.CEL.SETS). Counts subscriptions, not people: many people have more than one SIM card. Starts in 2000 because earlier counts are very small or missing. Laos is left out because its data ends in 2023; Timor-Leste's data starts in 2003. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "cell phones",
+      "SIM cards",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Philippines",
+      "Myanmar",
+      "bar chart race"
+    ]
+  }
+}

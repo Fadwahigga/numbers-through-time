@@ -1,0 +1,76 @@
+{
+  "slug": "185-urban-seasia",
+  "format": "short",
+  "title": "The Most City Dwellers in Southeast Asia, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Indonesia had the most city dwellers in Southeast Asia, about thirteen million."
+    },
+    {
+      "year": 1961,
+      "text": "The Philippines was second, with about eight million."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, Thailand passed Myanmar, and in 1995 Malaysia did too."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, Thailand passed Vietnam for third place."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Cambodia's city population passed all of Singapore's people."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia has about one hundred and seventy million city dwellers, more than the next three countries together."
+    },
+    {
+      "year": null,
+      "text": "That is about thirteen times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-26T15:00:00Z",
+  "youtube": {
+    "title": "The Most City Dwellers in Southeast Asia, 1960 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the most people living in cities and towns? From 1960 to 2025: Indonesia's lead, and Thailand and Malaysia climbing past Myanmar and Vietnam.\n\nData: World Bank, Urban population (SP.URB.TOTL). Each country uses its own definition of urban areas. Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities",
+      "urbanization",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Thailand",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

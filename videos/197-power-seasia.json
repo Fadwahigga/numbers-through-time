@@ -1,0 +1,79 @@
+{
+  "slug": "197-power-seasia",
+  "format": "short",
+  "title": "Access to Electricity in Southeast Asia, 2000 to 2024",
+  "subtitle": "Share of people with electricity",
+  "indicator": "EG.ELC.ACCS.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "BRN"
+  ],
+  "source": "Source: World Bank (EG.ELC.ACCS.ZS). Starts in 2000: earlier years miss countries. Brunei left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Singapore and Malaysia had electricity for almost everyone, but in Cambodia, only about one in six people did."
+    },
+    {
+      "year": 2001,
+      "text": "Timor-Leste was at about eighteen percent, and Laos and Myanmar near forty two."
+    },
+    {
+      "year": 2005,
+      "text": "By 2010, Thailand had reached almost one hundred percent, and Vietnam about ninety seven."
+    },
+    {
+      "year": 2010,
+      "text": "Laos climbed fast, from about seventy percent in 2010 to ninety nine in 2020."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Cambodia passed Myanmar, and kept climbing."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Cambodia is at about ninety nine percent, while Myanmar is last, at about eighty."
+    },
+    {
+      "year": null,
+      "text": "Cambodia went from about one in six people with electricity to almost everyone in twenty four years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-01T15:00:00Z",
+  "youtube": {
+    "title": "Access to Electricity in Southeast Asia, 2000 to 2024 #shorts",
+    "description": "The share of people with electricity across Southeast Asia from 2000 to 2024: most countries near one hundred percent, and Cambodia, Laos and Timor-Leste catching up.\n\nData: World Bank, Access to electricity (% of population) (EG.ELC.ACCS.ZS). Based on surveys and estimates, so single years can jump. Starts in 2000 because earlier years miss most countries. Brunei, at one hundred percent throughout, is left out so all ten other countries fit on screen. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "electricity access",
+      "energy",
+      "power",
+      "Southeast Asia",
+      "ASEAN",
+      "Cambodia",
+      "Laos",
+      "Myanmar",
+      "bar chart race"
+    ]
+  }
+}

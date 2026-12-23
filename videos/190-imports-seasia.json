@@ -1,0 +1,79 @@
+{
+  "slug": "190-imports-seasia",
+  "format": "short",
+  "title": "The Biggest Importers in Southeast Asia, 1990 to 2024",
+  "subtitle": "Imports of goods and services, US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 9,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "LAO"
+  ],
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. No data for Myanmar; Laos left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Singapore was the biggest importer in Southeast Asia, buying about sixty billion dollars of goods and services from abroad."
+    },
+    {
+      "year": 1991,
+      "text": "Thailand was second, with about thirty six billion. Malaysia took second in 1993."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, during the Asian financial crisis, Thailand's and Indonesia's imports fell by almost a third."
+    },
+    {
+      "year": 2004,
+      "text": "Thailand and Malaysia then traded second place, and from 2008 Thailand held it."
+    },
+    {
+      "year": 2015,
+      "text": "Then Vietnam rose fast. It passed Malaysia and Indonesia in 2016, and Thailand in 2020, for second."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Singapore imports about seven hundred and ninety billion dollars, about twice Vietnam."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's imports are about one hundred and thirty six times their 1990 level, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-28T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Importers in Southeast Asia, 1990 to 2024 #shorts",
+    "description": "The biggest importers in Southeast Asia from 1990 to 2024: Singapore first throughout, the 1998 crisis, and Vietnam's rise to second.\n\nData: World Bank, Imports of goods and services, current US$ (NE.IMP.GNFS.CD). Not adjusted for inflation. Myanmar has no data in this series. Laos is left out because its data ends in 2016. Starts in 1990 because earlier years miss the Philippines or Vietnam; Cambodia's data starts in 1993 and Timor-Leste's in 2000. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Cambodia, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "biggest importers",
+      "trade",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Vietnam",
+      "Asian financial crisis",
+      "bar chart race"
+    ]
+  }
+}

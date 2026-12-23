@@ -1,0 +1,76 @@
+{
+  "slug": "192-manuf-seasia",
+  "format": "short",
+  "title": "Top Manufacturers in Southeast Asia, 2010 to 2025",
+  "subtitle": "Manufacturing value added, US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 2010,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts in 2010: earlier years miss countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Indonesia was the biggest manufacturer in Southeast Asia, adding about one hundred and sixty six billion dollars of value."
+    },
+    {
+      "year": 2011,
+      "text": "Thailand was second, with about one hundred and six billion. Vietnam was sixth, at about twenty five billion."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, the Philippines passed Singapore for fourth place."
+    },
+    {
+      "year": 2017,
+      "text": "Then Vietnam climbed. In 2018 it passed the Philippines, and in 2019 Malaysia and Singapore."
+    },
+    {
+      "year": 2020,
+      "text": "Singapore took third place back in 2021, but Vietnam regained it in 2022."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia adds about two hundred and seventy six billion dollars, about twice Thailand, with Vietnam close behind Thailand."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's manufacturing is about five times its 2010 size, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-29T21:00:00Z",
+  "youtube": {
+    "title": "Top Manufacturers in Southeast Asia, 2010 to 2025 #shorts",
+    "description": "The biggest manufacturers in Southeast Asia from 2010 to 2025: Indonesia first, Thailand second, and Vietnam's climb from sixth to third.\n\nData: World Bank, Manufacturing, value added, current US$ (NV.IND.MANF.CD). Not adjusted for inflation. Starts in 2010 because earlier years miss the Philippines, Vietnam or Myanmar. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "manufacturing",
+      "industry",
+      "factories",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Vietnam manufacturing",
+      "Thailand",
+      "bar chart race"
+    ]
+  }
+}

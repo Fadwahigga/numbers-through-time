@@ -1,0 +1,79 @@
+{
+  "slug": "196-tourmoney-seasia",
+  "format": "short",
+  "title": "Top Tourism Earners in Southeast Asia, 2003 to 2018",
+  "subtitle": "International tourism receipts, US dollars",
+  "indicator": "ST.INT.RCPT.CD",
+  "unit": "usd",
+  "first_year": 2003,
+  "last_year": 2018,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "BRN"
+  ],
+  "source": "Source: World Bank (ST.INT.RCPT.CD). Not adjusted for inflation. Brunei left out: gaps in its data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2003,
+      "text": "In 2003, Thailand earned the most from foreign visitors in Southeast Asia, about ten and a half billion dollars."
+    },
+    {
+      "year": 2004,
+      "text": "Malaysia was second, and in 2004 Singapore passed Indonesia for third."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Vietnam passed the Philippines for fifth place."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Singapore's earnings jumped by about half, to about fourteen billion, as its two casino resorts opened."
+    },
+    {
+      "year": 2012,
+      "text": "Thailand pulled far ahead, passing forty billion dollars in 2013."
+    },
+    {
+      "year": 2018,
+      "text": "In 2018, Thailand earned about sixty one billion dollars, almost three times Malaysia, in second."
+    },
+    {
+      "year": null,
+      "text": "That is almost six times Thailand's earnings in 2003, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-31T21:00:00Z",
+  "youtube": {
+    "title": "Top Tourism Earners in Southeast Asia, 2003 to 2018 #shorts",
+    "description": "Which Southeast Asian countries earn the most from foreign visitors? International tourism receipts from 2003 to 2018: Thailand first throughout and pulling far ahead.\n\nData: World Bank, International tourism, receipts, current US$ (ST.INT.RCPT.CD). Not adjusted for inflation. Starts in 2003 because earlier years miss Indonesia and Vietnam; ends in 2018 because later years miss Singapore. Brunei is left out because of gaps in its data; Timor-Leste's data starts in 2006. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "tourism",
+      "tourism receipts",
+      "travel",
+      "Southeast Asia",
+      "ASEAN",
+      "Thailand tourism",
+      "Singapore",
+      "Malaysia",
+      "bar chart race"
+    ]
+  }
+}

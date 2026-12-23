@@ -1,0 +1,76 @@
+{
+  "slug": "194-labor-seasia",
+  "format": "short",
+  "title": "The Biggest Workforces in Southeast Asia, 1990 to 2025",
+  "subtitle": "People working or looking for work",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SL.TLF.TOTL.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Indonesia had the biggest workforce in Southeast Asia, about seventy eight million people working or looking for work."
+    },
+    {
+      "year": 1991,
+      "text": "Vietnam was second, with about thirty one and a half million, ahead of Thailand and the Philippines."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, the Philippines passed Thailand for third place."
+    },
+    {
+      "year": 2017,
+      "text": "Thailand's workforce has stayed at about forty million since 2010."
+    },
+    {
+      "year": 2021,
+      "text": "Since 2021, the Philippines has added more than seven million workers, closing in on Vietnam."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia's workforce is about one hundred and forty seven million, more than two and a half times Vietnam's."
+    },
+    {
+      "year": null,
+      "text": "That is almost twice Indonesia's workforce in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-30T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces in Southeast Asia, 1990 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the biggest workforces? The labor force, people working or looking for work, from 1990 to 2025: Indonesia far ahead, and the Philippines closing in on Vietnam.\n\nData: World Bank, Labor force, total (SL.TLF.TOTL.IN), modeled estimates. Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "labor force",
+      "workforce",
+      "jobs",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Philippines",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}
