@@ -1,0 +1,635 @@
+{
+  "slug": "L140-europe-vs-latam-emissions-trade-phones",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-08-25T14:00:00Z",
+  "segments": [
+    {
+      "title": "Europe vs Latin America: Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "CO2 from fuels and industry, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Ex-Soviet states before 1992: today's territory. No data for Serbia",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Europe against Latin America again: emissions, exports, cities and phones. First, carbon dioxide from fuels and industry. In 1970, Russia led at about one point three billion tonnes."
+        },
+        {
+          "year": null,
+          "text": "Germany was second at about one point one billion, and all of the top twelve were European. Figures for Russia and Ukraine before 1992 cover their present territory."
+        },
+        {
+          "year": 1972,
+          "text": "Mexico joined the top twelve in 1972, and Brazil in 1974."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978, Mexico and Brazil both passed Spain and the Czech Republic."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Russia's emissions peaked at about two point four billion tonnes. Europe's countries together emitted about seven point eight billion, eight times as much as Latin America's."
+        },
+        {
+          "year": 1998,
+          "text": "Through the 1990s, Russia's and Ukraine's emissions fell. In 1998, Mexico passed Poland and Ukraine, and Argentina joined the top twelve."
+        },
+        {
+          "year": 2002,
+          "text": "Mexico passed France in 2002, and Brazil did in 2007."
+        },
+        {
+          "year": 2010,
+          "text": "Brazil passed Italy in 2010, and in 2011, both Mexico and Brazil passed the United Kingdom."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Venezuela joined Mexico, Brazil and Argentina in the top twelve: four Latin American countries, the most in this race."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Brazil passed Mexico for third place, at about five hundred and twenty three million tonnes."
+        },
+        {
+          "year": 2016,
+          "text": "Mexico and Brazil kept trading third place: Mexico took it in 2016, and Brazil in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Ukraine's emissions fell to about one hundred and nineteen million tonnes, and Argentina passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia leads at about two billion tonnes. Germany is second at about five hundred and eighty million, down from about one point one billion in 1970."
+        },
+        {
+          "year": null,
+          "text": "Brazil and Mexico, third and fourth, each emit more than Italy, the United Kingdom or France. The United Kingdom's emissions are now less than half their 1970 level."
+        },
+        {
+          "year": null,
+          "text": "Europe's emissions together are about five billion tonnes, down by more than a third since 1990. Latin America's have grown to about one point eight billion, more than three times their 1970 level."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Latin America: Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Soviet Union; Russia from 1994. Venezuela and Cuba left out",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Next, exports of goods and services. In 1970, Germany led at about thirty three billion dollars, ahead of the United Kingdom and France. All of the top twelve were European."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Mexico and Brazil became the first Latin American countries in the top twelve, Mexico just ahead."
+        },
+        {
+          "year": 1986,
+          "text": "By 1986, both had dropped out again. Mexico came back in 1988."
+        },
+        {
+          "year": 1994,
+          "text": "Russia appears in 1994, in eighth place, at about one hundred and ten billion dollars."
+        },
+        {
+          "year": 1996,
+          "text": "Mexico passed Sweden and Russia in 1996, and Switzerland in 1999."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Mexico passed Belgium and Spain for sixth place, at about one hundred and eighty billion dollars."
+        },
+        {
+          "year": 2005,
+          "text": "Russia passed Mexico in 2005, and by 2012 it had passed Italy for fifth place."
+        },
+        {
+          "year": 2010,
+          "text": "Brazil joined the top twelve in 2010, at about two hundred and forty billion dollars. Until 2015, Latin America had two exporters there."
+        },
+        {
+          "year": 2017,
+          "text": "Ireland passed Mexico in 2017."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Mexico passed Switzerland, Spain and Russia, reaching about five hundred billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "Mexico passed Belgium in 2022, and in 2023 it passed Russia, whose exports fell to about four hundred and sixty six billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Germany leads at about two trillion dollars, as it has every year since 1970. Mexico is eighth, at about six hundred and eighty billion, ahead of Spain."
+        },
+        {
+          "year": null,
+          "text": "Ireland is fifth, at about eight hundred and ninety billion dollars, almost four times its exports in 2012."
+        },
+        {
+          "year": null,
+          "text": "Mexico is the only Latin American country in the top twelve. Counting the countries on this chart, Europe exports about seven times as much as Latin America. In 1970, it was about twelve times."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Latin America: Biggest City Populations, 1960 to 2024",
+      "subtitle": "People living in urban areas",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban in its own way. Ends 2024: Ukraine's 2025 figure is not reliable",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people living in cities and towns. In 1960, Russia led with about sixty five million, ahead of Germany and the United Kingdom. Brazil was fourth, with about thirty two million."
+        },
+        {
+          "year": null,
+          "text": "Each country defines urban in its own way. Four of the top twelve were Latin American: Brazil, Mexico, Argentina and Colombia."
+        },
+        {
+          "year": 1966,
+          "text": "Brazil passed the United Kingdom in 1966, and Germany in 1975."
+        },
+        {
+          "year": 1975,
+          "text": "Mexico passed Italy in 1975, France in 1977 and the United Kingdom in 1980."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, Brazil passed Russia for first place, with about one hundred and nine million city dwellers."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Argentina passed Spain, and Colombia passed Poland."
+        },
+        {
+          "year": 1995,
+          "text": "Mexico passed Germany in 1995, for third place."
+        },
+        {
+          "year": 2005,
+          "text": "Venezuela joined the top twelve in 2005, the fifth Latin American country there. Since then, the split has been seven European and five Latin American."
+        },
+        {
+          "year": 2017,
+          "text": "Colombia passed Spain in 2017, and Argentina passed Italy in 2020."
+        },
+        {
+          "year": 2023,
+          "text": "Peru, which replaced Venezuela in 2019, passed Ukraine in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brazil leads with about one hundred and eighty six million city dwellers, ahead of Russia at about one hundred and eight million and Mexico at about one hundred and four million."
+        },
+        {
+          "year": null,
+          "text": "Brazil, Mexico and Colombia each have more than five times as many city dwellers as in 1960. Germany has about a quarter more."
+        },
+        {
+          "year": null,
+          "text": "Latin America's cities and towns now hold about five hundred and forty million people, almost as many as Europe's five hundred and fifty. In 1960, Europe had more than three times as many."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Latin America: Mobile Phones, 1990 to 2022",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2022,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Counts subscriptions, not people. Ends 2022: later years miss many countries",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, mobile phone subscriptions. In 1990, the United Kingdom led with about one point one million, ahead of Sweden. Mexico, twelfth, was the only Latin American country in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "These are subscriptions, not people, and many people have more than one."
+        },
+        {
+          "year": 1994,
+          "text": "Brazil joined in 1994, at about five hundred and seventy thousand."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Italy took first place, and Argentina joined the top twelve. Three of the twelve were now Latin American."
+        },
+        {
+          "year": 2000,
+          "text": "Germany took first place in 2000, with about forty eight million."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Russia passed Germany for first place, at about seventy four million. Brazil passed Italy and the United Kingdom for third."
+        },
+        {
+          "year": 2005,
+          "text": "Brazil passed Germany in 2005 for second place. Colombia joined that year, and since then, Latin America has had four of the top twelve."
+        },
+        {
+          "year": 2010,
+          "text": "Mexico passed Germany in 2010."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Brazil passed Russia for first place, with about two hundred and thirty four million subscriptions, more than its population."
+        },
+        {
+          "year": 2014,
+          "text": "Brazil's count peaked in 2014, at about two hundred and eighty one million."
+        },
+        {
+          "year": 2017,
+          "text": "As Brazil's count fell, Russia took first place back in 2017."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Russia leads with about two hundred and forty five million, ahead of Brazil at about two hundred and thirteen million and Mexico at about one hundred and thirty six million."
+        },
+        {
+          "year": null,
+          "text": "Colombia is sixth, with about eighty one million, ahead of Italy and France."
+        },
+        {
+          "year": null,
+          "text": "Latin America's subscriptions are now about three quarters of Europe's. In 1995, they were about one sixth."
+        },
+        {
+          "year": null,
+          "text": "In all four races, Latin America gained ground. Its emissions rose as Europe's fell, its exports went from a twelfth of Europe's to a seventh, and its cities have nearly caught up."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Europe vs Latin America: CO2 Emissions, Exports, Cities and Mobile Phones, 1960 to 2024",
+    "description": "European and Latin American countries in the same race: the biggest CO2 emitters and the biggest exporters since 1970, the biggest city populations since 1960 and the most mobile phone subscriptions since 1990, and how Brazil and Mexico gained on Europe.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD) urban population (SP.URB.TOTL, from UN estimates, each country's own definition of urban) and mobile cellular subscriptions (IT.CEL.SETS, from the ITU). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Latin America means the World Bank's Latin America and Caribbean region. Emissions of Russia, Ukraine and other former Soviet states before 1992 cover their present territory; there is no emissions data for Serbia. Exports are not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1994; Venezuela (no data 1991 to 2011) and Cuba (official exchange rate) are left out, and many small Caribbean economies have no export data. The city race ends in 2024 because Ukraine's 2025 figure is not reliable. Mobile subscriptions count lines, not people, and the race ends in 2022 because later years miss many countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe vs Latin America",
+      "CO2 emissions by country",
+      "biggest CO2 emitters",
+      "Brazil vs Mexico",
+      "biggest exporters",
+      "Mexico exports",
+      "urban population",
+      "mobile phone subscriptions",
+      "Brazil vs Russia",
+      "bar chart race"
+    ]
+  }
+}

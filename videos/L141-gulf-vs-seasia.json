@@ -1,0 +1,451 @@
+{
+  "slug": "L141-gulf-vs-seasia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-09-01T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs Southeast Asia: Biggest Economies, 1970 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1970 (UAE, Qatar, Bahrain). Vietnam from 1989, Laos from 1988",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the Gulf against Southeast Asia in one race: economies, wealth, people and lifespans. First, the economies. In 1970, Indonesia led at about nine billion dollars, ahead of the Philippines and Thailand."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia was fourth. Six of the top twelve were from the Gulf and six from Southeast Asia."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, as oil prices jumped, Saudi Arabia's economy tripled to about forty five billion dollars, and it passed Indonesia for first place."
+        },
+        {
+          "year": 1979,
+          "text": "From 1979 to 1982, the six Gulf economies together were bigger than all the Southeast Asian ones on this chart, with data at the time."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Saudi Arabia's economy was about one hundred and sixty five billion dollars, more than twice Indonesia's. The UAE was third."
+        },
+        {
+          "year": 1986,
+          "text": "As oil prices fell, Saudi Arabia shrank to about eighty seven billion dollars by 1986, and Thailand and the Philippines passed the UAE."
+        },
+        {
+          "year": 1989,
+          "text": "Vietnam appears in 1989, in eleventh place, at about six billion dollars. Its earlier figures are left out, as they are not comparable."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Indonesia passed Saudi Arabia for first place. Thailand passed Saudi Arabia in 1994."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, in the Asian financial crisis, Indonesia's economy fell from about two hundred and sixteen billion dollars to ninety five billion, and Saudi Arabia led again."
+        },
+        {
+          "year": 2002,
+          "text": "Then the two traded first place: Indonesia led in 2002, Saudi Arabia in 2004, Indonesia in 2007 and Saudi Arabia in 2008, each time by less than twenty billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Indonesia took first place back, and it has led every year since."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, the UAE passed Thailand for third place, at about four hundred and twenty five billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "From 2020, the middle of the table kept changing: Singapore, Thailand, the UAE, Vietnam, the Philippines and Malaysia passed one another almost every year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia came within about eighty billion dollars of Indonesia, at about one point two four trillion."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia leads at about one point four five trillion dollars, ahead of Saudi Arabia at about one point two seven trillion. The UAE is third, just ahead of Singapore."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve are Southeast Asian and five are from the Gulf. Together, Southeast Asia's economies are about one and three quarter times the Gulf's."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Southeast Asia: Richest Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts 1970 (UAE, Qatar, Bahrain). Vietnam from 1989, Laos from 1988",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Next, wealth per person. In 1970, Kuwait led at about three thousand five hundred dollars per person, ahead of Qatar and the UAE."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf countries held six of the top eight places. Brunei and Singapore were the richest in Southeast Asia, at about one thousand three hundred and nine hundred dollars."
+        },
+        {
+          "year": 1973,
+          "text": "The UAE took first place in 1973. In 1974, as oil prices jumped, its figure more than doubled, to about twenty four thousand dollars."
+        },
+        {
+          "year": 1974,
+          "text": "Brunei, also an oil producer, jumped from sixth to second place that year."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Brunei passed the UAE for first place, at about fifty eight thousand dollars per person. No one on this chart reached that again until 2006."
+        },
+        {
+          "year": 1986,
+          "text": "When oil prices fell in 1986, Brunei's figure dropped to about eighteen thousand five hundred dollars, and the UAE led again."
+        },
+        {
+          "year": 1989,
+          "text": "Singapore kept climbing. It passed Saudi Arabia in 1989, Kuwait in 1990 and Qatar in 1993."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Singapore passed Brunei for second place, behind only the UAE."
+        },
+        {
+          "year": 2002,
+          "text": "Qatar took first place in 2002."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Singapore passed Kuwait, the UAE and Brunei for second place."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Qatar peaked at about one hundred and two thousand dollars per person, the highest figure in this race."
+        },
+        {
+          "year": 2016,
+          "text": "As oil prices fell, Qatar dropped to about fifty eight thousand dollars by 2016, just ahead of Singapore."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Singapore passed Qatar for first place, the first Southeast Asian leader since Brunei in 1985."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore leads at about ninety nine thousand dollars per person, ahead of Qatar at about seventy five thousand and the UAE at about fifty three thousand."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf countries still hold six of the top eight places, as in 1970. Vietnam passed Indonesia this year, by six dollars, at about five thousand and seventy."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Southeast Asia: Most Populated, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "drop": [
+        [
+          "QAT",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Everyone living in each country, including foreign residents. Qatar's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, people. In 1960, Indonesia led with about eighty eight million, ahead of Vietnam at about thirty two and a half million and the Philippines at about twenty eight million."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia, eighth with about two and a half million, and Oman were the only Gulf countries in the top twelve. All six Gulf countries together had under four million people."
+        },
+        {
+          "year": 1965,
+          "text": "Kuwait joined the top twelve in 1965, and passed Oman two years later."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978, as Cambodia's population fell, Saudi Arabia passed it for seventh place."
+        },
+        {
+          "year": 1980,
+          "text": "The UAE joined the top twelve in 1980, at about one million people, up from about one hundred and thirty thousand in 1960."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the Philippines passed Vietnam for second place."
+        },
+        {
+          "year": 2003,
+          "text": "The UAE passed Singapore in 2003, and Laos in 2008."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia passed Malaysia for sixth place, with about thirty seven million people."
+        },
+        {
+          "year": null,
+          "text": "Indonesia leads with about two hundred and eighty six million, ahead of the Philippines at about one hundred and seventeen million and Vietnam at about one hundred and two million."
+        },
+        {
+          "year": null,
+          "text": "The UAE now has about eleven and a half million people, almost ninety times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "In 2024, the six Gulf countries had about sixty one million people, about seventeen times as many as in 1960. Southeast Asia grew about three and a quarter times, to about seven hundred million."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve are Southeast Asian, as in every year since 1965."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Southeast Asia: Longest Lives, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN), from UN estimates. Regional averages weighted by population",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, how long people live. In 1960, Singapore led at about sixty five and a half years, ahead of Kuwait and the Philippines at about fifty nine."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf countries on this chart averaged about forty five and a half years, and the Southeast Asian ones about fifty and a half."
+        },
+        {
+          "year": 1970,
+          "text": "By 1970, the Gulf average had passed Southeast Asia's, and it has stayed ahead every year since."
+        },
+        {
+          "year": 1988,
+          "text": "Kuwait passed Singapore for first place in 1988, and the two traded the lead until 1994."
+        },
+        {
+          "year": 1997,
+          "text": "The UAE climbed fast in the late 1990s, passing Oman, Malaysia, Brunei and Bahrain, and then Kuwait and Qatar in 2000."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, the UAE passed Singapore for first place, at about seventy eight point seven years."
+        },
+        {
+          "year": 2004,
+          "text": "Saudi Arabia passed Malaysia in 2004 and Brunei in 2006."
+        },
+        {
+          "year": 2012,
+          "text": "Singapore took first place back in 2012."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, the top seven were Singapore and the six Gulf countries."
+        },
+        {
+          "year": 2021,
+          "text": "During the pandemic, from 2019 to 2021, both regional averages fell by about two years. In 2021, Thailand passed Saudi Arabia and Oman, and Cambodia joined the top twelve."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Kuwait passed Singapore for first place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Kuwait leads at about eighty four and a half years, ahead of Singapore and the UAE at about eighty three."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is now about eighty and a half years, and Southeast Asia's about seventy two. In 1960, the Gulf was about five years behind."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia leads in economies and in people. The Gulf leads in long lives and holds most of the top places in wealth per person, but Singapore now leads that race, and Saudi Arabia is close behind Indonesia."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs Southeast Asia: Economies, Wealth, Population and Life Expectancy, 1960 to 2025",
+    "description": "The six Gulf countries and eleven Southeast Asian countries in the same race: the biggest economies and the richest per person since 1970, and the most populated and the longest lives since 1960. Saudi Arabia and Indonesia trade first place, and Singapore overtakes Qatar.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), GDP per person (NY.GDP.PCAP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN, from UN estimates). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. GDP is not adjusted for inflation, so oil prices and currency changes move the bars. The economic races start in 1970, the first year with data for the UAE, Qatar and Bahrain. Vietnam's figures before 1989 and Laos's for 1984 to 1987 are left out because they are not comparable. Population counts everyone living in each country, including foreign residents; Qatar's 2025 figure is left out. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Gulf vs Southeast Asia",
+      "Saudi Arabia vs Indonesia",
+      "biggest economies",
+      "richest countries per person",
+      "Singapore vs Qatar",
+      "GDP per capita",
+      "Southeast Asia population",
+      "UAE population growth",
+      "life expectancy Gulf",
+      "bar chart race"
+    ]
+  }
+}

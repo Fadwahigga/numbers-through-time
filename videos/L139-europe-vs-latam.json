@@ -1,0 +1,787 @@
+{
+  "slug": "L139-europe-vs-latam",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-08-18T14:00:00Z",
+  "segments": [
+    {
+      "title": "Europe vs Latin America: Biggest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "ARG",
+          1960
+        ],
+        [
+          "ARG",
+          1961
+        ],
+        [
+          "ARG",
+          1962
+        ],
+        [
+          "ARG",
+          1963
+        ],
+        [
+          "ARG",
+          1964
+        ],
+        [
+          "ARG",
+          1965
+        ],
+        [
+          "ARG",
+          1966
+        ],
+        [
+          "ARG",
+          1967
+        ],
+        [
+          "ARG",
+          1968
+        ],
+        [
+          "ARG",
+          1969
+        ],
+        [
+          "ARG",
+          1970
+        ],
+        [
+          "ARG",
+          1971
+        ],
+        [
+          "ARG",
+          1972
+        ],
+        [
+          "ARG",
+          1973
+        ],
+        [
+          "ARG",
+          1974
+        ],
+        [
+          "ARG",
+          1975
+        ],
+        [
+          "ARG",
+          1976
+        ],
+        [
+          "ARG",
+          1977
+        ],
+        [
+          "ARG",
+          1978
+        ],
+        [
+          "ARG",
+          1979
+        ],
+        [
+          "ARG",
+          1980
+        ],
+        [
+          "ARG",
+          1981
+        ],
+        [
+          "ARG",
+          1982
+        ],
+        [
+          "ARG",
+          1983
+        ],
+        [
+          "ARG",
+          1984
+        ],
+        [
+          "ARG",
+          1985
+        ],
+        [
+          "ARG",
+          1986
+        ],
+        [
+          "ARG",
+          1987
+        ],
+        [
+          "ARG",
+          1988
+        ],
+        [
+          "ARG",
+          1989
+        ],
+        [
+          "ARG",
+          1990
+        ],
+        [
+          "VEN",
+          2016
+        ],
+        [
+          "VEN",
+          2017
+        ],
+        [
+          "VEN",
+          2018
+        ],
+        [
+          "VEN",
+          2019
+        ],
+        [
+          "VEN",
+          2020
+        ],
+        [
+          "VEN",
+          2021
+        ],
+        [
+          "VEN",
+          2022
+        ],
+        [
+          "VEN",
+          2023
+        ],
+        [
+          "VEN",
+          2024
+        ],
+        [
+          "VEN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Russia from 1988, Argentina from 1991, Venezuela to 2015. Cuba left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Europe against Latin America in one race: economies, people, reserves and grain. First, the economies. In 1960, Germany led at about eighty five billion dollars, ahead of the United Kingdom and France."
+        },
+        {
+          "year": null,
+          "text": "Brazil was fifth, Mexico eighth and Venezuela twelfth: three Latin American economies in the top twelve, against nine European ones."
+        },
+        {
+          "year": 1964,
+          "text": "In 1964, Denmark pushed Venezuela out of the top twelve. For almost thirty years, only Brazil and Mexico kept Latin America on the chart."
+        },
+        {
+          "year": 1968,
+          "text": "Brazil held fifth place for most of the years from 1968 to 1986, right behind Germany, France, the United Kingdom and Italy."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Mexico passed Brazil and Spain for fifth place, at about two hundred and sixty four billion dollars."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, the year of its debt crisis, Mexico's economy fell to about one hundred and eighty five billion dollars, and it dropped to seventh."
+        },
+        {
+          "year": 1988,
+          "text": "Russia appears in 1988, in fifth place, at about five hundred and fifty five billion dollars. There is no data for the Soviet Union before that."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Mexico passed Spain, Russia and the Netherlands for fifth place, and Argentina joined the top twelve. Latin America had three again."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, after the peso crisis, Mexico fell to ninth, while Brazil rose to fifth at about seven hundred and seventy billion dollars."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Mexico was fifth again, at about seven hundred and forty billion dollars, ahead of Brazil and Spain."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, in Argentina's economic crisis, its economy fell from about two hundred and seventy billion dollars to under one hundred billion, and it left the top twelve."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Brazil passed Italy for fourth place, at about two point two trillion dollars, the highest place any Latin American economy has reached in this race."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the two regions were at their closest: all of Europe's economies together were about three and a half times the size of Latin America's."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as Brazil's currency fell, its economy shrank in dollars from about two point five trillion to one point eight, and Italy passed it again."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Mexico passed Spain for seventh place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany leads at about five point one trillion dollars, as it has every year since 1960. Brazil is sixth, at about two point three trillion, and Mexico eighth, after Spain passed it back."
+        },
+        {
+          "year": null,
+          "text": "Ten of the top twelve are European and two Latin American, the same split as in 1970. Europe's economies together are about four times the size of Latin America's."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Latin America: Most Populated, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Ends 2024: Ukraine's 2025 figure is not reliable",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Russia led at about one hundred and twenty million, ahead of Germany at about seventy three million and Brazil at about seventy two."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were European. Only Brazil, Mexico and Argentina came from Latin America."
+        },
+        {
+          "year": 1961,
+          "text": "Brazil passed Germany in 1961, for second place."
+        },
+        {
+          "year": 1969,
+          "text": "In 1969, Colombia pushed Romania out of the top twelve. Since then, the split has been eight European countries and four Latin American ones every year."
+        },
+        {
+          "year": 1972,
+          "text": "Mexico passed France in 1972, Italy in 1973 and the United Kingdom in 1974."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Mexico passed Germany for third place."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Brazil passed Russia for first place, at about one hundred and forty nine million people."
+        },
+        {
+          "year": 1992,
+          "text": "Russia's population peaked in 1992, at about one hundred and forty eight and a half million. By 2024, it was about five million lower."
+        },
+        {
+          "year": 1993,
+          "text": "Ukraine peaked in 1993, at about fifty two million. In 2024, it is at about thirty eight million."
+        },
+        {
+          "year": 2000,
+          "text": "Colombia passed Poland in 2000, and Argentina did in 2003."
+        },
+        {
+          "year": 2013,
+          "text": "Colombia passed Ukraine in 2013 and Spain in 2014, rising to eighth place."
+        },
+        {
+          "year": 2019,
+          "text": "Argentina passed Ukraine in 2019."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the United Kingdom passed France for fifth place, at about sixty nine million."
+        },
+        {
+          "year": null,
+          "text": "Brazil leads with about two hundred and twelve million people. Mexico, third, has about one hundred and thirty one million, more than three and a half times its 1960 population."
+        },
+        {
+          "year": null,
+          "text": "Latin America's forty two countries now have about six hundred and sixty million people, close to the seven hundred and thirty million in Europe's thirty three. In 1960, Europe had almost three times as many."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Latin America: Biggest Reserves, 1993 to 2024",
+      "subtitle": "Foreign currency and gold reserves, US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1993,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Not adjusted for inflation. Starts 1993, Russia's first year. No Venezuela data after 2017",
+      "lines": [
+        {
+          "year": 1993,
+          "text": "Next, reserves: the foreign currency and gold that central banks hold. In 1993, Germany led at about one hundred and fifteen billion dollars, ahead of Switzerland and France."
+        },
+        {
+          "year": null,
+          "text": "Brazil was eighth and Mexico ninth, the only Latin American countries in the top twelve."
+        },
+        {
+          "year": 1995,
+          "text": "By 1995, Brazil had climbed to fifth place, at about fifty two billion dollars."
+        },
+        {
+          "year": 2004,
+          "text": "Russia's reserves grew fast in the 2000s. In 2004, it passed Germany for first place, at about one hundred and twenty six billion dollars."
+        },
+        {
+          "year": 2006,
+          "text": "Brazil passed Mexico, Italy, Switzerland and the United Kingdom in 2006, and Germany and France in 2007, rising to second place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Latin America had four countries in the top twelve: Brazil, Mexico, Argentina and Venezuela. Europe had eight."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009, Switzerland's reserves soared, as its central bank bought foreign currency to hold down the franc. They doubled to about two hundred and seventy billion dollars in 2010."
+        },
+        {
+          "year": 2012,
+          "text": "Switzerland passed Brazil in 2012, and Russia in 2013 for first place, at about five hundred and thirty six billion dollars."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Mexico passed Germany for fourth place, at about one hundred and ninety six billion dollars. Brazil was third, as it was every year from 2012 to 2023."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Switzerland's reserves passed one trillion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Switzerland leads at about nine hundred and ten billion dollars, ahead of Russia at about six hundred and ten billion. Germany passed Brazil for third place."
+        },
+        {
+          "year": null,
+          "text": "Brazil and Mexico are again the only Latin American countries in the top twelve. Latin America's reserves together are about nine hundred billion dollars, less than a quarter of Europe's."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Latin America: Grain Harvests, 1992 to 2024",
+      "subtitle": "Cereal production, tonnes per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1992,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHS",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHE",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "CZE",
+        "DEU",
+        "DMA",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "NLD",
+        "NOR",
+        "PAN",
+        "PER",
+        "POL",
+        "PRI",
+        "PRT",
+        "PRY",
+        "ROU",
+        "RUS",
+        "SLV",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SXM",
+        "TCA",
+        "TTO",
+        "UKR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from the FAO. Starts 1992: no Soviet Union series. No 2024 figure for Nicaragua",
+      "lines": [
+        {
+          "year": 1992,
+          "text": "Last, grain: wheat, corn, rice and other cereals, in tonnes harvested each year. In 1992, Russia led at about one hundred and four million tonnes, ahead of France and Brazil."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1992, as there is no Soviet Union series. Brazil, Mexico and Argentina were the only Latin American countries in the top twelve, and they still are."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Russia's harvest fell to about forty seven million tonnes, and France took first place."
+        },
+        {
+          "year": 2001,
+          "text": "Russia took first place back in 2001."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Brazil passed Russia and France, at about sixty seven million tonnes, the first Latin American country to lead. Russia took it back the next year."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Brazil passed France for second place, and Argentina passed Germany."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Russia's harvest dropped to about sixty million tonnes, and Brazil led again."
+        },
+        {
+          "year": 2011,
+          "text": "From 2011 to 2016, Russia and Brazil traded first place five times."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Argentina passed Ukraine and France for third place, at about sixty eight million tonnes. It has been third every year since."
+        },
+        {
+          "year": 2019,
+          "text": "Brazil led again in 2019, and Russia from 2020 to 2022."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Russia harvested about one hundred and fifty three million tonnes, the most on this chart until then."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Brazil passed it with about one hundred and fifty six million tonnes, the biggest harvest in this race."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brazil leads at about one hundred and thirty nine million tonnes, ahead of Russia at about one hundred and twenty million. Argentina is third, at about eighty six million."
+        },
+        {
+          "year": null,
+          "text": "Since 1992, Latin America's grain harvest has grown about two and a half times, to about three hundred million tonnes. For the same European countries, it grew by about a sixth."
+        },
+        {
+          "year": null,
+          "text": "Germany has led in economies every year since 1960, and Switzerland leads in reserves. But Brazil now leads in people and in grain, and Latin America has closed part of the gap with Europe in all four races."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Europe vs Latin America: Biggest Economies, Populations, Reserves and Grain, 1960 to 2025",
+    "description": "European and Latin American countries in the same race: the biggest economies since 1960, the most populated countries, the biggest foreign reserves since 1993 and the biggest grain harvests since 1992, and where Brazil and Mexico caught up with Europe.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), total reserves including gold (FI.RES.TOTL.CD) and cereal production in tonnes (AG.PRD.CREL.MT, from the FAO). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Latin America means the World Bank's Latin America and Caribbean region, 42 countries and territories. GDP is not adjusted for inflation, so currency changes move the bars. There is no data for the Soviet Union, so Russia appears from 1988 in GDP, the reserves race starts in 1993 and the grain race in 1992. There is no Venezuela reserves data after 2017. Argentina's GDP before 1991 and Venezuela's after 2015 are left out because of exchange rate distortions, and Cuba is left out of GDP (official exchange rate). The population race ends in 2024 because Ukraine's 2025 figure is not reliable.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe vs Latin America",
+      "biggest economies",
+      "Brazil vs Germany economy",
+      "Mexico economy history",
+      "most populated countries",
+      "Brazil population",
+      "grain production by country",
+      "Brazil vs Russia grain",
+      "foreign exchange reserves",
+      "bar chart race",
+      "GDP 1960 to 2025"
+    ]
+  }
+}

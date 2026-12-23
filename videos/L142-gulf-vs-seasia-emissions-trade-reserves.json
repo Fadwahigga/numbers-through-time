@@ -1,0 +1,375 @@
+{
+  "slug": "L142-gulf-vs-seasia-emissions-trade-reserves",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-09-08T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs Southeast Asia: Biggest CO2 Emitters, 1980 to 2024",
+      "subtitle": "CO2 from fuels and industry, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1980,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Starts 1980: Oman's 1970s figures look inconsistent",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "This is the Gulf against Southeast Asia again: emissions, exports, reserves and air travel. First, carbon dioxide from fuels and industry. In 1980, Saudi Arabia led at about one hundred and ninety three million tonnes."
+        },
+        {
+          "year": null,
+          "text": "That was more than twice Indonesia's. Six of the top twelve were from each region, and the six Gulf countries together emitted more than all eleven Southeast Asian ones."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, Southeast Asia's total passed the Gulf's, and it has stayed ahead every year since."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Kuwait's emissions fell by about half, from about sixty six million tonnes to thirty two million, and Malaysia, the UAE and the Philippines passed it."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Indonesia passed Saudi Arabia for first place, at about two hundred and thirty nine million tonnes."
+        },
+        {
+          "year": 1997,
+          "text": "Vietnam passed Singapore and Kuwait in 1997, and the Philippines in 2002."
+        },
+        {
+          "year": 2005,
+          "text": "Qatar passed Singapore in 2005."
+        },
+        {
+          "year": 2008,
+          "text": "Saudi Arabia took first place back in 2008, at about four hundred and twenty million tonnes."
+        },
+        {
+          "year": 2012,
+          "text": "Qatar passed Kuwait and the Philippines in 2012."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam passed the UAE in 2016."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Indonesia passed Saudi Arabia again for first place, and Vietnam passed Thailand and Malaysia for third."
+        },
+        {
+          "year": 2023,
+          "text": "Malaysia passed Thailand in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Indonesia leads at about eight hundred and twelve million tonnes, ahead of Saudi Arabia at about six hundred and fifty three million. Vietnam is third, at about four hundred and thirty one million."
+        },
+        {
+          "year": null,
+          "text": "Vietnam's emissions are about twenty six times what they were in 1980."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia now emits about two point one billion tonnes, about one and three quarter times the Gulf's one point two billion. In 1980, the Gulf emitted more."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Southeast Asia: Biggest Exporters, 2001 to 2022",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2022,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "exclude": [
+        "LAO"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 2001 (UAE) to 2022 (Qatar). No data for Myanmar; Laos left out",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "Next, exports of goods and services. In 2001, Singapore led at about one hundred and sixty four billion dollars, ahead of Malaysia and Thailand. Saudi Arabia was fourth."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 2001, the first year with figures for the UAE, and ends in 2022, the last year with figures for Qatar."
+        },
+        {
+          "year": 2003,
+          "text": "As oil prices rose, Saudi Arabia passed Thailand in 2003, and Malaysia in 2005 for second place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, the UAE passed Malaysia for third place. The six Gulf countries together exported about two thirds as much as Southeast Asia."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, as oil prices fell, Gulf exports dropped by about thirty percent, and Vietnam passed Kuwait and Qatar."
+        },
+        {
+          "year": 2011,
+          "text": "Qatar and Kuwait passed Vietnam in 2011."
+        },
+        {
+          "year": 2012,
+          "text": "By 2012, the Gulf's exports together reached about three quarters of Southeast Asia's, the closest the two regions came in this race."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, the UAE passed Saudi Arabia for second place."
+        },
+        {
+          "year": 2015,
+          "text": "As oil prices fell again, Thailand passed Saudi Arabia in 2015, and Malaysia passed it in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam passed Indonesia in 2016, and Malaysia in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Vietnam passed Thailand and Saudi Arabia for third place, at about two hundred and ninety two billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia passed Vietnam and Thailand for third place, at about four hundred and forty six billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Singapore has led every year, and it is now at about nine hundred and fifty billion dollars. The UAE is second, at about five hundred and eighty billion."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia exports about one and three quarter times as much as the Gulf, down from more than two and a half times in 2001."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Southeast Asia: Biggest Reserves, 2005 to 2024",
+      "subtitle": "Foreign currency and gold reserves, US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "exclude": [
+        "MMR"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Central banks only. Starts 2005 (Saudi series break). Myanmar left out: data ends 2023",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "Next, reserves: the foreign currency and gold that central banks hold. In 2005, Saudi Arabia led at about one hundred and fifty seven billion dollars, ahead of Singapore and Malaysia."
+        },
+        {
+          "year": null,
+          "text": "These count central banks only, not the large investment funds that many Gulf governments own. The race starts in 2005, as earlier Saudi figures use a narrower basis."
+        },
+        {
+          "year": 2007,
+          "text": "The UAE passed Indonesia in 2007, and Vietnam passed Kuwait."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, Saudi Arabia's reserves had almost tripled, to about four hundred and fifty one billion dollars, and the six Gulf countries together held more than the Southeast Asian ones."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Southeast Asia moved ahead again."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013 to 2015, the Gulf was ahead once more. Saudi Arabia's reserves peaked in 2014, at about seven hundred and forty four billion dollars."
+        },
+        {
+          "year": 2015,
+          "text": "Cambodia joined the top twelve in 2015, and since then, seven of the twelve have been Southeast Asian."
+        },
+        {
+          "year": 2016,
+          "text": "As oil prices stayed low, Saudi Arabia's reserves fell to about five hundred and forty seven billion dollars by 2016, and Southeast Asia moved ahead for good."
+        },
+        {
+          "year": 2019,
+          "text": "The UAE passed Malaysia in 2019, and Cambodia passed Oman."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Singapore's reserves jumped to about three hundred and seventy billion dollars, and the Philippines passed Malaysia and the UAE."
+        },
+        {
+          "year": 2022,
+          "text": "The UAE passed Indonesia in 2022, and in 2024 it passed Thailand for third place, by about one billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Saudi Arabia still leads, at about four hundred and sixty four billion dollars, ahead of Singapore at about three hundred and eighty four billion."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia's reserves together are about one point one trillion dollars, about a third more than the Gulf's eight hundred and thirty billion."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Southeast Asia: Air Passengers, 2010 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 2010,
+      "last_year": 2023,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "IDN",
+        "KHM",
+        "KWT",
+        "LAO",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Counted by airline's home country. Starts 2010: counts jump that year. No data for Timor-Leste",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Last, air passengers, counted by the country where each airline is based. In 2010, Indonesia led with about fifty nine million, ahead of the UAE at about forty five million."
+        },
+        {
+          "year": null,
+          "text": "The race starts in 2010, as several countries' counts jump that year. Six of the top twelve were from each region."
+        },
+        {
+          "year": 2013,
+          "text": "Saudi Arabia passed the Philippines in 2013, and Vietnam passed Qatar."
+        },
+        {
+          "year": 2015,
+          "text": "Thailand passed Malaysia in 2015 for third place."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam passed Singapore and Saudi Arabia in 2016, and the Philippines in 2017."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, the UAE passed Indonesia for first place, with about ninety four million passengers."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, passengers on this chart fell by about two thirds. The UAE's fell by almost three quarters, to about twenty six million, and Indonesia led again."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, the Gulf's airlines carried slightly more passengers than Southeast Asia's, about seventy nine million against seventy seven million. Saudi Arabia rose to second place."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the UAE took first place again, with about sixty eight million passengers."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Indonesia passed it back, with about ninety seven million, against about ninety one million for the UAE."
+        },
+        {
+          "year": null,
+          "text": "Vietnam is third, with about fifty five million, almost four times its count in 2010."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia's airlines now carry about seventy percent more passengers than the Gulf's, but the UAE alone carries almost as many as Indonesia, with less than a twentieth of its people."
+        },
+        {
+          "year": null,
+          "text": "In all four races, Southeast Asia's countries together are ahead. But the Gulf, with less than a tenth of the people, still holds first place in reserves and comes close in the air."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs Southeast Asia: CO2 Emissions, Exports, Reserves and Air Passengers, 1980 to 2024",
+    "description": "The six Gulf countries and eleven Southeast Asian countries in the same race: the biggest CO2 emitters since 1980, the biggest exporters from 2001 to 2022, the biggest reserves since 2005 and the most air passengers since 2010. Saudi Arabia and Indonesia trade first place, Singapore leads every year in exports, and the UAE races Indonesia in the air.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), total reserves including gold (FI.RES.TOTL.CD) and air passengers carried (IS.AIR.PSGR). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Emissions start in 1980 because Oman's 1970s figures look inconsistent. Exports are not adjusted for inflation and run from 2001, the first year with UAE data, to 2022, the last year with Qatar data; there is no export data for Myanmar, and Laos is left out because its series ends in 2016. Reserves count central banks only, not sovereign wealth funds; they start in 2005 because earlier Saudi figures use a narrower basis, and Myanmar is left out because its data ends in 2023. Air passengers are counted by the country where each airline is registered; the race starts in 2010 because several counts jump that year, and there is no data for Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Gulf vs Southeast Asia",
+      "Saudi Arabia vs Indonesia",
+      "CO2 emissions by country",
+      "biggest exporters",
+      "Singapore exports",
+      "foreign exchange reserves",
+      "Saudi Arabia reserves",
+      "air passengers by country",
+      "UAE vs Indonesia",
+      "bar chart race"
+    ]
+  }
+}
