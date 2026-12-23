@@ -1,0 +1,413 @@
+{
+  "slug": "L037-gulf-in-data",
+  "format": "long",
+  "top_n": 6,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Gulf's Biggest Exporters, 2001 to 2022",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2022,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Starts 2001: no UAE data before; ends 2022: no Qatar data after",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "This is the Gulf in data: five races across Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, from exports and factories to cities, mobile phones and workforces."
+        },
+        {
+          "year": 2002,
+          "text": "First, exports. In 2001, these six countries sold about one hundred and seventy billion dollars of goods and services abroad, and Saudi Arabia's share was more than two fifths."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Qatar passed Oman for fourth place."
+        },
+        {
+          "year": 2005,
+          "text": "From 2001 to 2008, as oil prices climbed, the six countries' exports grew more than four and a half times, to about eight hundred billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "Then, in 2009, the total fell by about thirty percent. That year, Saudi Arabia and the UAE ended less than one hundred million dollars apart."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Qatar passed Kuwait for third place, as its gas exports grew. By 2012, it sold more than twelve times as much as in 2001."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, the six countries together sold more than one trillion dollars abroad for the first time."
+        },
+        {
+          "year": 2012,
+          "text": "Saudi exports reached about four hundred billion dollars in 2012, a level they did not reach again for ten years."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013 to 2016, as oil prices fell, Kuwait's exports dropped by more than half."
+        },
+        {
+          "year": 2015,
+          "text": "The UAE's held up far better. By 2016, it sold about three hundred and sixty billion dollars abroad, and Saudi Arabia about two hundred billion."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Saudi exports fell to about one hundred and eighty three billion dollars, their lowest since 2004."
+        },
+        {
+          "year": 2021,
+          "text": "Then prices rose again. In 2022, five of the six set new records. Only Kuwait stayed below its 2012 high."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the six sold about one point four trillion dollars abroad, about eight times as much as in 2001, and the UAE alone about two fifths of it."
+        },
+        {
+          "year": null,
+          "text": "Bahrain was sixth in every year of this race, but its exports still grew almost seven times."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf's Biggest Manufacturers, 1995 to 2025",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Oman from 1998, Bahrain from 2006",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Next, factories. In 1995, Saudi Arabia's manufacturing added about thirteen billion dollars a year, about twice as much as the UAE's."
+        },
+        {
+          "year": 1996,
+          "text": "Kuwait was third, and Qatar fourth, at under seven hundred million dollars. Oman and Bahrain have no figures yet."
+        },
+        {
+          "year": 1998,
+          "text": "Oman's figures begin in 1998, in fifth place. A year later, it passed Qatar."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000 and 2001, the UAE's figure reached more than three quarters of Saudi Arabia's, the closest it has come."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Qatar's figure about doubled, and it passed Oman. Two years later, it passed Kuwait for third."
+        },
+        {
+          "year": 2006,
+          "text": "Bahrain's figures begin in 2006, in sixth place."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, Qatar's figure was about twelve billion dollars, about eighteen times its 1995 level."
+        },
+        {
+          "year": 2009,
+          "text": "In the 2009 downturn, the UAE's figure fell by about fourteen percent, while Saudi Arabia's held steady."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013, Saudi Arabia's factories added more than the other five countries combined, every year."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Qatar's figure fell by almost a third."
+        },
+        {
+          "year": 2018,
+          "text": "Saudi Arabia passed one hundred billion dollars in 2018."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Kuwait's figure jumped by more than sixty percent, to within about eighty million dollars of Qatar's."
+        },
+        {
+          "year": 2023,
+          "text": "Since 2022, Qatar's figure has fallen three years in a row, while the UAE's has grown by almost thirty percent."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia's figure is more than fifteen times its 1995 level, about two thirds of everything on this chart."
+        },
+        {
+          "year": null,
+          "text": "Yet the UAE leads in exports. In 2022, it sold abroad more than thirteen times what its factories added. For Saudi Arabia, it was less than two and a half times."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf's Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL). Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now cities. In 1960, about one point three million people lived in the cities and towns of these six countries, more than half of them in Saudi Arabia."
+        },
+        {
+          "year": 1961,
+          "text": "Bahrain was third, and Qatar last, with only about twenty three thousand city dwellers in 1960."
+        },
+        {
+          "year": 1964,
+          "text": "Oman passed the UAE in 1964, and Bahrain in 1968, for third place."
+        },
+        {
+          "year": 1975,
+          "text": "In 1976, Kuwait passed one million city dwellers. Saudi Arabia's urban population had almost quadrupled since 1960."
+        },
+        {
+          "year": 1985,
+          "text": "By 1985, the cities of these six countries held more than ten million people, almost eight times as many as in 1960."
+        },
+        {
+          "year": 1990,
+          "text": "Kuwait's city population, which fell after the 1990 invasion, did not get back to its 1989 level until 2005."
+        },
+        {
+          "year": 1994,
+          "text": "Saudi Arabia passed ten million city dwellers in 1994."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Oman was the least urban country here: about seven in ten of its people lived in cities, against more than nine in ten in Kuwait and Qatar."
+        },
+        {
+          "year": 2004,
+          "text": "From 2004 to 2010, Qatar's urban population more than doubled. It passed one million in 2006."
+        },
+        {
+          "year": 2007,
+          "text": "The UAE's grew fast too, from about three point six million in 2004 to about five point seven million in 2010."
+        },
+        {
+          "year": 2011,
+          "text": "Saudi Arabia passed twenty million in 2011. By this data, its count then dipped in 2018 and 2019, and again in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Oman passed four million city dwellers, and the six countries together passed fifty million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, about fifty five million people live in the Gulf's cities, more than forty times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Qatar's grew the most, more than one hundred and twenty times, and the UAE's about one hundred times."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in the Gulf, 1990 to 2025",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, mobile phones. In 1990, these six countries had only about eighty thousand subscriptions between them, and the UAE had the most."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Kuwait drew level with the UAE, at about forty three thousand each."
+        },
+        {
+          "year": 1994,
+          "text": "Saudi Arabia hardly grew in the early 1990s. In 1995, it had about sixteen thousand subscriptions, fewer than Bahrain or Qatar."
+        },
+        {
+          "year": 1997,
+          "text": "Then the count took off. In 1997, the six countries together passed one million subscriptions."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002 alone, Saudi Arabia's count almost doubled, to about five million."
+        },
+        {
+          "year": 2005,
+          "text": "Kuwait's count fell in 2005 and 2006, by this data, and Oman passed it for third place."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, the UAE became the first country here with more subscriptions than people."
+        },
+        {
+          "year": 2009,
+          "text": "Qatar passed Bahrain for good in 2009. From 2008 to 2014, Kuwait's count grew more than five times, to about seven and a half million."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Saudi Arabia passed fifty million subscriptions, more than twice all the other countries here combined."
+        },
+        {
+          "year": 2015,
+          "text": "The six countries' total peaked in 2015, at about ninety one million, and did not pass that level again until 2023."
+        },
+        {
+          "year": 2016,
+          "text": "The UAE's count reached about twenty million in 2016, more than two for every person."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, it fell back to about eighteen million, then climbed to a new high of about twenty four million by 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the six countries have about one hundred and two million subscriptions, about one point six for every person."
+        },
+        {
+          "year": null,
+          "text": "The UAE has the most per person, about two point one, and Oman the fewest, about one point two."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Workforces in the Gulf, 1990 to 2025",
+      "subtitle": "People in the labor force",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SL.TLF.TOTL.IN). ILO modeled estimates",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, workforces: everyone working or looking for work. In 1990, these six countries had about five point nine million people in their labor force, more than half of them in Saudi Arabia."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, after the 1990 invasion, Kuwait's workforce fell by about a fifth. It got back above its 1990 level in 1993."
+        },
+        {
+          "year": 1996,
+          "text": "From 1996 to 2003, the UAE's workforce grew by more than seven percent every year, and it passed two million in 2000."
+        },
+        {
+          "year": 2002,
+          "text": "Bahrain's more than doubled from 2001 to 2010, to about seven hundred thousand."
+        },
+        {
+          "year": 2006,
+          "text": "In 2007 alone, Qatar's workforce grew by about a quarter, and in 2008 it passed one million."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, about three in four people living in Qatar were in its workforce, the highest share here. It has stayed near that level since."
+        },
+        {
+          "year": 2010,
+          "text": "Then Oman's grew by about seventy percent in three years, from about one point two million in 2010 to about two million in 2013. In 2011, it passed Qatar back."
+        },
+        {
+          "year": 2011,
+          "text": "Saudi Arabia's grew by almost a tenth a year from 2011 to 2013, and passed ten million in 2012."
+        },
+        {
+          "year": 2016,
+          "text": "Then, by these estimates, Saudi Arabia's workforce fell in 2017 and 2018, by about seven hundred and seventy thousand in all. It got back above its 2016 level in 2020."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Oman's workforce fell by almost nine percent and Kuwait's by about six, while Saudi Arabia's rose by more than seven."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Kuwait's grew by about twelve percent, its biggest rise in one year since 1992."
+        },
+        {
+          "year": 2024,
+          "text": "In 2025, Qatar's estimate fell by almost nine percent, to about two point one million, its lowest since 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the six countries have almost thirty five million people in their workforces, about six times as many as in 1990, and Saudi Arabia still has more than half."
+        },
+        {
+          "year": null,
+          "text": "The UAE's workforce grew more than seven and a half times since 1990, and Qatar's more than eight times, the most here."
+        },
+        {
+          "year": null,
+          "text": "Across these five races, Saudi Arabia ends first in four. Only in exports does the UAE lead: in 2022, with less than half Saudi Arabia's workforce, it sold about three times as much abroad per worker."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-09-04T14:00:00Z",
+  "youtube": {
+    "title": "The Gulf in Data: Exports, Factories, Cities, Mobile Phones and Workforces",
+    "description": "Five bar chart races across Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain: who sells the most abroad, who makes the most, whose cities grew fastest, who has the most mobile phones and who has the biggest workforce. Saudi Arabia ends first in four races; the UAE has led in exports since 2013.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL), mobile cellular subscriptions (IT.CEL.SETS) and labor force, total (SL.TLF.TOTL.IN). Money is in US dollars of each year, not adjusted for inflation. Exports: 2001 to 2022, as there is no UAE data before 2001 and no Qatar data after 2022. Manufacturing: Oman from 1998, Bahrain from 2006. Urban population: each country uses its own definition of urban. Mobile phones: subscriptions, not people. Workforce: modeled estimates from the International Labour Organization (ILO), counting everyone working or looking for work, including foreign workers living in each country.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Gulf in data",
+      "GCC economy",
+      "Saudi Arabia vs UAE",
+      "Gulf exports",
+      "Gulf manufacturing",
+      "Gulf urban population",
+      "mobile phones in the Gulf",
+      "Gulf workforce",
+      "Qatar",
+      "Kuwait",
+      "bar chart race"
+    ]
+  }
+}
