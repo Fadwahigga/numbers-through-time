@@ -1,0 +1,479 @@
+{
+  "slug": "L009-urban",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-02-20T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the story of the biggest urban populations, the people living in cities and towns, told in five races: the world, Asia, Africa, Europe and Latin America. In 1960, China had the most, about one hundred and thirty two million, just ahead of the United States."
+        },
+        {
+          "year": 1961,
+          "text": "A year later, the United States moved ahead. In 1960, six of the top twelve were in Europe."
+        },
+        {
+          "year": 1966,
+          "text": "Brazil's cities grew fast: it passed Britain in 1966, Germany in 1975, Japan in 1984 and Russia in 1989."
+        },
+        {
+          "year": 1976,
+          "text": "China took first place back in 1976, and it has held it ever since."
+        },
+        {
+          "year": 1979,
+          "text": "Indonesia entered the top twelve in 1979."
+        },
+        {
+          "year": 1982,
+          "text": "India passed the United States in 1982. By 2025, its cities hold almost twice as many people."
+        },
+        {
+          "year": 1985,
+          "text": "China's urban population grew from about two hundred and fifty million in 1985 to four hundred and sixty million in 2000."
+        },
+        {
+          "year": 1992,
+          "text": "Pakistan entered in 1992 and Nigeria in 1995, and by 1998 both had passed Britain."
+        },
+        {
+          "year": 2000,
+          "text": "Between 2000 and 2020, China added about four hundred and thirty million city dwellers, more than the whole urban population of the United States."
+        },
+        {
+          "year": 2004,
+          "text": "Japan passed Russia in 2004, and Indonesia passed both by 2007."
+        },
+        {
+          "year": 2013,
+          "text": "Turkey entered in 2013, and passed Germany in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "Nigeria passed Russia in 2016, and Japan in 2018."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Iran passed Germany for twelfth place. Of the six countries from Europe in the 1960 top twelve, only Russia is still in it."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's cities and towns hold about nine hundred and thirty million people, and India's about five hundred and twenty million."
+        },
+        {
+          "year": null,
+          "text": "Across all countries, about one billion people lived in cities and towns in 1960. In 2025, it is about four point seven billion."
+        },
+        {
+          "year": null,
+          "text": "About half of that growth was in Asia. Here is its race."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations in Asia, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Asia, not counting the Middle East, China had the biggest urban population in 1960, and India and Japan came next, far ahead of the rest."
+        },
+        {
+          "year": 1963,
+          "text": "Pakistan was fifth in 1960, and it has been fifth every year since."
+        },
+        {
+          "year": 1968,
+          "text": "Bangladesh joined the top twelve in 1968. Its urban population grew more than ten times from 1970 to 2025, to almost sixty million."
+        },
+        {
+          "year": 1970,
+          "text": "South Korea's more than quadrupled from 1960 to 1990, to about thirty two million."
+        },
+        {
+          "year": 1980,
+          "text": "China's cities held about one hundred and ninety million people in 1980. Over the next forty five years, that grew almost five times."
+        },
+        {
+          "year": 1990,
+          "text": "Thailand passed Myanmar in 1990, North Korea in 1995 and Vietnam in 1998."
+        },
+        {
+          "year": 1995,
+          "text": "Malaysia joined the top twelve in 1995."
+        },
+        {
+          "year": 2007,
+          "text": "Indonesia passed Japan in 2007, for third place."
+        },
+        {
+          "year": 2008,
+          "text": "Nepal entered in 2008, as North Korea dropped out."
+        },
+        {
+          "year": 2009,
+          "text": "The Philippines passed Bangladesh and South Korea in 2009."
+        },
+        {
+          "year": 2017,
+          "text": "Japan's urban population peaked in 2017, at about one hundred and sixteen million, and it is now slowly falling."
+        },
+        {
+          "year": 2019,
+          "text": "South Korea's peaked in 2019, at about forty two million, and Thailand passed it in 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India's cities and towns hold about five hundred and twenty million people, almost seven times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Africa's cities started far smaller. Here is how they grew."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations in Africa, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Africa, Egypt had the biggest urban population in 1960, about ten million, ahead of South Africa and Nigeria."
+        },
+        {
+          "year": 1968,
+          "text": "Nigeria passed South Africa in 1968, and Egypt in 1979, and it has led ever since."
+        },
+        {
+          "year": 1978,
+          "text": "Tanzania entered the top twelve in 1978."
+        },
+        {
+          "year": 1985,
+          "text": "Sudan passed Ghana in 1985, and Ethiopia in 1986."
+        },
+        {
+          "year": 1993,
+          "text": "DR Congo passed Morocco in 1994, Algeria in 2003 and South Africa in 2017."
+        },
+        {
+          "year": 1994,
+          "text": "Angola entered in 1994, and its cities grew almost five times over by 2025, to about twenty eight million."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Nigeria's cities held about fifty five million people."
+        },
+        {
+          "year": 2004,
+          "text": "Kenya entered the top twelve in 2004."
+        },
+        {
+          "year": 2012,
+          "text": "Tanzania passed Ghana in 2012, and Kenya in 2013."
+        },
+        {
+          "year": 2017,
+          "text": "Ethiopia, with about one and a half million city dwellers in 1960, passed Morocco in 2017."
+        },
+        {
+          "year": 2021,
+          "text": "Angola passed Morocco in 2021, and Tanzania did the same in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, DR Congo just passes Egypt for second place, at about fifty one million. Nigeria leads with about one hundred and fifty million, three times as many."
+        },
+        {
+          "year": null,
+          "text": "Across Africa, the number of people in cities and towns grew almost fourteen times, from about fifty two million in 1960 to about seven hundred and seventeen million."
+        },
+        {
+          "year": null,
+          "text": "Europe's story is very different. Here it is."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations in Europe, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Europe, Russia had the biggest urban population in 1960, about sixty five million, ahead of Germany and Britain."
+        },
+        {
+          "year": 1962,
+          "text": "France passed Italy in 1962."
+        },
+        {
+          "year": 1970,
+          "text": "Spain's cities kept growing, from about seventeen million in 1960 to about forty million today."
+        },
+        {
+          "year": 1990,
+          "text": "Romania's urban population peaked in 1990, and Russia's in 1991, at about one hundred and nine million."
+        },
+        {
+          "year": 1993,
+          "text": "Ukraine's peaked in 1993, at about thirty six million, and Spain passed it in 2004."
+        },
+        {
+          "year": 1997,
+          "text": "Greece entered the top twelve in 1997, and Poland's urban population peaked in 1999."
+        },
+        {
+          "year": 2002,
+          "text": "France passed Britain in 2002, and Britain took the place back in 2007."
+        },
+        {
+          "year": 2014,
+          "text": "Italy's peaked in 2014, at about forty two million."
+        },
+        {
+          "year": 2015,
+          "text": "Sweden returned to the top twelve in 2015, replacing Greece."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, after the full scale invasion, Ukraine's urban population fell by more than two million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany's is about sixty nine million, its highest yet, and Russia's is about the same as in 1990."
+        },
+        {
+          "year": null,
+          "text": "Across Europe, cities grew by only about sixty percent from 1960 to 2025."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Europe's cities held about as many people as Asia's. Today, Asia's hold four times as many."
+        },
+        {
+          "year": null,
+          "text": "Last, Latin America."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations in Latin America, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Latin America, Brazil had the biggest urban population in 1960, about thirty two million, ahead of Mexico and Argentina."
+        },
+        {
+          "year": 1965,
+          "text": "Venezuela passed Chile in 1965, and Peru did the same in 1968."
+        },
+        {
+          "year": 1970,
+          "text": "Brazil's urban population more than doubled from 1970 to 1990, to about one hundred and twelve million."
+        },
+        {
+          "year": 1971,
+          "text": "The Dominican Republic entered the top twelve in 1971, the only newcomer in sixty five years."
+        },
+        {
+          "year": 1985,
+          "text": "Uruguay's cities barely grew, and it left the top twelve in 1986."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Venezuela was fifth, ahead of Peru and Chile."
+        },
+        {
+          "year": 2002,
+          "text": "Guatemala passed the Dominican Republic and Bolivia in 2002."
+        },
+        {
+          "year": 2005,
+          "text": "Ecuador passed Cuba in 2005. Guatemala did the same in 2016, and Bolivia in 2022."
+        },
+        {
+          "year": 2016,
+          "text": "Venezuela's urban population peaked in 2016, at about twenty seven million, and Peru passed it in 2019."
+        },
+        {
+          "year": 2021,
+          "text": "Mexico's passed one hundred million in 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Colombia is almost level with Argentina, at about forty two million each. Brazil leads with about one hundred and eighty eight million, almost six times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Across five races, Africa's cities grew almost fourteen times since 1960, Asia's six and a half times, Latin America's five times, and Europe's by about sixty percent."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Biggest Urban Populations, 1960 to 2025: World, Asia, Africa, Europe and Latin America",
+    "description": "Which countries have the most people living in cities and towns? Five bar chart races of urban population from 1960 to 2025: the world, Asia, Africa, Europe and Latin America, with China's huge rise, Nigeria and DR Congo in Africa, Europe's slow growth and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Urban population (SP.URB.TOTL), based on United Nations estimates, used in all five chapters. Each country uses its own definition of urban, so the numbers are not strictly comparable between countries. Totals for regions are sums over the countries in each chapter. Asia chapter: Middle East not included. Europe chapter: Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population by country",
+      "biggest cities population",
+      "urbanization",
+      "China urban population",
+      "India urban population",
+      "Africa urbanization",
+      "Nigeria urban population",
+      "Europe urban population",
+      "Latin America cities",
+      "bar chart race"
+    ]
+  }
+}

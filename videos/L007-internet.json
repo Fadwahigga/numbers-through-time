@@ -1,0 +1,542 @@
+{
+  "slug": "L007-internet",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-02-06T14:00:00Z",
+  "segments": [
+    {
+      "title": "Who Got Online First, 1995 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2024,
+      "min_population": 20000000,
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Countries with more than 20 million people. No data for Australia 2002 to 2004",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is the story of who got online first, told in five races: the world, Asia, Africa, Europe and Latin America. In 1995, among countries with more than twenty million people, the United States led, but fewer than one in ten Americans used the internet."
+        },
+        {
+          "year": 1996,
+          "text": "Canada was second, and in 1996, Japan passed Britain, Germany and France for third place."
+        },
+        {
+          "year": 1998,
+          "text": "In 1999, Canada passed the United States for first place, at about thirty six percent."
+        },
+        {
+          "year": 1999,
+          "text": "South Korea jumped next: from about seven percent in 1998 to almost forty five in 2000, passing the United States."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, South Korea took first place, with almost two thirds of its people online."
+        },
+        {
+          "year": 2005,
+          "text": "Australia appears in 2005, in seventh place, once its population passed twenty million. There is no Australian data for 2002 to 2004."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Britain moved to the top, and it stayed there for eight years."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, thirteen of these countries had more than half their people online. In 2005, only seven did."
+        },
+        {
+          "year": 2013,
+          "text": "Saudi Arabia entered the top twelve in 2013, at about sixty percent."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, the United States was ninth, with about three in four people online."
+        },
+        {
+          "year": 2016,
+          "text": "Then Saudi Arabia jumped, from about seventy five percent in 2016 to ninety four in 2017, second in the world."
+        },
+        {
+          "year": 2017,
+          "text": "South Korea took first place back in 2017, at about ninety five percent."
+        },
+        {
+          "year": 2019,
+          "text": "Morocco entered in 2019, the first African country in the top twelve since South Africa in 1999."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Saudi Arabia took first place, and from 2021 the data counts all of its people as online."
+        },
+        {
+          "year": 2021,
+          "text": "Malaysia reached about ninety seven percent in 2021, twice its share of 2005."
+        },
+        {
+          "year": 2022,
+          "text": "Kazakhstan joined in 2022, the year its population passed twenty million, already in ninth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, by the World Bank's count, China jumped from about seventy seven to ninety two percent, and entered the top twelve for the first time."
+        },
+        {
+          "year": null,
+          "text": "Of the fifty eight countries in this race, thirty nine now have more than half their people online, and fourteen have more than ninety percent."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Asia, 1995 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "min_population": 1000000,
+      "exclude": [
+        "MNG"
+      ],
+      "drop": [
+        [
+          "KHM",
+          2018
+        ]
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Countries over 1 million people. Middle East not included. Mongolia (gaps) and Cambodia 2018 (outlier) left out",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In Asia, not counting the Middle East, Hong Kong and Singapore led in 1995, each with about three people in a hundred online."
+        },
+        {
+          "year": 1996,
+          "text": "Singapore took first place in 1996, and held it until 1999."
+        },
+        {
+          "year": 1998,
+          "text": "Japan was third through the late 1990s, at about thirteen percent in 1998."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, South Korea took first place, and it kept it for thirteen years."
+        },
+        {
+          "year": 2004,
+          "text": "Vietnam got going early: in 2004, it passed China, at about eight percent."
+        },
+        {
+          "year": 2008,
+          "text": "China passed Thailand in 2008, and passed Vietnam back in 2009."
+        },
+        {
+          "year": 2010,
+          "text": "Kazakhstan moved even faster. Its share rose from four percent in 2007 to about half in 2011, passing China."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Japan took first place, with about eighty eight percent online."
+        },
+        {
+          "year": 2017,
+          "text": "South Korea took it back in 2017, and Vietnam passed China again."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Uzbekistan jumped from about fifty five to seventy percent, passing Vietnam, Thailand and China."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Malaysia passed Hong Kong and Japan, and in 2022 it took first place in Asia."
+        },
+        {
+          "year": 2023,
+          "text": "Japan, first from 2013 to 2016, has slipped in this data, to ninth by 2024, at about eighty five percent."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, by the World Bank's count, China reached ninety two percent, sixth in Asia."
+        },
+        {
+          "year": null,
+          "text": "Malaysia, at ninety eight percent, and South Korea lead, almost level."
+        },
+        {
+          "year": null,
+          "text": "Africa's race started later. Here it is."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Africa, 1995 to 2021",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2021,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 1000000,
+      "exclude": [
+        "SDN"
+      ],
+      "drop": [
+        [
+          "GHA",
+          2019
+        ]
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Countries over 1 million people. Ends in 2021 (gaps after it). Sudan (sparse) and Ghana 2019 (outlier) left out",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In Africa, South Africa led in 1995, but fewer than one person in a hundred was online."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, the island of Mauritius took first place, and held it for seven years."
+        },
+        {
+          "year": 2002,
+          "text": "Egypt climbed fast: from under one percent in 2001 to about twelve in 2004, second in Africa."
+        },
+        {
+          "year": 2004,
+          "text": "Morocco jumped too, from about three percent in 2003 to twelve in 2004."
+        },
+        {
+          "year": 2005,
+          "text": "In 2006, Morocco took first place, and it has led every year since."
+        },
+        {
+          "year": 2006,
+          "text": "Nigeria, the most populous country in Africa, entered the top twelve in 2006, in eighth place."
+        },
+        {
+          "year": 2008,
+          "text": "Tunisia rose to second in 2008, with more than a quarter of its people online."
+        },
+        {
+          "year": 2010,
+          "text": "South Africa's share jumped from ten percent in 2009 to twenty four in 2010, and it was second again by 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Nigeria's share kept rising, but others rose faster, and it left the top twelve in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "Libya climbed from a quarter of its people online in 2015 to more than seventy percent in 2019, second in Africa."
+        },
+        {
+          "year": 2018,
+          "text": "Ghana entered in 2017, and by 2021 it was seventh, at about sixty nine percent."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Egypt's share rose from about fifty seven to seventy two percent."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Morocco leads, at about eighty eight percent, ahead of Libya and South Africa."
+        },
+        {
+          "year": null,
+          "text": "In 2010, only Morocco had at least half its people online. By 2021, fourteen countries here did."
+        },
+        {
+          "year": null,
+          "text": "This race ends in 2021, because several countries have no data for the years after."
+        },
+        {
+          "year": null,
+          "text": "In Europe, some countries were online years before the rest. Here is how it went."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Europe, 1995 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Countries with more than 1 million people. Turkey not included",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Europe started early. In 1995, Finland led, with about fourteen percent of its people online, more than twice anyone else in Europe."
+        },
+        {
+          "year": 1996,
+          "text": "Then the Nordic countries traded first place: Norway in 1996, Sweden in 1997, and Norway again in 2000."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, more than half of Norway was online. That year, Estonia was tenth, ahead of Britain."
+        },
+        {
+          "year": 2002,
+          "text": "Britain's share jumped from about a third in 2001 to more than half in 2002."
+        },
+        {
+          "year": 2003,
+          "text": "Sweden led from 2003 to 2006, and by 2004 more than four in five Swedes were online."
+        },
+        {
+          "year": 2007,
+          "text": "Norway took first place in 2007, and held it for ten years."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Britain passed Finland and Switzerland, reaching fifth."
+        },
+        {
+          "year": 2012,
+          "text": "France reached ninth in 2012, at about eighty one percent."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Denmark took first place."
+        },
+        {
+          "year": 2019,
+          "text": "Spain climbed from nineteenth in 2011 to seventh in 2019, at ninety one percent."
+        },
+        {
+          "year": 2020,
+          "text": "Ireland climbed into the top ten in 2020, and it was fourth by 2024."
+        },
+        {
+          "year": 2021,
+          "text": "Norway took first place back in 2021, at ninety nine percent."
+        },
+        {
+          "year": 2023,
+          "text": "Russia's share kept rising, from two percent in 2000 to ninety four in 2024, when it entered the top twelve."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Denmark leads, with almost everyone online, and the whole top twelve is at ninety four percent or more."
+        },
+        {
+          "year": null,
+          "text": "Last, Latin America."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Latin America, 1995 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "min_population": 1000000,
+      "exclude": [
+        "PRI",
+        "VEN"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Countries with more than 1 million people. Puerto Rico and Venezuela left out (gaps in the data)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, almost no one in Latin America was online. Costa Rica led, with less than half of one percent."
+        },
+        {
+          "year": 1996,
+          "text": "Uruguay took first place in 1996, and held it for four years."
+        },
+        {
+          "year": 1999,
+          "text": "Then Chile jumped, from about four percent in 1999 to seventeen in 2000, and took the lead."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Costa Rica's share doubled, to about twenty percent."
+        },
+        {
+          "year": 2003,
+          "text": "Trinidad and Tobago, with about one point three million people, led in 2003, and again from 2009 to 2013."
+        },
+        {
+          "year": 2004,
+          "text": "Brazil, the region's biggest country, was fourth from 2004 to 2009."
+        },
+        {
+          "year": 2008,
+          "text": "Uruguay led once more in 2008."
+        },
+        {
+          "year": 2010,
+          "text": "Argentina passed Brazil in 2010, and took first place in 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Chile's share jumped from about sixty one to seventy seven percent, and Chile has led every year since."
+        },
+        {
+          "year": 2016,
+          "text": "The Dominican Republic rose fast, from about fifty four percent in 2015 to ninety one in 2024, third in the region."
+        },
+        {
+          "year": 2017,
+          "text": "Cuba entered the top twelve in 2017, at about fifty seven percent."
+        },
+        {
+          "year": 2018,
+          "text": "Jamaica jumped from about fifty five percent in 2017 to sixty eight in 2018, and reached ninety by 2024."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Brazil passed eighty percent."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Chile leads at about ninety six percent, ahead of Uruguay at ninety two."
+        },
+        {
+          "year": null,
+          "text": "Across five races, the leaders went from a few percent in 1995 to almost everyone: Saudi Arabia, Malaysia, Denmark and Chile are all above ninety five percent, and Morocco was at eighty eight in 2021."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Who Got Online First? Internet Use by Country, 1995 to 2024",
+    "description": "Which countries got online first? Five bar chart races of the share of people using the internet: the world, Asia, Africa, Europe and Latin America, from the Nordic lead of the 1990s to South Korea's jump, Saudi Arabia's rise to the top and Morocco's lead in Africa.\n\nChapters:\n{chapters}\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS), from the International Telecommunication Union, used in all five chapters. World chapter: countries with more than 20 million people; no data for Australia 2002 to 2004. Other chapters: countries with more than 1 million people. Asia chapter: Middle East not included; Mongolia left out (no data for 2003 and 2004) and Cambodia 2018 left out (outlier). Africa chapter: ends in 2021 because several countries have gaps after it; Sudan left out (sparse data) and Ghana 2019 left out (outlier). Europe chapter: Turkey not included. Latin America chapter: Puerto Rico and Venezuela left out (gaps in the data). Some countries change survey methods, so single years can jump; China's 2024 figure is the World Bank's.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users by country",
+      "who got online first",
+      "internet penetration",
+      "internet history",
+      "South Korea internet",
+      "Saudi Arabia internet",
+      "Africa internet",
+      "Europe internet",
+      "Latin America internet",
+      "bar chart race"
+    ]
+  }
+}

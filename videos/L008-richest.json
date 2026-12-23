@@ -1,0 +1,638 @@
+{
+  "slug": "L008-richest",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-02-13T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Richest Countries Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "min_population": 20000000,
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 20 million people. Not adjusted for inflation. No Soviet Union data; Russia from 1988",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of the richest countries per person, told in five races: the world, Asia, Africa, Europe and Latin America. In 1970, among countries with more than twenty million people, the United States led, at about five thousand two hundred dollars a person, ahead of Canada and France."
+        },
+        {
+          "year": 1976,
+          "text": "Canada briefly took first place in 1976."
+        },
+        {
+          "year": 1979,
+          "text": "By 1980, France was almost level with the United States, at about twelve and a half thousand dollars a person."
+        },
+        {
+          "year": 1981,
+          "text": "Then the dollar rose, and European figures in dollars fell. France's dropped by about a quarter from 1980 to 1984."
+        },
+        {
+          "year": 1985,
+          "text": "When the dollar fell after 1985, Japan's figure in dollars more than doubled in three years, and in 1987 Japan took first place."
+        },
+        {
+          "year": 1988,
+          "text": "Russia appears in 1988, in eleventh place. There is no Soviet Union series before it."
+        },
+        {
+          "year": 1992,
+          "text": "Germany passed the United States in 1992, and again in 1995."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan reached about forty five thousand dollars a person, more than one and a half times the American figure."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, South Korea's figure in dollars fell by a third in 1998."
+        },
+        {
+          "year": 2001,
+          "text": "The United States took first place back in 2001. That year, Argentina was eleventh. After its peso collapsed, its figure in dollars fell by almost two thirds in 2002."
+        },
+        {
+          "year": 2005,
+          "text": "Australia joins in 2005, after its population passed twenty million, already seventh."
+        },
+        {
+          "year": 2007,
+          "text": "Britain led in 2007. Then Australia, in a mining boom, took first place in 2008, and again from 2010 to 2015."
+        },
+        {
+          "year": 2011,
+          "text": "Saudi Arabia, in the list since 2005, passed South Korea in 2011 and Spain in 2012."
+        },
+        {
+          "year": 2013,
+          "text": "As the yen weakened, Japan's figure in dollars fell from about fifty thousand in 2012 to about thirty six thousand in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "Since 2016, the United States has led every year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia reached seventh, and South Korea passed Japan the next year."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the United States is at about ninety thousand dollars a person, more than seventeen times its 1970 figure in dollars of each year, and far ahead of Australia at about sixty five thousand."
+        },
+        {
+          "year": null,
+          "text": "In Asia, the race was led for decades by one country. Here is how it changed."
+        }
+      ]
+    },
+    {
+      "title": "The Richest in Asia Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "min_population": 1000000,
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ],
+        [
+          "MNG",
+          1980
+        ],
+        [
+          "MNG",
+          1981
+        ],
+        [
+          "MNG",
+          1982
+        ],
+        [
+          "MNG",
+          1983
+        ],
+        [
+          "MNG",
+          1984
+        ],
+        [
+          "MNG",
+          1985
+        ],
+        [
+          "MNG",
+          1986
+        ],
+        [
+          "MNG",
+          1987
+        ],
+        [
+          "MNG",
+          1988
+        ],
+        [
+          "MNG",
+          1989
+        ],
+        [
+          "MNG",
+          1990
+        ],
+        [
+          "MNG",
+          1991
+        ],
+        [
+          "MNG",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 1 million people. Middle East not included. Not adjusted for inflation. Some early years left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Asia, not counting the Middle East, Japan was the richest per person in 1960, at about five hundred and twenty dollars, just ahead of Singapore and Hong Kong."
+        },
+        {
+          "year": 1961,
+          "text": "In the early 1960s, South Korea was poorer per person than Sri Lanka and Thailand."
+        },
+        {
+          "year": 1968,
+          "text": "Then it climbed: past Thailand in 1968, and past the Philippines in 1970."
+        },
+        {
+          "year": 1972,
+          "text": "Japan's figure grew more than four times over from 1970 to 1978."
+        },
+        {
+          "year": 1974,
+          "text": "Singapore and Hong Kong traded second place again and again: Singapore passed in 1974, 1983 and 1995, and Hong Kong passed back each time."
+        },
+        {
+          "year": 1978,
+          "text": "South Korea passed Malaysia in 1978, and from 1981 it was fourth for more than forty years."
+        },
+        {
+          "year": 1986,
+          "text": "When the yen rose after 1985, Japan's figure in dollars more than doubled in three years."
+        },
+        {
+          "year": 1990,
+          "text": "Kazakhstan appears in 1990, sixth. There is no Soviet Union series before it."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan reached about forty five thousand dollars a person, a level it did not pass again until 2010."
+        },
+        {
+          "year": 1997,
+          "text": "The Asian financial crisis began in 1997. By 1998, Indonesia's figure in dollars had fallen by more than half, and Thailand's by a quarter in one year."
+        },
+        {
+          "year": 1999,
+          "text": "China passed Sri Lanka in 1999, and the Philippines in 2001."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Singapore passed Japan for the first time, and from 2010 it has led every year."
+        },
+        {
+          "year": 2011,
+          "text": "Kazakhstan passed Malaysia in 2011, for fifth place."
+        },
+        {
+          "year": 2013,
+          "text": "As the yen weakened, Japan fell to third in 2014, behind Hong Kong."
+        },
+        {
+          "year": 2020,
+          "text": "China passed Malaysia in 2020, for fifth place."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, South Korea passed Japan for third."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore is at almost ninety nine thousand dollars a person, more than two hundred times its 1960 figure, and far ahead of Hong Kong at about fifty seven thousand."
+        },
+        {
+          "year": null,
+          "text": "Kazakhstan, fifth, is now just ahead of China. Next, Africa."
+        }
+      ]
+    },
+    {
+      "title": "The Richest in Africa Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 500000,
+      "exclude": [
+        "GIN",
+        "SDN",
+        "NGA"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 500,000 people. Not adjusted for inflation. Guinea, Sudan, Nigeria left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Africa, South Africa was the richest per person in 1960, at about five hundred and thirty dollars, far ahead of Senegal at about three hundred."
+        },
+        {
+          "year": 1962,
+          "text": "Oil changed the race. Libya, sixth in 1960, took first place in 1964, and held it for thirty eight years."
+        },
+        {
+          "year": 1973,
+          "text": "When oil prices jumped in 1974, Libya's figure rose by two thirds, and Gabon's more than doubled, taking second place."
+        },
+        {
+          "year": 1979,
+          "text": "By 1980, Libya reached about twelve thousand dollars a person, a level it did not see again until 2008."
+        },
+        {
+          "year": 1980,
+          "text": "Namibia appears in 1980, when its data begins, in fourth place."
+        },
+        {
+          "year": 1986,
+          "text": "As oil prices fell, Libya's figure dropped by more than half from 1980 to 1988."
+        },
+        {
+          "year": 1988,
+          "text": "Botswana, among the poorest here in 1960, climbed into the top five in 1988."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Libya's figure in dollars fell by about forty percent, and Mauritius, an island of about one point two million people, took first place."
+        },
+        {
+          "year": 2004,
+          "text": "Then Equatorial Guinea's oil output soared. From about two hundred and fifty dollars a person in 1995, it reached about eighteen thousand in 2008, first in Africa."
+        },
+        {
+          "year": 2011,
+          "text": "During Libya's civil war in 2011, its figure fell by about a third, then rebounded the next year."
+        },
+        {
+          "year": 2015,
+          "text": "When oil prices fell, Equatorial Guinea dropped by about two fifths in 2015, and Mauritius took first place. It has led every year since."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Botswana rose to third, and Libya fell to sixth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mauritius leads at about fourteen thousand dollars a person, almost sixty times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "South Africa, first in 1960, is now fourth."
+        },
+        {
+          "year": null,
+          "text": "Europe's race was led by only four countries in sixty five years. Here it is."
+        }
+      ]
+    },
+    {
+      "title": "The Richest in Europe Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 1 million people, so not Luxembourg. Turkey not included. Not adjusted for inflation",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Europe, among countries with more than one million people, Sweden was the richest per person in 1960, at about two thousand one hundred dollars, just ahead of Switzerland."
+        },
+        {
+          "year": 1966,
+          "text": "Britain, fourth in 1960, slipped down the list, and by 1970 it was tenth."
+        },
+        {
+          "year": 1973,
+          "text": "Switzerland took first place in 1973, and held it for thirty years."
+        },
+        {
+          "year": 1980,
+          "text": "Norway, with its North Sea oil, rose to second in 1982."
+        },
+        {
+          "year": 1986,
+          "text": "Italy passed Britain in 1986, and the two swapped places for years."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Finland was third. Then came a deep recession: its figure in dollars fell by almost forty percent in three years, to twelfth in 1993."
+        },
+        {
+          "year": 1993,
+          "text": "Sweden fell from second to fifth in 1993, as the krona lost value."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Ireland entered the top twelve and Italy left it. Italy has not returned."
+        },
+        {
+          "year": 2001,
+          "text": "Ireland kept climbing, to third by 2003."
+        },
+        {
+          "year": 2003,
+          "text": "Norway took first place in 2003, and with high oil prices it passed one hundred thousand dollars a person in 2011."
+        },
+        {
+          "year": 2009,
+          "text": "After the pound fell in 2008, Britain dropped to twelfth in 2009."
+        },
+        {
+          "year": 2015,
+          "text": "When oil prices fell in 2015, Norway's figure dropped by almost a quarter, and Switzerland took first place back."
+        },
+        {
+          "year": 2019,
+          "text": "Ireland rose to second in 2019, and took first place in 2021. Its GDP includes large profits of foreign companies based there."
+        },
+        {
+          "year": 2022,
+          "text": "Norway led once more in 2022, as energy prices rose."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Ireland leads at about one hundred and twenty four thousand dollars a person, ahead of Switzerland at about one hundred and fifteen thousand."
+        },
+        {
+          "year": null,
+          "text": "No country from Central or Eastern Europe has reached this top twelve. Last, Latin America."
+        }
+      ]
+    },
+    {
+      "title": "The Richest in Latin America Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "min_population": 500000,
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "PER",
+          1987
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 500,000 people. Not adjusted for inflation. Cuba left out. Venezuela after 2015 uncertain",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Latin America, Venezuela, with its oil, was the richest per person in 1960, at about nine hundred and forty dollars, ahead of Argentina."
+        },
+        {
+          "year": 1964,
+          "text": "The two traded first place until 1967, when Puerto Rico, a United States territory, took the lead."
+        },
+        {
+          "year": 1974,
+          "text": "Trinidad and Tobago, an oil and gas exporter, rose fast after the oil price jump of the 1970s, and led from 1979 to 1985."
+        },
+        {
+          "year": 1982,
+          "text": "The debt crisis of 1982 hit hard. Mexico's figure in dollars fell by almost a third that year, and Uruguay's by about half from 1982 to 1984."
+        },
+        {
+          "year": 1986,
+          "text": "Puerto Rico took first place back in 1986, and it has led every year since."
+        },
+        {
+          "year": 1988,
+          "text": "In 1989, Argentina's hyperinflation cut its figure in dollars by about forty percent for one year."
+        },
+        {
+          "year": 1993,
+          "text": "Mexico rose to third in 1993. Then, after the peso crisis of 1994, it lost about a third in 1995."
+        },
+        {
+          "year": 1998,
+          "text": "Brazil's figure in dollars fell by about a third in 1999, when its currency was devalued."
+        },
+        {
+          "year": 2001,
+          "text": "In 2002, after the peso collapsed, Argentina fell from third to twelfth."
+        },
+        {
+          "year": 2003,
+          "text": "Trinidad and Tobago, with high oil and gas prices, was second every year from 2003 to 2016."
+        },
+        {
+          "year": 2008,
+          "text": "Venezuela reached third in 2008, then fell off the list after 2014. Its figures after 2015 are uncertain."
+        },
+        {
+          "year": 2017,
+          "text": "Uruguay rose to second in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "Then Guyana, with fewer than one million people, began pumping oil. Its figure more than quadrupled from 2020 to 2024, and it reached second place in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Puerto Rico leads at about forty thousand dollars a person, and Costa Rica has climbed to fourth."
+        },
+        {
+          "year": null,
+          "text": "Across five races, only the United States led at both the start and the end. In the other four, today's leader has fewer people than the leader at the start: Singapore, Mauritius, Ireland and Puerto Rico."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Richest Countries Per Person, 1960 to 2025: World, Asia, Africa, Europe, Latin America",
+    "description": "Which countries are the richest per person? Five bar chart races of GDP per person in US dollars: the world, Asia, Africa, Europe and Latin America, with Japan's peak, Singapore's rise, oil booms in Libya, Equatorial Guinea and Guyana, Ireland's climb, and the currency crises that moved the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD), used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. World chapter: countries with more than 20 million people, starting in 1970 so that Canada is in the race from the start; no data for the Soviet Union, Russia appears from 1988. Asia chapter: countries with more than 1 million people, Middle East not included; Vietnam before 1989, Laos before 1988 and Mongolia before 1993 left out (official exchange rates). Africa chapter: countries with more than 500,000 people; Guinea, Sudan and Nigeria left out (exchange rate jumps), and Zimbabwe 2017 left out (outlier). Europe chapter: countries with more than 1 million people, so not Luxembourg or Iceland; Turkey not included. Ireland's GDP includes large profits of multinational companies. Latin America chapter: countries with more than 500,000 people; Cuba left out (official exchange rate, no data after 2020), Peru 1987 left out (outlier); Venezuela after 2015 is uncertain; Puerto Rico is a United States territory.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "richest countries per person",
+      "GDP per capita by country",
+      "GDP per capita history",
+      "richest countries in the world",
+      "Singapore GDP per capita",
+      "Ireland GDP per capita",
+      "Africa richest countries",
+      "Latin America richest countries",
+      "Guyana oil",
+      "bar chart race"
+    ]
+  }
+}
