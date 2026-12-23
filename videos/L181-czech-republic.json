@@ -1,0 +1,123 @@
+{
+  "slug": "L181-czech-republic",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-16T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Czech Republic and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": ["BGD", "CHL", "COL", "CZE", "EGY", "HKG", "IRN", "PAK", "PER", "PRT", "ROU", "ZAF"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (Iran's official rates and post-1990 swings before)",
+      "lines": [
+        {"year": 1995, "text": "This is the Czech Republic in four races: the size of its economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to it on that measure today."},
+        {"year": null, "text": "In 1995, the Czech economy was about sixty one billion dollars, eighth of these twelve. South Africa led, at about one hundred and seventy two billion, almost three times as much."},
+        {"year": null, "text": "The Czech Republic became a country of its own in 1993, when Czechoslovakia split in two. This race starts in 1995, as Iran's earlier dollar figures use official exchange rates."},
+        {"year": 1996, "text": "In 1996, it passed Pakistan and Egypt, for seventh, at about sixty eight billion dollars."},
+        {"year": 1997, "text": "In 1997, the year of a Czech currency crisis, its economy shrank by almost eight percent in dollars, and Egypt moved back ahead."},
+        {"year": 2000, "text": "By 2000, it was smaller in dollars than in 1996, and Pakistan passed it too. The Czech Republic was ninth."},
+        {"year": 2002, "text": "Then it grew fast. In 2002 and 2003, the Czech economy grew by more than a fifth each year in dollars, and it passed Chile, Egypt and Colombia, for sixth."},
+        {"year": 2008, "text": "By 2008, it had almost tripled since 2002, to about two hundred and thirty seven billion dollars, and it passed Hong Kong, for fifth, its best place in this race."},
+        {"year": 2009, "text": "In 2009, it shrank by about an eighth in dollars, and by 2010 it was eighth."},
+        {"year": 2012, "text": "In 2012, it shrank by about nine percent in dollars, and Pakistan moved ahead. The Czech Republic was ninth."},
+        {"year": 2015, "text": "In 2015, as the dollar strengthened, it shrank by about a tenth in dollars, and Bangladesh and Peru passed it. It was eleventh, ahead of only Romania."},
+        {"year": 2017, "text": "In 2017, it passed Portugal, by about seven hundred million dollars. In 1995, Portugal's economy had been almost twice the Czech one."},
+        {"year": 2021, "text": "In 2021, the Czech economy grew by about sixteen percent in dollars, and in 2022 it passed Chile, for eighth."},
+        {"year": 2023, "text": "In 2023, it passed Pakistan, but Romania, last here in 1995, moved ahead of it for the first time. In 2024, the Czech economy barely grew, and Pakistan moved back ahead."},
+        {"year": 2025, "text": "In 2025, the Czech economy is about three hundred and ninety one billion dollars, eighth of twelve, about six and a half times its 1995 figure in dollars."},
+        {"year": null, "text": "Colombia leads, at about four hundred and fifty seven billion, less than one billion dollars ahead of Bangladesh. Only Bangladesh, Romania and Pakistan grew more here since 1995."},
+        {"year": null, "text": "Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Czech Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": ["BHR", "CZE", "ESP", "EST", "JPN", "KOR", "KWT", "LTU", "PRI", "PRT", "SAU", "SVN"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, the first year with all twelve",
+      "lines": [
+        {"year": 1995, "text": "In 1995, Czech income per person was about five thousand eight hundred and seventy dollars, tenth of these twelve. Japan led, at about forty five thousand, more than seven and a half times as much."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today: five in Europe, three in the Gulf, Japan, South Korea and Puerto Rico."},
+        {"year": null, "text": "This race starts in 1995, the first year with figures for all twelve."},
+        {"year": 1997, "text": "In 1997, the year of the currency crisis, the Czech figure fell by almost eight percent in dollars. In 2000, at about six thousand and sixty dollars, it was barely above its 1995 level."},
+        {"year": 2002, "text": "Then it climbed fast. From 2001 to 2008, the Czech figure more than tripled in dollars, to about twenty two thousand eight hundred."},
+        {"year": 2008, "text": "In 2008, it passed Saudi Arabia and South Korea, for eighth."},
+        {"year": 2009, "text": "In 2009, it fell by about an eighth in dollars, and by 2010 the Czech Republic was tenth again."},
+        {"year": 2014, "text": "In 2014, Estonia passed it, and it was eleventh, ahead of only Lithuania. In 2015, as the dollar strengthened, its figure fell by about a tenth, but it moved back ahead of Estonia."},
+        {"year": 2018, "text": "In 2018, it passed Portugal, for ninth, and it has stayed ahead of Portugal every year since."},
+        {"year": 2020, "text": "Estonia moved ahead again from 2020 to 2022, each year by less than five hundred dollars."},
+        {"year": 2023, "text": "In 2023, the Czech figure rose by about an eighth in dollars, and it passed Estonia and Bahrain, for eighth."},
+        {"year": 2025, "text": "In 2025, it rose by about an eighth again, and passed Saudi Arabia and Kuwait, for sixth, its best place in this race."},
+        {"year": null, "text": "Czech income per person is now about thirty five thousand eight hundred dollars. Puerto Rico leads, at about forty thousand six hundred."},
+        {"year": null, "text": "Japan, more than seven and a half times higher in 1995, is now only about one hundred and twenty dollars ahead, and its own figure in dollars is lower than in 1995."},
+        {"year": null, "text": "Since 1995, the Czech figure has grown about six times in dollars. Only Lithuania and Estonia grew more. Next, people."}
+      ]
+    },
+    {
+      "title": "The Czech Republic's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["ARE", "AZE", "CUB", "CZE", "DOM", "GRC", "HND", "JOR", "PNG", "PRT", "SWE", "TJK"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, the Czech Republic, then part of Czechoslovakia, had about nine point six million people, first of these twelve. This chart uses today's borders for every year."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Portugal, Greece and Sweden to the Caribbean, the Middle East and the Pacific."},
+        {"year": 1961, "text": "Through the 1960s and 1970s, it grew by less than one percent a year, and through the 1980s it barely grew at all."},
+        {"year": 1988, "text": "In 1988, Cuba passed it, ending twenty eight years of the Czech Republic in first place. Greece moved ahead in 1991."},
+        {"year": 1995, "text": "In the 1990s and early 2000s, the Czech population shrank slightly in most years. In 2000, Portugal passed it, and it was fourth."},
+        {"year": 2006, "text": "From the mid 2000s, it grew again, and in 2013 it passed Portugal back, for third."},
+        {"year": 2017, "text": "The Dominican Republic passed it in 2017. In 2019, the Czech Republic passed Greece, but Jordan moved ahead of it by about twenty people."},
+        {"year": 2021, "text": "In 2021, the Czech figure fell by almost two percent, and Greece moved back ahead, by less than three thousand people."},
+        {"year": 2022, "text": "In 2022 and 2023, as many people arrived from Ukraine, it grew by more than three percent, to almost ten point nine million."},
+        {"year": 2024, "text": "But others grew faster. The Emirates passed it in 2024, and Honduras in 2025."},
+        {"year": 2025, "text": "In 2025, the Czech Republic has about ten point nine million people, seventh of twelve, and about twenty five thousand behind Cuba."},
+        {"year": null, "text": "In 1960, the Emirates had about one person for every seventy three Czechs. Now they have about six hundred thousand more people."},
+        {"year": null, "text": "Since 1960, the Czech population has grown by about fourteen percent, the least of these twelve. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Czech Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["ALB", "CHL", "CRI", "CZE", "DEU", "EST", "GBR", "HRV", "OMN", "PAN", "SAU", "USA"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in the Czech Republic could expect about seventy point four years, second of these twelve, less than a year behind the United Kingdom."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today: five more in Europe, the United States, three in Latin America, and Saudi Arabia and Oman."},
+        {"year": null, "text": "Oman was last, at about thirty five and a half years, about half the Czech figure."},
+        {"year": 1962, "text": "Then, for almost thirty years, the Czech figure barely moved. In 1989, it was about seventy one point seven, only about one and a third years above 1960."},
+        {"year": 1965, "text": "By 1965, Germany, the United States and Estonia had moved ahead, and the Czech Republic was fifth."},
+        {"year": 1976, "text": "Costa Rica passed it in 1976, Chile and Albania in 1983, and Croatia in 1986, when the Czech Republic was eighth."},
+        {"year": 1990, "text": "Then it began to rise. From 1990 to 2024, the Czech figure gained more than eight and a half years, about a quarter of a year each year."},
+        {"year": 1992, "text": "It passed Croatia in 1992, for seventh, and Albania in 1997, for sixth."},
+        {"year": 2002, "text": "Albania moved back ahead in 2002, and the Czech Republic was seventh in most years until 2015."},
+        {"year": 2016, "text": "In 2016, it passed the United States, for the first time since 1966, and it has stayed ahead every year since."},
+        {"year": 2020, "text": "In 2020 and 2021, during the pandemic, its figure fell by about two years, but others fell further, and in 2021 the Czech Republic was fifth, its best place since 1982."},
+        {"year": 2022, "text": "In 2022 and 2023, it rose by more than two and a half years, and it was sixth."},
+        {"year": 2024, "text": "In 2024, a baby born in the Czech Republic can expect almost eighty years, sixth of twelve. The United Kingdom leads, at about eighty one point four, just ahead of Chile."},
+        {"year": null, "text": "Since 1960, the Czech Republic has gained more than nine and a half years, and only the United States gained less. Germany, behind it in 1960, is now about eight tenths of a year ahead."},
+        {"year": null, "text": "Across the four races, the Czech Republic slipped from first to seventh in people and from second to sixth in life expectancy, but climbed from tenth to sixth in income per person, and held eighth in the economy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Czech Republic vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "The Czech Republic in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, the Czech Republic runs against the eleven countries closest to it on that measure today. How it climbed from tenth to sixth in income per person, closing on Japan, while it slipped from first to seventh in people.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares the Czech Republic with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995, after Czechoslovakia split in 1993, after the large swings in dollar figures of the early 1990s, and when Iran's figures stop using official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so the Czech Republic is shown on its own before 1993. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": ["Czech Republic", "Czechia", "Czech economy", "Czech GDP", "Czech GDP per capita", "Czech population", "Czech life expectancy", "Central Europe", "data visualization", "bar chart race"]
+  }
+}

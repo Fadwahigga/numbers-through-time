@@ -1,0 +1,121 @@
+{
+  "slug": "L184-papua-new-guinea",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-27T14:00:00Z",
+  "segments": [
+    {
+      "title": "Papua New Guinea and Its Closest Economies, 2006 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2006,
+      "last_year": 2025,
+      "countries": ["ALB", "ARM", "BEN", "BIH", "GEO", "HND", "HTI", "LBN", "MLI", "PNG", "SLV", "ZMB"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2006 (Papua New Guinea's figure jumps by 72% in 2006)",
+      "lines": [
+        {"year": 2006, "text": "This is Papua New Guinea in four races: the size of its economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to it on that measure today."},
+        {"year": null, "text": "In 2006, Papua New Guinea's economy was about eight point four billion dollars, eighth of these twelve. Lebanon led, at about twenty two billion, more than two and a half times as much."},
+        {"year": null, "text": "This race starts in 2006, as Papua New Guinea's figure jumps by more than two thirds from 2005 to 2006, far too much for a single year."},
+        {"year": 2007, "text": "In 2007, Georgia and Mali passed it, and Papua New Guinea was tenth."},
+        {"year": 2008, "text": "It grew by more than a fifth in dollars in 2008, but barely moved in 2009, and it was ninth both years."},
+        {"year": 2010, "text": "Then it grew fast. In 2010 and 2011, its economy grew by about a quarter each year in dollars, and it passed four countries, for fifth."},
+        {"year": 2012, "text": "In 2012, it passed Bosnia and Herzegovina, for fourth, at about twenty one point three billion dollars."},
+        {"year": 2014, "text": "In 2014, the year its large natural gas project began exporting, it grew by about nine percent in dollars and passed El Salvador, for third."},
+        {"year": 2015, "text": "In 2015 and 2016, its economy shrank in dollars, and Honduras and Zambia passed it. Papua New Guinea was fifth."},
+        {"year": 2020, "text": "In 2020, during the pandemic, it shrank by less than four percent in dollars, while Lebanon's economy fell by more than half, and Papua New Guinea was third."},
+        {"year": 2022, "text": "In 2022, it grew by about a fifth in dollars and passed Honduras, for second, its best place in this race, about two hundred and twenty million dollars behind El Salvador."},
+        {"year": 2023, "text": "Then it stalled. In 2023 and 2024, its economy shrank slightly in dollars, and Honduras and Georgia moved ahead."},
+        {"year": 2025, "text": "In 2025, it grew by about seven and a half percent, but Lebanon and Bosnia and Herzegovina grew faster, and both moved ahead."},
+        {"year": null, "text": "Papua New Guinea's economy is now about thirty three billion dollars, sixth of twelve, almost four times its 2006 figure in dollars. Only Georgia, Armenia and Haiti grew more."},
+        {"year": null, "text": "Honduras leads, at about thirty nine point six billion. Lebanon, first in 2006, is third. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Papua New Guinea's Income Per Person, 2006 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2006,
+      "last_year": 2025,
+      "countries": ["AGO", "CIV", "EGY", "GHA", "GIN", "KGZ", "KHM", "NIC", "PNG", "PSE", "VEN", "ZWE"],
+      "drop": [["ZWE", 2006], ["ZWE", 2007], ["ZWE", 2008], ["ZWE", 2017], ["VEN", 2008], ["VEN", 2009], ["VEN", 2010], ["VEN", 2011], ["VEN", 2012], ["VEN", 2013], ["VEN", 2014], ["VEN", 2015], ["VEN", 2016], ["VEN", 2017], ["VEN", 2018], ["VEN", 2019], ["VEN", 2020], ["VEN", 2021], ["VEN", 2022], ["VEN", 2023], ["VEN", 2024], ["VEN", 2025]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2006. Venezuela to 2007, Zimbabwe from 2009 (no 2017)",
+      "lines": [
+        {"year": 2006, "text": "In 2006, Papua New Guinea's income per person was about one thousand two hundred and forty dollars, sixth of the eleven with figures. Venezuela led, at about six thousand seven hundred and forty."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today: six in Africa, Kyrgyzstan, Cambodia, the West Bank and Gaza, Venezuela and Nicaragua."},
+        {"year": null, "text": "Venezuela is shown only until 2007, and Zimbabwe from 2009, without 2017, as their dollar figures in the other years rest on official exchange rates."},
+        {"year": 2007, "text": "In 2007, Papua New Guinea passed Nicaragua, for fifth."},
+        {"year": 2008, "text": "From 2008, with Venezuela's bar gone, it was fourth every year until 2015, behind Angola, Egypt, and the West Bank and Gaza."},
+        {"year": 2010, "text": "In 2010 and 2011, its figure rose by about a fifth each year, and in 2012 it reached about two thousand six hundred and forty dollars, more than twice its 2006 level."},
+        {"year": 2015, "text": "In 2015 and 2016, it fell by about a seventh in dollars, but Angola's fell much further, and in 2016 Papua New Guinea was third. It stayed third every year until 2020."},
+        {"year": 2021, "text": "In 2021, Zimbabwe passed it, by about six dollars."},
+        {"year": 2022, "text": "In 2022, its figure rose by about a fifth, to about three thousand one hundred dollars, its highest in this race, but Angola moved ahead, and it was fourth."},
+        {"year": 2023, "text": "In 2023 and 2024, its figure slipped, but Angola's fell further, and Papua New Guinea was third again."},
+        {"year": 2025, "text": "In 2025, it rose by about five and a half percent, but four countries rose faster and passed it: Ghana, Nicaragua, Angola, and Kyrgyzstan, by about five dollars."},
+        {"year": null, "text": "Papua New Guinea's income per person is now about three thousand and eighty dollars, seventh of eleven, and all eleven are within about four hundred and fifty dollars."},
+        {"year": null, "text": "Ghana, eighth in 2006, now leads. Since 2006, Papua New Guinea's figure has grown about two and a half times in dollars, while Kyrgyzstan, last in 2006, grew more than five and a half times."},
+        {"year": null, "text": "Next, people."}
+      ]
+    },
+    {
+      "title": "Papua New Guinea's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["ARE", "AZE", "CUB", "CZE", "DOM", "GRC", "HND", "ISR", "PNG", "PRT", "SWE", "TJK"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Papua New Guinea had about two million people, eleventh of these twelve. Only the Emirates had fewer. The Czech Republic led, with almost five times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from the Middle East and Central Asia to Europe and the Caribbean."},
+        {"year": 1961, "text": "Through the 1960s, 1970s and 1980s, it grew by a little over two percent a year, and it was eleventh every year until 2009."},
+        {"year": 1992, "text": "Then its growth sped up. From 1992 to 2000, it grew by more than three and a half percent every year, and in 1998 it passed five million people."},
+        {"year": 2010, "text": "In 2010, it passed Israel, for tenth, and in 2011 Tajikistan, for ninth."},
+        {"year": 2017, "text": "The Emirates passed it in 2017, and Papua New Guinea passed them back in 2018."},
+        {"year": 2021, "text": "It passed ten million people in 2021, and in 2022 it passed Azerbaijan, for eighth."},
+        {"year": 2023, "text": "In 2023, Tajikistan moved back ahead, by about one hundred and sixty people. In 2024, Papua New Guinea passed Sweden, and was eighth again."},
+        {"year": 2025, "text": "In 2025, Papua New Guinea has about ten point eight million people, eighth of twelve, about twenty four thousand behind Tajikistan."},
+        {"year": null, "text": "That is about five point four times its 1960 figure, the fastest growth here after the Emirates."},
+        {"year": null, "text": "The Czech Republic, which had almost five times as many people in 1960, now has only about one hundred and fifty thousand more."},
+        {"year": null, "text": "Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Papua New Guinea's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["AFG", "COG", "DJI", "GHA", "GMB", "HTI", "MMR", "PNG", "SDN", "TZA", "ZAF", "ZMB"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Papua New Guinea could expect about forty five point eight years, sixth of these twelve. South Africa led, at about fifty two and a half."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today: eight in Africa, plus Afghanistan, Myanmar and Haiti."},
+        {"year": 1961, "text": "Through the 1960s, its figure rose by more than half a year almost every year, and by 1963 Papua New Guinea was fifth."},
+        {"year": 1971, "text": "It passed Sudan in 1971, Congo in 1977 and Zambia in 1978, and it was second, behind only South Africa."},
+        {"year": 1980, "text": "It stayed second for nineteen years, but its gains slowed, to less than half a year each year through the 1980s and early 1990s."},
+        {"year": 1997, "text": "In 1997, as South Africa's figure fell, Papua New Guinea took first place, at about sixty one and a quarter years."},
+        {"year": 1998, "text": "It led every year until 2005, though over those years its own figure rose by only about six tenths of a year."},
+        {"year": 2006, "text": "Myanmar passed it in 2006. In 2008, the year of Cyclone Nargis, Myanmar's figure fell by about six years, and Papua New Guinea led again, for one more year."},
+        {"year": 2009, "text": "From 2009 to 2015, it was second every year, behind Myanmar."},
+        {"year": 2016, "text": "Then others rose faster. South Africa passed it in 2016, and Sudan and Tanzania in 2017, when Papua New Guinea was fifth."},
+        {"year": 2020, "text": "In 2020 and 2021, during the pandemic, its figure fell by about one year, but South Africa's fell much further, and in 2021 Papua New Guinea was fourth."},
+        {"year": 2022, "text": "In 2022, it rose by about nine tenths of a year, but others rose more, and Papua New Guinea dropped to eighth."},
+        {"year": 2024, "text": "In 2024, a baby born in Papua New Guinea can expect about sixty six and a quarter years, seventh of twelve, less than one year behind Tanzania, first."},
+        {"year": null, "text": "All twelve are now within about two years of each other. In 1960, they were almost twenty years apart."},
+        {"year": null, "text": "Papua New Guinea led this chart for ten years. Since 1960, it has gained almost twenty and a half years, less than six of its rivals."},
+        {"year": null, "text": "Across the four races, Papua New Guinea rose from eleventh to eighth in people and from eighth to sixth in the economy, but it ends seventh in income per person and in life expectancy, a chart it once led."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Papua New Guinea vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Papua New Guinea in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Papua New Guinea runs against the eleven countries closest to it on that measure today. How it led its life expectancy peers for ten years, rose to second in the economy in 2022, and grew more than five times in people since 1960.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Papua New Guinea with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2006 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2006 because Papua New Guinea's figure jumps by about 72% from 2005 to 2006, far more than one year's growth. Venezuela's per person figures are shown only until 2007, and Zimbabwe's from 2009 without 2017, as their other years rest on official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": ["Papua New Guinea", "Papua New Guinea economy", "Papua New Guinea GDP", "Papua New Guinea GDP per capita", "Papua New Guinea population", "Papua New Guinea life expectancy", "Pacific", "Oceania", "data visualization", "bar chart race"]
+  }
+}

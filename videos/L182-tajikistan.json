@@ -1,0 +1,121 @@
+{
+  "slug": "L182-tajikistan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-20T14:00:00Z",
+  "segments": [
+    {
+      "title": "Tajikistan and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["BWA", "COG", "LAO", "MDA", "MDG", "MKD", "MUS", "NAM", "NER", "PSE", "RWA", "TJK"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (1990s figures swing with new currencies and high inflation)",
+      "lines": [
+        {"year": 2000, "text": "This is Tajikistan in four races: the size of its economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to Tajikistan on that measure today."},
+        {"year": null, "text": "In 2000, Tajikistan's economy was about eight hundred and sixty million dollars, last of these twelve. Botswana led, at about five point eight billion, almost seven times as much."},
+        {"year": null, "text": "Tajikistan became independent in 1991, when the Soviet Union broke up. This race starts in 2000, the year of its new currency, the somoni, as its dollar figures of the 1990s swing with new currencies and very high inflation."},
+        {"year": null, "text": "Its rivals here are seven countries in Africa, plus Laos, Moldova, North Macedonia, and the West Bank and Gaza."},
+        {"year": 2001, "text": "From 2000 to 2008, Tajikistan's economy grew about six times in dollars, to about five point two billion."},
+        {"year": 2008, "text": "In 2008, it passed Rwanda, its first time off the bottom of this chart, but Rwanda moved back ahead in 2009."},
+        {"year": 2012, "text": "In 2012, Tajikistan passed Rwanda again, and it was eleventh for four years."},
+        {"year": 2015, "text": "In 2015 and 2016, as the somoni fell against the dollar, its economy shrank by almost a quarter in dollars, and in 2016 Tajikistan was last again."},
+        {"year": 2017, "text": "It stayed last every year until 2023, though from 2017 to 2019 its economy grew every year in dollars."},
+        {"year": 2022, "text": "Then it grew fast: by about a fifth in dollars in 2022, by about a seventh in 2023, and by almost eighteen percent in 2024, when it passed Namibia, for eleventh."},
+        {"year": 2025, "text": "In 2025, it grew by more than a fifth in dollars, and passed four countries in a single year: Rwanda, Congo, the West Bank and Gaza, and Mauritius."},
+        {"year": null, "text": "Tajikistan's economy is now about seventeen point seven billion dollars, seventh of twelve, and about forty million dollars ahead of Mauritius. Niger leads, at about twenty one point two billion."},
+        {"year": null, "text": "Since 2000, Tajikistan's economy has grown about twenty times in dollars, the most here. Moldova, next, grew almost sixteen times."},
+        {"year": null, "text": "Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Tajikistan's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["BEN", "CMR", "MMR", "NGA", "NPL", "PAK", "TGO", "TJK", "TLS", "TZA", "UGA", "ZMB"],
+      "drop": [["MMR", 2003], ["MMR", 2004], ["MMR", 2005]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000. No Myanmar 2003 to 2005. Nigeria revised from 2019",
+      "lines": [
+        {"year": 2000, "text": "In 2000, Tajikistan's income per person was about one hundred and forty dollars, last of these twelve. Cameroon led, at about seven hundred and ten, five times as much."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Pakistan, Nepal, Myanmar and Timor-Leste in Asia to seven countries in Africa."},
+        {"year": null, "text": "Myanmar's figures for 2003 to 2005 are left out, as they rest on an official exchange rate."},
+        {"year": 2001, "text": "In 2001, Tajikistan's figure rose by almost a quarter, and it passed Myanmar."},
+        {"year": 2004, "text": "In 2004, it rose by almost a third, and Tajikistan passed Uganda and Nepal, for ninth."},
+        {"year": 2008, "text": "By 2008, it had passed seven hundred dollars, more than five times its 2000 figure, and Tajikistan was seventh."},
+        {"year": 2009, "text": "In 2009, its figure fell by about five percent, and four countries passed it. Tajikistan was eleventh."},
+        {"year": 2012, "text": "It climbed back to eighth by 2012, and in 2013 its figure passed one thousand dollars."},
+        {"year": 2015, "text": "In 2015 and 2016, as the somoni fell, its figure dropped by more than a quarter in dollars, and by 2016 Tajikistan was eleventh."},
+        {"year": 2020, "text": "In 2020, it fell by about four percent, and Tajikistan was last, for the first time since 2003."},
+        {"year": 2022, "text": "Then it climbed. In 2022, its figure rose by more than a sixth, back above one thousand dollars."},
+        {"year": 2024, "text": "In 2024, it rose by about sixteen percent, and Tajikistan passed five countries in a single year, for sixth."},
+        {"year": 2025, "text": "In 2025, it rose by about a fifth, and passed Nepal, Myanmar and Pakistan, for third."},
+        {"year": null, "text": "Tajikistan's income per person is now about one thousand six hundred and forty dollars, third of twelve. Cameroon leads, at about one thousand nine hundred and eighty, just ahead of Benin."},
+        {"year": null, "text": "Since 2000, Tajikistan's figure has grown almost twelve times in dollars, the most here. Myanmar, next, grew almost eight times. Next, people."}
+      ]
+    },
+    {
+      "title": "Tajikistan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["ARE", "AZE", "CUB", "CZE", "DOM", "GRC", "HND", "ISR", "PNG", "PRT", "SWE", "TJK"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Tajikistan had about two point one million people, ninth of these twelve. Israel, Honduras and Papua New Guinea were all within about one hundred and twenty thousand of it."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Azerbaijan and the Emirates to Europe, the Caribbean and the Pacific. This chart uses today's borders for every year."},
+        {"year": 1961, "text": "Through the 1960s and 1970s, Tajikistan grew by more than three percent a year."},
+        {"year": 1976, "text": "In 1976, it passed Israel, for eighth, and held that place for twenty two years. In 1988, it passed five million people."},
+        {"year": 1992, "text": "During its civil war, from 1992 to 1997, its growth slowed, and by 1999 it was growing by only about half a percent a year."},
+        {"year": 1998, "text": "Honduras passed it in 1998, and Israel in 2000, by about four thousand people. Tajikistan passed Israel back in 2006, by almost the same margin."},
+        {"year": 2011, "text": "Papua New Guinea passed it in 2011, and the Emirates in 2016, when Tajikistan was eleventh, its lowest place in this race."},
+        {"year": 2019, "text": "Then it climbed. It passed the Emirates back in 2019, and in 2022 Azerbaijan, and ten million people."},
+        {"year": 2023, "text": "In 2023, it passed Papua New Guinea and Greece, for eighth. The three were within about one thousand people of each other."},
+        {"year": 2024, "text": "In 2024, Tajikistan passed Sweden, for seventh."},
+        {"year": 2025, "text": "In 2025, Tajikistan has about ten point eight million people, seventh of twelve, about five times its 1960 figure."},
+        {"year": null, "text": "The Dominican Republic leads, with about eleven and a half million. Only the Emirates, Papua New Guinea and Honduras have grown more here since 1960."},
+        {"year": null, "text": "Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Tajikistan's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["EGY", "IDN", "IND", "IRQ", "JAM", "KGZ", "MDA", "MNG", "SLV", "SYR", "TJK", "UZB"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Tajikistan could expect about fifty two and a half years, sixth of these twelve. Jamaica led, at almost sixty four."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from its neighbours Uzbekistan and Kyrgyzstan to Egypt, India, Jamaica and Moldova."},
+        {"year": 1961, "text": "Through the 1960s, it gained less than half a year each year, and Iraq passed it in 1962."},
+        {"year": 1970, "text": "Its gains slowed further in the 1970s, to less than a fifth of a year each year by 1977. In 1980, Indonesia passed it, and Tajikistan was eighth."},
+        {"year": 1982, "text": "In 1982, its figure jumped by almost one and a half years, to about sixty, and Tajikistan was sixth."},
+        {"year": 1986, "text": "Then it stalled again. From 1986 to 1991, it barely moved, and by 1990 Tajikistan was ninth."},
+        {"year": 1992, "text": "In 1992 and 1993, the first two years of its civil war, its figure fell by about six years, to about fifty five and a half, and Tajikistan was last."},
+        {"year": 1994, "text": "It rose by more than four and a half years in 1994, but Tajikistan was last or tenth every year until 2002."},
+        {"year": 1997, "text": "From 1997 to 2004, its figure rose by more than four and a half years. It passed Iraq in 2003, and Indonesia in 2004, for eighth."},
+        {"year": 2017, "text": "In 2017, it passed Moldova, for seventh, at about seventy and a half years."},
+        {"year": 2020, "text": "In 2020, during the pandemic, its figure fell by more than two years, and Tajikistan was last again."},
+        {"year": 2021, "text": "In 2021, it rose by almost a year while several others fell, and Tajikistan jumped from last to seventh. From 2022, it was eighth."},
+        {"year": 2024, "text": "In 2024, a baby born in Tajikistan can expect almost seventy two years, eighth of twelve. Syria leads, at about seventy two and a half, and all twelve are within about one and a quarter years."},
+        {"year": null, "text": "Since 1960, Tajikistan has gained almost nineteen and a half years. Jamaica, first in 1960, gained less than eight, and is now behind it."},
+        {"year": null, "text": "Across the four races, Tajikistan climbed from last to seventh in the economy, from last to third in income per person, and from ninth to seventh in people, while in life expectancy it went from sixth to eighth."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Tajikistan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Tajikistan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Tajikistan runs against the eleven countries closest to it on that measure today. How it climbed from last to seventh in the economy and from last to third in income per person, the fastest growth on both charts.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Tajikistan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000, the year of the somoni, as Tajikistan's dollar figures of the 1990s swing with new currencies and very high inflation. Myanmar's 2003 to 2005 per person figures (official exchange rate) are left out. Nigeria's per person figures move to a revised, larger series in 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so Tajikistan is shown on its own before 1991. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": ["Tajikistan", "Tajikistan economy", "Tajikistan GDP", "Tajikistan GDP per capita", "Tajikistan population", "Tajikistan life expectancy", "Central Asia", "Asian economies", "data visualization", "bar chart race"]
+  }
+}
