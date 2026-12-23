@@ -1,0 +1,90 @@
+{
+  "slug": "140-gdppc-mideast",
+  "format": "short",
+  "title": "The Richest Per Person in the Middle East, 1970 to 2025",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1970,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts in 1970: no earlier Gulf data. Iraq 1990 left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Kuwait had the highest income per person in the Middle East, about three thousand five hundred dollars."
+    },
+    {
+      "year": 1972,
+      "text": "In 1973, the United Arab Emirates took first place. After oil prices jumped, its figure reached about twenty four thousand dollars in 1974."
+    },
+    {
+      "year": 1981,
+      "text": "When oil prices fell in the 1980s, Saudi Arabia's figure dropped by about two thirds."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Qatar passed the UAE for first place."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Qatar's figure passed one hundred thousand dollars."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Israel moved into second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Qatar is first, at about seventy five thousand dollars, ahead of Israel, at about sixty one thousand."
+    },
+    {
+      "year": null,
+      "text": "Kuwait, first in 1970, is now fifth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "drop": [
+    [
+      "IRQ",
+      1990
+    ]
+  ],
+  "publish_at": "2027-03-03T21:00:00Z",
+  "youtube": {
+    "title": "The Richest Per Person in the Middle East, 1970 to 2025 #shorts",
+    "description": "Which Middle Eastern countries are the richest per person? GDP per person in US dollars from 1970 to 2025: the oil booms, Qatar's rise, and Israel moving up.\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts in 1970, the first year with figures for the UAE, Qatar and Bahrain. Iraq's 1990 figure is left out because it uses an official exchange rate far from the market rate. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita",
+      "richest countries",
+      "Middle East",
+      "Qatar",
+      "Israel",
+      "UAE",
+      "Kuwait",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

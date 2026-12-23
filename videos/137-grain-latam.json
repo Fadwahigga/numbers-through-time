@@ -1,0 +1,67 @@
+{
+  "slug": "137-grain-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Grain Producers, 1961 to 2024",
+  "subtitle": "Cereal production, tons per year",
+  "indicator": "AG.PRD.CREL.MT",
+  "unit": "tons",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (AG.PRD.CREL.MT)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Brazil and Argentina grew the most grain in Latin America, about fifteen million tons each."
+    },
+    {
+      "year": 1962,
+      "text": "Until 1984, the two traded first place eight times."
+    },
+    {
+      "year": 1983,
+      "text": "Brazil took the lead for good in 1984."
+    },
+    {
+      "year": 1986,
+      "text": "Behind it, Mexico and Argentina kept swapping second place until 2010."
+    },
+    {
+      "year": 2001,
+      "text": "From 2000 to 2017, Brazil's harvest grew about two and a half times."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, it reached about one hundred and fifty six million tons, more than twice Argentina."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil grew about one hundred and thirty nine million tons, and Argentina about eighty six million."
+    },
+    {
+      "year": null,
+      "text": "Brazil's harvest is more than nine times what it was in 1961."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-02T15:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Grain Producers, 1961 to 2024 #shorts",
+    "description": "Which Latin American countries grow the most grain? Cereal production from 1961 to 2024: Brazil and Argentina's long contest, then Brazil far ahead.\n\nData: World Bank, cereal production, metric tons (AG.PRD.CREL.MT): wheat, rice, maize, barley and other grains. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "grain production",
+      "cereal",
+      "Latin America agriculture",
+      "Brazil",
+      "Argentina",
+      "Mexico",
+      "maize",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "136-military-latam",
+  "format": "short",
+  "title": "The Biggest Military Budgets in Latin America, 1995 to 2025",
+  "subtitle": "Military spending in US dollars of each year",
+  "indicator": "MS.MIL.XPND.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (MS.MIL.XPND.CD). Not adjusted for inflation. Venezuela after 2013 and Cuba left out: exchange rate distortions",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Brazil had Latin America's biggest military budget, about fourteen billion dollars, almost four times Argentina."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, Colombia moved into second place, and held it until 2022."
+    },
+    {
+      "year": 2003,
+      "text": "In dollars, Brazil's spending more than quadrupled between 2003 and 2011."
+    },
+    {
+      "year": 2012,
+      "text": "Venezuela leaves the chart after 2013: its dollar figures are not reliable after that."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Mexico passed Colombia for second place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Mexico jumped to about twenty one billion dollars, almost level with Brazil."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil spends about twenty four billion dollars, with Colombia and Mexico at about fourteen."
+    },
+    {
+      "year": null,
+      "text": "Brazil has had the biggest budget every year since 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "exclude": [
+    "CUB"
+  ],
+  "drop": [
+    [
+      "VEN",
+      2014
+    ],
+    [
+      "VEN",
+      2015
+    ],
+    [
+      "VEN",
+      2016
+    ],
+    [
+      "VEN",
+      2017
+    ]
+  ],
+  "publish_at": "2027-03-01T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Military Budgets in Latin America, 1995 to 2025 #shorts",
+    "description": "Which Latin American countries spend the most on their militaries? Military spending in US dollars from 1995 to 2025.\n\nData: World Bank, military expenditure in current US dollars (MS.MIL.XPND.CD). Not adjusted for inflation; changes in exchange rates move the dollar figures. Venezuela is left out after 2013 and Cuba is left out entirely, because exchange rate distortions make their dollar figures unreliable. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending",
+      "defense budget",
+      "Latin America",
+      "Brazil military",
+      "Mexico",
+      "Colombia",
+      "bar chart race"
+    ]
+  }
+}

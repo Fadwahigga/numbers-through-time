@@ -1,0 +1,66 @@
+{
+  "slug": "138-labor-latam",
+  "format": "short",
+  "title": "The Biggest Workforces in Latin America, 1990 to 2025",
+  "subtitle": "People working or looking for work",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Brazil had the biggest workforce in Latin America, about sixty two million people working or looking for work."
+    },
+    {
+      "year": 1991,
+      "text": "Mexico was second, with about twenty nine million, ahead of Colombia and Argentina."
+    },
+    {
+      "year": 1993,
+      "text": "In 1994, Peru passed Venezuela for fifth place."
+    },
+    {
+      "year": 2013,
+      "text": "In 2015, Brazil's workforce passed one hundred million."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Bolivia passed Cuba and joined the top ten."
+    },
+    {
+      "year": 2017,
+      "text": "Venezuela's workforce shrank by more than a quarter between 2016 and 2020."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil counts about one hundred and eight million, and Mexico about sixty two million, more than twice its 1990 figure."
+    },
+    {
+      "year": null,
+      "text": "Brazil's workforce is bigger than Mexico's and Colombia's combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-02T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces in Latin America, 1990 to 2025 #shorts",
+    "description": "The biggest labor forces in Latin America from 1990 to 2025: everyone aged 15 and over who works or is looking for work.\n\nData: World Bank, Labor force, total (SL.TLF.TOTL.IN), from International Labour Organization estimates. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "labor force",
+      "workforce",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "jobs",
+      "bar chart race"
+    ]
+  }
+}

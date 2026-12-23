@@ -1,0 +1,83 @@
+{
+  "slug": "146-imports-mideast",
+  "format": "short",
+  "title": "The Biggest Importers in the Middle East, 2001 to 2022",
+  "subtitle": "Imports of goods and services, US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Starts in 2001: no UAE data before; ends in 2022: no Qatar data after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Turkey was the biggest importer in the Middle East, at about forty six billion dollars."
+    },
+    {
+      "year": 2002,
+      "text": "Saudi Arabia, Israel and the United Arab Emirates were close behind."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, the UAE took first place for the first time."
+    },
+    {
+      "year": 2010,
+      "text": "Turkey took it back in 2011, but only for one year."
+    },
+    {
+      "year": 2013,
+      "text": "From 2012, the UAE led every year."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Turkey's imports jumped to about three hundred and eighty seven billion dollars, almost level with the UAE."
+    },
+    {
+      "year": 2022,
+      "text": "The UAE stayed first, at about three hundred and ninety five billion."
+    },
+    {
+      "year": null,
+      "text": "Egypt's imports passed one hundred billion dollars for the first time."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-06T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Importers in the Middle East, 2001 to 2022 #shorts",
+    "description": "The biggest importers in the Middle East from 2001 to 2022: imports of goods and services in US dollars, and the UAE and Turkey's race for first place.\n\nData: World Bank, Imports of goods and services in current US dollars (NE.IMP.GNFS.CD). Not adjusted for inflation. Starts in 2001, the first year with a figure for the UAE, and ends in 2022, the last year with a figure for Qatar. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "biggest importers",
+      "Middle East trade",
+      "UAE",
+      "Turkey",
+      "Saudi Arabia",
+      "Egypt",
+      "bar chart race"
+    ]
+  }
+}

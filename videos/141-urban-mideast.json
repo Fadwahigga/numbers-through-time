@@ -1,0 +1,83 @@
+{
+  "slug": "141-urban-mideast",
+  "format": "short",
+  "title": "The Most City Dwellers in the Middle East, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Egypt had the biggest urban population in the Middle East, about ten million people in cities and towns."
+    },
+    {
+      "year": 1961,
+      "text": "Iran and Turkey had about seven million each."
+    },
+    {
+      "year": 1978,
+      "text": "Iran passed Egypt in 1979, and Turkey did in 1984."
+    },
+    {
+      "year": 2000,
+      "text": "Saudi Arabia's urban population grew about forty times between 1960 and 2025."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, the United Arab Emirates joined the top ten."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Turkey passed Iran for first place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Turkey has about seventy seven million city dwellers, and Iran about seventy one and a half million."
+    },
+    {
+      "year": null,
+      "text": "Turkey's urban population is more than eleven times what it was in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-04T15:00:00Z",
+  "youtube": {
+    "title": "The Most City Dwellers in the Middle East, 1960 to 2025 #shorts",
+    "description": "Which Middle Eastern countries have the most people living in cities? Urban population from 1960 to 2025.\n\nData: World Bank, urban population (SP.URB.TOTL). Each country uses its own definition of urban areas. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities",
+      "Middle East",
+      "Turkey",
+      "Iran",
+      "Egypt",
+      "urbanization",
+      "bar chart race"
+    ]
+  }
+}

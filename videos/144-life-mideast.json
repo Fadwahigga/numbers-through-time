@@ -1,0 +1,84 @@
+{
+  "slug": "144-life-mideast",
+  "format": "short",
+  "title": "The Longest Lives in the Middle East, 1966 to 2024",
+  "subtitle": "Life expectancy at birth, years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1966,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SP.DYN.LE00.IN). Starts in 1966: Israel has gaps before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1966,
+      "text": "In 1966, a baby born in Israel could expect to live about seventy two years, the longest in the Middle East."
+    },
+    {
+      "year": 1967,
+      "text": "Lebanon and Kuwait came next, at about sixty five."
+    },
+    {
+      "year": 1974,
+      "text": "In 1975, Lebanon's civil war began, and its figure fell sharply."
+    },
+    {
+      "year": 1987,
+      "text": "In 1988, Kuwait briefly took first place."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, the United Arab Emirates passed Israel."
+    },
+    {
+      "year": 2012,
+      "text": "Between 2013 and 2020, Israel, the UAE and Qatar traded first place five times."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, by the World Bank's count, Kuwait is first, at about eighty four and a half years, ahead of Israel and the UAE, at about eighty three."
+    },
+    {
+      "year": null,
+      "text": "Kuwait's figure is almost twenty years higher than in 1966."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-05T21:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives in the Middle East, 1966 to 2024 #shorts",
+    "description": "Where in the Middle East do people live the longest? Life expectancy at birth from 1966 to 2024.\n\nData: World Bank, life expectancy at birth, total years (SP.DYN.LE00.IN). Starts in 1966 because Israel's figures have gaps before then. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "Middle East",
+      "Israel",
+      "Kuwait",
+      "UAE",
+      "Qatar",
+      "Lebanon",
+      "health",
+      "bar chart race"
+    ]
+  }
+}

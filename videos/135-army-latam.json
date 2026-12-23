@@ -1,0 +1,67 @@
+{
+  "slug": "135-army-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Armed Forces, 1995 to 2020",
+  "subtitle": "Armed forces, including paramilitary",
+  "indicator": "MS.MIL.TOTL.P1",
+  "unit": "count",
+  "first_year": 1995,
+  "last_year": 2020,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (MS.MIL.TOTL.P1). Starts in 1995: Brazil's count more than doubles that year, so earlier years do not compare",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Brazil had Latin America's biggest armed forces, about six hundred and eighty thousand people, counting paramilitary forces."
+    },
+    {
+      "year": 1996,
+      "text": "Colombia was second, with about two hundred and thirty thousand."
+    },
+    {
+      "year": 2000,
+      "text": "Colombia's forces kept growing, and by 2015 they had more than doubled."
+    },
+    {
+      "year": 2005,
+      "text": "Mexico's grew too, to about three hundred and thirty thousand by 2009."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Venezuela's count more than doubled, and it passed Peru."
+    },
+    {
+      "year": 2016,
+      "text": "Then Venezuela and Mexico swapped third place three times."
+    },
+    {
+      "year": 2020,
+      "text": "In 2020, Brazil is still first, with about seven hundred and sixty thousand."
+    },
+    {
+      "year": null,
+      "text": "Cuba's forces are more than a third smaller than in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-01T15:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Armed Forces, 1995 to 2020 #shorts",
+    "description": "Which Latin American countries have the biggest armed forces? Armed forces personnel, including paramilitary forces, from 1995 to 2020.\n\nData: World Bank, armed forces personnel, total (MS.MIL.TOTL.P1), which includes paramilitary forces. Starts in 1995 because Brazil's count more than doubles that year, so earlier figures do not compare; ends in 2020, the last year of the series. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "armed forces",
+      "military",
+      "Latin America",
+      "Brazil military",
+      "Colombia military",
+      "Venezuela",
+      "Mexico",
+      "bar chart race"
+    ]
+  }
+}

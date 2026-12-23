@@ -1,0 +1,68 @@
+{
+  "slug": "139-density-latam",
+  "format": "short",
+  "title": "Latin America's Most Crowded Countries, 1961 to 2024",
+  "subtitle": "People per square kilometer",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 800000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (EN.POP.DNST). Places with more than 800,000 people; includes Puerto Rico, a US territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, among places in Latin America with more than eight hundred thousand people, Puerto Rico, a US territory, was the most crowded."
+    },
+    {
+      "year": 1962,
+      "text": "It had about two hundred and seventy people per square kilometer, ahead of Trinidad and Tobago and Jamaica."
+    },
+    {
+      "year": 1976,
+      "text": "Behind it, El Salvador, Haiti and Trinidad and Tobago kept trading places."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Haiti moved into second place."
+    },
+    {
+      "year": 2003,
+      "text": "Puerto Rico peaked in the early 2000s. Then its population started to fall."
+    },
+    {
+      "year": 2015,
+      "text": "In 2017, Haiti passed Puerto Rico and became the most crowded."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Haiti has about four hundred and twenty seven people per square kilometer, three times its 1961 figure."
+    },
+    {
+      "year": null,
+      "text": "Puerto Rico has about seventy fewer per square kilometer than at its peak."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-03T15:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Crowded Countries, 1961 to 2024 #shorts",
+    "description": "Which places in Latin America and the Caribbean are the most crowded? People per square kilometer from 1961 to 2024, for places with more than 800,000 people.\n\nData: World Bank, population density, people per sq. km of land area (EN.POP.DNST). World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. Only places with more than 800,000 people are shown, so small islands such as Barbados are not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "Latin America",
+      "Caribbean",
+      "Haiti",
+      "Puerto Rico",
+      "El Salvador",
+      "most crowded countries",
+      "bar chart race"
+    ]
+  }
+}
