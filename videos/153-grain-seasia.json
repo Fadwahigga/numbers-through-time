@@ -1,0 +1,81 @@
+{
+  "slug": "153-grain-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Biggest Grain Producers, 1961 to 2024",
+  "subtitle": "Cereal production, tons per year",
+  "indicator": "AG.PRD.CREL.MT",
+  "unit": "tons",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (AG.PRD.CREL.MT). No data for Singapore",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Indonesia grew the most grain in Southeast Asia, about fourteen million tons. Thailand and Vietnam came next."
+    },
+    {
+      "year": 1962,
+      "text": "Indonesia has stayed first every year since."
+    },
+    {
+      "year": 1971,
+      "text": "Cambodia's harvest fell from about four million tons in 1970 to about seven hundred thousand in 1974."
+    },
+    {
+      "year": 1991,
+      "text": "In 1993, Vietnam passed Thailand for second, and has held it ever since."
+    },
+    {
+      "year": 2014,
+      "text": "Indonesia peaked in 2015 at about eighty one million tons, then fell back."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, the Philippines passed Myanmar for fourth. Myanmar took it back in 2024."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Indonesia grew about sixty eight million tons, ahead of Vietnam with about forty eight million."
+    },
+    {
+      "year": null,
+      "text": "That is almost five times Indonesia's harvest in 1961."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-10T15:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Biggest Grain Producers, 1961 to 2024 #shorts",
+    "description": "Which Southeast Asian countries grow the most grain? Cereal production from 1961 to 2024: Indonesia first every year, and Vietnam passing Thailand for second in 1993.\n\nData: World Bank, Cereal production (metric tons) (AG.PRD.CREL.MT). Includes rice, maize and other grains. Countries: Indonesia, Thailand, Malaysia, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste. Singapore has no data in this series.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Southeast Asia",
+      "grain production",
+      "cereal production",
+      "rice",
+      "Indonesia agriculture",
+      "Vietnam rice",
+      "Thailand rice",
+      "agriculture",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
