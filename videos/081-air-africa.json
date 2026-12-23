@@ -1,0 +1,121 @@
+{
+  "slug": "081-air-africa",
+  "format": "short",
+  "title": "The Most Air Passengers in Africa, 1970 to 2023",
+  "subtitle": "Passengers carried by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 1970,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (IS.AIR.PSGR)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, South Africa's airlines carried about one point five million passengers, the most in Africa."
+    },
+    {
+      "year": 1971,
+      "text": "Algeria and Egypt came next, at about half a million each."
+    },
+    {
+      "year": 1990,
+      "text": "In the 1990s, Egypt moved into second place."
+    },
+    {
+      "year": 2008,
+      "text": "Ethiopia's airlines climbed from the middle of the list to third place in 2015."
+    },
+    {
+      "year": 2017,
+      "text": "South Africa reached about twenty six million passengers in 2019. In 2020, the pandemic cut that to about eight million."
+    },
+    {
+      "year": 2021,
+      "text": "Egypt recovered faster, and in 2022 it took first place for the first time."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Egypt's airlines carried about seventeen million passengers, ahead of South Africa and Ethiopia, at about fifteen million each."
+    },
+    {
+      "year": null,
+      "text": "Ethiopia grew from about two hundred and thirty thousand passengers in 1970 to about fifteen million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-02T15:00:00Z",
+  "youtube": {
+    "title": "The Most Air Passengers in Africa, 1970 to 2023 #shorts",
+    "description": "Which African countries' airlines carry the most passengers? Air passengers carried from 1970 to 2023: South Africa's long lead, the pandemic drop, and Egypt and Ethiopia's rise.\n\nData: World Bank, air transport, passengers carried (IS.AIR.PSGR). Counts passengers on airlines registered in each country, at home and abroad.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air passengers",
+      "Africa aviation",
+      "Ethiopia aviation",
+      "Egypt aviation",
+      "South Africa aviation",
+      "airlines",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

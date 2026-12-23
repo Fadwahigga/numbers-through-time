@@ -1,0 +1,117 @@
+{
+  "slug": "085-labor-africa",
+  "format": "short",
+  "title": "The Biggest Workforces in Africa, 1990 to 2025",
+  "subtitle": "Labor force: people working or looking for work",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SL.TLF.TOTL.IN). ILO modeled estimates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Nigeria had the biggest workforce in Africa, about forty three million people, twice as many as Ethiopia."
+    },
+    {
+      "year": 1992,
+      "text": "Nigeria has been first every year since, and Ethiopia second."
+    },
+    {
+      "year": 2004,
+      "text": "In 2006, Tanzania passed South Africa."
+    },
+    {
+      "year": 2008,
+      "text": "By 2010, Nigeria's workforce had reached about seventy five million people."
+    },
+    {
+      "year": 2015,
+      "text": "In 2018, DR Congo passed Egypt for third place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Nigeria's workforce is about one hundred and seventeen million people, still more than twice Ethiopia's."
+    },
+    {
+      "year": null,
+      "text": "Among today's top ten, Uganda's grew the fastest. It is about three and a half times as big as in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-04T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces in Africa, 1990 to 2025 #shorts",
+    "description": "Which African countries have the most workers? The labor force, people working or looking for work, from 1990 to 2025.\n\nData: World Bank, labor force, total (SL.TLF.TOTL.IN). These are ILO modeled estimates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "labor force",
+      "workforce",
+      "Africa workforce",
+      "Nigeria workforce",
+      "Ethiopia",
+      "jobs",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

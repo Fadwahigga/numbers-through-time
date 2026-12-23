@@ -1,0 +1,117 @@
+{
+  "slug": "077-forest-africa",
+  "format": "short",
+  "title": "The Most Forest in Africa, 1990 to 2025",
+  "subtitle": "Forest area, in square kilometers",
+  "indicator": "AG.LND.FRST.K2",
+  "unit": "km2",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (AG.LND.FRST.K2). Sudan's series starts in 2012, after South Sudan's independence",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, DR Congo had the most forest in Africa, about one point six million square kilometers, more than twice as much as Angola."
+    },
+    {
+      "year": 1995,
+      "text": "Since then, almost every country near the top has lost forest, year after year."
+    },
+    {
+      "year": 2004,
+      "text": "South Africa went the other way. Its forest grew, and in 2006 it joined the top ten."
+    },
+    {
+      "year": 2010,
+      "text": "Tanzania lost about a quarter of its forest, and fell from third place to fifth by 2022."
+    },
+    {
+      "year": 2016,
+      "text": "DR Congo lost the most, more than two hundred thousand square kilometers since 1990."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, DR Congo still has about one point four million square kilometers of forest, more than twice as much as Angola."
+    },
+    {
+      "year": null,
+      "text": "Over the same years, South Africa gained about thirty thousand square kilometers of forest."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-31T15:00:00Z",
+  "youtube": {
+    "title": "The Most Forest in Africa, 1990 to 2025 #shorts",
+    "description": "Which African countries have the most forest? Forest area from 1990 to 2025: DR Congo far ahead, while most of the top ten lose forest every year.\n\nData: World Bank, forest area in square kilometers (AG.LND.FRST.K2). Sudan's series starts in 2012, after South Sudan's independence.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "forest area",
+      "Africa forests",
+      "DR Congo forest",
+      "Congo rainforest",
+      "deforestation",
+      "Tanzania forest",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

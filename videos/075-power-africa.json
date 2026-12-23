@@ -1,0 +1,122 @@
+{
+  "slug": "075-power-africa",
+  "format": "short",
+  "title": "Access to Electricity in Africa, 2000 to 2024",
+  "subtitle": "Share of people with electricity",
+  "indicator": "EG.ELC.ACCS.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (EG.ELC.ACCS.ZS). Countries with more than 5 million people. Starts in 2000, when most countries have data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among African countries with more than five million people, Libya, Algeria, Egypt and Tunisia already had electricity for almost everyone."
+    },
+    {
+      "year": 2001,
+      "text": "South Africa and Morocco came next, at about seven in ten people."
+    },
+    {
+      "year": 2005,
+      "text": "Morocco kept climbing, and by 2017 it had reached full access."
+    },
+    {
+      "year": 2008,
+      "text": "Libya went the other way, falling to about two in three people by 2018."
+    },
+    {
+      "year": 2018,
+      "text": "Among today's top ten, Kenya made the biggest jump, from about fifteen percent in 2000 to about seventy seven, and joined the top ten in 2019."
+    },
+    {
+      "year": 2021,
+      "text": "In 2023, Ghana passed South Africa, and the next year it reached about ninety two percent."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Tunisia, Morocco, Egypt and Algeria are at one hundred percent, with Ghana fifth."
+    },
+    {
+      "year": null,
+      "text": "At the other end, in South Sudan, only about five people in a hundred have electricity."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-30T15:00:00Z",
+  "youtube": {
+    "title": "Access to Electricity in Africa, 2000 to 2024 #shorts",
+    "description": "Which African countries have electricity for the most people? The share of people with access to electricity from 2000 to 2024, for countries with more than 5 million people.\n\nData: World Bank, access to electricity, % of population (EG.ELC.ACCS.ZS). Starts in 2000, when most countries have data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "electricity access",
+      "Africa electricity",
+      "Ghana electricity",
+      "Kenya electricity",
+      "Morocco",
+      "energy access",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

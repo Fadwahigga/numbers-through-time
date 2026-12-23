@@ -1,0 +1,117 @@
+{
+  "slug": "078-mobile-africa",
+  "format": "short",
+  "title": "The Most Mobile Phones in Africa, 1995 to 2024",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS). Starts in 1995, when most countries had mobile networks; ends in 2024, the last year most countries report",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, South Africa had about half a million mobile phone subscriptions, more than the rest of Africa combined."
+    },
+    {
+      "year": 1999,
+      "text": "Then phones spread fast. In 2001, Nigeria had about a quarter of a million subscriptions."
+    },
+    {
+      "year": 2005,
+      "text": "By 2008, it had about sixty three million, and it took first place."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, Egypt passed one hundred million subscriptions."
+    },
+    {
+      "year": 2019,
+      "text": "Nigeria kept climbing, to about two hundred and twenty four million in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, its count fell by about sixty million, but it stayed first, ahead of South Africa and Egypt."
+    },
+    {
+      "year": null,
+      "text": "Ethiopia had about seven thousand subscriptions in 1999. In 2024, it had about eighty six million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-31T21:00:00Z",
+  "youtube": {
+    "title": "The Most Mobile Phones in Africa, 1995 to 2024 #shorts",
+    "description": "Which African countries have the most mobile phone subscriptions? From 1995 to 2024: South Africa's early lead, and Nigeria's rise to first.\n\nData: World Bank, mobile cellular subscriptions (IT.CEL.SETS). Starts in 1995, when most countries had mobile networks; ends in 2024, the last year most countries report.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "Africa mobile",
+      "Nigeria mobile phones",
+      "mobile subscriptions",
+      "South Africa",
+      "Egypt",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

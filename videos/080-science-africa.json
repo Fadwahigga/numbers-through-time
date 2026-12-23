@@ -1,0 +1,117 @@
+{
+  "slug": "080-science-africa",
+  "format": "short",
+  "title": "The Most Science Papers in Africa, 1996 to 2023",
+  "subtitle": "Scientific and technical journal articles",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, South Africa published the most science papers in Africa, about three thousand nine hundred, ahead of Egypt and Nigeria."
+    },
+    {
+      "year": 2000,
+      "text": "Tunisia grew fast, from under four hundred papers to about three thousand four hundred by 2010."
+    },
+    {
+      "year": 2010,
+      "text": "Egypt's output kept climbing, and it closed the gap year after year."
+    },
+    {
+      "year": 2017,
+      "text": "In 2019, Egypt passed South Africa to take first place, and Nigeria moved back up to third."
+    },
+    {
+      "year": 2020,
+      "text": "Ethiopia rose into the top six, from about one hundred and seventy papers in 1996 to almost seven thousand."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Egypt is first, with about twenty three thousand papers, almost ten times its count in 1996."
+    },
+    {
+      "year": null,
+      "text": "South Africa is second, with about fifteen thousand, and Nigeria third, with almost ten thousand."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-01T21:00:00Z",
+  "youtube": {
+    "title": "The Most Science Papers in Africa, 1996 to 2023 #shorts",
+    "description": "Which African countries publish the most science? Scientific and technical journal articles from 1996 to 2023: South Africa's long lead, and Egypt's rise to first.\n\nData: World Bank, scientific and technical journal articles (IP.JRN.ARTC.SC).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "science papers",
+      "Africa science",
+      "Egypt research",
+      "South Africa research",
+      "scientific publications",
+      "Ethiopia",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

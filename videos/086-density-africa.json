@@ -1,0 +1,122 @@
+{
+  "slug": "086-density-africa",
+  "format": "short",
+  "title": "The Most Crowded Countries in Africa, 1961 to 2024",
+  "subtitle": "People per square kilometer",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 2500000,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (EN.POP.DNST). Countries with more than 2.5 million people; a country joins when it passes that size",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, among African countries with more than two and a half million people, Rwanda was the most crowded, with about one hundred and twenty six people per square kilometer."
+    },
+    {
+      "year": 1962,
+      "text": "Burundi was close behind, and Nigeria was a distant third, at about fifty."
+    },
+    {
+      "year": 1980,
+      "text": "Rwanda and Burundi kept pulling away from everyone else."
+    },
+    {
+      "year": 1993,
+      "text": "Rwanda's population fell sharply in the mid 1990s, and in 1995 Burundi was briefly first."
+    },
+    {
+      "year": 1996,
+      "text": "Rwanda moved back to the top in 1996, and it has stayed there since."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Gambia's population passed two and a half million, and it joined the list in third place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Rwanda has about six hundred people per square kilometer, almost five times as many as in 1961."
+    },
+    {
+      "year": null,
+      "text": "Nigeria, Africa's most populous country, is fourth, at about two hundred and fifty five."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-04T21:00:00Z",
+  "youtube": {
+    "title": "The Most Crowded Countries in Africa, 1961 to 2024 #shorts",
+    "description": "Which African countries are the most crowded? People per square kilometer from 1961 to 2024, for countries with more than 2.5 million people.\n\nData: World Bank, population density, people per sq. km of land area (EN.POP.DNST). A country joins the chart in the year its population passes 2.5 million.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "Africa population",
+      "Rwanda",
+      "Burundi",
+      "Gambia",
+      "Nigeria",
+      "most crowded countries",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "079-internet-africa",
+  "format": "short",
+  "title": "Who Got Online First in Africa, 2002 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 2002,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries with more than 5 million people. Starts in 2002; earlier values are mostly near zero",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, among African countries with more than five million people, South Africa had the highest share online, but only about seven people in a hundred."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, Egypt took the lead, and a year later Morocco moved ahead of everyone."
+    },
+    {
+      "year": 2008,
+      "text": "Morocco has stayed first ever since."
+    },
+    {
+      "year": 2009,
+      "text": "South Africa jumped from about ten percent in 2009 to about a third of people two years later."
+    },
+    {
+      "year": 2015,
+      "text": "Libya climbed fastest at the end, from about a quarter in 2015 to more than seventy percent in 2019."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, about nine in ten people in Morocco are online, ahead of Libya and South Africa."
+    },
+    {
+      "year": null,
+      "text": "In Nigeria, Africa's most populous country, the share is about forty one percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-01T15:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in Africa, 2002 to 2024 #shorts",
+    "description": "Which African countries got online first? The share of people using the internet from 2002 to 2024, for countries with more than 5 million people.\n\nData: World Bank, individuals using the internet, % of population (IT.NET.USER.ZS). Starts in 2002; before that, fewer than one in a hundred people were online in most of these countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users",
+      "Africa internet",
+      "Morocco internet",
+      "South Africa internet",
+      "Libya",
+      "digital Africa",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "082-army-africa",
+  "format": "short",
+  "title": "The Biggest Armed Forces in Africa, 1989 to 2005",
+  "subtitle": "Armed forces personnel",
+  "indicator": "MS.MIL.TOTL.P1",
+  "unit": "count",
+  "first_year": 1989,
+  "last_year": 2005,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "SOM"
+  ],
+  "source": "Source: World Bank (MS.MIL.TOTL.P1). 1986 to 1988 and 2006 are missing for many countries. Somalia left out: no reliable count",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1989,
+      "text": "In 1989, Egypt had the biggest armed forces in Africa, about four hundred and fifty thousand people, with Ethiopia second, at about two hundred and fifty thousand."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, Ethiopia's count fell by more than half, to about one hundred and twenty thousand."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, South Africa's count jumped to about two hundred and seventy seven thousand, second in Africa."
+    },
+    {
+      "year": 1997,
+      "text": "By 1999, it was back under eighty thousand."
+    },
+    {
+      "year": 1998,
+      "text": "That year, Ethiopia rose to about three hundred and twenty six thousand, and Eritrea to about two hundred thousand."
+    },
+    {
+      "year": 2005,
+      "text": "In 2005, Egypt is far ahead, at about eight hundred thousand, more than twice Algeria in second place."
+    },
+    {
+      "year": null,
+      "text": "Egypt's forces grew by about three hundred and fifty thousand people in these sixteen years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-02T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Armed Forces in Africa, 1989 to 2005 #shorts",
+    "description": "Which African countries had the biggest armed forces? Armed forces personnel from 1989 to 2005: Egypt far ahead, and big swings in Ethiopia, South Africa and Eritrea.\n\nData: World Bank, armed forces personnel, total (MS.MIL.TOTL.P1). Ends in 2005 because 2006 is missing for about half the countries, and the figures after it barely change from year to year. 1986 to 1988 are missing. Somalia is left out: its figures are not a reliable count.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "armed forces",
+      "Africa military",
+      "Egypt army",
+      "Ethiopia army",
+      "Eritrea",
+      "South Africa army",
+      "military personnel",
+      "bar chart race"
+    ]
+  }
+}

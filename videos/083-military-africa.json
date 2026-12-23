@@ -1,0 +1,121 @@
+{
+  "slug": "083-military-africa",
+  "format": "short",
+  "title": "The Biggest Military Budgets in Africa, 1995 to 2025",
+  "subtitle": "Military spending in US dollars of each year",
+  "indicator": "MS.MIL.XPND.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (MS.MIL.XPND.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, South Africa had the biggest military budget in Africa, about three point three billion dollars, ahead of Egypt at about two billion."
+    },
+    {
+      "year": 1997,
+      "text": "Egypt took first place in 1998, and South Africa took it back in 2003."
+    },
+    {
+      "year": 2005,
+      "text": "Then, in 2007, Algeria moved to the top, and it has stayed there every year since."
+    },
+    {
+      "year": 2011,
+      "text": "In 2014, Angola was second, at almost seven billion dollars."
+    },
+    {
+      "year": 2015,
+      "text": "Egypt's currency lost much of its value, and in dollars its budget fell by more than a third in 2017."
+    },
+    {
+      "year": 2021,
+      "text": "In 2023, Algeria's spending doubled, to about eighteen billion dollars."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Algeria spends about twenty five billion dollars, far ahead of Morocco, at about six billion."
+    },
+    {
+      "year": null,
+      "text": "That is more than the next nine countries on this list combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-03T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Military Budgets in Africa, 1995 to 2025 #shorts",
+    "description": "Which African countries spend the most on their militaries? Military spending in US dollars from 1995 to 2025: South Africa and Egypt early on, then Algeria far ahead.\n\nData: World Bank, military expenditure in current US dollars (MS.MIL.XPND.CD). Not adjusted for inflation; changes in exchange rates move the dollar figures.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending",
+      "Africa military",
+      "Algeria military",
+      "Morocco military",
+      "Egypt military",
+      "defense budget",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

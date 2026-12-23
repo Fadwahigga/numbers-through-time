@@ -1,0 +1,121 @@
+{
+  "slug": "084-grain-africa",
+  "format": "short",
+  "title": "The Biggest Grain Producers in Africa, 1961 to 2024",
+  "subtitle": "Cereal production, in tons",
+  "indicator": "AG.PRD.CREL.MT",
+  "unit": "tons",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (AG.PRD.CREL.MT)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Nigeria grew the most grain in Africa, about eight million tons, just ahead of South Africa."
+    },
+    {
+      "year": 1972,
+      "text": "From 1974, South Africa led for nearly ten years, reaching about eighteen million tons in 1981."
+    },
+    {
+      "year": 1982,
+      "text": "In 1983, its harvest fell to under seven million tons, and Nigeria took first place."
+    },
+    {
+      "year": 1995,
+      "text": "Nigeria then led most years for more than three decades, with Egypt close behind."
+    },
+    {
+      "year": 2008,
+      "text": "Ethiopia climbed fastest, from about eight million tons in 2000 to about nineteen million in 2010."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Ethiopia took first place, and it has held it every year since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Ethiopia grows about thirty two million tons of grain, ahead of Nigeria and Egypt."
+    },
+    {
+      "year": null,
+      "text": "That is about seven and a half times its harvest in 1961."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-03T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Grain Producers in Africa, 1961 to 2024 #shorts",
+    "description": "Which African countries grow the most grain? Cereal production from 1961 to 2024: Nigeria and South Africa early on, and Ethiopia's rise to first.\n\nData: World Bank, cereal production in metric tons (AG.PRD.CREL.MT).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "grain production",
+      "cereal production",
+      "Africa agriculture",
+      "Ethiopia agriculture",
+      "Nigeria agriculture",
+      "Egypt",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
