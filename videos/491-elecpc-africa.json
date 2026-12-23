@@ -1,0 +1,114 @@
+{
+  "slug": "491-elecpc-africa",
+  "format": "short",
+  "title": "Most Electricity Per Person in Africa, 1991 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1991,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC). Starts 1991: Namibia's 1990 figure is recorded as zero",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, South Africa used the most electricity per person in Africa, about three thousand seven hundred kilowatt hours a year, more than twice Libya."
+    },
+    {
+      "year": 2006,
+      "text": "South Africa's use peaked at about four thousand seven hundred in 2007, and has mostly fallen since."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Libya passed South Africa for first place. It has led every year since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Libya uses about five thousand two hundred kilowatt hours per person, and South Africa about three thousand three hundred."
+    },
+    {
+      "year": null,
+      "text": "Mauritius, third, and Algeria, fourth, both use about three and a half times as much as in 1991."
+    },
+    {
+      "year": null,
+      "text": "Libya is the only country here above the world average, about three thousand seven hundred."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-26T13:00:00Z",
+  "youtube": {
+    "title": "Most Electricity Per Person in Africa, 1991 to 2024 #shorts",
+    "description": "Which African countries use the most electricity per person? From 1991 to 2024: South Africa's long lead, then Libya's since 2012.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Starts in 1991 because Namibia's 1990 figure is recorded as zero, which is not a real figure. Several countries have no data, including Seychelles, Cabo Verde, Comoros and Sao Tome and Principe. Eritrea and South Sudan have years recorded as zero, far below the top ten. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, the Central African Republic, Cote d'Ivoire, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Morocco, Madagascar, Mali, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia and Zimbabwe, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Africa energy",
+      "kWh per capita",
+      "Libya",
+      "South Africa",
+      "Mauritius",
+      "Algeria",
+      "Egypt",
+      "bar chart race"
+    ]
+  }
+}
