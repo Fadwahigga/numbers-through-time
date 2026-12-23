@@ -1,0 +1,60 @@
+{
+  "slug": "202-incppp-world",
+  "format": "short",
+  "title": "The Highest Incomes in the World, 1990 to 2025",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among countries with over twenty million people, the United States had the highest income per person, about twenty three thousand seven hundred dollars."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, Saudi Arabia passed twenty million people and joined in first place, at about fifty three thousand six hundred dollars."
+    },
+    {
+      "year": 2013,
+      "text": "It led for ten years, until the United States took first place back in 2015."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, South Korea passed Japan, and in 2024 Japan dropped out of the top ten."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the United States is first, at almost ninety thousand dollars per person, ahead of Germany and Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "In plain dollars, Saudi Arabia's GDP per person is less than half its figure here, and only eleventh among these countries."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-13T09:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in the World, 1990 to 2025 #shorts",
+    "description": "The highest incomes per person from 1990 to 2025, counted at purchasing power, among countries with more than 20 million people: the United States, Saudi Arabia's ten years in first place, and Japan's slide.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Countries join the list in the year their population passes 20 million, so Saudi Arabia and Australia appear in 2005.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "GNI per capita",
+      "richest countries",
+      "Saudi Arabia",
+      "United States",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

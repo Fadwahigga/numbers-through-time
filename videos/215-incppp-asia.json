@@ -1,0 +1,87 @@
+{
+  "slug": "215-incppp-asia",
+  "format": "short",
+  "title": "The Highest Incomes in Asia, 1990 to 2025",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Middle East not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Singapore had the highest income per person in Asia at purchasing power, about twenty three thousand six hundred dollars, just ahead of Japan."
+    },
+    {
+      "year": 1993,
+      "text": "Hong Kong and Japan traded second place five times in the 1990s. From 1999, Hong Kong kept it."
+    },
+    {
+      "year": 2005,
+      "text": "China entered the top ten in 2006, and by 2021 it had climbed to seventh."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, South Korea passed Japan for third place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Kazakhstan passed Malaysia for fifth."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Singapore is first at about one hundred and thirty six thousand dollars, almost six times its figure in 1990."
+    },
+    {
+      "year": null,
+      "text": "China's figure here is more than twice its GDP per person in plain dollars, because prices there are lower."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-16T13:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in Asia, 1990 to 2025 #shorts",
+    "description": "The highest incomes per person in Asia from 1990 to 2025, counted at purchasing power: Singapore in first place throughout, Hong Kong and Japan trading second, and China's climb.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Middle East not included. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "Asia",
+      "Singapore",
+      "Hong Kong",
+      "China",
+      "Japan",
+      "bar chart race"
+    ]
+  }
+}

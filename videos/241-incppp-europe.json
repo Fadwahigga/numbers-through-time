@@ -1,0 +1,98 @@
+{
+  "slug": "241-incppp-europe",
+  "format": "short",
+  "title": "The Highest Incomes in Europe, 1990 to 2025",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Luxembourg had Europe's highest income per person, almost thirty thousand dollars, just ahead of Switzerland."
+    },
+    {
+      "year": 1993,
+      "text": "Norway climbed from tenth in 1990 to third by 1996."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, Norway led for one year, then Luxembourg was back on top."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Ireland's figure rose by a quarter, and it jumped to fourth place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, as oil and gas prices soared, Norway took first place, at about one hundred and twenty eight thousand dollars."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the top three are almost level: Norway, Luxembourg and Ireland, all near one hundred and six thousand dollars."
+    },
+    {
+      "year": null,
+      "text": "Luxembourg's figure is about a third below its GDP per person, partly because many people who work there live across the border."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-22T21:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in Europe, 1990 to 2025 #shorts",
+    "description": "The highest incomes per person in Europe from 1990 to 2025, counted at purchasing power: Luxembourg's long lead, Norway's energy years and Ireland's rise.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Income (GNI) counts what residents earn, so it leaves out the pay of workers who live abroad: this lowers Luxembourg, where many workers commute from neighbouring countries. Turkey not included. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "Europe",
+      "Luxembourg",
+      "Norway",
+      "Ireland",
+      "Switzerland",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "249-co2pc-europe",
+  "format": "short",
+  "title": "Most CO2 Per Person in Europe, 1970 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Countries with more than 1 million people. Before 1992: present territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the Czech Republic emitted the most carbon dioxide per person in Europe, about nineteen tonnes, ahead of Estonia and Belgium."
+    },
+    {
+      "year": 1972,
+      "text": "Estonia took first place in 1973, and by 1981 it reached almost twenty eight tonnes per person."
+    },
+    {
+      "year": 1989,
+      "text": "Russia peaked in 1990, at about sixteen and a half."
+    },
+    {
+      "year": 1991,
+      "text": "After 1990, Estonia's figure fell by more than forty percent in five years."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, it fell by more than a third in a single year, and Russia took first place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Russia leads at about fourteen tonnes per person. Estonia, now second, is down to under eight."
+    },
+    {
+      "year": null,
+      "text": "Germany now emits about half as much per person as it did in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-24T21:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in Europe, 1970 to 2024 #shorts",
+    "description": "Which European countries emit the most carbon dioxide per person? From 1970 to 2024: Estonia's long lead, its fall, and Russia in first place since 2019.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Countries with more than 1 million people only, so Luxembourg and Iceland are left out. Figures for countries before 1992 cover their present territory.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Europe",
+      "Estonia",
+      "Russia emissions",
+      "Germany emissions",
+      "carbon dioxide",
+      "bar chart race"
+    ]
+  }
+}

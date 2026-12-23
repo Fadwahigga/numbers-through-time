@@ -1,0 +1,64 @@
+{
+  "slug": "210-co2pc-world",
+  "format": "short",
+  "title": "Most CO2 Per Person in the World, 1970 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Countries with more than 20 million people. Russia and Ukraine before 1992: present territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States emitted about twenty two tonnes of carbon dioxide per person, the most of any country with over twenty million people."
+    },
+    {
+      "year": null,
+      "text": "Canada was next, at about seventeen, then Germany and the United Kingdom."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, Australia and Saudi Arabia passed twenty million people and joined the chart, both in the top four."
+    },
+    {
+      "year": 2007,
+      "text": "Australia passed the United States in 2008. Saudi Arabia took first place in 2010, and has held it since."
+    },
+    {
+      "year": 2017,
+      "text": "China entered the top ten in 2018."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia leads at about eighteen and a half tonnes. The United States is fifth, at about thirteen and a half."
+    },
+    {
+      "year": null,
+      "text": "That is almost forty percent less than in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-15T09:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in the World, 1970 to 2024 #shorts",
+    "description": "Which large countries emit the most carbon dioxide per person? From 1970 to 2024: the United States leads for almost forty years, then Australia and Saudi Arabia.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Countries with more than 20 million people only, so small states join the chart when they pass that size (Australia and Saudi Arabia in 2005). Figures for Russia and Ukraine before 1992 cover their present territory.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "carbon dioxide",
+      "emissions per capita",
+      "Saudi Arabia",
+      "United States emissions",
+      "Australia",
+      "climate data",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "223-co2pc-asia",
+  "format": "short",
+  "title": "Most CO2 Per Person in Asia, 1972 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1972,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Starts 1972: Malaysia's earlier figures look inconsistent. Before 1992: present territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1972,
+      "text": "In 1972, Kazakhstan, then part of the Soviet Union, emitted the most carbon dioxide per person in this list, about fifteen tonnes, almost twice Japan."
+    },
+    {
+      "year": null,
+      "text": "China was tenth, at just over one tonne."
+    },
+    {
+      "year": 1990,
+      "text": "After 1990, Kazakhstan's figure fell, and in 1994 Singapore took first place."
+    },
+    {
+      "year": 2002,
+      "text": "South Korea took first place in 2003, and again in 2015."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, China passed Japan, at about eight and a half tonnes per person."
+    },
+    {
+      "year": 2021,
+      "text": "Kazakhstan took first place back in 2022."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Kazakhstan leads at about twelve and a half tonnes, ahead of South Korea and Singapore."
+    },
+    {
+      "year": null,
+      "text": "China's emissions per person are now more than eight times their 1972 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-18T13:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in Asia, 1972 to 2024 #shorts",
+    "description": "Which Asian countries emit the most carbon dioxide per person? From 1972 to 2024: Kazakhstan, Singapore and South Korea trade first place, and China passes Japan.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Starts in 1972 because Malaysia's figure halves between 1971 and 1972, which looks like a change in counting. Figures for Kazakhstan and Uzbekistan before 1992 cover their present territory.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Asia",
+      "Kazakhstan",
+      "South Korea",
+      "China emissions",
+      "Singapore",
+      "carbon dioxide",
+      "bar chart race"
+    ]
+  }
+}

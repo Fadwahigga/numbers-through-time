@@ -1,0 +1,65 @@
+{
+  "slug": "262-co2pc-latam",
+  "format": "short",
+  "title": "Most CO2 Per Person in Latin America, 1970 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 500000,
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Places with more than 500,000 people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Puerto Rico emitted the most carbon dioxide per person in Latin America and the Caribbean, about eleven tonnes."
+    },
+    {
+      "year": null,
+      "text": "Trinidad and Tobago was second at about seven, and Venezuela third at about five."
+    },
+    {
+      "year": 1981,
+      "text": "In 1982, Trinidad and Tobago took first place, and it has led every year since."
+    },
+    {
+      "year": 2000,
+      "text": "Its figure then soared, from about fourteen and a half tonnes in 2000 to about thirty one in 2010."
+    },
+    {
+      "year": 2018,
+      "text": "Guyana, which began producing oil in 2019, climbed to third by 2024."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Trinidad and Tobago leads at about nineteen and a half tonnes, about four times Puerto Rico in second."
+    },
+    {
+      "year": null,
+      "text": "Mexico, second in the region by total emissions, is seventh per person."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-28T09:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in Latin America, 1970 to 2024 #shorts",
+    "description": "Which places in Latin America and the Caribbean emit the most carbon dioxide per person? From 1970 to 2024: Puerto Rico first, then Trinidad and Tobago for over forty years.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. World Bank Latin America and Caribbean region, places with more than 500,000 people only, so small islands are left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Latin America",
+      "Caribbean",
+      "Trinidad and Tobago",
+      "Puerto Rico",
+      "Guyana",
+      "carbon dioxide",
+      "bar chart race"
+    ]
+  }
+}

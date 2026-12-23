@@ -1,0 +1,76 @@
+{
+  "slug": "286-co2pc-seasia",
+  "format": "short",
+  "title": "Most CO2 Per Person in Southeast Asia, 1972 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1972,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Starts in 1972: Malaysia's earlier figures look inconsistent",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1972,
+      "text": "In 1972, Brunei emitted the most carbon dioxide per person in Southeast Asia, about fifteen and a half tonnes, more than three times Singapore."
+    },
+    {
+      "year": null,
+      "text": "Brunei, Singapore and Malaysia have held the top three places every year since."
+    },
+    {
+      "year": 1990,
+      "text": "Singapore climbed to a peak of about twelve tonnes in 1994."
+    },
+    {
+      "year": 2014,
+      "text": "Laos jumped from 2015, and briefly passed Vietnam in 2017."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Vietnam passed Thailand for fourth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brunei leads at about twenty tonnes per person, about twice Singapore."
+    },
+    {
+      "year": null,
+      "text": "Malaysia, third, now emits about six times as much per person as in 1972."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-06T09:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in Southeast Asia, 1972 to 2024 #shorts",
+    "description": "Which Southeast Asian countries emit the most carbon dioxide per person? From 1972 to 2024: Brunei first every year, and Vietnam and Laos climbing.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Starts in 1972 because Malaysia's figure halves between 1971 and 1972, which looks like a change in counting. Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Southeast Asia",
+      "ASEAN",
+      "Brunei",
+      "Singapore",
+      "Malaysia",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}

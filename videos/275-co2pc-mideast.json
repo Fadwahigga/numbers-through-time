@@ -1,0 +1,86 @@
+{
+  "slug": "275-co2pc-mideast",
+  "format": "short",
+  "title": "Most CO2 Per Person in the Middle East, 1980 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1980,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "drop": [
+    [
+      "KWT",
+      1991
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Starts 1980: Oman's 1970s figures look inconsistent. Kuwait 1991 left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1980,
+      "text": "In 1980, Qatar emitted the most carbon dioxide per person in the Middle East, about fifty three tonnes."
+    },
+    {
+      "year": null,
+      "text": "The six Gulf states held the top six places, as they do again in 2024."
+    },
+    {
+      "year": null,
+      "text": "Iran was ninth, at about three tonnes per person."
+    },
+    {
+      "year": 2011,
+      "text": "Israel's figure peaked in 2012, at almost ten tonnes. By 2024 it was under six."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Iran passed Israel for seventh place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Qatar still leads, at about forty three tonnes, almost five times Iran."
+    },
+    {
+      "year": null,
+      "text": "Turkey's emissions per person have almost tripled since 1980."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-03T13:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in the Middle East, 1980 to 2024 #shorts",
+    "description": "Which Middle Eastern countries emit the most carbon dioxide per person? From 1980 to 2024: Qatar first every year, the Gulf states on top, and Iran passing Israel.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Starts in 1980 because Oman's figures for 1975 to 1979 more than triple and then halve again. Kuwait's 1991 figure, after the Iraqi invasion, is left out. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Middle East",
+      "Qatar",
+      "Iran",
+      "Israel",
+      "Turkey",
+      "carbon dioxide",
+      "bar chart race"
+    ]
+  }
+}

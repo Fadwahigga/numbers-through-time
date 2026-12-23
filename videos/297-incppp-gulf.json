@@ -1,0 +1,72 @@
+{
+  "slug": "297-incppp-gulf",
+  "format": "short",
+  "title": "The Highest Incomes in the Gulf, 1990 to 2024",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Ends in 2024: no 2025 data for Kuwait",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the UAE led the Gulf, at about ninety four thousand dollars per person."
+    },
+    {
+      "year": 1991,
+      "text": "In 1991, after the Gulf War, Kuwait's figure fell by a fifth. By 1995, it was second."
+    },
+    {
+      "year": 1998,
+      "text": "From 1999, Qatar and the UAE swapped first place five times. Since 2006, Qatar has led every year."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Bahrain rose to third place for one year."
+    },
+    {
+      "year": 2021,
+      "text": "Since 2021, Saudi Arabia has been third."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Qatar is first, at about one hundred and twelve thousand dollars, and Oman last, at about forty thousand."
+    },
+    {
+      "year": null,
+      "text": "In plain dollars, Qatar's GDP per person is about twice Saudi Arabia's. Counted at purchasing power, it is about one and a half times."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-08T21:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in the Gulf, 1990 to 2024 #shorts",
+    "description": "The highest incomes per person in the Gulf from 1990 to 2024, counted at purchasing power: the UAE, then Qatar from 2006, and Kuwait, Bahrain and Saudi Arabia trading places.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Ends in 2024 because Kuwait has no 2025 figure yet. Income per person counts everyone living in a country, including foreign workers. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "Gulf",
+      "GCC",
+      "Qatar",
+      "UAE",
+      "Saudi Arabia",
+      "Kuwait",
+      "bar chart race"
+    ]
+  }
+}

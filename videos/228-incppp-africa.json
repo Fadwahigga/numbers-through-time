@@ -1,0 +1,121 @@
+{
+  "slug": "228-incppp-africa",
+  "format": "short",
+  "title": "The Highest Incomes in Africa, 1990 to 2025",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 4000000,
+  "drop": [
+    [
+      "ZWE",
+      2017
+    ]
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Countries with more than 4 million people. Zimbabwe 2017 left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among African countries over four million people, Libya had the highest income per person, about seventeen thousand dollars."
+    },
+    {
+      "year": 2003,
+      "text": "Libya's figure kept rising, and by 2007 it was about thirty one thousand dollars, more than twice anyone else's."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, during the civil war, it fell by almost half, but Libya stayed first."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Libya's figure fell again, and Egypt moved into first place. It has led every year since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Egypt is first, at about nineteen thousand three hundred dollars, just ahead of Algeria and Libya."
+    },
+    {
+      "year": null,
+      "text": "That is more than six times Egypt's GDP per person in plain dollars, because prices in Egypt are low."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-19T17:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in Africa, 1990 to 2025 #shorts",
+    "description": "The highest incomes per person in Africa from 1990 to 2025, counted at purchasing power, among countries with more than 4 million people: Libya's long lead, then Egypt's climb to first.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Countries with more than 4 million people. Zimbabwe's 2017 figure is left out: it jumps to more than twice the years around it. Nigeria has data only from 2008.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "Africa",
+      "Egypt",
+      "Libya",
+      "Algeria",
+      "South Africa",
+      "bar chart race"
+    ]
+  }
+}

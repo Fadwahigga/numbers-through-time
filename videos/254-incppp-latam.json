@@ -1,0 +1,67 @@
+{
+  "slug": "254-incppp-latam",
+  "format": "short",
+  "title": "The Highest Incomes in Latin America, 1990 to 2025",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 500000,
+  "drop": [
+    [
+      "ARG",
+      1990
+    ]
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Over 500,000 people. Argentina 1990 left out. No Venezuela data after 2011",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among Latin American countries over half a million people, Venezuela had the highest income per person, about eleven thousand five hundred dollars."
+    },
+    {
+      "year": 1998,
+      "text": "Puerto Rico took first place in 1999, and Trinidad and Tobago in 2003."
+    },
+    {
+      "year": 2011,
+      "text": "Trinidad and Tobago led until 2016, when Panama took first. Panama had been eighth in 2011."
+    },
+    {
+      "year": 2020,
+      "text": "Guyana began pumping oil at the end of 2019. In 2022, it jumped from tenth to first."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Guyana is at about eighty thousand dollars per person, almost twice Panama."
+    },
+    {
+      "year": null,
+      "text": "Panama's figure is more than twice its GDP per person in plain dollars: money goes further where prices are lower."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-26T09:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in Latin America, 1990 to 2025 #shorts",
+    "description": "The highest incomes per person in Latin America and the Caribbean from 1990 to 2025, counted at purchasing power, among countries with more than half a million people: Venezuela, Puerto Rico, Trinidad and Tobago, Panama, then Guyana's oil boom.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. World Bank Latin America and Caribbean region, countries with more than 500,000 people. Argentina's 1990 figure is left out as unreliable. The World Bank has no Venezuela figures after 2011.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "Latin America",
+      "Guyana",
+      "Panama",
+      "Trinidad and Tobago",
+      "Puerto Rico",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "267-incppp-mideast",
+  "format": "short",
+  "title": "The Highest Incomes in the Middle East, 1990 to 2024",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year. Ends in 2024: no 2025 data for Kuwait",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the UAE had the highest income per person in the Middle East, about ninety four thousand dollars."
+    },
+    {
+      "year": 1998,
+      "text": "From 1999 to 2006, Qatar and the UAE swapped first place five times. Since then, Qatar has led every year."
+    },
+    {
+      "year": 2010,
+      "text": "In 2012, Qatar reached about one hundred and fifty nine thousand dollars per person."
+    },
+    {
+      "year": 2014,
+      "text": "When oil prices fell, Qatar's figure dropped by almost half by 2016."
+    },
+    {
+      "year": 2015,
+      "text": "In 2015, Israel moved up to sixth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Qatar is first at about one hundred and twelve thousand dollars, ahead of the UAE and Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "In plain dollars, Israel's GDP per person is second only to Qatar's. Here it is sixth: its prices are the highest in this group."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-01T13:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in the Middle East, 1990 to 2024 #shorts",
+    "description": "The highest incomes per person in the Middle East from 1990 to 2024, counted at purchasing power: the UAE, then Qatar, and how prices move Israel down the list.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Ends in 2024 because Kuwait has no 2025 figure yet. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists (Iraq from 1997, Iran from 1995).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "Middle East",
+      "Qatar",
+      "UAE",
+      "Israel",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

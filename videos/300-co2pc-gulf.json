@@ -1,0 +1,73 @@
+{
+  "slug": "300-co2pc-gulf",
+  "format": "short",
+  "title": "Most CO2 Per Person in the Gulf, 1980 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1980,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "drop": [
+    [
+      "KWT",
+      1991
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Starts 1980: Oman's 1970s figures look inconsistent. Kuwait 1991 left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1980,
+      "text": "In 1980, Qatar emitted the most carbon dioxide per person in the Gulf, about fifty three tonnes. The UAE was second, at about forty."
+    },
+    {
+      "year": 1999,
+      "text": "In 2000, Kuwait moved up to second, and in 2005 it peaked at about thirty four and a half tonnes."
+    },
+    {
+      "year": 2015,
+      "text": "The UAE's figure has fallen by more than half since 1980, and in 2023 it dropped to last of the six."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Qatar leads at about forty three tonnes. Bahrain and Kuwait follow at about twenty four each."
+    },
+    {
+      "year": null,
+      "text": "Oman, Saudi Arabia and the UAE are now within half a tonne of each other, at about eighteen and a half."
+    },
+    {
+      "year": null,
+      "text": "Qatar has been first in every year since 1980."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-09T17:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in the Gulf, 1980 to 2024 #shorts",
+    "description": "Which Gulf countries emit the most carbon dioxide per person? From 1980 to 2024: Qatar first every year, Kuwait's rise, and the UAE's long fall.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Starts in 1980 because Oman's figures for 1975 to 1979 more than triple and then halve again. Kuwait's 1991 figure, after the Iraqi invasion, is left out. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman and Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Gulf",
+      "Qatar",
+      "Kuwait",
+      "Bahrain",
+      "UAE",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

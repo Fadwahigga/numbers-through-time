@@ -1,0 +1,141 @@
+{
+  "slug": "236-co2pc-africa",
+  "format": "short",
+  "title": "Most CO2 Per Person in Africa, 1970 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 1000000,
+  "drop": [
+    [
+      "COG",
+      1973
+    ],
+    [
+      "COG",
+      1974
+    ],
+    [
+      "COG",
+      1975
+    ],
+    [
+      "COG",
+      1976
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Countries with more than 1 million people. Congo 1973 to 1976 left out (inconsistent)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Libya emitted the most carbon dioxide per person in Africa, about nineteen tonnes, more than twice South Africa."
+    },
+    {
+      "year": null,
+      "text": "Every other country here was under two tonnes."
+    },
+    {
+      "year": 1972,
+      "text": "Libya's figure fell fast. In 1974, South Africa took first place."
+    },
+    {
+      "year": 1977,
+      "text": "The two have swapped first place twelve times since 1970."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, Gabon joined the chart in third place, once its population passed one million."
+    },
+    {
+      "year": 2007,
+      "text": "South Africa's figure peaked in 2008, at about nine and a half tonnes."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Libya leads at about eight and a half tonnes. South Africa is second at almost seven, and Algeria third at about four."
+    },
+    {
+      "year": null,
+      "text": "Egypt's emissions per person are more than three times their 1970 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-21T17:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in Africa, 1970 to 2024 #shorts",
+    "description": "Which African countries emit the most carbon dioxide per person? From 1970 to 2024: Libya and South Africa swap first place again and again.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Countries with more than 1 million people only, so smaller states such as Seychelles are left out and some countries join the chart when they pass that size (Gabon in 1991). Congo's figures for 1973 to 1976 jump several times over and back, so they are left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "Africa",
+      "Libya",
+      "South Africa",
+      "Algeria",
+      "carbon dioxide",
+      "climate data",
+      "bar chart race"
+    ]
+  }
+}

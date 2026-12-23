@@ -1,0 +1,68 @@
+{
+  "slug": "295-co2pc-southasia",
+  "format": "short",
+  "title": "Most CO2 Per Person in South Asia, 1970 to 2024",
+  "subtitle": "Tonnes of CO2 per person, per year",
+  "indicator": "EN.GHG.CO2.PC.CE.AR5",
+  "unit": "decimal",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, India emitted the most carbon dioxide per person in South Asia, at less than half a tonne."
+    },
+    {
+      "year": null,
+      "text": "Pakistan and Sri Lanka followed, at about three tenths and a quarter of a tonne."
+    },
+    {
+      "year": 1993,
+      "text": "In 1994, the Maldives passed India, and it has been first every year since."
+    },
+    {
+      "year": 2009,
+      "text": "Bhutan passed India in 2011, and again from 2015 to 2021."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, the Maldives leads at about three and a half tonnes per person. India is second, at about two point two."
+    },
+    {
+      "year": null,
+      "text": "India's emissions per person are more than five times their 1970 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-08T13:00:00Z",
+  "youtube": {
+    "title": "Most CO2 Per Person in South Asia, 1970 to 2024 #shorts",
+    "description": "Which South Asian countries emit the most carbon dioxide per person? From 1970 to 2024: India first, then the Maldives, with Bhutan close behind India.\n\nData: World Bank, carbon dioxide (CO2) emissions excluding land use (LULUCF), per capita (EN.GHG.CO2.PC.CE.AR5). Emissions are counted where they happen. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "CO2 per person",
+      "CO2 per capita",
+      "South Asia",
+      "India emissions",
+      "Maldives",
+      "Bhutan",
+      "carbon dioxide",
+      "bar chart race"
+    ]
+  }
+}

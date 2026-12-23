@@ -1,0 +1,73 @@
+{
+  "slug": "290-incppp-southasia",
+  "format": "short",
+  "title": "The Highest Incomes in South Asia, 1990 to 2025",
+  "subtitle": "Income per person at purchasing power",
+  "indicator": "NY.GNP.PCAP.PP.CD",
+  "unit": "usd_small",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). International dollars of each year",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the Maldives had the highest income per person in South Asia at purchasing power, about four thousand one hundred dollars."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Bhutan passed Pakistan for third place."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, India passed Pakistan, and in 2015 Bangladesh did too."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, when the pandemic stopped tourism, the Maldives' figure fell by about two fifths, and Sri Lanka led for one year."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Bhutan moved into second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the Maldives is first, at about twenty five thousand eight hundred dollars, ahead of Bhutan and Sri Lanka."
+    },
+    {
+      "year": null,
+      "text": "India's figure is more than four times its GDP per person in plain dollars, because prices there are low."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-07T09:00:00Z",
+  "youtube": {
+    "title": "The Highest Incomes in South Asia, 1990 to 2025 #shorts",
+    "description": "The highest incomes per person in South Asia from 1990 to 2025, counted at purchasing power: the Maldives in first place almost every year, and Bhutan's climb to second.\n\nData: World Bank, GNI per capita, PPP (current international $) (NY.GNP.PCAP.PP.CD). Income per person adjusted for what money buys in each country, in international dollars of each year, not adjusted for inflation. Shows the top seven: Maldives, Sri Lanka, Bhutan, India, Bangladesh, Pakistan and Nepal. Afghanistan, with data only from 2000 to 2024, is last in every year and not shown.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "income per person",
+      "purchasing power parity",
+      "PPP",
+      "South Asia",
+      "Maldives",
+      "Bhutan",
+      "India",
+      "Bangladesh",
+      "bar chart race"
+    ]
+  }
+}
