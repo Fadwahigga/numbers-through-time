@@ -1,0 +1,587 @@
+{
+  "slug": "L034-middle-east-in-data",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-08-14T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Middle East's Biggest Exporters, 2001 to 2022",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2022,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Starts 2001: no UAE data before; ends 2022: no Qatar data after",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "This is the Middle East in data: five races, from exports and factories to cities, mobile phones and science papers."
+        },
+        {
+          "year": 2002,
+          "text": "First, exports, from 2001, the first year with figures for the United Arab Emirates. That year, these fifteen countries sold about three hundred and fifty billion dollars abroad."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, the year of the war in Iraq, Iraq's exports fell by more than a quarter, and Kuwait and Egypt passed it."
+        },
+        {
+          "year": 2005,
+          "text": "Qatar, a gas exporter, was tenth in 2001. Its exports grew more than ten times in ten years, and by 2011 it was fifth."
+        },
+        {
+          "year": 2007,
+          "text": "As oil prices climbed, the total on this chart almost quadrupled from 2001 to 2008, to about one point three trillion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "Then the 2009 crisis cut it by about a quarter. Kuwait's exports fell by more than a third."
+        },
+        {
+          "year": 2011,
+          "text": "Iran's exports reached their highest point in 2011, about one hundred and fifty seven billion dollars, fourth in the region."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, the UAE edged past Saudi Arabia, by about four and a half billion dollars."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell, Saudi exports dropped by more than two fifths in two years, to about two hundred billion dollars in 2016."
+        },
+        {
+          "year": 2015,
+          "text": "The UAE, a trading and re-export hub, lost only about a tenth. And Israel, not an oil exporter, climbed from seventh to fourth in 2015."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Iran's exports fell by more than a third, and it slipped from fourth to seventh."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the pandemic year, the total fell by about a fifth, and Saudi exports by more than a third."
+        },
+        {
+          "year": 2021,
+          "text": "Then prices rose. From 2020 to 2022, Saudi exports more than doubled, and it moved back to second place."
+        },
+        {
+          "year": 2022,
+          "text": "Turkey's exports grew more than six times from 2001 to 2022, to about three hundred and fifty billion dollars."
+        },
+        {
+          "year": null,
+          "text": "In 2022, the UAE alone sells more abroad than all fifteen countries did in 2001."
+        }
+      ]
+    },
+    {
+      "title": "The Middle East's Biggest Manufacturers, 1995 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. No data for Syria or Yemen. Bahrain from 2006",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Next, factories: the value that manufacturing adds each year. In 1995, Turkey's was about sixty billion dollars, almost half of the whole chart."
+        },
+        {
+          "year": 1996,
+          "text": "Israel, Iran and Saudi Arabia followed, with between about thirteen and sixteen billion dollars each."
+        },
+        {
+          "year": 1999,
+          "text": "Egypt passed Saudi Arabia in 1999. For a few years, the four countries behind Turkey were within about five billion dollars of each other."
+        },
+        {
+          "year": 2001,
+          "text": "In Turkey's 2001 financial crisis, its figure fell by about thirty percent in dollars."
+        },
+        {
+          "year": 2003,
+          "text": "Behind Turkey, second place changed hands four times from 1996 to 2003, between Israel, Iran and Saudi Arabia."
+        },
+        {
+          "year": 2004,
+          "text": "Then Iran held second for ten years, from 2004 to 2013."
+        },
+        {
+          "year": 2007,
+          "text": "Turkey recovered fast. By 2008, its figure had more than tripled from its 2001 low."
+        },
+        {
+          "year": 2009,
+          "text": "In the 2009 recession, Turkey's figure fell by about a fifth, while Egypt's grew by almost a fifth, and Egypt passed Israel for fourth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Egypt drew level with Iran, at about fifty five billion dollars each."
+        },
+        {
+          "year": 2017,
+          "text": "Then, after Egypt let its currency float in late 2016, its figure fell by about a quarter in dollars, and Israel passed it in 2018."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, the total on this chart jumped by almost thirty percent, to about six hundred and forty billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia's figure rose by about a third, and came within about fifteen billion dollars of Turkey."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Israel and the UAE both passed Egypt, whose figure fell for a second year in dollars."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia's figure is now about fifteen times its 1995 level. Across the chart, factories add about seven hundred and seventy five billion dollars a year, about six times as much as in 1995."
+        }
+      ]
+    },
+    {
+      "title": "Most City Dwellers in the Middle East, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country's own definition of urban; Turkey's changed around 2012",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now cities. In 1960, about thirty three million people lived in the cities and towns of these fifteen countries, almost a third of them in Egypt."
+        },
+        {
+          "year": 1961,
+          "text": "Saudi Arabia had fewer than eight hundred thousand city dwellers, about as many as Lebanon."
+        },
+        {
+          "year": 1965,
+          "text": "In the 1960s, Kuwait's urban population almost tripled."
+        },
+        {
+          "year": 1970,
+          "text": "The UAE entered the top twelve in 1970, with about two hundred and thirty thousand city dwellers."
+        },
+        {
+          "year": 1978,
+          "text": "In the 1970s, Saudi Arabia's urban population more than doubled. It passed Israel in 1978, and Syria in 1981."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Iran, Egypt and Turkey each had about twenty million city dwellers, within two million of each other."
+        },
+        {
+          "year": 1985,
+          "text": "In the 1980s, Iran's cities added about thirteen million people, Turkey's about ten and a half million, and Egypt's about six."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990 and 1991, after the Iraqi invasion, Kuwait's urban population fell by about two fifths, and the UAE passed it."
+        },
+        {
+          "year": 2004,
+          "text": "Yemen, eleventh in 1960, passed Israel in 2004, for seventh place."
+        },
+        {
+          "year": 2012,
+          "text": "From 2012, Turkey's count rose much faster, by about fifteen million in four years. Much of that came from a change in which areas Turkey counts as urban."
+        },
+        {
+          "year": 2013,
+          "text": "By this count, it passed Iran for first place in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Jordan passed Israel in 2014. Its urban population grew by about two fifths from 2012 to 2016, as refugees arrived from Syria."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the UAE passed Israel. Its city population is now about a hundred times what it was in 1960."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, about three hundred and forty six million people live in these cities, more than ten times as many as in 1960. Egypt, first in 1960, is third."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in the Middle East, 1990 to 2023",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2023,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "IRN",
+          1990
+        ],
+        [
+          "IRN",
+          1991
+        ],
+        [
+          "IRN",
+          1992
+        ],
+        [
+          "IRN",
+          1993
+        ],
+        [
+          "IRQ",
+          1990
+        ],
+        [
+          "IRQ",
+          1991
+        ],
+        [
+          "IRQ",
+          1992
+        ],
+        [
+          "IRQ",
+          1993
+        ],
+        [
+          "IRQ",
+          1994
+        ],
+        [
+          "IRQ",
+          1995
+        ],
+        [
+          "IRQ",
+          1996
+        ],
+        [
+          "IRQ",
+          1997
+        ],
+        [
+          "IRQ",
+          1998
+        ],
+        [
+          "IRQ",
+          1999
+        ],
+        [
+          "IRQ",
+          2000
+        ],
+        [
+          "IRQ",
+          2001
+        ],
+        [
+          "LBN",
+          1990
+        ],
+        [
+          "LBN",
+          1991
+        ],
+        [
+          "LBN",
+          1992
+        ],
+        [
+          "LBN",
+          1993
+        ],
+        [
+          "LBN",
+          1994
+        ],
+        [
+          "SYR",
+          1990
+        ],
+        [
+          "SYR",
+          1991
+        ],
+        [
+          "SYR",
+          1992
+        ],
+        [
+          "SYR",
+          1993
+        ],
+        [
+          "SYR",
+          1994
+        ],
+        [
+          "SYR",
+          1995
+        ],
+        [
+          "SYR",
+          1996
+        ],
+        [
+          "SYR",
+          1997
+        ],
+        [
+          "SYR",
+          1998
+        ],
+        [
+          "YEM",
+          1990
+        ],
+        [
+          "YEM",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Subscriptions, not people. Ends 2023: later years miss countries. Zero counts left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, mobile phones. In 1990, these countries had about one hundred and thirty thousand subscriptions between them, and the UAE led with about thirty four thousand."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Turkey took first place, just ahead of the UAE and Kuwait."
+        },
+        {
+          "year": 1994,
+          "text": "Iran's first subscriptions appear in 1994, about nine thousand."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Israel's count more than tripled, and it led for three years. Lebanon's figures begin that year, already in fourth place."
+        },
+        {
+          "year": 1999,
+          "text": "Then Turkey's count took off. From 1999 to 2001, it had more subscriptions than all the other countries here combined."
+        },
+        {
+          "year": 2002,
+          "text": "Iraq's figures start in 2002, at about twenty thousand. By 2006, it had more than nine million, and fifth place."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Iran's count almost doubled, to about thirty million, and both Iran and Egypt passed Saudi Arabia."
+        },
+        {
+          "year": 2009,
+          "text": "Turkey's count fell in 2009 and 2010, while Egypt's kept climbing, and in 2010 Egypt took first place."
+        },
+        {
+          "year": 2013,
+          "text": "Egypt reached almost one hundred million in 2013, and it has stayed near that level since."
+        },
+        {
+          "year": 2016,
+          "text": "Saudi Arabia's count fell by about a quarter from 2015 to 2017."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Iran's count jumped by a third in a single year, and it moved ahead of Egypt."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, these countries have about five hundred and fifty million subscriptions, more than four thousand times the 1990 count."
+        },
+        {
+          "year": null,
+          "text": "The UAE has about two for every person, Iran about one point seven, and Egypt a little fewer than one."
+        }
+      ]
+    },
+    {
+      "title": "The Most Science Papers in the Middle East, 1996 to 2023",
+      "subtitle": "Scientific and technical journal articles",
+      "indicator": "IP.JRN.ARTC.SC",
+      "unit": "count",
+      "first_year": 1996,
+      "last_year": 2023,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (IP.JRN.ARTC.SC). Papers with authors from several countries are shared between them",
+      "lines": [
+        {
+          "year": 1996,
+          "text": "Last, science. In 1996, these fifteen countries published about twenty thousand science and engineering papers, and Israel wrote more than two fifths of them."
+        },
+        {
+          "year": 1997,
+          "text": "Israel and Turkey together wrote about two thirds. Iraq published fewer than a hundred papers a year until 2002."
+        },
+        {
+          "year": 2000,
+          "text": "From 2000 to 2003, Turkey's count almost doubled, and in 2002 it passed Israel for first place."
+        },
+        {
+          "year": 2003,
+          "text": "Iran was growing even faster. In 2003, it passed Egypt for third, with about three thousand nine hundred papers."
+        },
+        {
+          "year": 2005,
+          "text": "From 2004 to 2011, Iran's count grew about six times, and in 2007 it moved ahead of Israel."
+        },
+        {
+          "year": 2008,
+          "text": "Israel's count barely moved in those years: about eleven thousand papers a year from 2006 to 2013."
+        },
+        {
+          "year": 2010,
+          "text": "In 2011, Iran passed Turkey for first place, and it has stayed first every year since."
+        },
+        {
+          "year": 2013,
+          "text": "Qatar's count grew about six times from 2006 to 2014, and in 2014 it passed Kuwait, which was sixth on this chart in 1996."
+        },
+        {
+          "year": 2016,
+          "text": "Turkey's count dipped in 2017 and stalled in 2018. From 2018 to 2023, it grew by more than half."
+        },
+        {
+          "year": 2017,
+          "text": "Egypt's count almost doubled from 2010 to 2018, and in 2018 it passed Israel for third, by about a hundred and fifty papers."
+        },
+        {
+          "year": 2018,
+          "text": "From 2016 to 2023, Iraq's count grew more than fourteen times, the fastest here. It passed the UAE and Jordan in 2018, and Israel in 2023, for fifth."
+        },
+        {
+          "year": 2019,
+          "text": "Saudi Arabia's count almost doubled from 2018 to 2021. It passed Israel in 2020, and edged past Egypt for third in 2022, by about four hundred papers."
+        },
+        {
+          "year": 2022,
+          "text": "Iran's count peaked in 2022, at about fifty eight thousand, then fell by about three thousand in 2023. Turkey ended about five thousand behind."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, these countries published about two hundred and five thousand papers, more than ten times the 1996 count. Iran and Turkey wrote about half of them."
+        },
+        {
+          "year": null,
+          "text": "Israel, which wrote more than two fifths of these papers in 1996, wrote about one in fifteen in 2023."
+        },
+        {
+          "year": null,
+          "text": "Across these five races, only Turkey's lead in factories never changed. In the other four, first place changed hands between one and five times, and by 2023 Iran led in both mobile phones and science papers."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Middle East in Data: Exports, Factories, Cities, Mobile Phones and Science Papers",
+    "description": "Five bar chart races across the Middle East: who sells the most abroad, who makes the most, where the biggest urban populations are, who has the most mobile phones and who publishes the most science papers. Oil booms and busts, currency crises and the pandemic all move the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, exports of goods and services (NE.EXP.GNFS.CD), manufacturing value added (NV.IND.MANF.CD), urban population (SP.URB.TOTL, from UN estimates), mobile cellular subscriptions (IT.CEL.SETS, from the ITU) and scientific and technical journal articles (IP.JRN.ARTC.SC). Money is in US dollars of each year, not adjusted for inflation, so currency swings move the bars. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Exports: 2001 to 2022, as there is no UAE data before 2001 and no Qatar data after 2022. Manufacturing: no data for Syria or Yemen; Bahrain from 2006. Urban population: each country uses its own definition of urban, and Turkey's count rises faster from 2012 after a change in which areas count as urban. Mobile phones: subscriptions, not people; ends in 2023, as later years miss countries; years with zero subscriptions left out. Science papers: articles in science and engineering journals; papers with authors from several countries are shared between them.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East in data",
+      "Middle East economy",
+      "Middle East exports",
+      "Saudi Arabia vs UAE",
+      "Turkey manufacturing",
+      "Middle East urban population",
+      "mobile phones Middle East",
+      "Middle East science papers",
+      "Gulf oil economies",
+      "bar chart race"
+    ]
+  }
+}
