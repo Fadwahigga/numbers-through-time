@@ -1,0 +1,419 @@
+{
+  "slug": "L042-south-asia-economy-and-people",
+  "format": "long",
+  "top_n": 8,
+  "voice": "af_heart",
+  "publish_at": "2027-10-09T14:00:00Z",
+  "segments": [
+    {
+      "title": "South Asia's Biggest Economies, 1960 to 2025",
+      "subtitle": "GDP, in US dollars",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "top_n": 7,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "exclude": [
+        "AFG"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Afghanistan not shown (data only for 2000 to 2024)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is South Asia in five races: the size of its economies, its people, how long they live, who got online, and carbon dioxide."
+        },
+        {
+          "year": null,
+          "text": "In 1960, India's economy was about thirty seven billion dollars. Bangladesh was second, at about four billion, just ahead of Pakistan."
+        },
+        {
+          "year": 1961,
+          "text": "Afghanistan is left out of this race, because its figures cover only 2000 to 2024."
+        },
+        {
+          "year": 1965,
+          "text": "Pakistan passed Bangladesh in 1965."
+        },
+        {
+          "year": 1971,
+          "text": "Exchange rates moved these bars in the 1970s. After Pakistan devalued its rupee in 1972, its economy fell by about a third in dollars in 1973, and Bangladesh passed it."
+        },
+        {
+          "year": 1975,
+          "text": "Then, in 1976, Bangladesh's economy almost halved in dollars, and Pakistan took second place back."
+        },
+        {
+          "year": 1990,
+          "text": "The Maldives passed Bhutan in 1991, and has stayed ahead ever since."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, during a balance of payments crisis, India's economy fell by about sixteen percent in dollars."
+        },
+        {
+          "year": 2000,
+          "text": "Nepal has been fifth in every year of this race, behind Sri Lanka."
+        },
+        {
+          "year": 2014,
+          "text": "India passed two trillion dollars in 2014."
+        },
+        {
+          "year": 2019,
+          "text": "Pakistan's economy shrank in dollars in 2019, and again in 2023, by about a tenth each time."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the Maldives' economy fell by more than a third. It was back above its 2019 level in 2022."
+        },
+        {
+          "year": 2021,
+          "text": "India passed three trillion dollars in 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Sri Lanka's economy passed one hundred billion dollars for the first time."
+        },
+        {
+          "year": null,
+          "text": "India's economy is almost four times all the other countries here combined, about the same lead it had in 1960."
+        },
+        {
+          "year": null,
+          "text": "Next, the people behind these economies."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, about five hundred and sixty three million people lived in these eight countries, and more than three quarters of them in India."
+        },
+        {
+          "year": 1961,
+          "text": "Bangladesh was second, with about fifty two million, and Pakistan third, with about forty six million."
+        },
+        {
+          "year": 1966,
+          "text": "India passed half a billion people in 1966."
+        },
+        {
+          "year": 1980,
+          "text": "From 1960 to 1980, Pakistan's population grew by about eighty percent, faster than Bangladesh's."
+        },
+        {
+          "year": 1985,
+          "text": "Bangladesh passed one hundred million people in 1985, and Pakistan did in 1986."
+        },
+        {
+          "year": 1992,
+          "text": "From 1991 to 1995, Afghanistan's population grew by almost forty percent, as refugees came home."
+        },
+        {
+          "year": 1998,
+          "text": "India passed one billion people in 1998."
+        },
+        {
+          "year": 2011,
+          "text": "Pakistan passed two hundred million in 2011."
+        },
+        {
+          "year": 2020,
+          "text": "At the bottom, the Maldives passed half a million people in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Since 2022, the populations of Sri Lanka and Nepal have been shrinking slightly."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Pakistan has more than five and a half times its 1960 population, and India and Bangladesh more than three times."
+        },
+        {
+          "year": null,
+          "text": "The Maldives grew the fastest, almost six times, and Sri Lanka the slowest, about two and a quarter times."
+        },
+        {
+          "year": null,
+          "text": "India's share of the region has slipped, from more than three quarters in 1960 to about seventy three and a half percent today."
+        },
+        {
+          "year": null,
+          "text": "Next, how long those people live."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in South Asia, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, in seven of these eight countries, a newborn could expect fewer than forty six years of life. Only Sri Lanka was above sixty."
+        },
+        {
+          "year": 1961,
+          "text": "Nepal, the Maldives and Bhutan were all under thirty nine years."
+        },
+        {
+          "year": 1964,
+          "text": "Bangladesh, Pakistan and India were close together in the 1960s. Pakistan passed India in 1963, and Bangladesh did in 1964."
+        },
+        {
+          "year": 1977,
+          "text": "In the late 1970s, the Maldives and India swapped third place three times."
+        },
+        {
+          "year": 1981,
+          "text": "Bhutan passed Nepal in 1981. Nepal passed it back in 1994, and Bhutan has been ahead since 2001."
+        },
+        {
+          "year": 1985,
+          "text": "After its low in 1984, Afghanistan's figure climbed back by more than eleven years by 1988."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Nepal and Bhutan both passed Bangladesh."
+        },
+        {
+          "year": 1997,
+          "text": "Nepal and Bhutan passed Pakistan in 1997. Then Bangladesh passed Pakistan in 2000, and India in 2003."
+        },
+        {
+          "year": 2001,
+          "text": "Pakistan, second from 1963 to 1984, has been seventh since 2001."
+        },
+        {
+          "year": 2010,
+          "text": "Afghanistan has had the shortest lives here in every year except 1971."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Afghanistan's figure jumped by more than five years."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Bhutan, seventh in 1960, has gained about thirty seven years, second only to the Maldives."
+        },
+        {
+          "year": null,
+          "text": "Pakistan gained about twenty four years, the second smallest rise after Sri Lanka."
+        },
+        {
+          "year": null,
+          "text": "Next, the internet, in the years when all eight countries have data."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in South Asia, 2001 to 2020",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2001,
+      "last_year": 2020,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Ends in 2020: no Pakistan data for 2021 to 2023",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In 2001, the Maldives had the most internet users in South Asia, about three and a half percent of its people."
+        },
+        {
+          "year": null,
+          "text": "This race ends in 2020, because Pakistan's figures have a gap from 2021 to 2023."
+        },
+        {
+          "year": 2002,
+          "text": "Pakistan was second, at about one percent, ahead of Bhutan and Sri Lanka."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Pakistan's share almost doubled, to about five percent, and it stayed second until 2009."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Afghanistan, at about two percent, was ahead of Nepal and Bangladesh."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Nepal's share quadrupled, to about eight percent, and it passed India."
+        },
+        {
+          "year": 2011,
+          "text": "India passed Pakistan in 2011, and Nepal passed India again in 2012."
+        },
+        {
+          "year": 2015,
+          "text": "Bangladesh passed Pakistan in 2015, and India in 2016."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Afghanistan passed Pakistan, which fell to last place."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, India was sixth of eight, at about thirty percent."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the Maldives leads at about seventy nine percent, with Bhutan close behind at about seventy seven."
+        },
+        {
+          "year": null,
+          "text": "Pakistan, second in 2003, is seventh, at about nineteen percent, ahead only of Afghanistan."
+        },
+        {
+          "year": null,
+          "text": "Last, carbon dioxide."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Excludes land use",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, India emitted about two hundred and thirteen million tonnes of carbon dioxide, about twelve times Pakistan."
+        },
+        {
+          "year": 1971,
+          "text": "Bangladesh and Sri Lanka were almost level, at a little over three million tonnes each. They swapped third place in 1972 and 1973."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, Sri Lanka's emissions fell to under three million tonnes, while Bangladesh's kept rising."
+        },
+        {
+          "year": 1987,
+          "text": "Pakistan passed fifty million tonnes in 1987."
+        },
+        {
+          "year": 1994,
+          "text": "At the bottom, the Maldives passed Bhutan in 1994. The two have swapped places five times."
+        },
+        {
+          "year": 1996,
+          "text": "Sri Lanka's emissions jumped by about forty percent in 1996."
+        },
+        {
+          "year": 1998,
+          "text": "Pakistan passed one hundred million tonnes in 1998, and two hundred million in 2017."
+        },
+        {
+          "year": 2008,
+          "text": "Nepal's emissions grew more than five times from 2008 to 2021."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016 alone, Nepal's rose by almost half."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Bangladesh's emissions fell by about five percent, then rose by about thirteen percent in 2021."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India emits almost fifteen times as much as in 1970. That is about eighty nine percent of the region's total, the same share as in 1970."
+        },
+        {
+          "year": null,
+          "text": "From very small starts, the Maldives' emissions grew almost two hundred times, and Nepal's and Bhutan's more than forty times."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, India is almost three quarters of the region's people and more than three quarters of its economy, while the Maldives, the smallest country here, leads on long lives."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia in Numbers: Economy, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
+    "description": "Five bar chart races across South Asia: the biggest economies, population, life expectancy, internet use and carbon dioxide emissions in India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Devaluations in the 1970s, India's first billion people, Pakistan's early lead online and more.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), 1960 to 2025; Afghanistan not shown because its series covers only 2000 to 2024. Total population (SP.POP.TOTL), 1960 to 2025, using today's borders for all years. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Individuals using the internet, percent of population (IT.NET.USER.ZS), 2001 to 2020; ends in 2020 because Pakistan's series has no data for 2021 to 2023. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), 1970 to 2024. Money is in US dollars of each year, not adjusted for inflation; shares of the region are computed from the countries shown.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia",
+      "South Asia in numbers",
+      "India Pakistan Bangladesh",
+      "India economy",
+      "South Asia population",
+      "life expectancy South Asia",
+      "internet users South Asia",
+      "CO2 emissions India",
+      "Sri Lanka",
+      "Maldives",
+      "bar chart race"
+    ]
+  }
+}

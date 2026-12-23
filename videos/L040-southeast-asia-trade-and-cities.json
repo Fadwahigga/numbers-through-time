@@ -1,0 +1,467 @@
+{
+  "slug": "L040-southeast-asia-trade-and-cities",
+  "format": "long",
+  "top_n": 11,
+  "voice": "af_heart",
+  "publish_at": "2027-09-25T14:00:00Z",
+  "segments": [
+    {
+      "title": "Southeast Asia's Biggest Exporters, 1990 to 2024",
+      "subtitle": "Exports of goods and services, in US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2024,
+      "top_n": 9,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "exclude": [
+        "LAO"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No data for Myanmar; Laos left out (data ends in 2016)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Southeast Asia in five races: exports, factories, city dwellers, mobile phones and military budgets."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Singapore sold about sixty four billion dollars of goods and services abroad, about twice as much as Malaysia."
+        },
+        {
+          "year": 1991,
+          "text": "Thailand and Indonesia were almost tied for third, each at about twenty nine billion. Vietnam's exports were just over two billion."
+        },
+        {
+          "year": 1994,
+          "text": "Singapore's exports grew fast. By 1997 they reached about one hundred and seventy billion dollars, more than two and a half times the 1990 figure."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the Asian financial crisis, Indonesia's exports fell by about sixteen percent, and Malaysia's and Thailand's by about a tenth."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Vietnam was sixth, at about seventeen billion dollars, less than half the Philippines' figure."
+        },
+        {
+          "year": 2003,
+          "text": "Then Vietnam's exports more than tripled from 2002 to 2008, to about seventy billion, and in 2008 it passed the Philippines for fifth."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, Malaysia's exports fell by almost a fifth, and Brunei's by about a third."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Singapore's exports passed half a trillion dollars."
+        },
+        {
+          "year": 2014,
+          "text": "Cambodia passed Brunei in 2014. As oil prices fell, Brunei's exports more than halved from 2014 to 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam's exports rose every year from 2010 to 2022, and it climbed past Indonesia, Malaysia and Thailand."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Thailand's exports fell by about a fifth, while Vietnam's still grew."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Indonesia's exports jumped by more than a quarter, and it passed Malaysia for fourth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Singapore's exports passed one trillion dollars, more than Vietnam and Thailand combined. Singapore has been first in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Vietnam is second, at about four hundred and thirty billion. Malaysia, second until 2009, is now fifth."
+        },
+        {
+          "year": null,
+          "text": "Next, the factories behind many of those exports."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Top Manufacturers, 2010 to 2025",
+      "subtitle": "Manufacturing value added, in US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2010,
+      "last_year": 2025,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts in 2010, the first year with all eleven countries",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Manufacturing counts the value factories add, not what they sell. In 2010, Indonesia's factories added about one hundred and sixty six billion dollars, more than Thailand and Malaysia combined."
+        },
+        {
+          "year": 2011,
+          "text": "This race starts in 2010, because Myanmar's figures begin that year. Before then, the region is not complete."
+        },
+        {
+          "year": 2012,
+          "text": "From 2012 to 2015, Indonesia's figure fell three years in a row, in dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Malaysia's fell by about thirteen percent, also in dollars."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Singapore was fifth. In 2018, it jumped to third, passing Malaysia and the Philippines."
+        },
+        {
+          "year": 2018,
+          "text": "Thailand's figure peaked in 2019, at about one hundred and thirty nine billion dollars."
+        },
+        {
+          "year": 2019,
+          "text": "Brunei's figure grew more than six times from 2019 to 2022, to almost two billion dollars, and it passed Laos. Laos passed it back in 2025."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Thailand's and the Philippines' figures each fell by about eight percent, while Vietnam's still grew."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Myanmar's fell by about fifteen percent."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Vietnam and Singapore both passed one hundred billion dollars, less than one billion apart."
+        },
+        {
+          "year": 2023,
+          "text": "Malaysia passed Singapore again in 2023. The two have swapped places five times since 2018, and in 2025 Singapore is ahead by less than one billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia adds about two hundred and seventy six billion dollars, more than Thailand and Vietnam combined."
+        },
+        {
+          "year": null,
+          "text": "Thailand, second every year, is still a little below its 2019 peak."
+        },
+        {
+          "year": null,
+          "text": "Since 2010, Brunei's figure grew the fastest, almost nine times, and Cambodia's about five and a half times, faster than Vietnam's."
+        },
+        {
+          "year": null,
+          "text": "Next, where people live: the cities."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's City Dwellers, 1960 to 2025",
+      "subtitle": "People living in urban areas",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL). Each country's own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, about thirty eight million people in Southeast Asia lived in cities, and about a third of them were in Indonesia."
+        },
+        {
+          "year": 1961,
+          "text": "Singapore was seventh, at about one point seven million. The whole city state counts as urban."
+        },
+        {
+          "year": 1968,
+          "text": "From 1968 to 1973, Cambodia's city population tripled, to more than two point two million, as war drove people into the cities. In 1973, it passed Singapore."
+        },
+        {
+          "year": 1974,
+          "text": "Then, in 1975, the Khmer Rouge emptied the cities. Cambodia's urban population fell to about three hundred thousand, and Laos passed it."
+        },
+        {
+          "year": 1979,
+          "text": "It stayed near that level until 1979, and that year Cambodia passed Laos again."
+        },
+        {
+          "year": 1985,
+          "text": "By 1985, Indonesia had more than forty three million city dwellers, more than twice as many as in 1970."
+        },
+        {
+          "year": 1990,
+          "text": "Vietnam was third from 1960 to 1997. In 1998, Thailand passed it."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, the region's city population had passed one hundred and ninety five million, about five times the 1960 total."
+        },
+        {
+          "year": 2003,
+          "text": "Indonesia passed one hundred million city dwellers in 2003."
+        },
+        {
+          "year": 2007,
+          "text": "At the bottom, Brunei and Timor-Leste swapped places six times. Timor-Leste has stayed ahead since 2007."
+        },
+        {
+          "year": 2013,
+          "text": "The Philippines, second in every year, passed fifty million in 2013."
+        },
+        {
+          "year": 2020,
+          "text": "Myanmar, fourth in 1960, is now sixth. Its city population grew about four times, slower than any other country here except Singapore."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, about three hundred and eighty one million people in the region live in cities, ten times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Laos grew the fastest, about nineteen times, and Thailand about fourteen times."
+        },
+        {
+          "year": null,
+          "text": "Next, the phones in their pockets."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Southeast Asia, 1995 to 2025",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1995,
+      "last_year": 2025,
+      "top_n": 10,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "exclude": [
+        "LAO"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Laos left out (data ends in 2023). No data for Timor-Leste before 2003",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Thailand had the most mobile phone subscriptions in Southeast Asia, about one point three million, ahead of Malaysia with about one million."
+        },
+        {
+          "year": 1996,
+          "text": "Vietnam had about twenty four thousand, and Myanmar fewer than three thousand. Laos is left out, because its data ends in 2023."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the financial crisis, Thailand's count fell, and Malaysia took first place."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the Philippines' count more than doubled, and it took the lead."
+        },
+        {
+          "year": 2002,
+          "text": "Thailand's count more than doubled in 2002, to about seventeen million, and it led for one year."
+        },
+        {
+          "year": 2005,
+          "text": "Indonesia took first in 2005, and by 2008 it had about one hundred and forty million subscriptions."
+        },
+        {
+          "year": 2007,
+          "text": "Vietnam's count more than doubled in 2007, to about forty five million, and grew by two thirds again in 2008."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Cambodia passed Singapore, with about eight million subscriptions."
+        },
+        {
+          "year": 2014,
+          "text": "Myanmar passed Cambodia and Singapore in 2014, and Malaysia in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Indonesia's count kept climbing, to a peak of about four hundred and thirty five million in 2017."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Thailand passed Vietnam and the Philippines for second, but fell back to fourth the next year."
+        },
+        {
+          "year": 2019,
+          "text": "The Philippines added about thirty three million subscriptions in 2019 alone. Myanmar's count peaked that year, at about eighty two million."
+        },
+        {
+          "year": 2022,
+          "text": "By 2022, Myanmar's count had fallen by more than a quarter."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the Philippines' count fell by about a fifth, after unregistered SIM cards were switched off."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about three hundred and twenty three million subscriptions, the Philippines about one hundred and forty one million, and Vietnam about one hundred and twenty three million."
+        },
+        {
+          "year": null,
+          "text": "Vietnam's and Thailand's counts are both lower than in 2019."
+        },
+        {
+          "year": null,
+          "text": "Last, what these countries spend on their armed forces."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Military Budgets, 2003 to 2024",
+      "subtitle": "Military spending, in US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 2003,
+      "last_year": 2024,
+      "top_n": 9,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "exclude": [
+        "MMR",
+        "LAO"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD). Not adjusted for inflation. Myanmar left out (official exchange rate, gaps); Laos (data ends in 2013)",
+      "lines": [
+        {
+          "year": 2003,
+          "text": "In 2003, Singapore had the biggest military budget in Southeast Asia, about four point seven billion dollars. Malaysia was second, at about two point nine billion."
+        },
+        {
+          "year": null,
+          "text": "Myanmar and Laos are left out. Myanmar's figures use an official exchange rate and have gaps, and Laos's end in 2013."
+        },
+        {
+          "year": 2004,
+          "text": "Vietnam's figures begin in 2003, at under one billion dollars, sixth of eight."
+        },
+        {
+          "year": 2006,
+          "text": "Thailand's budget more than doubled from 2006 to 2009, and in 2009 it passed Malaysia for second."
+        },
+        {
+          "year": 2010,
+          "text": "Indonesia passed Malaysia in 2010 and Thailand in 2011, and it has been second ever since."
+        },
+        {
+          "year": 2012,
+          "text": "Vietnam passed Malaysia in 2012, and Thailand in 2014, for third."
+        },
+        {
+          "year": 2015,
+          "text": "Malaysia's budget fell by a third from 2014 to 2019."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, the Philippines passed Malaysia, and Cambodia passed Brunei."
+        },
+        {
+          "year": 2020,
+          "text": "Thailand took third back in 2020, but Vietnam passed it again in 2021, and Thailand's budget has fallen every year since."
+        },
+        {
+          "year": 2022,
+          "text": "Indonesia's budget passed ten billion dollars in 2022, and twelve billion in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "Singapore's grew by more than a quarter from 2022 to 2024, to about fifteen point three billion dollars, still first, as in every year of this race."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Singapore spends more than three times its 2003 budget, Indonesia more than five times, and Vietnam about ten times."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Singapore leads on exports and military budgets, Indonesia on factories, cities and phones, and Vietnam climbed in four of the five."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Southeast Asia in Numbers: Exports, Factories, Cities, Phones and Military, 1960 to 2025",
+    "description": "Five bar chart races across Southeast Asia: exports, manufacturing, city populations, mobile phones and military budgets in Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Singapore's trillion dollars of exports, Vietnam's climb, Cambodia's emptied cities in 1975 and more.\n\nChapters:\n{chapters}\n\nData: World Bank. Exports of goods and services (NE.EXP.GNFS.CD), 1990 to 2024; no data for Myanmar, and Laos left out because its series ends in 2016. Manufacturing value added (NV.IND.MANF.CD), 2010 to 2025; starts in 2010, when Myanmar's series begins. Urban population (SP.URB.TOTL), 1960 to 2025; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), 1995 to 2025; Laos left out because its series ends in 2023; subscriptions are not people, as one person can have several. Military expenditure (MS.MIL.XPND.CD), 2003 to 2024; Myanmar left out because its figures use an official exchange rate and have gaps, and Laos because its series ends in 2013; Vietnam's series begins in 2003. Money is in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Southeast Asia",
+      "Southeast Asia in numbers",
+      "ASEAN",
+      "Singapore exports",
+      "Vietnam economy",
+      "Indonesia",
+      "manufacturing Southeast Asia",
+      "urban population",
+      "mobile phones Southeast Asia",
+      "military spending Southeast Asia",
+      "bar chart race"
+    ]
+  }
+}

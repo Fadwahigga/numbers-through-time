@@ -1,0 +1,456 @@
+{
+  "slug": "L041-southeast-asia-wealth-and-age",
+  "format": "long",
+  "top_n": 11,
+  "voice": "af_heart",
+  "publish_at": "2027-10-02T14:00:00Z",
+  "segments": [
+    {
+      "title": "Southeast Asia's Richest Per Person, 1990 to 2025",
+      "subtitle": "GDP per person, in US dollars",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts in 1990: earlier years have exchange-rate jumps",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Southeast Asia in five races: income per person, older people, air travel, grain and foreign reserves."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Brunei led on income per person, at about twenty three thousand seven hundred dollars, and Singapore was second."
+        },
+        {
+          "year": 1991,
+          "text": "Malaysia was third, at about two and a half thousand dollars, and it has stayed third every year since."
+        },
+        {
+          "year": 1993,
+          "text": "Singapore's figure more than doubled from 1990 to 1996, and that year it passed Brunei."
+        },
+        {
+          "year": 1997,
+          "text": "From 1996 to 1998, during the Asian financial crisis, Thailand's figure fell by about forty percent in dollars, and Indonesia's by about sixty."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Timor-Leste's figure jumped, and for a few years it was ahead of Vietnam, Laos and Cambodia."
+        },
+        {
+          "year": 2003,
+          "text": "Indonesia passed the Philippines in 2003."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, as oil prices fell, Brunei's figure dropped by more than a quarter."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Malaysia passed ten thousand dollars per person."
+        },
+        {
+          "year": 2013,
+          "text": "From 2012 to 2016, as oil prices fell again, Brunei's figure dropped by more than forty percent."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, Singapore's figure jumped by about thirty one percent, to about eighty one thousand dollars."
+        },
+        {
+          "year": 2021,
+          "text": "Timor-Leste's figure also jumped in 2021, then halved by 2024."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Laos's figure fell by almost a fifth in dollars, and Cambodia passed it."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore's figure is about seventy times Timor-Leste's, the lowest here. Brunei's is only about a third higher than in 1990."
+        },
+        {
+          "year": null,
+          "text": "Vietnam's figure is about fifty one times its 1990 level, the biggest rise here, in dollars of each year."
+        },
+        {
+          "year": null,
+          "text": "Next, age: the share of people aged sixty five or over."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 or over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Vietnam had the oldest population in Southeast Asia, with almost five percent of people aged sixty five or over."
+        },
+        {
+          "year": 1961,
+          "text": "Brunei was second, at under four percent. The Philippines had the youngest population, at about two percent."
+        },
+        {
+          "year": 1965,
+          "text": "Singapore started tenth of eleven, but its share rose steadily, and by 1975 it was second."
+        },
+        {
+          "year": 1975,
+          "text": "Brunei went the other way. Second in 1960, it was tenth by 1984."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Singapore passed Vietnam, ending twenty seven years of Vietnamese lead."
+        },
+        {
+          "year": 1995,
+          "text": "Then Thailand's share rose faster than anyone's. It passed Myanmar in 1995, Vietnam in 2000, and Singapore in 2001."
+        },
+        {
+          "year": 2003,
+          "text": "Timor-Leste's share almost doubled from 2003 to 2013, climbing from last place to seventh."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, the Philippines had the youngest population here, at about three percent."
+        },
+        {
+          "year": 2015,
+          "text": "By 2015, more than one in ten people in Thailand were sixty five or over."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Singapore passed ten percent."
+        },
+        {
+          "year": 2020,
+          "text": "Since 2019, Timor-Leste's share has fallen a little every year, the only country here where it fell."
+        },
+        {
+          "year": 2022,
+          "text": "Myanmar passed Indonesia in 2022, and Indonesia took the place back in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Thailand is at about sixteen percent, Singapore about fourteen, and Vietnam third at about nine and a half."
+        },
+        {
+          "year": null,
+          "text": "Laos is now the youngest here, at under five percent, about where Vietnam was in 1960."
+        },
+        {
+          "year": null,
+          "text": "Next, air travel."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Southeast Asia, 2010 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 2010,
+      "last_year": 2023,
+      "top_n": 10,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Starts in 2010: the counts jump that year. No data for Timor-Leste",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "In 2010, Indonesia's airlines carried about fifty nine million passengers, slightly more than Malaysia's and Singapore's combined."
+        },
+        {
+          "year": null,
+          "text": "These counts are for each country's airlines, wherever they fly. Timor-Leste has no data."
+        },
+        {
+          "year": 2011,
+          "text": "Indonesia's count almost doubled by 2018, to about one hundred and fifteen million."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, the Philippines' count fell by about a tenth, but the next year it passed Singapore."
+        },
+        {
+          "year": 2015,
+          "text": "Thailand's count jumped by about a fifth in 2015, and it took second place from Malaysia."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam's count rose every year from 2010 to 2019, to more than three and a half times its 2010 level."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Indonesia's count fell by about a fifth, even before the pandemic."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, every country here carried fewer passengers. Vietnam's count fell the least, by about forty percent, and it rose to second."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, all the airlines here together carried about seventy seven million passengers, a fifth of their 2019 total."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Vietnam was already back to about nine tenths of its 2019 count."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Singapore climbed from sixth to fourth, passing Malaysia and the Philippines."
+        },
+        {
+          "year": null,
+          "text": "Indonesia is back at about ninety seven million, still below its 2018 peak, and Thailand, Malaysia and the Philippines are below their 2019 levels."
+        },
+        {
+          "year": null,
+          "text": "Next, the grain that feeds the region."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Grain Producers, 1961 to 2024",
+      "subtitle": "Cereal production, in tons",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "top_n": 10,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT). No data for Singapore",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "In 1961, Southeast Asia harvested about fifty one million tons of grain, and Indonesia grew more than a quarter of it."
+        },
+        {
+          "year": 1962,
+          "text": "Thailand was second, at almost eleven million tons, ahead of Vietnam."
+        },
+        {
+          "year": 1976,
+          "text": "In the late 1970s, Myanmar, Vietnam and the Philippines swapped places again and again."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Cambodia's harvest was about six hundred thousand tons, less than a quarter of its 1961 level."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Myanmar's harvest jumped by more than a quarter, and it took third."
+        },
+        {
+          "year": 1983,
+          "text": "Vietnam passed Myanmar for third in 1983, and Thailand for second in 1993."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Thailand's harvest fell by about a sixth."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the Philippines' harvest fell by about a fifth. Laos passed Malaysia the next year."
+        },
+        {
+          "year": 2001,
+          "text": "Myanmar's harvest grew by more than half from 2000 to 2010, then fell back."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Thailand's harvest fell by about fifteen percent."
+        },
+        {
+          "year": 2019,
+          "text": "Indonesia's harvest fell in 2019 and again in 2020, to about sixty eight million tons."
+        },
+        {
+          "year": 2021,
+          "text": "Cambodia's harvest has more than tripled since 2000, to about fifteen and a half million tons. It has been sixth for most of this race."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Vietnam grows about forty eight million tons, and Thailand about thirty nine million."
+        },
+        {
+          "year": null,
+          "text": "Together, the region harvests about two hundred and thirty four million tons, more than four and a half times as much as in 1961."
+        },
+        {
+          "year": null,
+          "text": "Last, the money each country keeps in reserve."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Biggest Reserves, 1970 to 2025",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "top_n": 10,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "exclude": [
+        "MMR"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. Myanmar left out (data ends in 2023). Vietnam from 1995, Brunei from 1999",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Singapore had the biggest reserves of foreign money and gold in Southeast Asia, about one billion dollars, just ahead of Thailand."
+        },
+        {
+          "year": null,
+          "text": "Myanmar is left out, as its data ends in 2023. Vietnam's figures begin in 1995, and Brunei's in 1999."
+        },
+        {
+          "year": 1971,
+          "text": "Indonesia was last of the five, at about one hundred and sixty million dollars."
+        },
+        {
+          "year": 1977,
+          "text": "Then Indonesia climbed as oil prices rose, and in 1980 it took first place, with about six point eight billion dollars."
+        },
+        {
+          "year": 1981,
+          "text": "Singapore took first back in 1981, and has held it ever since."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, the Philippines' reserves fell to under nine hundred million dollars, about a fifth of their 1980 level."
+        },
+        {
+          "year": 1986,
+          "text": "Thailand's reserves grew from about three billion dollars in 1985 to about thirty seven billion in 1995."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, during the Asian financial crisis, Malaysia's reserves fell by almost a quarter."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Malaysia's reserves rose by half, to about sixty six billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "Vietnam's reserves fell by almost half from 2008 to 2010."
+        },
+        {
+          "year": 2015,
+          "text": "Indonesia passed Malaysia in 2015, for third."
+        },
+        {
+          "year": 2017,
+          "text": "From 2017 to 2021, Vietnam's reserves more than doubled, to about one hundred and nine billion dollars, and it briefly passed the Philippines."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Singapore's reserves jumped by about thirty percent, and in 2021 they reached about four hundred and twenty five billion."
+        },
+        {
+          "year": 2022,
+          "text": "Then, in 2022, they fell by about thirty percent, to about two hundred and ninety seven billion."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore holds about four hundred and thirty two billion dollars. Cambodia's reserves are about forty five times their 2000 level, the fastest rise here."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Singapore leads on income and reserves, Indonesia on air travel and grain, and Thailand has the oldest population."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Southeast Asia in Numbers: Income, Ageing, Air Travel, Grain and Reserves, 1960 to 2025",
+    "description": "Five bar chart races across Southeast Asia: GDP per person, the share of people aged 65 or over, airline passengers, grain harvests and foreign reserves in Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Singapore's climb past Brunei, Thailand ageing fastest, the pandemic in the skies and more.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025; starts in 1990 because earlier years have exchange-rate jumps. Population aged 65 and above, percent of total (SP.POP.65UP.TO.ZS), 1960 to 2025. Air transport, passengers carried (IS.AIR.PSGR), 2010 to 2023; starts in 2010 because the counts jump that year; counts are for each country's airlines; no data for Timor-Leste. Cereal production (AG.PRD.CREL.MT), 1961 to 2024; no data for Singapore. Total reserves including gold (FI.RES.TOTL.CD), 1970 to 2025; gold at market prices; Myanmar left out because its series ends in 2023; Vietnam's series begins in 1995, Brunei's in 1999. Money is in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Southeast Asia",
+      "Southeast Asia in numbers",
+      "ASEAN",
+      "GDP per capita Southeast Asia",
+      "Singapore",
+      "Brunei",
+      "ageing population Thailand",
+      "air passengers Southeast Asia",
+      "rice production",
+      "foreign reserves Southeast Asia",
+      "bar chart race"
+    ]
+  }
+}
