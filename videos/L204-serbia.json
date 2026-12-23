@@ -1,0 +1,356 @@
+{
+  "slug": "L204-serbia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-12-06T14:00:00Z",
+  "segments": [
+    {
+      "title": "Serbia and Its Closest Economies, 2001 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "BLR",
+        "CIV",
+        "COD",
+        "CRI",
+        "HRV",
+        "LKA",
+        "LTU",
+        "OMN",
+        "PAN",
+        "SRB",
+        "TZA",
+        "VEN"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2001 (exchange rates). Venezuela left out (official rates)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "This is Serbia in four races: the size of the economy, income per person, population and life expectancy. In each race, Serbia runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2001, Serbia's economy was about thirteen and a half billion dollars, seventh of these eleven. Croatia led, at about twenty three billion."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2001. Serbia's earlier dollar figures, from the years of Yugoslavia's break-up, hyperinflation in 1993 and 1994, and sanctions, rest on official exchange rates."
+        },
+        {
+          "year": null,
+          "text": "Venezuela, one of the eleven closest today, is left out, as its figures also use official exchange rates."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002 and 2003, Serbia's economy grew by almost a third each year in dollars, and it passed Costa Rica, Sri Lanka, Tanzania and Ivory Coast, for third."
+        },
+        {
+          "year": 2005,
+          "text": "Belarus passed it in 2005, and Serbia was fourth every year until 2009. From 2004 to 2008, its economy doubled in dollars, to about fifty four billion."
+        },
+        {
+          "year": 2009,
+          "text": "Then, after the global financial crisis, it shrank in dollars in 2009 and 2010, by about a fifth in all, and Sri Lanka passed it."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it shrank again, by about twelve percent, and Costa Rica moved ahead. In 2014, Panama and Tanzania did too."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the dinar fell against the dollar, its economy shrank by about sixteen percent, and Ivory Coast and Lithuania passed it. Serbia was tenth, ahead of only DR Congo."
+        },
+        {
+          "year": 2016,
+          "text": "It grew again from 2016, but stayed tenth every year until 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Costa Rica and DR Congo passed it, and Serbia was last of the eleven, at about sixty seven billion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "Then it grew fast in dollars: by about a fifth in 2023, eleven percent in 2024 and thirteen percent in 2025. In 2023, it passed Ivory Coast, Belarus and DR Congo."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Panama, Lithuania and Tanzania, for fifth, and in 2025 its economy passed one hundred billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Serbia's economy is about one hundred and one and a half billion dollars, fifth of eleven, about eight billion behind Oman, first."
+        },
+        {
+          "year": null,
+          "text": "Since 2001, it has grown about seven and a half times in dollars, the fourth most here. DR Congo, last in 2001, grew about twelve and a half times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Serbia's Income Per Person, 2001 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "ARG",
+        "CHL",
+        "CHN",
+        "KAZ",
+        "MEX",
+        "MUS",
+        "MYS",
+        "RUS",
+        "SRB",
+        "TTO",
+        "TUR"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2001, as above",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In 2001, Serbia's income per person was about one thousand eight hundred dollars, ninth of these twelve. Mexico led, at about seven thousand nine hundred and fifty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Trinidad and Tobago, Chile and Argentina to Russia, Turkey, China and Albania."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002 and 2003, Serbia's figure grew by almost a third each year in dollars. In 2002, it passed Russia by about thirteen dollars, for eighth."
+        },
+        {
+          "year": 2004,
+          "text": "Russia moved back ahead in 2004 and Kazakhstan in 2006, and Serbia was tenth every year from 2006 to 2011."
+        },
+        {
+          "year": 2007,
+          "text": "From 2004 to 2008, its figure doubled in dollars, to about seven thousand four hundred. Then it fell in 2009 and 2010, by almost a fifth in all."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, China, growing fast, passed Serbia, and Serbia was eleventh every year from 2012 to 2022, ahead of only Albania."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the dinar fell against the dollar, its figure dropped by about fifteen percent, to about five thousand eight hundred."
+        },
+        {
+          "year": 2016,
+          "text": "Then it rose every year. In 2020, it grew by about four percent, the most here, while nine of the others fell."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it rose by about a fifth, to about nine thousand seven hundred dollars, but Serbia was still eleventh."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it rose by more than a fifth again, and Serbia passed Malaysia, for tenth. In 2024, it passed Mauritius and China, for eighth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its figure rose by about thirteen percent, and Serbia passed Argentina, Kazakhstan and Mexico, for fifth, its best place on this chart."
+        },
+        {
+          "year": null,
+          "text": "Serbia's income per person is now about fifteen thousand five hundred dollars. Trinidad and Tobago leads, at about nineteen thousand."
+        },
+        {
+          "year": null,
+          "text": "Since 2001, Serbia's figure has grown about eight and a half times in dollars, the fourth most here. China, last in 2001, grew about thirteen times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Serbia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "COG",
+        "DNK",
+        "KGZ",
+        "LBN",
+        "LBR",
+        "LBY",
+        "NIC",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SRB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Serbia without Kosovo",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Serbia had about six point six million people, second of these twelve, behind Bulgaria."
+        },
+        {
+          "year": null,
+          "text": "These figures leave out Kosovo, which the World Bank counts separately in every year."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: Bulgaria and Denmark, plus Singapore, Lebanon, Libya, Kyrgyzstan, Paraguay, Nicaragua, El Salvador, Congo and Liberia."
+        },
+        {
+          "year": 1961,
+          "text": "Serbia grew slowly, by about half a percent to three quarters of a percent in most years, and passed seven million people in 1968."
+        },
+        {
+          "year": 1980,
+          "text": "Its figure steps up by about two percent in 1980, and it reached its peak in 1990, at almost seven point nine million."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, the figure drops by about three hundred thousand people in a single year. From 1996, Serbia's population fell every year."
+        },
+        {
+          "year": 2013,
+          "text": "Bulgaria was shrinking even faster, and in 2013 Serbia took first place, at about seven point two million."
+        },
+        {
+          "year": 2019,
+          "text": "It led for six years, until Libya, growing by about one and a half percent a year, passed it in 2019."
+        },
+        {
+          "year": 2021,
+          "text": "Kyrgyzstan passed it in 2021, and Paraguay and Nicaragua in 2022."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, after a new census counted fewer people than estimated, Serbia's figure fell by about two and a half percent, its biggest drop since 1991."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Serbia has about six point five five million people, fifth of twelve, and about ninety thousand fewer than in 1960. Libya leads, at about seven point four six million."
+        },
+        {
+          "year": null,
+          "text": "Since its 1990 peak, Serbia has lost about one point three five million people, about a sixth."
+        },
+        {
+          "year": null,
+          "text": "Libya, tenth in 1960 with about one and a half million people, has grown about five times. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Serbia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BGR",
+        "BRA",
+        "DZA",
+        "HUN",
+        "LVA",
+        "MAR",
+        "MEX",
+        "MKD",
+        "ROU",
+        "SRB",
+        "THA",
+        "TUN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Serbia without Kosovo",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Serbia could expect about sixty five and a half years, fifth of these twelve. Latvia led, at about sixty nine point eight."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Hungary, Romania, Bulgaria, Latvia and North Macedonia, plus Mexico, Brazil, Thailand, Algeria, Morocco and Tunisia."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, its figure rose by more than four years, the most of the European countries here, and in 1967 Serbia was third, at about seventy."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, it took first place for the first time, at about seventy one and a half years."
+        },
+        {
+          "year": 1979,
+          "text": "Bulgaria moved back ahead in 1979, and the two traded first place until 1987."
+        },
+        {
+          "year": 1987,
+          "text": "From 1987, Serbia led every year until 1997, eleven years in a row, though its figure barely moved, staying between about seventy one and a half and seventy three."
+        },
+        {
+          "year": 1998,
+          "text": "North Macedonia passed it in 1998. In 1999, Serbia's figure fell by more than two years, and it dropped from second to ninth."
+        },
+        {
+          "year": 2000,
+          "text": "It recovered in 2000, to fifth, and from 2003 to 2019 Serbia was fourth in most years."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, its figure fell by more than three years in 2020 and 2021, to about seventy two point eight, and Serbia was tenth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it recovered by about two and a half years, for fifth, and in 2023 it reached about seventy six point one, its highest so far."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Serbia can expect about seventy six years, ninth of twelve, about three quarters of a year behind Hungary, first."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Serbia was almost twenty five years ahead of Algeria, last. Now all twelve are within about one and a half years of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Serbia has gained about ten and a half years. Only Bulgaria, Latvia and Hungary gained less."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Serbia has climbed in money since 2001, from seventh to fifth in the economy and from ninth to fifth in income per person."
+        },
+        {
+          "year": null,
+          "text": "In people, it led from 2013 to 2018 and is now fifth. In life expectancy, it led for sixteen years in all, the last in 1997, and is now ninth."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Serbia vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Serbia in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Serbia runs against the eleven countries closest to it on that measure today. How it climbed to fifth in both money races since 2001, how its population has fallen since 1990, and how it lost first place in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Serbia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2001 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2001 because Serbia's earlier dollar figures, from the years of Yugoslavia's break-up, hyperinflation in 1993 and 1994 and sanctions, rest on official exchange rates, and its 2000 figure falls by almost two thirds. Venezuela, one of the 11 closest in GDP, is left out because its figures use official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; Serbia's figures exclude Kosovo, which the World Bank lists separately (from 1960 for population and life expectancy, from 2008 for GDP). Serbia's population series has steps in 1980, 1991 and 2022, the last after the 2022 census. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Serbia",
+      "Serbia economy",
+      "Serbia GDP",
+      "Serbia GDP per capita",
+      "Serbia population",
+      "Serbia life expectancy",
+      "Balkans",
+      "Eastern Europe",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

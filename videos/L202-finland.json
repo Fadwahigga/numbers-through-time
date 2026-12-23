@@ -1,0 +1,461 @@
+{
+  "slug": "L202-finland",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-29T14:00:00Z",
+  "segments": [
+    {
+      "title": "Finland and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "CHL",
+        "CZE",
+        "DZA",
+        "EGY",
+        "FIN",
+        "GRC",
+        "KAZ",
+        "NGA",
+        "NZL",
+        "PAK",
+        "PER",
+        "PRT"
+      ],
+      "drop": [
+        [
+          "NGA",
+          1990
+        ],
+        [
+          "NGA",
+          1991
+        ],
+        [
+          "NGA",
+          1992
+        ],
+        [
+          "NGA",
+          1993
+        ],
+        [
+          "NGA",
+          1994
+        ],
+        [
+          "NGA",
+          1995
+        ],
+        [
+          "NGA",
+          1996
+        ],
+        [
+          "NGA",
+          1997
+        ],
+        [
+          "NGA",
+          1998
+        ],
+        [
+          "DZA",
+          1990
+        ],
+        [
+          "DZA",
+          1991
+        ],
+        [
+          "DZA",
+          1992
+        ],
+        [
+          "DZA",
+          1993
+        ],
+        [
+          "DZA",
+          1994
+        ],
+        [
+          "KAZ",
+          1990
+        ],
+        [
+          "KAZ",
+          1991
+        ],
+        [
+          "KAZ",
+          1992
+        ],
+        [
+          "KAZ",
+          1993
+        ],
+        [
+          "KAZ",
+          1994
+        ],
+        [
+          "PER",
+          1990
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Peru from 1991, Algeria and Kazakhstan 1995, Nigeria 1999 (exchange rates)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Finland in four races: the size of the economy, income per person, population and life expectancy. In each race, Finland runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Finland's economy was about one hundred and forty one billion dollars, first of the eight countries with data here, and almost half as big again as Greece's, second."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1990. Peru, Algeria, Kazakhstan and Nigeria join later, as their earlier dollar figures swing with official exchange rates, new currencies or very high inflation."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, trade with the Soviet Union collapsed, and Finland fell into a deep recession. Its economy shrank in dollars three years in a row."
+        },
+        {
+          "year": 1992,
+          "text": "Greece passed it in 1992, and in 1993, as the markka lost value, Portugal did too. That year, Finland's economy was about eighty nine billion dollars, more than a third smaller than in 1990."
+        },
+        {
+          "year": 1994,
+          "text": "Then it recovered fast. In 1994 and 1995, it grew by about half in dollars, and Finland passed Portugal back, for second."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Finland was first again, for a single year, about two hundred million dollars ahead of Greece."
+        },
+        {
+          "year": 2002,
+          "text": "From 2001 to 2008, its economy more than doubled in dollars, to about two hundred and eighty six billion. Greece grew even faster, and Nigeria passed Finland in 2006."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, after the global financial crisis, Finland's economy shrank by about eleven percent in dollars."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Egypt and Chile passed it, while Greece, in its debt crisis, fell behind Finland."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the euro fell against the dollar, Finland's economy shrank by almost fifteen percent in dollars, and it was fifth."
+        },
+        {
+          "year": 2016,
+          "text": "It moved between fourth and fifth until 2021. In 2022, the Czech Republic passed it, and Finland was sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Portugal passed Finland. Nigeria's figure fell by almost half in dollars as the naira lost value, and Finland passed it."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Peru passed Finland too. Its economy is about three hundred and eighteen billion dollars, seventh of twelve. Pakistan leads, at about four hundred and nine billion."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Finland's economy has grown about two and a half times in dollars, the second least here, ahead of only Greece. Kazakhstan grew almost seventeen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Finland's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "CAN",
+        "DEU",
+        "FIN",
+        "FRA",
+        "GBR",
+        "HKG",
+        "ISR",
+        "NZL",
+        "SWE"
+      ],
+      "drop": [
+        [
+          "NZL",
+          1960
+        ],
+        [
+          "NZL",
+          1961
+        ],
+        [
+          "NZL",
+          1962
+        ],
+        [
+          "NZL",
+          1963
+        ],
+        [
+          "NZL",
+          1964
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. New Zealand from 1965 (series break), UAE from 1970",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Finland's income per person was about one thousand one hundred and ninety dollars, seventh of the ten countries with data. Canada led, at about two thousand two hundred and sixty five."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Sweden, Germany, France, Britain, Belgium and Austria, plus Canada, Israel, Hong Kong, New Zealand from 1965 and the UAE from 1970."
+        },
+        {
+          "year": 1963,
+          "text": "Through the 1960s, Finland climbed, passing Germany, Belgium and Britain, and it was fifth from 1964 to 1966."
+        },
+        {
+          "year": 1967,
+          "text": "In 1967 and 1968, as the markka was devalued, its figure fell in dollars, and Finland dropped back to eighth. Through the 1970s, it stayed between sixth and eighth."
+        },
+        {
+          "year": 1981,
+          "text": "In the early 1980s, as the dollar rose, most of these figures fell in dollars, but Finland's held steady, and from 1982 to 1985 it was fourth."
+        },
+        {
+          "year": 1986,
+          "text": "Then came a boom. From 1985 to 1990, its figure rose about two and a half times in dollars, to about twenty eight thousand four hundred, and from 1988 Finland was second, behind only Sweden."
+        },
+        {
+          "year": 1991,
+          "text": "With the recession of the early 1990s, its figure fell by almost two fifths in dollars from 1990 to 1993, and Finland dropped from second to tenth."
+        },
+        {
+          "year": 1994,
+          "text": "It recovered quickly. By 1995, Finland was seventh again, and by 2003, third."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it was second, behind Sweden, at about fifty three thousand eight hundred dollars."
+        },
+        {
+          "year": 2010,
+          "text": "After the financial crisis, its figure barely grew in dollars. In 2014, it was about fifty thousand, still below its 2008 level."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the euro fell, it dropped by about fifteen percent in dollars, and Finland was sixth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its figure rose by about one percent, while nine of the twelve fell, and Finland was second again, behind Sweden."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it fell by about five percent in dollars, and Finland dropped to eighth. In 2024, it was ninth, its lowest place since 1993."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Finland's income per person is about fifty six thousand four hundred dollars, eighth of twelve. Sweden leads, at about sixty three thousand eight hundred."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Finland's figure has grown about forty seven times in dollars, fourth most here. Hong Kong, last in 1960, grew about one hundred and thirty three times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Finland's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "DNK",
+        "FIN",
+        "IRL",
+        "LBN",
+        "LBR",
+        "MRT",
+        "NOR",
+        "NZL",
+        "OMN",
+        "PSE",
+        "SVK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Finland had about four point four million people, second of the eleven countries with data here, behind Denmark."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: Denmark, Norway, Ireland and Slovakia, plus New Zealand, Lebanon, Oman, the West Bank and Gaza from 1990, and three countries in Africa."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Finland grew slowly, by well under one percent a year."
+        },
+        {
+          "year": 1969,
+          "text": "In 1969 and 1970, its population fell by about twenty thousand people, as many Finns moved to Sweden for work."
+        },
+        {
+          "year": 1975,
+          "text": "Slovakia, growing faster, passed Finland in 1975, and Finland was third for thirty seven years in a row, until 2011."
+        },
+        {
+          "year": 1991,
+          "text": "Finland passed five million people in 1991."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it passed Slovakia back, by about six thousand people. But in 2013, Lebanon's population jumped by about a tenth, and Finland was third again."
+        },
+        {
+          "year": 2017,
+          "text": "From 2017 to 2021, its growth almost stopped, at a quarter of a percent a year or less."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023 and 2024, it grew a little faster again, by about half a percent a year."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Liberia, growing by about two percent a year, passed Finland. Finland has about five point six four million people, fourth of twelve. Denmark leads, at about six million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Finland has grown by about twenty seven percent, the least of these twelve."
+        },
+        {
+          "year": null,
+          "text": "Oman has grown more than ten times, and Mauritania, second to last in 1960, more than six times. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Finland's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "CAN",
+        "DNK",
+        "FIN",
+        "GRC",
+        "NLD",
+        "NZL",
+        "PRI",
+        "PRT",
+        "QAT",
+        "SVN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Finland could expect about sixty eight point eight years, eighth of these twelve, more than four and a half years behind the Netherlands, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Denmark, the Netherlands and Portugal to Canada, New Zealand, Puerto Rico and Qatar."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Finland's figure barely moved, from about sixty eight point eight to about sixty nine and a half in 1969, and it was eighth to tenth."
+        },
+        {
+          "year": 1970,
+          "text": "Then it rose faster. From 1969 to 1982, Finland gained almost five years, more than any country here except Qatar and Portugal."
+        },
+        {
+          "year": 1980,
+          "text": "From 1980 to 1984, Finland was fifth, its best place so far."
+        },
+        {
+          "year": 1985,
+          "text": "Then it stalled again. From 1984 to 1990, it gained only about three tenths of a year, and Finland slipped to seventh."
+        },
+        {
+          "year": 1991,
+          "text": "From 1990 to 2010, its figure rose steadily, by about a quarter of a year every year, and Finland was sixth or seventh in every one of those years."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Finland's figure dipped by only five hundredths of a year, less than most here, and Finland was second, behind New Zealand, its best place on this chart."
+        },
+        {
+          "year": 2022,
+          "text": "Its drop came later. In 2022, its figure fell by seven tenths of a year, and Finland fell from second to ninth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it was last of the twelve, four hundredths of a year behind Canada."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it gained about three quarters of a year, the most here, and Finland jumped from last to third, passing nine countries in a single year."
+        },
+        {
+          "year": null,
+          "text": "A baby born in Finland can now expect about eighty two point three years, four hundredths behind Portugal, second, and about a fifth of a year behind Qatar, first by the World Bank's count."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Finland has gained about thirteen and a half years, the third most here, after Qatar and Portugal."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, the recession of the early 1990s was the sharpest turn: in three years, Finland fell from first to third in the economy and from second to tenth in income per person."
+        },
+        {
+          "year": null,
+          "text": "Today it is seventh in the economy, eighth in income per person, fourth in people and third in life expectancy, up from eighth in 1960."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Finland vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Finland in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Finland runs against the eleven countries closest to it on that measure today. How the recession of the early 1990s knocked it from the top of two races, how it recovered, and how it jumped from last to third in life expectancy in a single year.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Finland with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1990 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, Peru is shown from 1991, Algeria and Kazakhstan from 1995 and Nigeria from 1999, as their earlier dollar figures swing with official exchange rates, new currencies or very high inflation; Pakistan's series breaks in 2000, and Nigeria's figures were revised upward from 2019. In the income race, New Zealand is shown from 1965, as its dollar figures drop by more than a fifth that year with no change in its exchange rate, a break in the series; the UAE's figures start in 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Finland",
+      "Finland economy",
+      "Finland GDP",
+      "Finland GDP per capita",
+      "Finland population",
+      "Finland life expectancy",
+      "Finnish recession 1990s",
+      "Nordic countries",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

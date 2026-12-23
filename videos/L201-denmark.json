@@ -1,0 +1,439 @@
+{
+  "slug": "L201-denmark",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-25T14:00:00Z",
+  "segments": [
+    {
+      "title": "Denmark and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COL",
+        "DNK",
+        "HKG",
+        "IRN",
+        "MYS",
+        "NOR",
+        "PAK",
+        "PHL",
+        "ROU",
+        "VNM",
+        "ZAF"
+      ],
+      "drop": [
+        [
+          "IRN",
+          1980
+        ],
+        [
+          "IRN",
+          1981
+        ],
+        [
+          "IRN",
+          1982
+        ],
+        [
+          "IRN",
+          1983
+        ],
+        [
+          "IRN",
+          1984
+        ],
+        [
+          "IRN",
+          1985
+        ],
+        [
+          "IRN",
+          1986
+        ],
+        [
+          "IRN",
+          1987
+        ],
+        [
+          "IRN",
+          1988
+        ],
+        [
+          "IRN",
+          1989
+        ],
+        [
+          "IRN",
+          1990
+        ],
+        [
+          "IRN",
+          1991
+        ],
+        [
+          "IRN",
+          1992
+        ],
+        [
+          "IRN",
+          1993
+        ],
+        [
+          "IRN",
+          1994
+        ],
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "BGD",
+          1975
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No Iran 1980 to 1994, Vietnam before 1989 or Bangladesh 1975 (exchange rates)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Denmark in four races: the size of the economy, income per person, population and life expectancy. In each race, Denmark runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Denmark's economy was about six point four billion dollars, third of the ten countries with data here. South Africa led, at about eight point seven billion."
+        },
+        {
+          "year": null,
+          "text": "Only Norway has fewer people than Denmark here. The Philippines, Vietnam, Iran, Bangladesh and Pakistan each have more than fifteen times as many."
+        },
+        {
+          "year": null,
+          "text": "Iran's bar is missing from 1980 to 1994, when official exchange rates distort its dollar figures."
+        },
+        {
+          "year": 1962,
+          "text": "In 1962, the Philippines' figure fell by about two fifths in dollars, and Denmark moved up to second, behind South Africa. It was second every year until 1973."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, its economy grew by almost a third in dollars, to about thirty one billion. In 1974, as oil prices jumped, Iran passed it."
+        },
+        {
+          "year": 1981,
+          "text": "In the early 1980s, as the dollar rose, its economy shrank in dollars, by about thirteen percent in 1981 alone, and Norway moved ahead. Denmark was third from 1981 to 1985."
+        },
+        {
+          "year": 1986,
+          "text": "Then the dollar fell. In 1986, Denmark's economy grew by about two fifths in dollars, and it passed Norway and South Africa, for first among the bars shown."
+        },
+        {
+          "year": 1987,
+          "text": "It led every year from 1986 to 1992, seven years in a row, and passed one hundred billion dollars in 1987."
+        },
+        {
+          "year": 1993,
+          "text": "South Africa led in 1993 and Hong Kong in 1997, but each time Denmark took first back the next year. It led for the last time in 1999."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, its economy shrank by about eight percent in dollars, and Hong Kong and Norway passed it. Denmark has not led since."
+        },
+        {
+          "year": 2002,
+          "text": "From 2001 to 2008, it more than doubled in dollars, to about three hundred and fifty five billion. Then, in 2009, after the global financial crisis, it shrank by about nine percent."
+        },
+        {
+          "year": 2012,
+          "text": "Colombia passed Denmark in 2012. In 2015, as the krone fell with the euro, its economy shrank by about fourteen and a half percent in dollars, and Hong Kong and the Philippines moved ahead."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, the fast growing Asian economies had caught up, and Denmark was eighth, its lowest place on this chart."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, eight of the twelve shrank in dollars, but Denmark grew by about three percent and jumped from eighth to fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Denmark's economy is about four hundred and seventy one billion dollars, fifth of twelve, less than two billion behind Malaysia. Norway leads, at about five hundred and thirty one billion."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Denmark's economy has grown about seventy four times in dollars. Only South Africa and the Philippines, the two ahead of it in 1960, grew less. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Denmark's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "AUT",
+        "BEL",
+        "DEU",
+        "DNK",
+        "ISR",
+        "NLD",
+        "NOR",
+        "QAT",
+        "SGP",
+        "SWE",
+        "USA"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Qatar from 1970",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Denmark's income per person was about one thousand three hundred and ninety dollars, sixth of the eleven countries with data. The United States led, at about three thousand."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Norway, Sweden, Germany, the Netherlands, Belgium and Austria, plus the United States, Australia, Singapore, Israel and Qatar, which appears from 1970."
+        },
+        {
+          "year": 1962,
+          "text": "In 1962, Denmark passed Norway and Israel, for fourth, and in 1966 it passed Australia, for third, behind the United States and Sweden."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, its figure rose by almost a third in dollars, to about six thousand one hundred. In 1974, Qatar's figure almost tripled as oil prices jumped, and Qatar led for eleven years."
+        },
+        {
+          "year": 1975,
+          "text": "Denmark passed the United States in 1975 and Norway in 1978, for third."
+        },
+        {
+          "year": 1981,
+          "text": "In the early 1980s, as the dollar rose, Denmark's figure fell by about a sixth in dollars, from about thirteen thousand eight hundred in 1980 to about eleven thousand five hundred in 1984. It was sixth in 1982 and 1984."
+        },
+        {
+          "year": 1986,
+          "text": "Then the dollar fell. In 1986 and 1987, Denmark's figure rose by about three quarters in dollars, to about twenty one thousand three hundred, and it was third again."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Sweden's figure fell by about a quarter in dollars, and Denmark was second, just behind Norway."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994 and 1995, Denmark was first, the only years it has led this chart, at about thirty five thousand three hundred dollars in 1995."
+        },
+        {
+          "year": 2003,
+          "text": "From 2002 to 2008, its figure almost doubled in dollars, to about sixty four thousand six hundred."
+        },
+        {
+          "year": 2011,
+          "text": "Australia passed it in 2011. In 2015, as the krone fell with the euro, Denmark's figure dropped by about fifteen percent in dollars, and it was sixth, its lowest place since 1984."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its figure rose by almost three percent, the most here, while Qatar's fell by almost a fifth. Denmark passed Qatar, for fourth."
+        },
+        {
+          "year": 2022,
+          "text": "Qatar moved ahead again in 2022, and Denmark passed it back in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Denmark's income per person is about seventy eight thousand four hundred dollars, fourth of twelve. Singapore leads, at about ninety eight thousand eight hundred."
+        },
+        {
+          "year": null,
+          "text": "Singapore, last in 1960, has grown more than two hundred and thirty times in dollars. Denmark grew about fifty six times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Denmark's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "CAF",
+        "COG",
+        "DNK",
+        "FIN",
+        "LBN",
+        "LBR",
+        "NOR",
+        "OMN",
+        "SGP",
+        "SLV",
+        "SRB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Denmark had about four point six million people, third of these twelve, behind Bulgaria and Serbia."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: Norway, Finland, Bulgaria and Serbia in Europe, plus Singapore, Lebanon, Oman, El Salvador and three countries in Africa."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Denmark grew by less than one percent a year, and it passed five million people in 1973."
+        },
+        {
+          "year": 1975,
+          "text": "From the mid 1970s, its growth almost stopped. From 1981 to 1984, its population even fell a little, by about eleven thousand people in all."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, El Salvador, growing by about two percent a year, passed Denmark, which was fourth."
+        },
+        {
+          "year": 1995,
+          "text": "From the mid 1990s, Denmark grew a little faster again, and in 2009 it passed five and a half million."
+        },
+        {
+          "year": 2005,
+          "text": "Its Nordic neighbours, Norway and Finland, started close to it in 1960. Both have stayed behind Denmark in every year."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Lebanon's population jumped by about a tenth, as refugees from Syria arrived, and it passed Denmark. Denmark moved back ahead in 2019."
+        },
+        {
+          "year": 2021,
+          "text": "Congo, growing by more than two percent a year, passed Denmark in 2021, and Singapore did in 2024. Denmark was sixth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Denmark has just over six million people, sixth of twelve. Serbia leads, at about six point five five million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Denmark has grown by about thirty one percent. Only Finland, Serbia and Bulgaria grew less, and Serbia and Bulgaria shrank."
+        },
+        {
+          "year": null,
+          "text": "Oman, last in 1960 with about half a million people, has grown more than ten times. All twelve now have between about five and a half and six and a half million people. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Denmark's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "CAN",
+        "DNK",
+        "FIN",
+        "GRC",
+        "NLD",
+        "NZL",
+        "PRI",
+        "PRT",
+        "QAT",
+        "SVN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Denmark could expect about seventy two point two years, second of these twelve, about a year and a fifth behind the Netherlands."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: seven others in Europe, plus Canada, New Zealand, Puerto Rico and Qatar."
+        },
+        {
+          "year": 1961,
+          "text": "Denmark was second every year from 1960 to 1975, but its figure rose slowly, by less than two years in that time."
+        },
+        {
+          "year": 1976,
+          "text": "In the late 1970s, Canada and Greece passed it, and in 1985 Belgium did too. Denmark's figure in 1985 was about seventy four point four, barely above its 1975 level."
+        },
+        {
+          "year": 1987,
+          "text": "Then it stalled. From 1984 to 1995, Denmark gained only about six tenths of a year, while nine of the others gained more than one and a half years. By 1995, it was ninth."
+        },
+        {
+          "year": 1996,
+          "text": "From the mid 1990s, its figure climbed faster, by about a quarter of a year every year, but Denmark stayed eighth or ninth until 2006."
+        },
+        {
+          "year": 2007,
+          "text": "Slovenia passed it in 2007 and Qatar in 2009. In 2013, Denmark was last of the twelve, two hundredths of a year behind Puerto Rico."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, its figure dipped a little, and Denmark was last again, at about eighty one."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the figures of ten of these countries fell. Only Denmark's and New Zealand's rose, and Denmark jumped from eleventh to third, a place it last held in 1978."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Denmark can expect about eighty two and a quarter years, sixth of twelve, about a quarter of a year behind Qatar, first by the World Bank's count."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Denmark has gained about ten years, the second least here, after the Netherlands. Qatar, last in 1960, gained almost twenty five."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Denmark led the economy in most years from 1986 to 1999, and income per person in 1994 and 1995."
+        },
+        {
+          "year": null,
+          "text": "Today it is fifth in the economy, fourth in income per person, and sixth in both people and life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Denmark vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Denmark in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Denmark runs against the eleven countries closest to it on that measure today. How it led its economic peers through the late 1980s and 1990s, why fast growing Asian economies caught up, and how the pandemic years moved it up the life expectancy race.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Denmark with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; in the GDP race, Iran is left out from 1980 to 1994, Vietnam before 1989 and Bangladesh in 1975, because official exchange rates distort their dollar figures; Romania appears from 1987; Pakistan's series breaks in 2000 and Bangladesh's in 2016. Qatar's income figures start in 1970. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Denmark",
+      "Denmark economy",
+      "Denmark GDP",
+      "Denmark GDP per capita",
+      "Denmark population",
+      "Denmark life expectancy",
+      "Nordic countries",
+      "European economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

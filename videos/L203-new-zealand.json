@@ -1,0 +1,378 @@
+{
+  "slug": "L203-new-zealand",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-12-02T14:00:00Z",
+  "segments": [
+    {
+      "title": "New Zealand and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "DZA",
+        "FIN",
+        "GRC",
+        "HUN",
+        "IRQ",
+        "KAZ",
+        "NGA",
+        "NZL",
+        "PER",
+        "PRT",
+        "QAT",
+        "UKR"
+      ],
+      "drop": [
+        [
+          "NGA",
+          1995
+        ],
+        [
+          "NGA",
+          1996
+        ],
+        [
+          "NGA",
+          1997
+        ],
+        [
+          "NGA",
+          1998
+        ],
+        [
+          "IRQ",
+          1995
+        ],
+        [
+          "IRQ",
+          1996
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995; Iraq 1997, Nigeria 1999 (exchange rates). Nigeria revised up from 2019",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is New Zealand in four races: the size of the economy, income per person, population and life expectancy. In each race, New Zealand runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, New Zealand's economy was about sixty four billion dollars, fourth of the ten countries with data here, and a little less than half the size of Greece's, first."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1995, after the swings of the early 1990s in Ukraine and Kazakhstan. Iraq's bar starts in 1997 and Nigeria's in 1999, as their earlier figures use official exchange rates."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997 and 1998, as the New Zealand dollar fell during the Asian financial crisis, its economy shrank by about a fifth in dollars."
+        },
+        {
+          "year": 1999,
+          "text": "Nigeria joined ahead of it in 1999, and Algeria passed it in 2000, when New Zealand's economy was about fifty three billion dollars, sixth of twelve."
+        },
+        {
+          "year": 2002,
+          "text": "Then the New Zealand dollar rose. From 2001 to 2005, its economy more than doubled in dollars, to about one hundred and fifteen billion."
+        },
+        {
+          "year": 2006,
+          "text": "But others grew faster. In 2006, Algeria, Hungary and Ukraine passed it, and New Zealand was eighth."
+        },
+        {
+          "year": 2011,
+          "text": "By 2012, Qatar and Iraq had passed it too, and New Zealand was eleventh, its lowest place on this chart, ahead of only Hungary."
+        },
+        {
+          "year": 2014,
+          "text": "Then it climbed back. In 2014, it passed Peru and Iraq, and in 2017 it passed Greece, for fifth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its economy held steady in dollars while nine of the twelve shrank, and New Zealand passed Peru and Iraq, for fourth, its best place since 1998."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it grew by almost a fifth in dollars, to about two hundred and fifty four billion, and it stayed fourth."
+        },
+        {
+          "year": 2022,
+          "text": "Then others moved ahead: Iraq in 2022, Peru and Kazakhstan in 2023, and Algeria in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria and Greece passed it too. New Zealand's economy is about two hundred and sixty four billion dollars, eighth of twelve. Portugal leads, at about three hundred and forty nine billion."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, it has grown a little more than four times in dollars. Qatar, last in 1995, grew more than twenty six times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "New Zealand's Income Per Person, 1965 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1965,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BEL",
+        "CAN",
+        "CYP",
+        "FIN",
+        "FRA",
+        "GBR",
+        "HKG",
+        "ISR",
+        "ITA",
+        "NZL",
+        "PRI"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1965 (New Zealand series break). UAE from 1970, Cyprus 1975",
+      "lines": [
+        {
+          "year": 1965,
+          "text": "In 1965, New Zealand's income per person was about two thousand one hundred and seventy dollars, second of the ten countries with data, behind Canada."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1965. New Zealand's dollar figures drop by more than a fifth from 1964 to 1965 with no change in its exchange rate, a break in the series."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Britain, France, Italy, Belgium, Finland and Cyprus, plus Canada, Israel, Hong Kong, Puerto Rico and the UAE."
+        },
+        {
+          "year": 1967,
+          "text": "In 1967, France passed it. Then the New Zealand dollar was devalued, and in 1968 its figure fell by about a seventh in dollars, and New Zealand dropped to seventh."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, its figure rose by a fifth, and New Zealand was fifth until 1973."
+        },
+        {
+          "year": 1974,
+          "text": "Then it slipped, to between seventh and ninth until 1990. In 1984, when the currency was devalued again, its figure fell by more than a tenth in dollars."
+        },
+        {
+          "year": 1991,
+          "text": "In the early 1990s, it fell to tenth. In 1998, as the New Zealand dollar fell during the Asian financial crisis, its figure dropped by about a sixth."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000 and 2001, New Zealand was last of the twelve. In 2000, its figure was about thirteen thousand six hundred dollars, less than half of the UAE's, first."
+        },
+        {
+          "year": 2002,
+          "text": "Then the New Zealand dollar rose. From 2001 to 2007, its figure more than doubled in dollars, to about thirty two thousand five hundred, and it was eighth."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, after the global financial crisis, it fell to eleventh. From 2009 to 2014, its figure then rose by more than half in dollars, and in 2013 it passed France, for sixth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by about thirteen percent in dollars, but New Zealand stayed between sixth and eighth until 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its figure rose by almost a fifth, and New Zealand was fifth, its best place since 1973."
+        },
+        {
+          "year": 2023,
+          "text": "Since then, it has barely grown in dollars, by less than one percent a year, and since 2023 New Zealand has been eighth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, New Zealand's income per person is about forty nine thousand six hundred dollars, eighth of twelve. Israel leads, at about sixty thousand nine hundred."
+        },
+        {
+          "year": null,
+          "text": "Since 1965, its figure has grown about twenty three times in dollars. Only Canada, first in 1965, grew less. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "New Zealand's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "CRI",
+        "FIN",
+        "IRL",
+        "KWT",
+        "LBR",
+        "MRT",
+        "NOR",
+        "NZL",
+        "OMN",
+        "PSE",
+        "SVK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. West Bank and Gaza from 1990. New Zealand's count changes in 1991",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, New Zealand had about two point four million people, fifth of the eleven countries with data here, behind Finland, Slovakia, Norway and Ireland."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: Finland, Norway, Ireland and Slovakia, plus Costa Rica, Kuwait, Oman, the West Bank and Gaza from 1990, and three countries in Africa."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s and early 1970s, it grew by about two percent a year in most years, and it passed three million people in 1974."
+        },
+        {
+          "year": 1976,
+          "text": "Then growth stopped. From 1976 to 1980, its population barely changed, and in 1979 it fell, as many New Zealanders left, many of them for Australia."
+        },
+        {
+          "year": 1986,
+          "text": "Growth stayed slow through the 1980s. In 1990, New Zealand had about three point three million people."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, its figure jumps by five percent. That is mostly a change in how it is counted, to include residents who were overseas, not a real jump."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, it passed Ireland, for fourth, its best place on this chart."
+        },
+        {
+          "year": 1999,
+          "text": "Then faster growing countries moved ahead: Costa Rica in 1999, the Central African Republic in 2001, Ireland in 2005 and Liberia in 2013, when New Zealand was eighth."
+        },
+        {
+          "year": 2014,
+          "text": "From 2014 to 2020, it grew by about two percent a year, as more people arrived from abroad, and in 2020 it passed five million people and was fifth again."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021 and 2022, with its borders closed during the pandemic, its growth stopped, and New Zealand fell to eighth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it grew by more than two percent again."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Oman and the West Bank and Gaza passed it. New Zealand has about five point three million people, ninth of twelve. Liberia leads, at about five point seven million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, New Zealand has grown about two and a quarter times. Kuwait, last in 1960 with about three hundred thousand people, grew more than fifteen times. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "New Zealand's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "CAN",
+        "CYP",
+        "DNK",
+        "FIN",
+        "GRC",
+        "NLD",
+        "NZL",
+        "PRI",
+        "PRT",
+        "SVN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in New Zealand could expect about seventy one and a quarter years, third of these twelve, behind the Netherlands and Denmark."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Canada, Puerto Rico and nine in Europe, from Denmark and the Netherlands to Portugal, Greece and Cyprus."
+        },
+        {
+          "year": 1961,
+          "text": "For the next fifteen years, its figure barely rose, by about one year from 1960 to 1975, and New Zealand slipped to fifth."
+        },
+        {
+          "year": 1977,
+          "text": "From the late 1970s to the late 1980s, it was between fifth and ninth, and ninth every year from 1986 to 1988."
+        },
+        {
+          "year": 1989,
+          "text": "Then it rose fast. From 1988 to 1998, New Zealand gained more than three and a half years, the most here, and in 1998 it was second, behind Canada."
+        },
+        {
+          "year": 2000,
+          "text": "From 1998 to 2016, it was second in most years, always behind Canada."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, New Zealand passed Canada and led this chart for the first time, at about eighty one point nine years."
+        },
+        {
+          "year": 2018,
+          "text": "It lasted a year. In 2018, its figure dipped, and New Zealand fell to fifth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure rose by a fifth of a year, the most here, and New Zealand was first again. It led for three years, from 2020 to 2022."
+        },
+        {
+          "year": 2022,
+          "text": "Its figure fell later than most here, in 2022 and 2023, by almost half a year in all, and in 2023 New Zealand dropped from first to sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in New Zealand can expect about eighty two years, seventh of twelve, about four tenths of a year behind Portugal, first."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, New Zealand has gained almost eleven years, the third least here, ahead of only Denmark and the Netherlands. Cyprus and Portugal, last in 1960, gained more than eighteen years each."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, New Zealand has led only in life expectancy, in 2017 and from 2020 to 2022."
+        },
+        {
+          "year": null,
+          "text": "Today it is eighth in the economy, eighth in income per person, ninth in people and seventh in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "New Zealand vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "New Zealand in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, New Zealand runs against the eleven countries closest to it on that measure today. How its currency moved it up and down the money races, how its population passed five million, and how it led life expectancy during the pandemic years.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares New Zealand with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; Iraq is shown from 1997 and Nigeria from 1999, as their earlier figures use official exchange rates; Nigeria's figures were revised upward from 2019. GDP per capita (NY.GDP.PCAP.CD), 1965 to 2025, in US dollars of each year; it starts in 1965 because New Zealand's dollar figures drop by more than a fifth from 1964 to 1965 with no change in its exchange rate, a break in the series; the UAE appears from 1970 and Cyprus from 1975. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; the West Bank and Gaza from 1990; New Zealand's figure jumps in 1991, when its official count moves to the resident population. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "New Zealand",
+      "New Zealand economy",
+      "New Zealand GDP",
+      "New Zealand GDP per capita",
+      "New Zealand population",
+      "New Zealand life expectancy",
+      "Oceania",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
