@@ -1,0 +1,95 @@
+{
+  "slug": "382-trade-latam",
+  "format": "short",
+  "title": "Most Trade-Dependent in Latin America, 1970 to 2024",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 600000,
+  "exclude": [
+    "CUB",
+    "VEN"
+  ],
+  "drop": [
+    [
+      "NIC",
+      1988
+    ],
+    [
+      "NIC",
+      1989
+    ],
+    [
+      "NIC",
+      1990
+    ],
+    [
+      "NIC",
+      1991
+    ],
+    [
+      "NIC",
+      1992
+    ],
+    [
+      "NIC",
+      1993
+    ]
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). Places over 600,000 people. Cuba and Venezuela (exchange rates, gaps) left out; Nicaragua 1988 to 1993 dropped",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Panama had Latin America's highest trade share: exports plus imports worth about one hundred and seventeen percent of its economy."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent: trade counts the full value crossing the border, the economy only what is added at home."
+    },
+    {
+      "year": 1984,
+      "text": "Guyana led in most years from 1976, and in 1992 its share reached about two hundred and seventy five percent."
+    },
+    {
+      "year": 2004,
+      "text": "Guyana's figures end in 2005. Panama then led until 2014."
+    },
+    {
+      "year": 2014,
+      "text": "Puerto Rico was first from 2015 to 2020, and in 2021 Nicaragua took the lead."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Nicaragua is at about ninety nine percent, just ahead of Puerto Rico."
+    },
+    {
+      "year": null,
+      "text": "Mexico joined the top ten in 2014, and in 2024 it is seventh."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-30T09:00:00Z",
+  "youtube": {
+    "description": "Which Latin American economies depend most on trade? Exports plus imports as a share of the economy, from 1970 to 2024, for places with more than 600,000 people: Panama and Guyana, then Puerto Rico and Nicaragua.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. A share can pass 100% because trade counts the full value crossing the border, while GDP counts only value added at home. A high share is not better or worse, it shows how open an economy is. Only places with more than 600,000 people are shown, so small islands such as Aruba, the Bahamas and the US Virgin Islands are left out, and so is Belize. Guyana's data ends in 2005. Cuba (official exchange rate, 2021 currency reform) and Venezuela (no data 1991 to 2011) are left out, and Nicaragua's 1988 to 1993 figures, which swing with hyperinflation, are dropped. Countries counted: Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Guyana, Haiti, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Uruguay, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Latin America trade",
+      "Panama",
+      "Guyana",
+      "Puerto Rico",
+      "Nicaragua",
+      "exports and imports",
+      "bar chart race"
+    ],
+    "title": "Most Trade-Dependent in Latin America, 1970 to 2024 #shorts"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "375-trade-europe",
+  "format": "short",
+  "title": "Most Trade-Dependent in Europe, 1970 to 2024",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "drop": [
+    [
+      "RUS",
+      1989
+    ],
+    [
+      "RUS",
+      1990
+    ],
+    [
+      "RUS",
+      1991
+    ],
+    [
+      "RUS",
+      1992
+    ],
+    [
+      "RUS",
+      1993
+    ],
+    [
+      "BLR",
+      1990
+    ],
+    [
+      "BLR",
+      1991
+    ],
+    [
+      "BLR",
+      1992
+    ],
+    [
+      "BLR",
+      1993
+    ],
+    [
+      "BLR",
+      1994
+    ],
+    [
+      "BLR",
+      1995
+    ]
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). No Soviet Union; Russia from 1994, Belarus from 1996 (earlier figures swing with exchange rates)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Luxembourg had Europe's highest trade share: exports plus imports worth about one hundred and sixty percent of its economy."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent: trade counts the full value crossing the border, the economy only what is added at home."
+    },
+    {
+      "year": 1991,
+      "text": "From 1990, central European and Baltic countries enter the data. By 2010, six of them are in the top ten."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, Ireland moved into second place, and it has held it every year since."
+    },
+    {
+      "year": 2020,
+      "text": "Luxembourg has led every year, passing four hundred percent in 2022."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, it is at about three hundred and fifty percent, Ireland about two hundred and fifty."
+    },
+    {
+      "year": null,
+      "text": "Of the 1970 top ten, only Luxembourg, Belgium, the Netherlands and Ireland remain."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-28T13:00:00Z",
+  "youtube": {
+    "description": "Which European economies depend most on trade? Exports plus imports as a share of the economy, from 1970 to 2024: Luxembourg first every year, Ireland's climb to second, and the rise of central Europe and the Baltics.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. A share can pass 100% because trade counts the full value of goods and services crossing the border, while GDP counts only value added at home. A high share is not better or worse, it shows how open an economy is. The data has no Soviet Union; Russia is shown from 1994 and Belarus from 1996, as their earlier figures swing with exchange rates. Countries counted: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland, where data exists. Turkey, Malta and Cyprus are not included.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Europe trade",
+      "Luxembourg",
+      "Ireland",
+      "Slovakia",
+      "exports and imports",
+      "bar chart race",
+      "data visualization"
+    ],
+    "title": "Most Trade-Dependent in Europe, 1970 to 2024 #shorts"
+  }
+}

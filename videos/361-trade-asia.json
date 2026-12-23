@@ -1,0 +1,124 @@
+{
+  "slug": "361-trade-asia",
+  "format": "short",
+  "title": "Most Trade-Dependent in Asia, 1970 to 2024",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "exclude": [
+    "LAO"
+  ],
+  "drop": [
+    [
+      "MNG",
+      1991
+    ],
+    [
+      "MNG",
+      1992
+    ],
+    [
+      "MNG",
+      1993
+    ],
+    [
+      "KAZ",
+      1992
+    ],
+    [
+      "KAZ",
+      1993
+    ],
+    [
+      "VNM",
+      1986
+    ],
+    [
+      "VNM",
+      1987
+    ],
+    [
+      "VNM",
+      1988
+    ]
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). Laos left out (no data after 2016); early 1990s Mongolia and Kazakhstan, and Vietnam before 1989, dropped",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Singapore's exports plus imports were worth about two hundred and seventy percent of its economy, the highest share in Asia."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent because hubs import goods, work on them and export them again."
+    },
+    {
+      "year": 1990,
+      "text": "Hong Kong stayed second until 2009, and Malaysia was third in all but one year until 2014."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Hong Kong passed Singapore, and it has led every year since."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Vietnam passed Malaysia for third place, and it has held it ever since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Hong Kong leads at about three hundred and sixty percent, ahead of Singapore and Vietnam."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's share is more than twice what it was in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-24T21:00:00Z",
+  "youtube": {
+    "description": "Which Asian economies depend most on trade? Exports plus imports as a share of the economy, from 1970 to 2024: Singapore and Hong Kong far ahead, Malaysia's long hold on third place, then Vietnam's rise.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. Shares above 100% are normal for trading hubs that import goods to process and export again. A high share is not better or worse, it shows how open an economy is. Laos is left out because its data ends in 2016. Mongolia 1991 to 1993, Kazakhstan 1992 to 1993 and Vietnam 1986 to 1988 are dropped: their figures swing with exchange rates. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, where data exists (none for Myanmar or North Korea).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Asia trade",
+      "Hong Kong",
+      "Singapore",
+      "Malaysia",
+      "Vietnam trade",
+      "exports and imports",
+      "bar chart race"
+    ],
+    "title": "Most Trade-Dependent in Asia, 1970 to 2024 #shorts"
+  }
+}

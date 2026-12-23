@@ -1,0 +1,133 @@
+{
+  "slug": "395-trade-seasia",
+  "format": "short",
+  "title": "Most Trade-Dependent in Southeast Asia, 1970 to 2024",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "exclude": [
+    "LAO"
+  ],
+  "drop": [
+    [
+      "BRN",
+      1974
+    ],
+    [
+      "BRN",
+      1975
+    ],
+    [
+      "BRN",
+      1976
+    ],
+    [
+      "BRN",
+      1977
+    ],
+    [
+      "BRN",
+      1978
+    ],
+    [
+      "BRN",
+      1979
+    ],
+    [
+      "BRN",
+      1980
+    ],
+    [
+      "BRN",
+      1981
+    ],
+    [
+      "BRN",
+      1982
+    ],
+    [
+      "BRN",
+      1983
+    ],
+    [
+      "VNM",
+      1986
+    ],
+    [
+      "VNM",
+      1987
+    ],
+    [
+      "VNM",
+      1988
+    ]
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). No data for Myanmar; Laos left out (no data after 2016); Brunei from 1989, Vietnam from 1989 (gaps, early swings)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Singapore's exports plus imports were worth about two hundred and seventy percent of its economy, more than three times Malaysia's share."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent because hubs import goods, work on them and export them again."
+    },
+    {
+      "year": 1978,
+      "text": "In 1980, Singapore's share passed four hundred percent for the first time."
+    },
+    {
+      "year": 1998,
+      "text": "In 2000, Timor-Leste entered in third place, and Malaysia's share peaked at about two hundred and twenty percent."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Vietnam passed Malaysia for second place, and it has held it since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Singapore is at about three hundred and ten percent. It has been first every year."
+    },
+    {
+      "year": null,
+      "text": "Indonesia, the region's most populous country, is last, at about forty three percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-02T13:00:00Z",
+  "youtube": {
+    "description": "Which Southeast Asian economies depend most on trade? Exports plus imports as a share of the economy, from 1970 to 2024: Singapore first every year, Malaysia second for decades, then Vietnam.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. Shares above 100% are normal for trading hubs that import goods to process and export again. A high share is not better or worse, it shows how open an economy is. There is no data for Myanmar. Laos is left out because its data ends in 2016. Brunei is shown from 1989, after a gap in its data, and Vietnam from 1989, as its 1986 to 1988 figures swing with exchange rates. Countries counted: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Cambodia, Brunei, Timor-Leste, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Southeast Asia trade",
+      "Singapore",
+      "Malaysia",
+      "Vietnam trade",
+      "ASEAN",
+      "exports and imports",
+      "bar chart race"
+    ],
+    "title": "Most Trade-Dependent in Southeast Asia, 1970 to 2024 #shorts"
+  }
+}

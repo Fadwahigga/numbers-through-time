@@ -1,0 +1,71 @@
+{
+  "slug": "399-trade-gulf",
+  "format": "short",
+  "title": "Most Trade-Dependent in the Gulf, 1990 to 2022",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2022,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). Starts 1990: no Oman figure for 1989; ends 2022: no Qatar data after; no UAE data before 2001",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Bahrain had the Gulf's highest trade share: exports plus imports worth about one hundred and eighty five percent of its economy."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent: trade counts the full value crossing the border, the economy only what is added at home."
+    },
+    {
+      "year": 2000,
+      "text": "The UAE enters the data in 2001, in third place, and passes Bahrain for first in 2008."
+    },
+    {
+      "year": 2010,
+      "text": "Bahrain led again from 2011 to 2013, and since 2014 the UAE has been first every year."
+    },
+    {
+      "year": 2019,
+      "text": "Saudi Arabia, the biggest economy here, has been last since 2010. In 2020, its share fell below fifty percent."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, the UAE is at about one hundred and ninety percent."
+    },
+    {
+      "year": null,
+      "text": "Every Gulf country except Saudi Arabia has trade worth more than ninety percent of its economy."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-03T13:00:00Z",
+  "youtube": {
+    "description": "Which Gulf economies depend most on trade? Exports plus imports as a share of the economy, from 1990 to 2022: Bahrain's long lead, then the UAE, with Saudi Arabia last.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. A share can pass 100% because trade counts the full value crossing the border, while GDP counts only value added at home. A high share is not better or worse, it shows how open an economy is. Starts in 1990 because Oman has no figure for 1989, and ends in 2022 because Qatar has no data after; the UAE's data starts in 2001. Countries counted: Saudi Arabia, United Arab Emirates, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Gulf trade",
+      "UAE",
+      "Bahrain",
+      "Saudi Arabia",
+      "GCC economy",
+      "exports and imports",
+      "bar chart race"
+    ],
+    "title": "Most Trade-Dependent in the Gulf, 1990 to 2022 #shorts"
+  }
+}

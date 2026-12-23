@@ -1,0 +1,169 @@
+{
+  "slug": "389-trade-mideast",
+  "format": "short",
+  "title": "Most Trade-Dependent in the Middle East, 1990 to 2022",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "exclude": [
+    "LBN"
+  ],
+  "drop": [
+    [
+      "IRQ",
+      1990
+    ],
+    [
+      "IRQ",
+      1991
+    ],
+    [
+      "IRQ",
+      1992
+    ],
+    [
+      "IRQ",
+      1993
+    ],
+    [
+      "IRQ",
+      1994
+    ],
+    [
+      "IRQ",
+      1995
+    ],
+    [
+      "IRQ",
+      1996
+    ],
+    [
+      "IRQ",
+      1997
+    ],
+    [
+      "IRQ",
+      1998
+    ],
+    [
+      "IRQ",
+      1999
+    ],
+    [
+      "IRQ",
+      2000
+    ],
+    [
+      "IRQ",
+      2001
+    ],
+    [
+      "IRQ",
+      2002
+    ],
+    [
+      "IRQ",
+      2003
+    ],
+    [
+      "IRQ",
+      2004
+    ],
+    [
+      "IRQ",
+      2005
+    ],
+    [
+      "IRN",
+      1990
+    ],
+    [
+      "IRN",
+      1991
+    ],
+    [
+      "IRN",
+      1992
+    ],
+    [
+      "IRN",
+      1993
+    ],
+    [
+      "IRN",
+      1994
+    ]
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). Ends 2022: no Qatar data after. Lebanon, Iraq before 2006 and Iran before 1995 left out (exchange rates)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Bahrain had the Middle East's highest trade share: exports plus imports worth about one hundred and eighty five percent of its economy."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent: trade counts the full value crossing the border, the economy only what is added at home."
+    },
+    {
+      "year": 1994,
+      "text": "Bahrain led every year until 2006, with Jordan second in all but one."
+    },
+    {
+      "year": 2006,
+      "text": "Jordan led in 2007, its last year in the data, and the UAE took first place in 2008."
+    },
+    {
+      "year": 2012,
+      "text": "Bahrain led again from 2011 to 2013. Since 2014, the UAE has been first every year."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, the UAE is at about one hundred and ninety percent, Bahrain almost one hundred and seventy."
+    },
+    {
+      "year": null,
+      "text": "Turkey, tenth in 1990 at about thirty percent, is now sixth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-31T21:00:00Z",
+  "youtube": {
+    "description": "Which Middle Eastern economies depend most on trade? Exports plus imports as a share of the economy, from 1990 to 2022: Bahrain's long lead, Jordan, then the UAE.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. A share can pass 100% because trade counts the full value crossing the border, while GDP counts only value added at home. A high share is not better or worse, it shows how open an economy is. Ends in 2022 because Qatar has no data after. Starts in 1990 because Oman has no figure for 1989. Jordan's data ends in 2007 and the UAE's starts in 2001. Lebanon is left out (its figures swing with its currency crisis from 2020), and so are Iraq before 2006 and Iran before 1995, whose figures reflect official exchange rates. Countries counted: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Syria, Yemen, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Middle East trade",
+      "UAE",
+      "Bahrain",
+      "Jordan",
+      "Oman",
+      "exports and imports",
+      "bar chart race"
+    ],
+    "title": "Most Trade-Dependent in the Middle East, 1990 to 2022 #shorts"
+  }
+}
