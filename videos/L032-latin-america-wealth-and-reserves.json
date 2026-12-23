@@ -1,0 +1,360 @@
+{
+  "slug": "L032-latin-america-wealth-and-reserves",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-07-31T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Richest in Latin America Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "PER",
+          1987
+        ]
+      ],
+      "min_population": 500000,
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 500,000 people. Not adjusted for inflation. Cuba left out. Venezuela after 2015 uncertain",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Latin America in five more races: wealth per person, age, air travel, grain and reserves. In 1960, the leader, Venezuela, had about three times the GDP per person of Guyana, in twelfth."
+        },
+        {
+          "year": 1961,
+          "text": "In 1960, Mexico was eleventh, at about three hundred and fifty five dollars a person, a little more than a third of Venezuela's figure."
+        },
+        {
+          "year": 1971,
+          "text": "Brazil entered the top twelve in 1971, and by 1977 it had climbed to sixth."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Argentina was first for a single year, between two of Puerto Rico's spells at the top."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, Chile's figure in dollars fell by almost half, from about three thousand dollars a person to about one thousand seven hundred."
+        },
+        {
+          "year": 1995,
+          "text": "Brazil reached fifth in 1995, but by 2001 it had slid to eleventh."
+        },
+        {
+          "year": 2003,
+          "text": "After its crisis of 2002, Uruguay's figure grew almost seven times, from about three thousand seven hundred dollars in 2003 to about twenty five thousand in 2025."
+        },
+        {
+          "year": 2011,
+          "text": "Brazil's figure peaked in 2011, at about thirteen thousand four hundred dollars, fifth in the region. In 2025, at about ten thousand seven hundred, it is eleventh."
+        },
+        {
+          "year": 2012,
+          "text": "Panama passed Mexico in 2012, Brazil and Argentina in 2014, and Chile in 2015. Its figure is now about five times what it was in 2000."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, the Dominican Republic passed Colombia, and in 2020 it passed Brazil."
+        },
+        {
+          "year": 2019,
+          "text": "Mexico and Argentina swapped places four times from 2019 to 2025."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022 alone, Guyana passed five countries: Panama, Chile, Costa Rica, Argentina and Mexico."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Puerto Rico's figure is almost four times Brazil's. In 1960, it was about three times."
+        },
+        {
+          "year": null,
+          "text": "The gap between first and twelfth has widened too, from about three times in 1960 to about four times now. Next, age."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "min_population": 500000,
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Countries and territories with more than 500,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, only about three in every hundred people in this region were sixty five or older. Bolivia, now one of the youngest, was third, at about five percent."
+        },
+        {
+          "year": 1961,
+          "text": "Bolivia's share then fell, to about four percent in the 1980s, and it left the top twelve in 2004."
+        },
+        {
+          "year": 1965,
+          "text": "Ecuador, fifth in 1960, left in 1977, as its share kept shrinking."
+        },
+        {
+          "year": 1975,
+          "text": "Haiti, also one of the youngest today, was in the top twelve in most years from 1962 to 1988."
+        },
+        {
+          "year": 1980,
+          "text": "Jamaica rose to fourth by 1980, at about seven and a half percent. Then its share fell for more than twenty years, to under six percent in 2005, and it left the top twelve in 2009."
+        },
+        {
+          "year": 1989,
+          "text": "Mexico entered the top twelve in 1989, and left it again in 2012."
+        },
+        {
+          "year": 2012,
+          "text": "Colombia joined that same year, at about six percent. By 2025 it reached about ten, in ninth place."
+        },
+        {
+          "year": 2019,
+          "text": "Venezuela joined in 2019, and is now tenth."
+        },
+        {
+          "year": 2021,
+          "text": "Chile, eleventh in 1960, is now fourth, with a share more than four times higher."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, twelfth place takes about nine and a half percent. In 1960, about three and a third was enough."
+        },
+        {
+          "year": null,
+          "text": "Across the region, the share aged sixty five and over has more than tripled since 1960, to about one in ten, or about sixty eight million people."
+        },
+        {
+          "year": null,
+          "text": "Uruguay's share has only about doubled since 1960, while Puerto Rico's grew about five times. Next, air travel."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Latin America, 2010 to 2023",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 2010,
+      "last_year": 2023,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Starts 2010: many counts jump that year",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Third, air travel, counted as passengers on each country's own airlines. This race starts in 2010, because many countries' counts jump in that year."
+        },
+        {
+          "year": null,
+          "text": "That year, Brazil's airlines carried more than twice as many passengers as Mexico's."
+        },
+        {
+          "year": 2011,
+          "text": "Argentina and Peru swapped places six times between 2011 and 2022."
+        },
+        {
+          "year": 2012,
+          "text": "Mexico's count more than doubled, from about twenty nine and a half million in 2011 to about seventy million in 2019."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Bolivia's count jumped by about three quarters, lifting it past El Salvador and Trinidad and Tobago."
+        },
+        {
+          "year": 2015,
+          "text": "Brazil's airlines carried more than one hundred million passengers in 2014 and 2015, and again in 2018 and 2019."
+        },
+        {
+          "year": 2016,
+          "text": "Venezuela's count fell from about seven point nine million in 2014 to about two point two million in 2018."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018 alone, Bolivia, El Salvador and Trinidad and Tobago all passed it."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, the region's airlines carried about three hundred and five million passengers, about seven tenths more than in 2010."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, that total fell by about three fifths. Bolivia's count fell the least in the top twelve, by about a third, and it rose to eighth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Panama passed Argentina for sixth place, and Mexico's airlines carried almost nine tenths as many passengers as Brazil's, the closest in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the region's total reached about three hundred and sixteen million, a little above 2019. Bolivia's count is almost two fifths above its 2019 level."
+        },
+        {
+          "year": null,
+          "text": "Brazil has led every year, but its count is still below 2019, while Mexico's is about an eighth above. Next, grain."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Grain Producers, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Fourth, grain. In 1961, Brazil, Argentina and Mexico grew more than four fifths of the top twelve's harvest."
+        },
+        {
+          "year": 1962,
+          "text": "Haiti, eleventh in 1961, left the top twelve in 1973. Its harvest today is smaller than it was then."
+        },
+        {
+          "year": 1987,
+          "text": "Paraguay first entered the top twelve in 1987. Its harvest is now about forty times its size in 1961, the fastest growth on this chart."
+        },
+        {
+          "year": 2000,
+          "text": "Colombia was fourth in both 1961 and 2000. Its harvest is about the same now as in 1989, and it has slipped to sixth."
+        },
+        {
+          "year": 2006,
+          "text": "Venezuela's harvest passed four million tons in 2006. By 2019 it had fallen to about one point six million, and Ecuador, Bolivia and Guatemala had passed it."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Uruguay's harvest grew by more than a quarter, and it passed Venezuela, Paraguay and Chile."
+        },
+        {
+          "year": 2016,
+          "text": "Mexico's harvest peaked in 2016, at about thirty eight and a half million tons."
+        },
+        {
+          "year": 2021,
+          "text": "Venezuela's harvest has since recovered, to about three and a half million tons in 2024."
+        },
+        {
+          "year": 2022,
+          "text": "Chile, fifth in 1961, fell to eleventh in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Peru passed Paraguay for fourth place, with about six million tons."
+        },
+        {
+          "year": null,
+          "text": "Brazil and Argentina now grow about three quarters of the top twelve's grain, up from about two thirds in 1961."
+        },
+        {
+          "year": null,
+          "text": "Mexico, third, now grows less than the nine countries behind it combined. In 1961, it grew more. Last, reserves."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Reserves in Latin America, 1970 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. No data for Venezuela after 2017. Ends 2024: no 2025 data for Paraguay",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Reserves are the foreign currency and gold held by each central bank. In 1970, the top twelve together held only about five billion dollars."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Argentina was second, and Colombia fourth, with about six and a half billion dollars, more than Mexico."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, as the debt crisis hit, Colombia's reserves were second only to Venezuela's."
+        },
+        {
+          "year": 1996,
+          "text": "From 1996 to 1999, Brazil's reserves fell by about two fifths, and in 1999 its currency was devalued."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001 and 2002, Argentina's reserves fell by almost three fifths. In 2002, Uruguay's fell by three quarters, and it dropped from eighth to seventeenth."
+        },
+        {
+          "year": 2010,
+          "text": "Bolivia rose to eighth place in 2010, and its reserves peaked at about fifteen billion dollars in 2014."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Colombia passed Chile for fourth place, and it has stayed ahead since."
+        },
+        {
+          "year": 2017,
+          "text": "Guatemala climbed from eleventh in 2016 to seventh in 2019."
+        },
+        {
+          "year": 2018,
+          "text": "Bolivia's reserves kept falling, and in 2019 it left the top twelve. The Dominican Republic entered in 2018, in tenth place."
+        },
+        {
+          "year": 2020,
+          "text": "Panama joined the top twelve in 2020, for two years."
+        },
+        {
+          "year": 2023,
+          "text": "Costa Rica's reserves almost doubled from 2021 to 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the top twelve hold about eight hundred and sixty four billion dollars, and Brazil and Mexico about two thirds of it."
+        },
+        {
+          "year": null,
+          "text": "Peru, third, holds about nine times as much as in 2000, and Guatemala, seventh, more than thirteen times as much."
+        },
+        {
+          "year": null,
+          "text": "Across five races, Puerto Rico ranks first per person and for older people, while Brazil leads in air travel, grain and reserves."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America in Numbers: Wealth Per Person, Aging, Air Travel, Grain and Reserves",
+    "description": "Five more bar chart races across Latin America and the Caribbean: GDP per person, the share of people aged 65 and over, airline passengers, grain harvests and foreign reserves. Panama and Guyana climbing, Jamaica and Bolivia staying young, the pandemic in the air, Paraguay's grain and the reserves of Brazil, Mexico, Peru and Guatemala.\n\nChapters:\n{chapters}\n\nData: World Bank, Latin America and Caribbean region in all five chapters. GDP per capita in current US dollars (NY.GDP.PCAP.CD), 1960 to 2025, countries and territories over 500,000 people; not adjusted for inflation; Cuba left out (official exchange rate) and Venezuela after 2015 uncertain. Population ages 65 and above, percent of total (SP.POP.65UP.TO.ZS), from UN estimates, 1960 to 2025, over 500,000 people. Air transport passengers carried (IS.AIR.PSGR), 2010 to 2023; passengers of airlines registered in each country; the race starts in 2010 because many countries' counts jump that year. Cereal production in metric tons (AG.PRD.CREL.MT), from FAO, 1961 to 2024. Total reserves including gold, current US dollars (FI.RES.TOTL.CD), 1970 to 2024; no data for Venezuela after 2017. Regional totals and shares computed from the same series and SP.POP.TOTL.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America",
+      "Latin America in numbers",
+      "GDP per capita Latin America",
+      "aging population Latin America",
+      "air passengers Latin America",
+      "grain production Latin America",
+      "foreign reserves Latin America",
+      "Puerto Rico",
+      "Brazil",
+      "bar chart race"
+    ]
+  }
+}

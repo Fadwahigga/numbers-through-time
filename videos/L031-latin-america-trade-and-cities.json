@@ -1,0 +1,463 @@
+{
+  "slug": "L031-latin-america-trade-and-cities",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-07-24T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America's Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Latin America in five races: exports, factories, cities, mobile phones and military budgets. First, exports. In 1970, the top twelve sold about thirteen billion dollars abroad in all."
+        },
+        {
+          "year": 1971,
+          "text": "Puerto Rico, a United States territory that the World Bank counts in this region, appears in 1971, in fourth place."
+        },
+        {
+          "year": 1972,
+          "text": "Ecuador joined the top twelve in 1972, as it began exporting oil. In two years, its exports almost quadrupled, to about one and a half billion dollars."
+        },
+        {
+          "year": 1975,
+          "text": "Puerto Rico passed Argentina for third place in 1975. The two would swap places ten times before 2017."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Brazil and Mexico were level, at about twenty one billion dollars each, about seven times their sales of 1970."
+        },
+        {
+          "year": 2003,
+          "text": "The US Virgin Islands entered the top twelve in 2003, carried by a large oil refinery. When it closed in 2012, their exports fell by more than three quarters."
+        },
+        {
+          "year": 2009,
+          "text": "In the 2009 recession, the exports of both Mexico and Brazil fell by about a fifth."
+        },
+        {
+          "year": 2011,
+          "text": "Colombia passed Puerto Rico for fifth place in 2011. Then oil prices fell, and in 2015 its exports dropped by more than a quarter."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Peru passed Colombia."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the first year of the pandemic, Colombia's exports fell by more than a quarter, Peru's by about a sixth and Mexico's by about an eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mexico sells about six hundred and eighty three billion dollars abroad, and Brazil about three hundred and ninety two billion. Chile has been third every year since 2020."
+        },
+        {
+          "year": null,
+          "text": "Mexico's share of the top twelve has doubled, from about a fifth in 1970 to about two fifths today."
+        },
+        {
+          "year": null,
+          "text": "Costa Rica, twelfth in 1970, now sells about one hundred and thirty times as much. Next, factories."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Manufacturers, 1995 to 2025",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Venezuela (no data after 1990) and Cuba (official exchange rate) left out",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Manufacturing measures the value that factories add. In 1995, Brazil and Mexico together made more than three fifths of the top twelve's total."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Colombia passed Chile for fifth place, and it has been fifth in every year but two since."
+        },
+        {
+          "year": 1998,
+          "text": "Puerto Rico, where many medicine makers have plants, was fourth in most of these years."
+        },
+        {
+          "year": 2001,
+          "text": "Mexico's figure slipped from about one hundred and fifty nine billion dollars in 2001 to about one hundred and forty four billion in 2003."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Peru passed Chile, and it has stayed ahead every year since. Paraguay joined the top twelve that year."
+        },
+        {
+          "year": 2011,
+          "text": "From 2011 to 2025, Guatemala and the Dominican Republic swapped places seven times."
+        },
+        {
+          "year": 2013,
+          "text": "Ecuador has been eighth in most years, and its figure has more than tripled since 1995."
+        },
+        {
+          "year": 2019,
+          "text": "Costa Rica passed Paraguay in 2019. Its figure is now more than six times what it was in 1995."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Brazil's figure fell by almost a fifth in dollars, while Puerto Rico's barely moved."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Puerto Rico, with about three million people, makes about a quarter more than Colombia, with about fifty three million."
+        },
+        {
+          "year": null,
+          "text": "Argentina is third, as it was in 1995, but its figure has only about doubled. Guatemala's has grown almost eight times."
+        },
+        {
+          "year": null,
+          "text": "Brazil and Mexico together now make about two thirds of the total. Next, cities."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, about one hundred and seven million people in this region lived in cities and towns, and almost half of them were in Brazil or Mexico."
+        },
+        {
+          "year": 1961,
+          "text": "Argentina, in third place, was already almost three quarters urban. In Brazil, fewer than half of all people were."
+        },
+        {
+          "year": 1969,
+          "text": "In 1969, Ecuador passed Uruguay for ninth place."
+        },
+        {
+          "year": 1970,
+          "text": "In the 1970s alone, Brazil's cities added about thirty one million people, almost as many as they held in all in 1960."
+        },
+        {
+          "year": 1976,
+          "text": "Mexico's urban population grew about two point four times from 1960 to 1980, to about forty five million."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, the region's urban population had more than doubled since 1960, to about two hundred and thirty four million."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Mexico had about twice as many city dwellers as Argentina. In 1960, it had only about a quarter more."
+        },
+        {
+          "year": 2000,
+          "text": "Colombia's cities grew faster than Argentina's. In 1960 they held about half as many people, and by 2000 the gap was about four million."
+        },
+        {
+          "year": 2013,
+          "text": "Cuba's urban population peaked in 2013, at about eight point seven million, and has slowly shrunk since."
+        },
+        {
+          "year": 2018,
+          "text": "Bolivia passed the Dominican Republic in 2018. In 1960, just over a third of Bolivians lived in cities and towns. Now almost three quarters do."
+        },
+        {
+          "year": 2021,
+          "text": "Peru's urban population is now more than six times its size in 1960, the fastest growth among the top seven."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil and Mexico together hold more than half of the region's city dwellers."
+        },
+        {
+          "year": null,
+          "text": "The Dominican Republic, twelfth, has grown fastest of all twelve: its cities hold about eight and a half times as many people as in 1960. Next, the phones in all those cities."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Latin America, 1990 to 2022",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2022,
+      "region": "Latin America & Caribbean",
+      "drop": [
+        [
+          "ABW",
+          1990
+        ],
+        [
+          "ATG",
+          1990
+        ],
+        [
+          "BLZ",
+          1990
+        ],
+        [
+          "BOL",
+          1990
+        ],
+        [
+          "BRB",
+          1990
+        ],
+        [
+          "COL",
+          1990
+        ],
+        [
+          "CRI",
+          1990
+        ],
+        [
+          "CUB",
+          1990
+        ],
+        [
+          "CYM",
+          1990
+        ],
+        [
+          "DMA",
+          1990
+        ],
+        [
+          "ECU",
+          1990
+        ],
+        [
+          "GUY",
+          1990
+        ],
+        [
+          "HND",
+          1990
+        ],
+        [
+          "HTI",
+          1990
+        ],
+        [
+          "JAM",
+          1990
+        ],
+        [
+          "KNA",
+          1990
+        ],
+        [
+          "LCA",
+          1990
+        ],
+        [
+          "NIC",
+          1990
+        ],
+        [
+          "PAN",
+          1990
+        ],
+        [
+          "PRY",
+          1990
+        ],
+        [
+          "SLV",
+          1990
+        ],
+        [
+          "SUR",
+          1990
+        ],
+        [
+          "TCA",
+          1990
+        ],
+        [
+          "TTO",
+          1990
+        ],
+        [
+          "URY",
+          1990
+        ],
+        [
+          "VCT",
+          1990
+        ],
+        [
+          "VGB",
+          1990
+        ],
+        [
+          "VIR",
+          1990
+        ]
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2022: later years miss Bolivia, Chile and others. Zero counts in 1990 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, mobile phones were rare. Puerto Rico was second, and the Bahamas, with fewer than three hundred thousand people, had more subscriptions than Brazil."
+        },
+        {
+          "year": 1991,
+          "text": "Brazil then climbed fast, from ninth place in 1990 to third in 1993."
+        },
+        {
+          "year": 1999,
+          "text": "Mexico's count more than doubled in 1999, and almost doubled again in 2000, to about fourteen million."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Chile passed Venezuela for fourth place."
+        },
+        {
+          "year": 2004,
+          "text": "Then Argentina's count grew about six times in five years, from about seven point eight million in 2003 to about forty seven million in 2008."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Argentina and El Salvador passed one subscription for every person."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, the region had about five hundred and seventy three million subscriptions, almost one for every person. That year, Peru passed Venezuela."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Mexico passed one hundred million subscriptions, and Venezuela moved ahead of Peru again, until 2014."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Guatemala's count fell by more than a fifth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, El Salvador has the most per person in this top twelve, about one point eight subscriptions for every resident."
+        },
+        {
+          "year": null,
+          "text": "Across the region, there are now about seven hundred and eighteen million subscriptions, about eleven for every ten people."
+        },
+        {
+          "year": null,
+          "text": "Brazil, with about two hundred and thirteen million, has almost exactly one per person. Last, military budgets."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Military Budgets, 1995 to 2025",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Venezuela and Cuba left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Brazil alone spent more than half of what the top twelve spent together."
+        },
+        {
+          "year": 1997,
+          "text": "From 1997 to 1999, Argentina was second, at about three and a half billion dollars a year."
+        },
+        {
+          "year": 2006,
+          "text": "From 2006 to 2012, Chile and Mexico swapped third place six times."
+        },
+        {
+          "year": 2008,
+          "text": "Ecuador and Peru swapped places five times between 2008 and 2024."
+        },
+        {
+          "year": 2011,
+          "text": "Bolivia's budget almost quadrupled from 2005 to 2014, to about six hundred and twenty five million dollars."
+        },
+        {
+          "year": 2015,
+          "text": "From 2015 to 2017, Argentina, Chile and Mexico were within about a billion dollars of each other, and their order changed every year."
+        },
+        {
+          "year": 2018,
+          "text": "After 2017, Argentina's budget in dollars fell by almost half, to about two point eight billion in 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Brazil's budget in dollars fell to about nineteen billion, its lowest since 2006."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Guatemala's budget rose by about two fifths, and it passed Honduras for eleventh place."
+        },
+        {
+          "year": null,
+          "text": "Brazil's share of the top twelve has fallen from more than half to about a third, as Mexico's budget grew almost nine times and Colombia's more than five times."
+        },
+        {
+          "year": null,
+          "text": "Uruguay, eighth, spends about five and a half times as much as in 2005, and the Dominican Republic, ninth, about twelve times as much as in 1995."
+        },
+        {
+          "year": null,
+          "text": "Across five races, Mexico leads in exports and factories, and Brazil in cities, phones and military spending."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America in Numbers: Exports, Factories, Cities, Phones and Military Budgets",
+    "description": "Five bar chart races across Latin America and the Caribbean: who sells the most abroad, who makes the most in factories, where the cities grew, how mobile phones spread and who spends the most on the military. Mexico's export climb, Puerto Rico's factories, Brazil's cities and phones, and the budgets of Brazil, Colombia and Mexico.\n\nChapters:\n{chapters}\n\nData: World Bank, World Bank Latin America and Caribbean region in all five chapters. Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), 1970 to 2024. Manufacturing value added in current US dollars (NV.IND.MANF.CD), 1995 to 2025. Urban population (SP.URB.TOTL), from UN estimates, 1960 to 2025; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), 1990 to 2022; subscriptions are not people, and later years are missing for Bolivia, Chile and others. Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, 1995 to 2025. Money is not adjusted for inflation, so currency changes move the bars. Venezuela and Cuba are left out of the exports, manufacturing and military chapters: Venezuela has gaps and exchange rate problems, and Cuba's figures use an official exchange rate. Population figures for per person comparisons from SP.POP.TOTL.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America",
+      "Latin America in numbers",
+      "Latin America exports",
+      "Mexico exports",
+      "Brazil economy",
+      "Puerto Rico manufacturing",
+      "urban population Latin America",
+      "mobile phones Latin America",
+      "military spending Latin America",
+      "bar chart race"
+    ]
+  }
+}

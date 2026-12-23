@@ -1,0 +1,443 @@
+{
+  "slug": "L033-middle-east-economies-and-lives",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-08-07T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Biggest Economies in the Middle East, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1995: earlier Iran and Iraq figures use official exchange rates",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is the Middle East in five races: economies, people, life expectancy, the internet and carbon dioxide. In 1995, Turkey led, with an economy about two thirds bigger than Saudi Arabia's."
+        },
+        {
+          "year": null,
+          "text": "Earlier dollar figures for Iran and Iraq use official exchange rates, so this race starts in 1995."
+        },
+        {
+          "year": 1996,
+          "text": "Iran and Israel swapped third place three times from 1996 to 2002."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, during a banking crisis, Turkey's economy in dollars shrank by about a quarter."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, the year of the war, Iraq was last on the chart, at about fifteen billion dollars. By 2013, it reached about two hundred and seven billion."
+        },
+        {
+          "year": 2004,
+          "text": "The United Arab Emirates passed Israel for fourth place in 2004."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Qatar and Iraq both passed Kuwait."
+        },
+        {
+          "year": 2011,
+          "text": "During its war, Syria's economy in dollars fell by more than four fifths from 2011 to 2016, and it left the top twelve in 2013."
+        },
+        {
+          "year": 2012,
+          "text": "Egypt and Israel swapped places four times from 2012 to 2017."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, after Egypt let its pound float, its economy in dollars was about a quarter smaller."
+        },
+        {
+          "year": 2018,
+          "text": "From 2017 to 2020, Iran's economy in dollars fell by almost half, and the UAE, Israel and Egypt passed it."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Lebanon's economy in dollars fell by more than half, and it left the top twelve."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia became the first economy in this race to pass one trillion dollars. Turkey followed in 2023, and took first place back in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Turkey and Saudi Arabia together are a little bigger than the other ten economies on the chart combined."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, Qatar's economy has grown about twenty six times in dollars, the most in this race, and Iraq's about eighteen times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries in the Middle East, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). The 15 countries shown are listed in the description",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, these fifteen countries had about one hundred and two million people, and three in four lived in Egypt, Iran or Turkey."
+        },
+        {
+          "year": 1967,
+          "text": "Kuwait passed Oman in 1967. By 1985, its population was about six times its size in 1960."
+        },
+        {
+          "year": 1980,
+          "text": "The United Arab Emirates entered the top twelve in 1980, with about one million people."
+        },
+        {
+          "year": 1989,
+          "text": "After Iraq's invasion in 1990, Kuwait's population fell by more than a third in two years, and it dropped off the chart."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Iran almost caught Egypt: both had about fifty eight point four million people. Egypt stayed ahead."
+        },
+        {
+          "year": 1998,
+          "text": "Iraq has been fourth and Yemen fifth in every year of this race. Iraq's population is now almost seven times its size in 1960."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Saudi Arabia passed Syria for sixth place. Yemen has had more people than Saudi Arabia in every year since 1960."
+        },
+        {
+          "year": 2006,
+          "text": "The UAE passed Lebanon in 2006, and Israel in 2015."
+        },
+        {
+          "year": 2013,
+          "text": "During its war, Syria's population fell from about twenty three million in 2011 to about nineteen million in 2016. By 2025, it passed twenty five million."
+        },
+        {
+          "year": 2014,
+          "text": "Jordan's population grew by more than a third from 2010 to 2016, and it passed Israel in 2014."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the fifteen countries have about five hundred and two million people, almost five times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Egypt, Iran and Turkey now hold about three in five, as Iraq, Yemen and the Gulf states grew faster. Next, how long all these people live."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in the Middle East, 1966 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1966,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Starts in 1966: Israel has gaps before",
+      "lines": [
+        {
+          "year": 1966,
+          "text": "In 1966, first and twelfth place were about twenty four years apart: Israel at about seventy two years, and Egypt at about forty eight."
+        },
+        {
+          "year": 1976,
+          "text": "Oman entered the top twelve in 1976. Its figure has risen by about thirty eight years since 1966, the biggest gain on this chart."
+        },
+        {
+          "year": 1980,
+          "text": "During the war with Iran in the 1980s, Iraq's figure fell from about sixty four years in 1979 to under fifty seven in 1988."
+        },
+        {
+          "year": 1991,
+          "text": "After its civil war ended in 1990, Lebanon's figure jumped by more than five years in 1991, and it passed five countries."
+        },
+        {
+          "year": 1997,
+          "text": "The UAE climbed from seventh in 1996 to second in 2000."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Qatar passed Kuwait."
+        },
+        {
+          "year": 2011,
+          "text": "In 2012, during its war, Syria's figure fell by about six years, and it dropped off the chart."
+        },
+        {
+          "year": 2016,
+          "text": "Saudi Arabia, eleventh in 1966, passed Lebanon in 2016."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the first pandemic year, Kuwait's figure fell by about three years, Iran's by almost three and Qatar's by two and a half. Israel's barely changed."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Lebanon's figure rebounded by more than four years, and it passed five countries at once."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, all twelve on the chart are above seventy two years, and first and twelfth are twelve years apart."
+        },
+        {
+          "year": null,
+          "text": "Iran's figure has risen by about thirty one years since 1966, and Saudi Arabia's by about thirty. Next, the internet."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in the Middle East, 1995 to 2015",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2015,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "SYR",
+          1995
+        ],
+        [
+          "SYR",
+          1996
+        ],
+        [
+          "OMN",
+          1996
+        ]
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Ends 2015: later, most Gulf states report about 100%. Zero values for Syria and Oman left out",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Bahrain, Kuwait and Qatar came next after Israel, but in each, fewer than one person in two hundred was online."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Israel's share more than doubled, to about ten percent."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Bahrain's share more than doubled, to about fifteen percent, and it moved up to third."
+        },
+        {
+          "year": 2002,
+          "text": "Turkey's share more than doubled in 2002, to about eleven percent, and it passed four countries."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Egypt's share almost tripled, to about twelve percent, and it passed five countries."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Israel's share jumped from about twenty eight percent to about forty eight, and it passed three countries at once."
+        },
+        {
+          "year": 2010,
+          "text": "Lebanon's share rose from about forty four percent in 2010 to about seventy four in 2015."
+        },
+        {
+          "year": 2011,
+          "text": "Oman passed Saudi Arabia and Turkey in 2011. Its share doubled from 2010 to 2015."
+        },
+        {
+          "year": 2013,
+          "text": "Iran passed Egypt in 2013. Its share doubled from 2012 to 2015, to about forty five percent."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Bahrain and Qatar are at about ninety three percent, and Egypt, twelfth, at about thirty eight."
+        },
+        {
+          "year": null,
+          "text": "After 2015, most Gulf states report close to one hundred percent, so this race ends here."
+        },
+        {
+          "year": null,
+          "text": "The UAE went from about one person in a thousand online in 1995 to nine in ten. Last, carbon dioxide."
+        }
+      ]
+    },
+    {
+      "title": "Top CO2 Emitters in the Middle East, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Excludes land use",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Kuwait, with fewer than a million people, was fourth, emitting almost nine tenths as much carbon dioxide as Turkey."
+        },
+        {
+          "year": 1975,
+          "text": "Saudi Arabia's emissions grew more than three and a half times from 1970 to 1980, and in 1980 they were about two thirds higher than Iran's."
+        },
+        {
+          "year": 1980,
+          "text": "Iran's fell by about a fifth from 1978 to 1981, the years of its revolution and the start of its war with Iraq."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the year Iraq invaded Kuwait, Kuwait's emissions fell by about half."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Iraq's fell by about a fifth."
+        },
+        {
+          "year": 1993,
+          "text": "Iraq and Egypt swapped fourth place four times from 1993 to 1998."
+        },
+        {
+          "year": 2009,
+          "text": "Qatar passed Syria in 2009, Israel in 2010 and Kuwait in 2012."
+        },
+        {
+          "year": 2012,
+          "text": "Israel's emissions peaked in 2012. By 2024, they were about a quarter lower."
+        },
+        {
+          "year": 2013,
+          "text": "During its war, Syria's emissions fell by almost half from 2011 to 2013, and Bahrain passed it."
+        },
+        {
+          "year": 2016,
+          "text": "The UAE's emissions peaked in 2016, at about two hundred and twelve million tons, and have stayed a little below that since."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Iran emits more than Turkey and Egypt combined, about a quarter of the top twelve's total."
+        },
+        {
+          "year": null,
+          "text": "Oman's and Saudi Arabia's emissions have grown more than twelve times since 1970. Kuwait's have grown about three times."
+        },
+        {
+          "year": null,
+          "text": "Together, these fifteen countries emit more than nine times as much as in 1970."
+        },
+        {
+          "year": null,
+          "text": "Across five races, Turkey has the biggest economy, Egypt the most people, Kuwait the longest lives by the World Bank's count, Bahrain the most people online in 2015, and Iran the most emissions."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Middle East in Numbers: Economies, Population, Life Expectancy, Internet and CO2",
+    "description": "Five bar chart races across the Middle East: the biggest economies, the most populated countries, life expectancy, who got online first and carbon dioxide emissions. Turkey and Saudi Arabia passing a trillion dollars, Egypt and Iran neck and neck in 1990, Oman's longer lives, the Gulf going online and Iran's emissions.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), 1995 to 2025; not adjusted for inflation; the race starts in 1995 because earlier figures for Iran and Iraq use official exchange rates. Total population (SP.POP.TOTL), 1960 to 2025. Life expectancy at birth (SP.DYN.LE00.IN), 1966 to 2024; Israel has gaps before 1966. Individuals using the internet, percent of population (IT.NET.USER.ZS), 1995 to 2015; the race ends in 2015 because most Gulf states report about 100 percent in later years, and zero values for Syria and Oman in 1995 and 1996 are left out. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), 1970 to 2024. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Some series have no recent data for Syria and Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "Middle East in numbers",
+      "Middle East economies",
+      "Saudi Arabia economy",
+      "Turkey economy",
+      "Middle East population",
+      "life expectancy Middle East",
+      "internet Middle East",
+      "CO2 emissions Iran",
+      "bar chart race"
+    ]
+  }
+}
