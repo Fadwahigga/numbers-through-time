@@ -17,7 +17,7 @@ Look at the facts output for artifacts before writing. Leave a period or a count
 - Official exchange rates make some countries look huge or tiny in some years: Iraq around 1990, Myanmar 2003 to 2005, Poland in the 1960s and 1970s military data, Venezuela after 2015. Start later or `exclude` them.
 - A series whose latest year has far fewer countries than the year before (check the facts header) ends one year earlier.
 - A series where a big country starts late (manufacturing: US 1997, China 2004) shows the wrong leader in the early years: start the video when all the big countries are present.
-- Some series are counted differently in each country (tourist arrivals: some include day trips). If the ranking itself is not comparable, do not make the video. Tourist arrivals (ST.INT.ARVL) are not used on this channel at all.
+- Some series are counted differently in each country (tourist arrivals: some include day trips). If the ranking itself is not comparable, do not make the video. Tourist arrivals (ST.INT.ARVL) are not used on this channel at all. Resident patent applications (IP.PAT.RESD) count national offices only, so they are not comparable inside Europe, where most applicants file at the European Patent Office.
 - Money is in US dollars of each year (`unit` usd): never say "grew" for a fall in a currency, and say "in dollars" when a change is a currency effect.
 
 ## Config keys
