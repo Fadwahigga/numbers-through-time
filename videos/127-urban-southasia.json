@@ -1,0 +1,73 @@
+{
+  "slug": "127-urban-southasia",
+  "format": "short",
+  "title": "South Asia's Biggest Urban Populations, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL). Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, India had about seventy eight million people in cities and towns, more than seven times second place Pakistan."
+    },
+    {
+      "year": 1961,
+      "text": "Bangladesh was third, with fewer than three million."
+    },
+    {
+      "year": 1970,
+      "text": "In the 1970s, Bangladesh's urban population grew from about five million to almost thirteen million."
+    },
+    {
+      "year": 1985,
+      "text": "Nepal passed Sri Lanka in 1986, and Afghanistan did the same in 1994."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, India's cities and towns passed three hundred million people."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India has about five hundred and twenty million city dwellers, and Pakistan has just passed one hundred million."
+    },
+    {
+      "year": null,
+      "text": "Together, these eight countries have about seven hundred and twenty million city dwellers, almost three in four of them in India."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-25T15:00:00Z",
+  "youtube": {
+    "title": "South Asia's Biggest Urban Populations, 1960 to 2025 #shorts",
+    "description": "Which South Asian countries have the most people living in cities and towns? Urban population from 1960 to 2025, with India far ahead and Pakistan passing one hundred million.\n\nData: World Bank, Urban population (SP.URB.TOTL). Each country uses its own definition of urban. Countries counted: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "South Asia",
+      "India cities",
+      "Pakistan cities",
+      "Bangladesh",
+      "urbanization",
+      "Nepal",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
