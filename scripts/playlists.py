@@ -29,7 +29,7 @@ from upload_youtube import NETWORK_ERRORS, UPLOADED_FILE, access_token, api_get,
 PLAYLISTS_FILE = "state/playlists.json"
 PLAYLISTED_FILE = "state/playlisted.txt"
 API = "https://www.googleapis.com/youtube/v3"
-CONFLICT_RETRY_SEC = 5
+CONFLICT_RETRY_SEC = 10
 SCHEDULE = "New Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday."
 LONG = {
     "peers": ("Countries vs Their Peers", "Full stories: one country against the countries closest to it, "
@@ -68,18 +68,19 @@ def api_post(token, path, body):
 
 
 def add(token, playlist, vid):
-    """Insert the video into the playlist. YouTube sometimes answers 409 "already exists" to the
-    first insert into a playlist created moments before, without adding anything: on a 409, look
-    for the video in the playlist and, if it is not there, wait and insert once more."""
+    """Insert the video into the playlist. A playlist created moments before is not ready yet:
+    YouTube answers the first insert with 404 "not found" or 409 "already exists" and adds nothing
+    (both seen on the first runs). On either, wait and, unless the video turns out to be there,
+    insert once more."""
     body = {"snippet": {"playlistId": playlist, "resourceId": {"kind": "youtube#video", "videoId": vid}}}
     try:
         api_post(token, "playlistItems?part=snippet", body)
     except urllib.error.HTTPError as e:
-        if e.code != 409:
+        if e.code not in (404, 409):
             raise
+        time.sleep(CONFLICT_RETRY_SEC)
         found = api_get(token, f"{API}/playlistItems?part=id&playlistId={playlist}&videoId={vid}")
         if not found.get("items"):
-            time.sleep(CONFLICT_RETRY_SEC)
             api_post(token, "playlistItems?part=snippet", body)
 
 
@@ -108,6 +109,7 @@ def main():
                     json.dump(ids, f, indent=1, sort_keys=True)
                     f.write("\n")
                 print(f"Created playlist {name}: {made['id']}")
+                time.sleep(CONFLICT_RETRY_SEC)  # a new playlist takes a few seconds to accept items
             add(token, ids[name], vid)
             with open(PLAYLISTED_FILE, "a") as f:
                 f.write(f"{vid}\n")
