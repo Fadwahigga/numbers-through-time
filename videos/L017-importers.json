@@ -1,0 +1,476 @@
+{
+  "slug": "L017-importers",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The World's Biggest Importers, 1974 to 2024",
+      "subtitle": "Goods and services bought abroad, in US dollars",
+      "indicator": "NE.IMP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1974,
+      "last_year": 2024,
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Russia from 1994 (earlier years swing with the ruble)",
+      "lines": [
+        {
+          "year": 1974,
+          "text": "This is the story of the biggest importers, told in five races: the world, Asia, the Middle East, Europe and Latin America. In 1974, the United States bought about one hundred and twenty seven billion dollars from abroad."
+        },
+        {
+          "year": 1975,
+          "text": "In the mid 1970s, the whole top twelve was in Western Europe, North America and Japan."
+        },
+        {
+          "year": 1977,
+          "text": "Saudi Arabia, an oil exporter, joined in 1977 and climbed to ninth by 1982. When oil prices fell, it dropped out in 1986."
+        },
+        {
+          "year": 1980,
+          "text": "In the early 1980s, the dollar rose. From 1980 to 1984, American imports grew by more than a third, while Germany's and France's fell, in dollars."
+        },
+        {
+          "year": 1985,
+          "text": "China first entered the top twelve in 1985, then fell back to twenty first by 1990."
+        },
+        {
+          "year": 1987,
+          "text": "The Asian trading hubs arrived next: Hong Kong in 1988, South Korea in 1994, and Singapore in 1995."
+        },
+        {
+          "year": 1997,
+          "text": "China returned in 1998. It passed France and Japan in 2004, Britain in 2007, and Germany in 2010."
+        },
+        {
+          "year": 1999,
+          "text": "Mexico entered the top twelve in 2000, and stayed for three years."
+        },
+        {
+          "year": 2008,
+          "text": "When world trade fell in the 2009 financial crisis, American imports dropped by more than half a trillion dollars in one year. China's fell by less than a tenth."
+        },
+        {
+          "year": 2010,
+          "text": "India entered the top twelve in 2010, and by 2024 it was seventh, just ahead of the Netherlands."
+        },
+        {
+          "year": 2014,
+          "text": "Japan was fourth from 2010 to 2014. As the yen weakened, it slipped to sixth by 2016."
+        },
+        {
+          "year": 2019,
+          "text": "Ireland reached the top twelve in 2020, for one year."
+        },
+        {
+          "year": 2020,
+          "text": "After the pandemic dip of 2020, American imports grew by about one point two trillion dollars in two years, to almost four trillion."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the United States buys about four point one trillion dollars from abroad, about a quarter more than China."
+        },
+        {
+          "year": null,
+          "text": "It has been first every year since 1974, and Germany, at about one point eight trillion, is third."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Importers, 1974 to 2024",
+      "subtitle": "Goods and services bought abroad, in US dollars",
+      "indicator": "NE.IMP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1974,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Middle East shown separately. Philippines from 1981, Vietnam from 1986",
+      "lines": [
+        {
+          "year": 1974,
+          "text": "Now Asia, not counting the Middle East. In 1974, Japan bought about sixty seven billion dollars from abroad, more than all the others here combined."
+        },
+        {
+          "year": 1975,
+          "text": "Behind it, second place changed hands eight times in twelve years, between Singapore, China, Hong Kong and South Korea."
+        },
+        {
+          "year": 1981,
+          "text": "Figures for the Philippines begin in 1981, in tenth place."
+        },
+        {
+          "year": 1984,
+          "text": "In 1985, China's imports grew by about half, and it was second for one year."
+        },
+        {
+          "year": 1986,
+          "text": "Then Hong Kong, a trading hub, held second place for fourteen years, from 1986 to 1999."
+        },
+        {
+          "year": 1997,
+          "text": "In 1998, during the Asian financial crisis, the imports of South Korea, Thailand and Indonesia each fell by about a third."
+        },
+        {
+          "year": 1999,
+          "text": "China passed Hong Kong for second place in 2000."
+        },
+        {
+          "year": 2003,
+          "text": "And in 2004, it passed Japan, which had led for thirty years."
+        },
+        {
+          "year": 2006,
+          "text": "Vietnam passed the Philippines in 2007, Malaysia and Indonesia in 2016, and Thailand in 2020."
+        },
+        {
+          "year": 2013,
+          "text": "From 2014 to 2024, Japan's imports in dollars fell slightly, while China's grew by almost half."
+        },
+        {
+          "year": 2020,
+          "text": "India moved up to third in 2021. By 2024, it was about sixty billion dollars behind Japan."
+        },
+        {
+          "year": 2023,
+          "text": "And Singapore, with about six million people, passed South Korea in 2024 for fourth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China buys about three point three trillion dollars from abroad, more than Japan, India and Singapore combined."
+        },
+        {
+          "year": null,
+          "text": "That is still about eight hundred and thirty billion dollars less than the United States."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Importers in the Middle East, 2001 to 2022",
+      "subtitle": "Goods and services bought abroad, in US dollars",
+      "indicator": "NE.IMP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2022,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "exclude": [
+        "JOR"
+      ],
+      "source": "Source: World Bank (NE.IMP.GNFS.CD). No UAE data before 2001, no Qatar after 2022. Jordan left out",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "Next, the Middle East, from 2001, the first year with figures for the United Arab Emirates. That year, Turkey led, at about forty six billion dollars."
+        },
+        {
+          "year": 2002,
+          "text": "The UAE, a trading and re-export hub, moved up to second place in 2002."
+        },
+        {
+          "year": 2004,
+          "text": "Turkey's imports almost quadrupled from 2001 to 2007, to about one hundred and seventy seven billion dollars."
+        },
+        {
+          "year": 2005,
+          "text": "Qatar, a gas exporter, climbed from twelfth place in 2001 to eighth in 2007."
+        },
+        {
+          "year": 2007,
+          "text": "The UAE took first place in 2008. Then, in the 2009 crisis, Turkey's imports fell by about a quarter, and it dropped to third."
+        },
+        {
+          "year": 2010,
+          "text": "Turkey led once more in 2011, by about five billion dollars. Since 2012, the UAE has led every year."
+        },
+        {
+          "year": 2012,
+          "text": "Iran's imports peaked in 2012, at about one hundred and forty billion dollars, then fell by about two fifths by 2015."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell, Saudi Arabia's imports dropped from about two hundred and fifty nine billion dollars in 2014 to about one hundred and ninety eight in 2016."
+        },
+        {
+          "year": 2018,
+          "text": "Israel passed Iran in 2019, for fourth place."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic year, the UAE's imports fell by about fifteen percent."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Turkey's imports jumped by about a third, to about three hundred and eighty seven billion dollars, and Egypt's passed one hundred billion."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the UAE, with about ten million people, buys about three hundred and ninety five billion dollars from abroad, about one and a half times as much as Saudi Arabia."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Importers, 1974 to 2024",
+      "subtitle": "Goods and services bought abroad, in US dollars",
+      "indicator": "NE.IMP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1974,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Turkey not included. No Soviet Union data; Russia from 1994, Poland from 1995",
+      "lines": [
+        {
+          "year": 1974,
+          "text": "In Europe, not counting Turkey, Germany was the biggest importer in 1974, at about eighty three billion dollars."
+        },
+        {
+          "year": 1975,
+          "text": "Germany has led every year since. Its smallest lead was in 2002, when it bought almost a fifth more than Britain."
+        },
+        {
+          "year": 1977,
+          "text": "Behind it, France and Britain swapped second place ten times."
+        },
+        {
+          "year": 1989,
+          "text": "In 1990, the year Germany reunified, its imports grew by more than a quarter."
+        },
+        {
+          "year": 1994,
+          "text": "Russia's figures start in 1994, in ninth place. Its earlier years swing with the ruble, so they are left out."
+        },
+        {
+          "year": 1997,
+          "text": "Ireland entered the top twelve in 1998. With much of its trade run by large multinational companies, it passed Spain in 2019 and Italy in 2020."
+        },
+        {
+          "year": 2007,
+          "text": "Poland, whose figures begin in 1995, entered the top twelve in 2008."
+        },
+        {
+          "year": 2008,
+          "text": "In the 2009 crisis, Germany's imports fell by about a fifth, and Russia's by about a third."
+        },
+        {
+          "year": 2011,
+          "text": "The Netherlands, home to Europe's biggest port, passed Italy in 2012 for fourth place."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices and the ruble fell, Russia's imports dropped from about four hundred and twenty six billion dollars in 2014 to about two hundred and eighty two in 2015, from sixth place to tenth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Poland passed Russia, and Britain moved back to second."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Germany buys about one point eight trillion dollars from abroad, ahead of Britain at about one point two trillion."
+        },
+        {
+          "year": null,
+          "text": "And Ireland, with about five million people, is sixth, ahead of Switzerland and Spain."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Importers, 1974 to 2024",
+      "subtitle": "Goods and services bought abroad, in US dollars",
+      "indicator": "NE.IMP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1974,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+      "lines": [
+        {
+          "year": 1974,
+          "text": "Last, Latin America. In 1974, Brazil bought about fifteen billion dollars from abroad, ahead of Mexico at about eight."
+        },
+        {
+          "year": 1975,
+          "text": "Puerto Rico, a United States territory that the World Bank counts in this region, was fourth, and third by 1984."
+        },
+        {
+          "year": 1980,
+          "text": "Mexico briefly took first place in 1981. Then, in the debt crisis of 1982 and 1983, its imports fell by more than half."
+        },
+        {
+          "year": 1983,
+          "text": "Mexico moved back ahead in 1984, and it has led every year since."
+        },
+        {
+          "year": 1993,
+          "text": "After the North American free trade deal began in 1994, Mexico's imports grew fast. By 2000, they were more than twice Brazil's."
+        },
+        {
+          "year": 2001,
+          "text": "In 2002, Argentina's imports fell by more than half, and it dropped to sixth."
+        },
+        {
+          "year": 2004,
+          "text": "Puerto Rico, third in 2004, slipped to seventh by 2014, as Chile, Argentina, Colombia and Peru grew past it."
+        },
+        {
+          "year": 2008,
+          "text": "Brazil's imports almost quadrupled, from about eighty eight billion dollars in 2004 to about three hundred and forty seven billion in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Then, in a deep recession, Brazil's imports fell by about a third from 2014 to 2016."
+        },
+        {
+          "year": 2021,
+          "text": "By 2024, they had recovered to a new high, about three hundred and eighty six billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mexico buys about seven hundred and ten billion dollars from abroad, more than the next four countries combined."
+        },
+        {
+          "year": null,
+          "text": "Across five races, only the United States and Germany led every single year. Together, they buy almost six trillion dollars from abroad."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-04-17T14:00:00Z",
+  "youtube": {
+    "title": "Biggest Importers 1974 to 2024: World, Asia, Middle East, Europe and Latin America",
+    "description": "Which countries buy the most from abroad? Five bar chart races of imports of goods and services: the United States in first place every year, China's climb past Japan and Germany, the UAE as the Middle East's trading hub, Germany's lead in Europe and Mexico's rise in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, imports of goods and services in current US dollars (NE.IMP.GNFS.CD), used in all five chapters. Not adjusted for inflation, so currency swings move the bars. World and Europe chapters: no Soviet Union data, and Russia's figures for 1989 to 1993 are left out because they swing with the ruble; Russia appears from 1994. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos; Philippine figures begin in 1981 and Vietnam's in 1986. Middle East chapter: 2001 to 2022, the years with figures for both the UAE and Qatar; Jordan left out (no data after 2007). There is no Africa chapter because the data has no import figures for Nigeria. Europe chapter: Turkey not included; Poland from 1995. Latin America chapter: World Bank Latin America and Caribbean region, with Venezuela (no data 1991 to 2011) and Cuba (official exchange rate) left out; Puerto Rico is a United States territory.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest importers",
+      "imports by country",
+      "world trade history",
+      "US imports",
+      "China imports",
+      "UAE imports",
+      "Germany imports",
+      "Mexico imports",
+      "Asia trade",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "slug": "L018-workforces",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The World's Biggest Workforces, 1990 to 2025",
+      "subtitle": "People working or looking for work",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO modeled estimates",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the story of the biggest workforces, the people working or looking for work, told in five races: the world, Asia, Africa, Europe and Latin America. In 1990, China's was about six hundred and forty million."
+        },
+        {
+          "year": 1991,
+          "text": "That was more than the next four countries combined: India, the United States, Indonesia and Russia."
+        },
+        {
+          "year": 1993,
+          "text": "Brazil passed Japan in 1993, and Russia in 1996."
+        },
+        {
+          "year": 1994,
+          "text": "Germany, ninth in 1990, was passed by Bangladesh in 1994, Pakistan in 1998 and Vietnam in 2001. In 2003, Mexico took its place in the top twelve."
+        },
+        {
+          "year": 1999,
+          "text": "The United States has been third every single year, and Indonesia fourth."
+        },
+        {
+          "year": 2005,
+          "text": "Nigeria climbed steadily, past Japan in 2005 and Russia in 2011."
+        },
+        {
+          "year": 2011,
+          "text": "Since 2011, China's workforce has stayed between about seven hundred and sixty and seven hundred and eighty million."
+        },
+        {
+          "year": 2013,
+          "text": "Pakistan passed Japan in 2013, and Bangladesh did in 2019. Japan, sixth in 1990, is now tenth."
+        },
+        {
+          "year": 2019,
+          "text": "Russia, fifth in 1990, fell to ninth by 2022, and its workforce is now smaller than in 1990."
+        },
+        {
+          "year": 2020,
+          "text": "India's kept growing, by about eighty five million people from 2020 to 2025 alone."
+        },
+        {
+          "year": 2022,
+          "text": "In 2023, Nigeria passed Brazil. Its workforce, like Pakistan's, is now more than two and a half times its 1990 size."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China has about seven hundred and sixty eight million workers, and India about six hundred and eighteen million."
+        },
+        {
+          "year": null,
+          "text": "The gap between them is now less than half what it was in 1990."
+        },
+        {
+          "year": null,
+          "text": "Together, the two hold about three of every eight workers counted in this data."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Workforces in Asia, 1990 to 2025",
+      "subtitle": "People working or looking for work",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO modeled estimates. Middle East not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Now Asia, not counting the Middle East. In 1990, China's workforce was almost half of all the workers in these twenty two countries."
+        },
+        {
+          "year": 1991,
+          "text": "India was second, with about three hundred and eight million, and Indonesia third, with about seventy eight million."
+        },
+        {
+          "year": 1996,
+          "text": "Japan's workforce reached about sixty eight million in 1998, then drifted down until 2012."
+        },
+        {
+          "year": 2001,
+          "text": "Vietnam's workforce grew by about four fifths, to about fifty seven million in 2025, seventh in Asia."
+        },
+        {
+          "year": 2007,
+          "text": "Pakistan passed Bangladesh in 2008. Both later passed Japan: Pakistan in 2013, and Bangladesh in 2019."
+        },
+        {
+          "year": 2013,
+          "text": "The Philippines, ninth in 1990, passed Thailand in 2013. Its workforce has more than doubled since 1990."
+        },
+        {
+          "year": 2015,
+          "text": "Myanmar's workforce peaked in 2015, at about twenty four million, and it is smaller today."
+        },
+        {
+          "year": 2017,
+          "text": "Japan's grew again after 2012, and in 2024 it reached about sixty nine and a half million, its highest in this data."
+        },
+        {
+          "year": 2020,
+          "text": "Malaysia, whose workforce has almost tripled since 1990, entered the top twelve in 2021, passing North Korea."
+        },
+        {
+          "year": 2023,
+          "text": "China's share of the workers here fell from almost half in 1990 to about three eighths in 2025."
+        },
+        {
+          "year": 2024,
+          "text": "India's workforce doubled over the same years, to about six hundred and eighteen million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Pakistan and Bangladesh together count about one hundred and sixty million workers, more than Indonesia, in third place."
+        },
+        {
+          "year": null,
+          "text": "Thailand, ahead of the Philippines in 1990, is now about eleven million workers behind it."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Workforces in Africa, 1990 to 2025",
+      "subtitle": "People working or looking for work",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO modeled estimates",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, Africa. In 1990, Nigeria had about forty three million workers, more than Ethiopia and Egypt combined."
+        },
+        {
+          "year": 1991,
+          "text": "DR Congo passed South Africa in 1991, for fourth place."
+        },
+        {
+          "year": 1992,
+          "text": "Ethiopia has been second every single year, behind Nigeria."
+        },
+        {
+          "year": 2001,
+          "text": "DR Congo and Egypt swapped third place in 2002 and 2003, and again in 2018, when DR Congo pulled ahead for good."
+        },
+        {
+          "year": 2005,
+          "text": "Tanzania passed South Africa in 2006, for fifth place."
+        },
+        {
+          "year": 2007,
+          "text": "Madagascar entered the top twelve in 2008. Its workforce has tripled since 1990."
+        },
+        {
+          "year": 2010,
+          "text": "Kenya's workforce has almost tripled since 1990, to about twenty five million."
+        },
+        {
+          "year": 2014,
+          "text": "Morocco, eighth in 1990, left the top twelve in 2016, as Angola entered."
+        },
+        {
+          "year": 2019,
+          "text": "Nigeria's workforce passed one hundred million in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "Uganda's grew fastest among today's top twelve, about three and a half times since 1990."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria has about one hundred and seventeen million workers, still about twice as many as Ethiopia."
+        },
+        {
+          "year": null,
+          "text": "That is more than Russia, the biggest workforce in Europe, which comes next."
+        },
+        {
+          "year": null,
+          "text": "Leaving out Sudan and South Sudan, which have no figures after 2022, the countries in this race now count about six hundred million workers, two and a half times as many as in 1990."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Workforces in Europe, 1990 to 2021",
+      "subtitle": "People working or looking for work",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2021,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO modeled estimates. Turkey not included. Ends 2021, the last year with figures for Ukraine",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In Europe, not counting Turkey, Russia had the biggest workforce in 1990, about seventy seven million, almost twice Germany's."
+        },
+        {
+          "year": 1991,
+          "text": "Britain and France followed, and Ukraine was fifth, with about twenty four million."
+        },
+        {
+          "year": 1993,
+          "text": "Through the 1990s, Russia's workforce shrank, to about sixty nine million in 1998."
+        },
+        {
+          "year": 1997,
+          "text": "Spain grew fastest of the big countries. Its workforce rose by half from 1990 to 2012, passing Poland in 1998 and Ukraine in 2008."
+        },
+        {
+          "year": 1999,
+          "text": "Italy passed Ukraine in 2000. Ukraine's workforce shrank steadily, to about twenty and a half million by 2021."
+        },
+        {
+          "year": 2004,
+          "text": "Russia's grew again in the 2000s, back to about seventy six million in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "The workforce counts people looking for work too. So in Spain's long crisis after 2008, it barely changed, even as unemployment soared."
+        },
+        {
+          "year": 2012,
+          "text": "Poland's workforce barely changed, staying between about seventeen and eighteen and a half million."
+        },
+        {
+          "year": 2016,
+          "text": "Sweden entered the top twelve in 2016, and passed the Czech Republic in 2019."
+        },
+        {
+          "year": 2018,
+          "text": "Germany's workforce reached about forty four million in 2019, its highest in this data."
+        },
+        {
+          "year": 2020,
+          "text": "Since 1990, the workforces of France and Britain grew by about a fifth, while Romania's and Ukraine's shrank."
+        },
+        {
+          "year": 2021,
+          "text": "In 1990, Germany and Britain together had fewer workers than Russia. In 2021, they had more."
+        },
+        {
+          "year": null,
+          "text": "All thirty three countries in this race together grew by less than a tenth from 1990 to 2021."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Workforces in Latin America, 1990 to 2025",
+      "subtitle": "People working or looking for work",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO modeled estimates",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, Latin America. In 1990, Brazil had about sixty two million workers, more than twice Mexico's."
+        },
+        {
+          "year": 1991,
+          "text": "Venezuela passed Peru for fifth place in 1991, and Peru passed it back in 1994."
+        },
+        {
+          "year": 1994,
+          "text": "Ecuador passed Cuba in 1994. Cuba's workforce barely grew, and it left the top twelve in 2021."
+        },
+        {
+          "year": 1995,
+          "text": "Colombia and Argentina have been third and fourth every single year."
+        },
+        {
+          "year": 2003,
+          "text": "Guatemala and Cuba swapped places three times between 2003 and 2008."
+        },
+        {
+          "year": 2008,
+          "text": "Mexico grew faster than Brazil. In 1990, its workforce was less than half of Brazil's. By 2025, it was more than half."
+        },
+        {
+          "year": 2014,
+          "text": "Brazil's workforce passed one hundred million in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "Venezuela's peaked in 2016, at about thirteen and a half million, then fell to about ten million in 2020, before growing again."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic year, Brazil's workforce fell by about six million, and it took until 2022 to pass its 2019 level."
+        },
+        {
+          "year": 2021,
+          "text": "The Dominican Republic passed Haiti in 2021."
+        },
+        {
+          "year": 2024,
+          "text": "Peru's workforce grew fastest of the top five, almost two and a half times since 1990."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil has about one hundred and eight million workers, a third of all the workers in this race."
+        },
+        {
+          "year": null,
+          "text": "Across five races, the African countries grew fastest, about two and a half times since 1990, while the European countries grew by less than a tenth."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-04-24T14:00:00Z",
+  "youtube": {
+    "title": "Biggest Workforces 1990 to 2025: World, Asia, Africa, Europe and Latin America",
+    "description": "Which countries have the most workers? Five bar chart races of the labor force, people working or looking for work, since 1990: China's plateau and India's climb, Nigeria's rise, Japan's dip and recovery, Russia's shrinking workforce, and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, labor force, total (SL.TLF.TOTL.IN), based on International Labour Organization modeled estimates, used in all five chapters. The labor force counts people aged 15 and over who are working or looking for work. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included; ends in 2021, the last year with figures for Ukraine. Africa chapter: no figures for Sudan and South Sudan after 2022. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest workforces",
+      "labor force by country",
+      "workforce history",
+      "China workforce",
+      "India workforce",
+      "Nigeria workforce",
+      "Africa labor force",
+      "Europe labor force",
+      "Latin America labor force",
+      "bar chart race"
+    ]
+  }
+}

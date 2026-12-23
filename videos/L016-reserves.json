@@ -1,0 +1,654 @@
+{
+  "slug": "L016-reserves",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The World's Biggest Reserves, 1970 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "exclude": [
+        "HKG"
+      ],
+      "drop": [
+        [
+          "SAU",
+          1970
+        ],
+        [
+          "SAU",
+          1971
+        ],
+        [
+          "SAU",
+          1972
+        ],
+        [
+          "SAU",
+          1973
+        ],
+        [
+          "SAU",
+          1974
+        ],
+        [
+          "SAU",
+          1975
+        ],
+        [
+          "SAU",
+          1976
+        ],
+        [
+          "SAU",
+          1977
+        ],
+        [
+          "SAU",
+          1978
+        ],
+        [
+          "SAU",
+          1979
+        ],
+        [
+          "SAU",
+          1980
+        ],
+        [
+          "SAU",
+          1981
+        ],
+        [
+          "SAU",
+          1982
+        ],
+        [
+          "SAU",
+          1983
+        ],
+        [
+          "SAU",
+          1984
+        ],
+        [
+          "SAU",
+          1985
+        ],
+        [
+          "SAU",
+          1986
+        ],
+        [
+          "SAU",
+          1987
+        ],
+        [
+          "SAU",
+          1988
+        ],
+        [
+          "SAU",
+          1989
+        ],
+        [
+          "SAU",
+          1990
+        ],
+        [
+          "SAU",
+          1991
+        ],
+        [
+          "SAU",
+          1992
+        ],
+        [
+          "SAU",
+          1993
+        ],
+        [
+          "SAU",
+          1994
+        ],
+        [
+          "SAU",
+          1995
+        ],
+        [
+          "SAU",
+          1996
+        ],
+        [
+          "SAU",
+          1997
+        ],
+        [
+          "SAU",
+          1998
+        ],
+        [
+          "SAU",
+          1999
+        ],
+        [
+          "SAU",
+          2000
+        ],
+        [
+          "SAU",
+          2001
+        ],
+        [
+          "SAU",
+          2002
+        ],
+        [
+          "SAU",
+          2003
+        ],
+        [
+          "SAU",
+          2004
+        ]
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. Hong Kong left out (gaps). Saudi Arabia from 2005 (series break)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of the biggest reserves of foreign money and gold, told in five races: the world, Asia, Africa, Europe and Latin America. In 1970, the United States held about fifteen billion dollars, just ahead of Germany."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, Germany took first place, and Japan's reserves more than tripled in a single year, to about fifteen billion."
+        },
+        {
+          "year": 1973,
+          "text": "The United States and Germany traded first place four times in the 1970s."
+        },
+        {
+          "year": 1974,
+          "text": "After oil prices jumped in 1974, two oil exporters, Iran and Venezuela, entered the top twelve."
+        },
+        {
+          "year": 1978,
+          "text": "Much of America's reserves is gold, counted here at market prices. As gold prices soared, they grew from about sixty nine billion dollars in 1978 to about one hundred and seventy one billion in 1980."
+        },
+        {
+          "year": 1980,
+          "text": "From 1979, the United States led for sixteen years in a row."
+        },
+        {
+          "year": 1982,
+          "text": "China entered the top twelve in 1982. Its figures begin only in 1977."
+        },
+        {
+          "year": 1994,
+          "text": "In 1995, Japan took first place, with about one hundred and ninety three billion dollars."
+        },
+        {
+          "year": 1998,
+          "text": "After the Asian financial crisis of 1997, South Korea rebuilt its reserves fast. By 2004, it held more than the United States."
+        },
+        {
+          "year": 2003,
+          "text": "Russia, whose figures begin in 1993, entered the top twelve in 2003, and was third by 2006."
+        },
+        {
+          "year": 2005,
+          "text": "Saudi Arabia appears in 2005, in sixth place. Its series breaks that year, so earlier figures are left out."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, China passed Japan. By 2014, it held about three point nine trillion dollars, more than three times as much as Japan."
+        },
+        {
+          "year": 2009,
+          "text": "Switzerland's central bank bought foreign money to slow the rise of the franc. Its reserves grew from about seventy four billion dollars in 2008 to more than one trillion in 2020."
+        },
+        {
+          "year": 2011,
+          "text": "Saudi Arabia was third every year from 2011 to 2015, and Switzerland every year from 2016 to 2023."
+        },
+        {
+          "year": 2021,
+          "text": "India passed Russia in 2021, and by 2024 it held about six hundred and forty billion dollars, fifth in the world."
+        },
+        {
+          "year": 2023,
+          "text": "In 2024, as gold rose again, the United States edged past Switzerland for third, by about one billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China holds about three and a half trillion dollars, more than Japan, the United States and Switzerland combined."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Reserves in Asia, 1970 to 2025",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "HKG"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. Middle East not included. Hong Kong left out (gaps)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Now Asia, not counting the Middle East. In 1970, Japan held about five billion dollars, almost as much as all the others here combined."
+        },
+        {
+          "year": 1971,
+          "text": "Singapore passed India for second place in 1971."
+        },
+        {
+          "year": 1974,
+          "text": "When oil prices jumped in 1974, Indonesia, an oil exporter, passed South Korea, whose reserves fell to about three hundred million dollars."
+        },
+        {
+          "year": 1977,
+          "text": "China's figures begin in 1977, already in third place, with about four and a half billion dollars."
+        },
+        {
+          "year": 1981,
+          "text": "China passed India for second place in 1981."
+        },
+        {
+          "year": 1987,
+          "text": "In 1988, South Korea's reserves more than tripled, and it jumped from eighth place to fourth."
+        },
+        {
+          "year": 1996,
+          "text": "Then came the Asian financial crisis. In 1997, South Korea's reserves fell by about two fifths, and Thailand's by about thirty percent."
+        },
+        {
+          "year": 1999,
+          "text": "Both rebuilt quickly. By 2000, South Korea held about ninety six billion dollars, third in Asia."
+        },
+        {
+          "year": 2003,
+          "text": "India passed Singapore in 2003, and South Korea in 2007."
+        },
+        {
+          "year": 2005,
+          "text": "In 2006, Japan lost first place to China. It had led every year since 1970."
+        },
+        {
+          "year": 2010,
+          "text": "From then on, India and South Korea swapped third place four more times, until India pulled ahead for good in 2019."
+        },
+        {
+          "year": 2015,
+          "text": "Lower down, Indonesia passed Malaysia in 2015, and the Philippines passed Malaysia in 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Singapore's reserves fell by about thirty percent in dollars, but by 2025 they were back to about four hundred and thirty billion."
+        },
+        {
+          "year": 2024,
+          "text": "In 2025, as gold prices rose, Uzbekistan's reserves jumped by about sixty percent, to about sixty six billion dollars, level with Kazakhstan."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China holds about three point seven trillion dollars, more than two and a half times as much as Japan."
+        },
+        {
+          "year": null,
+          "text": "And Singapore, with about six million people, is now almost level with South Korea."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Reserves in Africa, 1970 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "COD"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. DR Congo left out (no 2024 figure)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In Africa, Libya led in 1970, with about one point six billion dollars, ahead of South Africa and Zambia, a big copper exporter."
+        },
+        {
+          "year": 1971,
+          "text": "Then the lead changed hands three times in five years: South Africa in 1973, Nigeria in 1974 after oil prices jumped, and Libya again in 1977."
+        },
+        {
+          "year": 1978,
+          "text": "Libya then led for fifteen years. In 1980, it held about fifteen billion dollars, a level it did not reach again until 2001."
+        },
+        {
+          "year": 1983,
+          "text": "Botswana, a diamond exporter, rose from about seventy million dollars in 1976 to third place in 1989."
+        },
+        {
+          "year": 1991,
+          "text": "In 1992, Egypt took first place, with about twelve billion dollars, and kept it until 2000."
+        },
+        {
+          "year": 2000,
+          "text": "Then oil prices rose. Algeria took the lead in 2001, and its reserves reached about two hundred billion dollars in 2013."
+        },
+        {
+          "year": 2004,
+          "text": "Nigeria was third every year from 2004 to 2009, and peaked at about fifty four billion dollars in 2008."
+        },
+        {
+          "year": 2007,
+          "text": "Libya's reserves climbed too, to about one hundred and twenty five billion dollars in 2012."
+        },
+        {
+          "year": 2010,
+          "text": "In 2011, Egypt's reserves fell by almost half, and Angola, an oil exporter, passed it for fifth place."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell in 2014, Algeria's reserves shrank every year, to about fifty six billion dollars in 2021."
+        },
+        {
+          "year": 2018,
+          "text": "Libya took first place again in 2019, and it has led every year since."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, South Africa passed Algeria for second place, but only for one year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Libya holds about ninety three billion dollars, ahead of Algeria at about eighty three billion, and South Africa at about sixty five."
+        },
+        {
+          "year": null,
+          "text": "All the reserves on this chart, added together, come to about four hundred and sixty billion dollars, about half of Switzerland's."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Reserves in Europe, 1970 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. Turkey not included. Russia from 1993",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In Europe, Germany held about fourteen billion dollars in 1970, more than Italy and Switzerland combined."
+        },
+        {
+          "year": 1971,
+          "text": "Germany then led for thirty four years in a row, through 2003."
+        },
+        {
+          "year": 1976,
+          "text": "In 1977, Britain's reserves almost quadrupled, from about six billion dollars to about twenty four, and it rose to third."
+        },
+        {
+          "year": 1979,
+          "text": "France, with much of its reserves in gold, reached about seventy six billion dollars in 1980, and was second every year from 1979 to 1987."
+        },
+        {
+          "year": 1988,
+          "text": "Italy was second from 1988 to 1991."
+        },
+        {
+          "year": 1993,
+          "text": "Russia's figures begin in 1993, at about ten billion dollars, in fourteenth place."
+        },
+        {
+          "year": 1997,
+          "text": "Poland entered the top twelve in 1997, and the Czech Republic in 2002."
+        },
+        {
+          "year": 2003,
+          "text": "With high oil prices, Russia took first place in 2004, and by 2007 it held about four hundred and eighty billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "Then Switzerland's reserves rose fast. They passed Germany's in 2010, and Russia's in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices and the ruble fell in 2014, Russia's reserves dropped by about a quarter in one year."
+        },
+        {
+          "year": 2016,
+          "text": "In 2017, the Czech Republic's reserves jumped by about sixty billion dollars, to seventh place, as its central bank held down the koruna."
+        },
+        {
+          "year": 2022,
+          "text": "Poland climbed to sixth in 2023, ahead of Britain."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Switzerland leads with about nine hundred and ten billion dollars, ahead of Russia at about six hundred billion, and Germany at about three hundred and eighty."
+        },
+        {
+          "year": null,
+          "text": "Switzerland, with about nine million people, holds more than twice as much as Germany."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Reserves in Latin America, 1970 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. No data for Venezuela after 2017",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, Latin America. In 1970, Brazil led with about one point two billion dollars, just ahead of Venezuela."
+        },
+        {
+          "year": 1971,
+          "text": "Brazil's reserves grew fast in the early 1970s, to about six and a half billion dollars by 1973, twice Venezuela's."
+        },
+        {
+          "year": 1973,
+          "text": "Then oil prices jumped, and in 1974 Venezuela took first place."
+        },
+        {
+          "year": 1977,
+          "text": "Venezuela led in thirteen of the seventeen years from 1974 to 1990, while Brazil, Argentina and Mexico took turns behind it."
+        },
+        {
+          "year": 1981,
+          "text": "In the debt crisis of 1982, Mexico's reserves fell by almost two thirds, and it dropped to eighth place."
+        },
+        {
+          "year": 1990,
+          "text": "Mexico took first place in 1991, and Brazil in 1992."
+        },
+        {
+          "year": 1993,
+          "text": "Then, in the peso crisis of 1994, Mexico's reserves fell from about twenty five billion dollars to about six billion."
+        },
+        {
+          "year": 1999,
+          "text": "Mexico still came back, and led again from 2000 to 2005."
+        },
+        {
+          "year": 2005,
+          "text": "Brazil took first place in 2006, and has led every year since. In 2007, its reserves more than doubled, to about one hundred and eighty billion dollars."
+        },
+        {
+          "year": 2008,
+          "text": "Venezuela's reserves peaked in 2008, at about forty three billion dollars. Its figures end in 2017, at about ten billion, so its bar leaves the chart."
+        },
+        {
+          "year": 2010,
+          "text": "Peru, seventh in 2000, rose to third in 2011, and it has been third in every year but one since."
+        },
+        {
+          "year": 2018,
+          "text": "Brazil's reserves peaked in 2018, at about three hundred and seventy five billion dollars. That year, Argentina's reached about sixty six billion."
+        },
+        {
+          "year": 2022,
+          "text": "By 2023, Argentina's had fallen to about twenty three billion, about a third of that level."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brazil holds about three hundred and thirty billion dollars, and Mexico about two hundred and thirty, its highest yet."
+        },
+        {
+          "year": null,
+          "text": "Across five races, only Libya and Brazil led both at the start and at the end, and both lost the lead several times in between."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-04-10T14:00:00Z",
+  "youtube": {
+    "title": "Biggest Foreign Reserves 1970 to 2025: World, Asia, Africa, Europe and Latin America",
+    "description": "Who holds the most foreign currency and gold? Five bar chart races of total reserves since 1970: the United States and Germany in the 1970s, Japan's lead, China's climb to trillions, Switzerland's rise, and the oil booms and currency crises that moved the bars in Asia, Africa, Europe and Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, total reserves including gold, in current US dollars (FI.RES.TOTL.CD), used in all five chapters. Gold is valued at market prices, so changes in the gold price move the bars. Not adjusted for inflation. World chapter: 1970 to 2024 (no 2025 figure for Russia); Hong Kong left out because its series has gaps; Saudi Arabia shown from 2005, when its series breaks. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included, Hong Kong left out). China's figures begin in 1977. Africa chapter: ends in 2024, as 2025 is missing most countries; DR Congo left out (no 2024 figure). Europe chapter: Turkey not included; no Soviet Union data, Russia appears from 1993. Latin America chapter: World Bank Latin America and Caribbean region, ends in 2024; no data for Venezuela after 2017.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign exchange reserves",
+      "biggest reserves by country",
+      "China foreign reserves",
+      "Japan reserves",
+      "Switzerland reserves",
+      "gold reserves",
+      "central bank reserves",
+      "Africa reserves",
+      "Latin America reserves",
+      "bar chart race"
+    ]
+  }
+}
