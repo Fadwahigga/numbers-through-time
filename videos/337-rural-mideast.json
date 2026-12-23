@@ -1,0 +1,79 @@
+{
+  "slug": "337-rural-mideast",
+  "format": "short",
+  "title": "Most Rural People in the Middle East, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Turkey had the biggest rural population in the Middle East, about twenty two million people outside cities and towns."
+    },
+    {
+      "year": null,
+      "text": "Egypt was second, with about seventeen million, and Iran third, with about fourteen million."
+    },
+    {
+      "year": 1982,
+      "text": "In 1984, Egypt passed Turkey, and it has had the most rural people ever since."
+    },
+    {
+      "year": 2010,
+      "text": "Turkey's rural count fell from about twenty two million in 2010 to under ten million by 2016, as more places were counted as urban."
+    },
+    {
+      "year": 2015,
+      "text": "In 2017, Yemen passed Iran for second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Egypt has about sixty eight million rural people, more than Yemen, Iran and Iraq together."
+    },
+    {
+      "year": null,
+      "text": "That is four times Egypt's rural population in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-18T21:00:00Z",
+  "youtube": {
+    "title": "Most Rural People in the Middle East, 1960 to 2025 #shorts",
+    "description": "Which Middle Eastern countries have the most people living outside cities and towns? The ten biggest rural populations from 1960 to 2025.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. Turkey's drop after 2011 follows its 2012 reform that counted many villages as parts of cities. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "Middle East",
+      "Egypt",
+      "Turkey",
+      "Yemen",
+      "Iran",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

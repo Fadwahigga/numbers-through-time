@@ -1,0 +1,119 @@
+{
+  "slug": "324-forestpct-africa",
+  "format": "short",
+  "title": "The Most Forested Countries in Africa, 1990 to 2023",
+  "subtitle": "Share of land covered by forest",
+  "indicator": "AG.LND.FRST.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 300000,
+  "source": "Source: World Bank (AG.LND.FRST.ZS). Countries with more than 300,000 people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Equatorial Guinea was the most forested country in Africa, with trees on about ninety six percent of its land."
+    },
+    {
+      "year": 1995,
+      "text": "Gabon, second at about ninety two percent, barely moved, while Equatorial Guinea fell by about ten points."
+    },
+    {
+      "year": 2004,
+      "text": "Liberia's share fell from about eighty three percent to sixty seven, and it slipped from third place to fifth."
+    },
+    {
+      "year": 2010,
+      "text": "DR Congo's fell from about seventy one percent to sixty two, now slightly below Congo next door."
+    },
+    {
+      "year": 2016,
+      "text": "Tanzania lost about fifteen points, and Angola about ten."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Gabon is the most forested country in Africa, at about ninety one percent, ahead of Equatorial Guinea at eighty six."
+    },
+    {
+      "year": null,
+      "text": "Every country in the 1990 top ten has a smaller share of forest in 2023."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-15T17:00:00Z",
+  "youtube": {
+    "title": "The Most Forested Countries in Africa, 1990 to 2023 #shorts",
+    "description": "Which African countries are most covered by forest? The share of land under forest from 1990 to 2023.\n\nData: World Bank, Forest area (% of land area) (AG.LND.FRST.ZS). Forest area as a share of land area, from the FAO. Ends in 2023, the last year with data for most countries. Countries with fewer than 300,000 people (Seychelles, Sao Tome and Principe) are left out. Africa here is 53 countries; Djibouti is not included.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "forest cover",
+      "Africa",
+      "Gabon",
+      "Equatorial Guinea",
+      "Liberia",
+      "DR Congo",
+      "forests",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

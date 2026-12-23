@@ -1,0 +1,94 @@
+{
+  "slug": "330-forestpct-europe",
+  "format": "short",
+  "title": "The Most Forested Countries in Europe, 1993 to 2023",
+  "subtitle": "Share of land covered by forest",
+  "indicator": "AG.LND.FRST.ZS",
+  "unit": "percent",
+  "first_year": 1993,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (AG.LND.FRST.ZS). Starts in 1993, the first year with data for Slovakia and the Czech Republic",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1993,
+      "text": "In 1993, Finland was the most forested country in Europe, with trees on about seventy two percent of its land. Sweden was second, at about sixty nine."
+    },
+    {
+      "year": null,
+      "text": "Slovenia was third, at about sixty percent, and it has held that place every year."
+    },
+    {
+      "year": 2000,
+      "text": "Estonia's share rose from about fifty two percent to fifty seven, and Latvia's from about fifty one to fifty five and a half."
+    },
+    {
+      "year": 2008,
+      "text": "Belarus rose from about thirty nine percent to forty four."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Finland is still first, at about seventy four percent, and Sweden second, at about sixty nine."
+    },
+    {
+      "year": null,
+      "text": "Russia, which has the most forest of any country by area, is sixth here, with trees on about half its land."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-17T09:00:00Z",
+  "youtube": {
+    "title": "The Most Forested Countries in Europe, 1993 to 2023 #shorts",
+    "description": "Which European countries are most covered by forest? The share of land under forest from 1993 to 2023.\n\nData: World Bank, Forest area (% of land area) (AG.LND.FRST.ZS). Forest area as a share of land area, from the FAO. Ends in 2023, the last year with data for most countries. Starts in 1993, the first year with data for Slovakia and the Czech Republic; Serbia's data start in 2006. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "forest cover",
+      "Europe",
+      "Finland",
+      "Sweden",
+      "Slovenia",
+      "Estonia",
+      "forests",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

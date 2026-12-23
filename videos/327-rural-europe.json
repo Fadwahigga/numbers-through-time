@@ -1,0 +1,98 @@
+{
+  "slug": "327-rural-europe",
+  "format": "short",
+  "title": "The Biggest Rural Populations in Europe, 1960 to 2024",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban. Ends in 2024",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Russia had the biggest rural population in Europe, about fifty five million people outside cities and towns, more than twice Ukraine's."
+    },
+    {
+      "year": 1964,
+      "text": "By 1980, Russia's rural population had fallen to about forty two million."
+    },
+    {
+      "year": 1980,
+      "text": "In 1982, Italy passed Ukraine for second place, and it has stayed there since."
+    },
+    {
+      "year": 2000,
+      "text": "Poland's rural population barely moved, staying between about fourteen and a half and sixteen million."
+    },
+    {
+      "year": 2010,
+      "text": "Ukraine's kept shrinking. By 2024 it was about half its 1960 size."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Russia still has the most rural people in Europe, about thirty six million, about a third fewer than in 1960."
+    },
+    {
+      "year": null,
+      "text": "Across these countries, the rural population fell by about seventy four million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-16T13:00:00Z",
+  "youtube": {
+    "title": "The Biggest Rural Populations in Europe, 1960 to 2024 #shorts",
+    "description": "The ten biggest rural populations in Europe from 1960 to 2024, as Europe's countryside slowly emptied.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. Ends in 2024 because Ukraine's 2025 population estimate is not comparable. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland. Turkey not included.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "Europe",
+      "Russia",
+      "Italy",
+      "Ukraine",
+      "Poland",
+      "countryside",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

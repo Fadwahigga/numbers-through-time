@@ -1,0 +1,65 @@
+{
+  "slug": "304-forestpct-world",
+  "format": "short",
+  "title": "The Most Forested Countries, 1990 to 2023",
+  "subtitle": "Share of land covered by forest",
+  "indicator": "AG.LND.FRST.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "min_population": 120000,
+  "source": "Source: World Bank (AG.LND.FRST.ZS). Countries with more than 120,000 people. Guyana's land area counted larger from 2020",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Equatorial Guinea was the most forested country, with trees on about ninety six percent of its land."
+    },
+    {
+      "year": null,
+      "text": "Guyana, Suriname, Gabon and the Solomon Islands were all above ninety percent."
+    },
+    {
+      "year": 1998,
+      "text": "By 2023, Equatorial Guinea's share had fallen by about ten points, to eighty six percent."
+    },
+    {
+      "year": 2008,
+      "text": "Liberia's share fell from about eighty three percent to sixty seven, and in 2015 it left the top ten."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Guyana fell from ninety four percent to eighty seven, only because its land was counted larger. Its forest barely changed."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Suriname is the most forested country, at about ninety two percent, with Gabon just behind."
+    },
+    {
+      "year": null,
+      "text": "Finland is the most forested country outside the tropics, at about seventy four percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-10T17:00:00Z",
+  "youtube": {
+    "title": "The Most Forested Countries, 1990 to 2023 #shorts",
+    "description": "Which countries are most covered by forest? The share of land under forest from 1990 to 2023, for countries with more than 120,000 people.\n\nData: World Bank, Forest area (% of land area) (AG.LND.FRST.ZS). Forest area as a share of land area, from the FAO. Ends in 2023, the last year with data for most countries. Countries with fewer than 120,000 people are left out, so very small islands do not fill the list. From 2020 the data use a larger land area for Guyana, so its share drops although its forest area barely changed.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "forest cover",
+      "most forested countries",
+      "Suriname",
+      "Gabon",
+      "Guyana",
+      "Equatorial Guinea",
+      "Finland",
+      "forests",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

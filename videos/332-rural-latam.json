@@ -1,0 +1,63 @@
+{
+  "slug": "332-rural-latam",
+  "format": "short",
+  "title": "Most Rural People in Latin America, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.RUR.TOTL). Latin America and Caribbean region. Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Brazil had the biggest rural population in Latin America, about forty million people, more than twice as many as Mexico."
+    },
+    {
+      "year": 1968,
+      "text": "Brazil's rural population peaked in 1970, at about forty five million, and has fallen every year since."
+    },
+    {
+      "year": 1985,
+      "text": "Guatemala's rural population almost tripled, and it climbed from tenth place in 1960 to fourth."
+    },
+    {
+      "year": 2005,
+      "text": "Argentina's fell, from almost six million to about three and a half million."
+    },
+    {
+      "year": 2020,
+      "text": "In 2022, Mexico passed Brazil for first place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Mexico has about twenty six million rural people, and Brazil about twenty five million."
+    },
+    {
+      "year": null,
+      "text": "Across the region, the rural population grew only about ten percent since 1960, to about one hundred and twenty three million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-17T17:00:00Z",
+  "youtube": {
+    "title": "Most Rural People in Latin America, 1960 to 2025 #shorts",
+    "description": "Which countries in Latin America have the most people living outside cities and towns? The ten biggest rural populations from 1960 to 2025.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. All countries in the World Bank's Latin America and Caribbean region.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Guatemala",
+      "Argentina",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

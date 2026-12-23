@@ -1,0 +1,117 @@
+{
+  "slug": "321-rural-africa",
+  "format": "short",
+  "title": "The Biggest Rural Populations in Africa, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Nigeria had the biggest rural population in Africa, about thirty nine million people, almost twice as many as Ethiopia."
+    },
+    {
+      "year": 1988,
+      "text": "Between 1990 and 2016, Ethiopia's rural population more than doubled, to about eighty five million."
+    },
+    {
+      "year": 2014,
+      "text": "In 2016, Ethiopia passed Nigeria for first place."
+    },
+    {
+      "year": 2018,
+      "text": "Since 2017, Nigeria's has stayed at about eighty five to eighty six million."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Niger joined the top ten, passing Mozambique."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Ethiopia has about one hundred and three million rural people, more than five times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Across Africa, about eight hundred and thirty million people live outside cities and towns, more than three and a half times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-14T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Rural Populations in Africa, 1960 to 2025 #shorts",
+    "description": "Which African countries have the most people living outside cities and towns? The ten biggest rural populations from 1960 to 2025.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. Africa here is 53 countries: Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, DR Congo, Congo, Ivory Coast, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Tanzania, Togo, Tunisia, Uganda, Zambia and Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "Africa",
+      "Ethiopia",
+      "Nigeria",
+      "Niger",
+      "demographics",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

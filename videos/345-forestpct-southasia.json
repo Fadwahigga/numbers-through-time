@@ -1,0 +1,73 @@
+{
+  "slug": "345-forestpct-southasia",
+  "format": "short",
+  "title": "South Asia's Most Forested Countries, 2004 to 2023",
+  "subtitle": "Share of land covered by forest",
+  "indicator": "AG.LND.FRST.ZS",
+  "unit": "percent",
+  "first_year": 2004,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (AG.LND.FRST.ZS). Starts in 2004, when Bhutan's land area figure last changes",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2004,
+      "text": "In 2004, Bhutan was the most forested country in South Asia, with trees on about sixty nine percent of its land."
+    },
+    {
+      "year": null,
+      "text": "Nepal was second, at about forty two percent, and Sri Lanka third, at about thirty five."
+    },
+    {
+      "year": 2008,
+      "text": "Shares here barely moved. No country changed places in twenty years."
+    },
+    {
+      "year": 2012,
+      "text": "India's share rose slowly, from about twenty three percent to about twenty four and a half."
+    },
+    {
+      "year": 2016,
+      "text": "Nepal gained almost two points, the most of any country here."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Bhutan is still first, at about seventy one percent, and Afghanistan last, at under two percent."
+    },
+    {
+      "year": null,
+      "text": "Pakistan and Afghanistan have forest on less than five percent of their land."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-20T21:00:00Z",
+  "youtube": {
+    "title": "South Asia's Most Forested Countries, 2004 to 2023 #shorts",
+    "description": "Which South Asian countries are most covered by forest? The share of land under forest from 2004 to 2023.\n\nData: World Bank, Forest area (% of land area) (AG.LND.FRST.ZS). Forest area as a share of land area, from the FAO. Ends in 2023, the last year with data for most countries. Starts in 2004 because the land area used for Bhutan changes in 1994 and again in 2004. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "forest cover",
+      "South Asia",
+      "Bhutan",
+      "Nepal",
+      "India",
+      "Sri Lanka",
+      "forests",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

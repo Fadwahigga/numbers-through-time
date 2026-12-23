@@ -1,0 +1,66 @@
+{
+  "slug": "335-forestpct-latam",
+  "format": "short",
+  "title": "Latin America's Most Forested Countries, 1990 to 2023",
+  "subtitle": "Share of land covered by forest",
+  "indicator": "AG.LND.FRST.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 180000,
+  "source": "Source: World Bank (AG.LND.FRST.ZS). Countries with more than 180,000 people. Guyana's land area counted larger from 2020",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Guyana was the most forested country in Latin America, with trees on about ninety four percent of its land, just ahead of Suriname."
+    },
+    {
+      "year": 1996,
+      "text": "Paraguay's share fell from about sixty five percent to thirty seven, and it left the top ten in 2000."
+    },
+    {
+      "year": 2004,
+      "text": "Brazil, third in 1990 at about seventy four percent, fell by about fifteen points, to fifty nine."
+    },
+    {
+      "year": 2010,
+      "text": "Costa Rica went the other way, rising from about fifty four percent to fifty nine."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Guyana's share dropped to eighty seven percent, because its land area was counted larger, not because it lost forest."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Suriname is first, at about ninety two percent, and Panama third, at about sixty two."
+    },
+    {
+      "year": null,
+      "text": "Honduras lost about fifteen points, as much as Brazil."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-18T13:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Forested Countries, 1990 to 2023 #shorts",
+    "description": "Which countries in Latin America are most covered by forest? The share of land under forest from 1990 to 2023.\n\nData: World Bank, Forest area (% of land area) (AG.LND.FRST.ZS). Forest area as a share of land area, from the FAO. Ends in 2023, the last year with data for most countries. Countries in the World Bank's Latin America and Caribbean region with more than 180,000 people, so small Caribbean islands do not fill the list. From 2020 the data use a larger land area for Guyana, so its share drops although its forest area barely changed.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "forest cover",
+      "Latin America",
+      "Suriname",
+      "Guyana",
+      "Brazil",
+      "Paraguay",
+      "Costa Rica",
+      "forests",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

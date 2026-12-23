@@ -1,0 +1,83 @@
+{
+  "slug": "315-forestpct-asia",
+  "format": "short",
+  "title": "The Most Forested Countries in Asia, 2000 to 2023",
+  "subtitle": "Share of land covered by forest",
+  "indicator": "AG.LND.FRST.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (AG.LND.FRST.ZS). Starts in 2000, when Indonesia's and Vietnam's land area figures change. Middle East not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Japan was the most forested country in Asia, with trees on about sixty eight percent of its land. South Korea was a close second."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Vietnam joined the top ten, and its share kept rising, from about thirty eight percent to forty seven."
+    },
+    {
+      "year": 2010,
+      "text": "Cambodia's share fell fastest, from about sixty one percent to thirty nine."
+    },
+    {
+      "year": 2015,
+      "text": "Myanmar's fell by about eleven points, and in 2017 Vietnam passed it."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Japan is still first, at about sixty eight percent, almost exactly where it was in 2000."
+    },
+    {
+      "year": null,
+      "text": "South Korea's share slipped by about three points while North Korea's rose by two. Both are now at about sixty four percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-13T13:00:00Z",
+  "youtube": {
+    "title": "The Most Forested Countries in Asia, 2000 to 2023 #shorts",
+    "description": "Which Asian countries are most covered by forest? The share of land under forest from 2000 to 2023.\n\nData: World Bank, Forest area (% of land area) (AG.LND.FRST.ZS). Forest area as a share of land area, from the FAO. Ends in 2023, the last year with data for most countries. Starts in 2000 because the land area used for Indonesia and Vietnam changes between 1999 and 2000. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "forest cover",
+      "Asia",
+      "Japan",
+      "South Korea",
+      "Cambodia",
+      "Vietnam",
+      "forests",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

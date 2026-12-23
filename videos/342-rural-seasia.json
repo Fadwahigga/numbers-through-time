@@ -1,0 +1,71 @@
+{
+  "slug": "342-rural-seasia",
+  "format": "short",
+  "title": "Most Rural People in Southeast Asia, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Indonesia had the most rural people in Southeast Asia, about seventy five million, more than Vietnam, Thailand and the Philippines together."
+    },
+    {
+      "year": 1990,
+      "text": "Indonesia's rural population peaked in 1992, at about one hundred and twenty eight million."
+    },
+    {
+      "year": 1994,
+      "text": "In 1996, the Philippines passed Thailand for third place, and in 1997, Cambodia passed Malaysia."
+    },
+    {
+      "year": 2015,
+      "text": "Thailand's rural population has fallen since 1993, and in 2017 Myanmar passed it too."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia still has the most, about one hundred and sixteen million, against about sixty two million in Vietnam."
+    },
+    {
+      "year": null,
+      "text": "Thailand now has about eighteen million fewer rural people than at its peak."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-20T09:00:00Z",
+  "youtube": {
+    "title": "Most Rural People in Southeast Asia, 1960 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the most people living outside cities and towns? Rural populations from 1960 to 2025.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "Southeast Asia",
+      "Indonesia",
+      "Vietnam",
+      "Philippines",
+      "Thailand",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

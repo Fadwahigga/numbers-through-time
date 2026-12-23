@@ -1,0 +1,72 @@
+{
+  "slug": "347-rural-southasia",
+  "format": "short",
+  "title": "South Asia's Biggest Rural Populations, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, India had about three hundred and sixty million rural people, about three in every four in South Asia."
+    },
+    {
+      "year": null,
+      "text": "Bangladesh was second, and Pakistan third."
+    },
+    {
+      "year": 1998,
+      "text": "In 2000, Pakistan passed Bangladesh for second place."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Afghanistan passed Sri Lanka and Nepal for fourth place."
+    },
+    {
+      "year": 2015,
+      "text": "Pakistan's rural population has more than quadrupled since 1960, to about one hundred and fifty four million."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India has about nine hundred and forty million rural people, and Afghanistan has almost four times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Across South Asia, about one point three billion people live outside cities and towns, more than two and a half times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-21T13:00:00Z",
+  "youtube": {
+    "title": "South Asia's Biggest Rural Populations, 1960 to 2025 #shorts",
+    "description": "South Asia's rural populations from 1960 to 2025: India, Pakistan, Bangladesh, Afghanistan, Sri Lanka, Nepal, Bhutan and the Maldives.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "South Asia",
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Afghanistan",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

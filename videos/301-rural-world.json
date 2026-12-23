@@ -1,0 +1,63 @@
+{
+  "slug": "301-rural-world",
+  "format": "short",
+  "title": "The Biggest Rural Populations, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China had the biggest rural population in the world, about five hundred and thirty five million people living outside cities and towns."
+    },
+    {
+      "year": null,
+      "text": "India was second, with about three hundred and sixty million."
+    },
+    {
+      "year": 1979,
+      "text": "In 1981, Pakistan passed the United States."
+    },
+    {
+      "year": 2000,
+      "text": "In 2002, India passed China for first place, and it has led ever since."
+    },
+    {
+      "year": 2014,
+      "text": "In 2016, Ethiopia passed Nigeria."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India has about nine hundred and forty million rural people, almost twice as many as China."
+    },
+    {
+      "year": null,
+      "text": "Worldwide, about three and a half billion people live outside cities and towns, up from about two billion in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-09T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Rural Populations, 1960 to 2025 #shorts",
+    "description": "Which countries have the most people living outside cities and towns? The ten biggest rural populations from 1960 to 2025.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. World figures are the World Bank world aggregate.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "countryside",
+      "India",
+      "China",
+      "Pakistan",
+      "Ethiopia",
+      "demographics",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

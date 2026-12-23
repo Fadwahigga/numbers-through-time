@@ -1,0 +1,91 @@
+{
+  "slug": "312-rural-asia",
+  "format": "short",
+  "title": "The Biggest Rural Populations in Asia, 1960 to 2025",
+  "subtitle": "People living outside cities and towns",
+  "indicator": "SP.RUR.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.RUR.TOTL). Each country's own definition of urban. Middle East not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China and India together had almost nine hundred million rural people, far ahead of the rest of Asia."
+    },
+    {
+      "year": null,
+      "text": "Japan was sixth, with about thirty four million."
+    },
+    {
+      "year": 1965,
+      "text": "As Japan's rural population shrank, Vietnam, Thailand and the Philippines passed it by 1974."
+    },
+    {
+      "year": 2000,
+      "text": "In 2002, India passed China for first place."
+    },
+    {
+      "year": 2004,
+      "text": "In 2006, Japan left the top ten, with less than half its 1960 rural population."
+    },
+    {
+      "year": 2015,
+      "text": "Thailand's rural population has fallen by about eighteen million since 1993, and in 2017 Myanmar passed it."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Uzbekistan joined the top ten, and in 2025, Bangladesh passed Indonesia for fourth place."
+    },
+    {
+      "year": null,
+      "text": "China's rural population is now about three hundred and eighty million below its peak in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-12T17:00:00Z",
+  "youtube": {
+    "title": "The Biggest Rural Populations in Asia, 1960 to 2025 #shorts",
+    "description": "The ten biggest rural populations in Asia from 1960 to 2025, from China's peak to India's lead.\n\nData: World Bank, Rural population (SP.RUR.TOTL). Rural population is total population minus urban population, using each country's own definition of urban. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "rural population",
+      "Asia",
+      "India",
+      "China",
+      "Japan",
+      "Thailand",
+      "Bangladesh",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
