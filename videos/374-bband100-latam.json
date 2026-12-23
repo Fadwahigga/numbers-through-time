@@ -1,0 +1,65 @@
+{
+  "slug": "374-bband100-latam",
+  "format": "short",
+  "title": "Latin America Broadband Per Person, 2004 to 2024",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2004,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.NET.BBND.P2). Places over 1 million people. Starts 2004: no earlier Uruguay data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2004,
+      "text": "In 2004, Chile led Latin America in home broadband, with about three lines for every hundred people, ahead of Puerto Rico and Brazil."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Puerto Rico took first place, with about eleven."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Uruguay passed it, and has led every year since."
+    },
+    {
+      "year": 2016,
+      "text": "Trinidad and Tobago was second every year from 2017 to 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Uruguay has about thirty three lines for every hundred people, and Puerto Rico about twenty eight."
+    },
+    {
+      "year": null,
+      "text": "A home line is shared by everyone who lives there, so the share of homes connected is much higher than these numbers."
+    },
+    {
+      "year": null,
+      "text": "Brazil's figure is about fourteen times what it was in 2004."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-28T09:00:00Z",
+  "youtube": {
+    "title": "Latin America Broadband Per Person, 2004 to 2024 #shorts",
+    "description": "Which countries in Latin America and the Caribbean have the most home broadband lines per person? From 2004 to 2024: Chile, then Puerto Rico, then Uruguay's long lead.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. World Bank Latin America and Caribbean region, places with more than 1 million people only, so small island states and territories are left out. Starts in 2004 because Uruguay has no figures for 2002 and 2003.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "Latin America internet",
+      "Uruguay",
+      "Puerto Rico",
+      "Chile",
+      "Trinidad and Tobago",
+      "Brazil internet",
+      "fixed broadband",
+      "bar chart race"
+    ]
+  }
+}

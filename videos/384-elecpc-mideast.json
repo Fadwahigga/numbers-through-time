@@ -1,0 +1,76 @@
+{
+  "slug": "384-elecpc-mideast",
+  "format": "short",
+  "title": "Middle East Electricity Per Person, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Bahrain used the most electricity per person in the Middle East, about fifteen thousand kilowatt hours, ahead of Qatar and Kuwait."
+    },
+    {
+      "year": 1992,
+      "text": "In 1993, Bahrain's use jumped to about twenty two thousand. It has been first in every year."
+    },
+    {
+      "year": 1995,
+      "text": "In every year, the top five are all Gulf states: Bahrain, Qatar, Kuwait, the UAE and Saudi Arabia."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Lebanon's use fell by about forty percent."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Bahrain uses about twenty four thousand kilowatt hours per person, almost three and a half times Israel."
+    },
+    {
+      "year": null,
+      "text": "Iran and Turkey use just under four thousand each. Bahrain uses more than six times the world average."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-30T17:00:00Z",
+  "youtube": {
+    "title": "Middle East Electricity Per Person, 1990 to 2024 #shorts",
+    "description": "Which Middle Eastern countries use the most electricity per person? From 1990 to 2024: Bahrain first every year, and the Gulf states filling the top five.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Middle East energy",
+      "kWh per capita",
+      "Bahrain",
+      "Qatar",
+      "Kuwait",
+      "Israel",
+      "Lebanon",
+      "bar chart race"
+    ]
+  }
+}

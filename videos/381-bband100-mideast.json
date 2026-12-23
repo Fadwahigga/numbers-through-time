@@ -1,0 +1,75 @@
+{
+  "slug": "381-bband100-mideast",
+  "format": "short",
+  "title": "Middle East Broadband Per Person, 2015 to 2024",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2015,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND.P2). Starts 2015: no Saudi Arabia data for 2013 and 2014. Iraq from 2017",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2015,
+      "text": "In 2015, Israel led the Middle East in home broadband, with about twenty seven lines for every hundred people, ahead of Saudi Arabia and Bahrain."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, the UAE more than doubled its figure, to about thirty, and took first place. Iraq's figures start that year."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Saudi Arabia passed Israel. In 2022, it passed the UAE for first place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia has about forty four lines for every hundred people, and the UAE about forty one."
+    },
+    {
+      "year": null,
+      "text": "A home line is shared by everyone who lives there, so that means most homes in both countries are connected."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia's figure has more than doubled since 2015."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-29T21:00:00Z",
+  "youtube": {
+    "title": "Middle East Broadband Per Person, 2015 to 2024 #shorts",
+    "description": "Which Middle Eastern countries have the most home broadband lines per person? From 2015 to 2024: Israel, then the UAE, then Saudi Arabia.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. Starts in 2015 because Saudi Arabia has no figures for 2013 and 2014; ends in 2024 because 2025 has no figure for Iran or Oman. Iraq is shown from 2017, after a gap in its data. Countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "Middle East internet",
+      "Saudi Arabia internet",
+      "UAE internet",
+      "Israel",
+      "Iraq",
+      "fixed broadband",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "353-bband100-world",
+  "format": "short",
+  "title": "Most Broadband Per Person, 2002 to 2024",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2002,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.NET.BBND.P2). Places over 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, South Korea had the most home broadband: twenty two lines for every hundred people, ahead of Hong Kong and Canada."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, Sweden took first place. Then Denmark and the Netherlands took turns at the top."
+    },
+    {
+      "year": 2010,
+      "text": "From 2011, Switzerland led for eleven years in a row."
+    },
+    {
+      "year": null,
+      "text": "One home line serves a whole household, so forty to fifty lines for every hundred people means most homes are connected."
+    },
+    {
+      "year": 2021,
+      "text": "France took first place in 2022. China entered the top ten in 2023, and was third a year later."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, France has about forty nine lines per hundred people, just ahead of South Korea."
+    },
+    {
+      "year": null,
+      "text": "In 2002, China had about one line for every four hundred people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-22T21:00:00Z",
+  "youtube": {
+    "title": "Most Broadband Per Person, 2002 to 2024 #shorts",
+    "description": "Which countries have the most home broadband lines per person? From 2002 to 2024: South Korea's early lead, the Nordic countries and the Netherlands, Switzerland, then France, with China rising to third.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. Only places with more than 1 million people are shown, so very small states and territories such as Monaco, Gibraltar and Iceland are left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "fixed broadband",
+      "internet access",
+      "home internet",
+      "France",
+      "Switzerland",
+      "South Korea",
+      "China internet",
+      "bar chart race"
+    ]
+  }
+}

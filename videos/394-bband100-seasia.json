@@ -1,0 +1,71 @@
+{
+  "slug": "394-bband100-seasia",
+  "format": "short",
+  "title": "Southeast Asia Broadband Per Person, 2011 to 2023",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2011,
+  "last_year": 2023,
+  "top_n": 9,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND.P2). Starts 2011: no 2010 Philippines data. Ends 2023: no later Laos data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2011,
+      "text": "In 2011, Singapore led Southeast Asia in home broadband, with about twenty seven lines for every hundred people, more than three times Malaysia."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, Thailand and Vietnam both passed Malaysia."
+    },
+    {
+      "year": 2016,
+      "text": "Vietnam passed Thailand for second place in 2017. Brunei passed Thailand in 2021."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Singapore is still first, as in every year. Vietnam has about twenty three lines per hundred people, more than five times its 2011 figure."
+    },
+    {
+      "year": null,
+      "text": "A home line is shared by everyone who lives there, so in Singapore that means most homes are connected."
+    },
+    {
+      "year": null,
+      "text": "Singapore's own figure barely moved: about twenty seven in 2011, and about twenty seven in 2023."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-02T09:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia Broadband Per Person, 2011 to 2023 #shorts",
+    "description": "Which Southeast Asian countries have the most home broadband lines per person? From 2011 to 2023: Singapore first every year, and Vietnam's climb to second.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. Starts in 2011 because the Philippines has no figure for 2010; ends in 2023 because Laos has no later figure. The chart shows the top nine; Myanmar has no figures for 2012 to 2014, when it was below them. Countries: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "Southeast Asia internet",
+      "Singapore",
+      "Vietnam internet",
+      "Thailand",
+      "Brunei",
+      "fixed broadband",
+      "bar chart race"
+    ]
+  }
+}

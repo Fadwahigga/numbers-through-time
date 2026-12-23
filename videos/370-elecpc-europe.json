@@ -1,0 +1,93 @@
+{
+  "slug": "370-elecpc-europe",
+  "format": "short",
+  "title": "Most Electricity Per Person in Europe, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Norway used the most electricity per person in Europe, about twenty three thousand kilowatt hours a year, much of it for heating."
+    },
+    {
+      "year": 1999,
+      "text": "Iceland passed Norway in 2000."
+    },
+    {
+      "year": 2006,
+      "text": "Then Iceland's use jumped, to about fifty thousand by 2008, twice Norway's. Most of it powers aluminium smelters."
+    },
+    {
+      "year": 2015,
+      "text": "Germany, tenth in 2015, left the top ten the next year. Russia came back into it in 2021."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Iceland uses about forty nine thousand kilowatt hours per person, Norway about twenty four thousand, and Finland about fifteen thousand."
+    },
+    {
+      "year": null,
+      "text": "The European Union average is about five thousand nine hundred."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-27T09:00:00Z",
+  "youtube": {
+    "title": "Most Electricity Per Person in Europe, 1990 to 2024 #shorts",
+    "description": "Which European countries use the most electricity per person? From 1990 to 2024: Norway's lead, then Iceland's, far ahead of everyone.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Russia's figures start in 1990. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Europe energy",
+      "kWh per capita",
+      "Iceland",
+      "Norway",
+      "Finland",
+      "aluminium",
+      "bar chart race"
+    ]
+  }
+}

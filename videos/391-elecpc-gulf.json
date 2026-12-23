@@ -1,0 +1,67 @@
+{
+  "slug": "391-elecpc-gulf",
+  "format": "short",
+  "title": "Most Electricity Per Person in the Gulf, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Bahrain used the most electricity per person in the Gulf, about fifteen thousand kilowatt hours a year. Oman used the least."
+    },
+    {
+      "year": 1992,
+      "text": "Bahrain has been first in every year since. For most of the 1990s and 2000s, Kuwait was second."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, Qatar passed Kuwait for second place."
+    },
+    {
+      "year": 2016,
+      "text": "Oman stayed last, but its use grew almost four times, from about two thousand two hundred to about eight and a half thousand."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Bahrain uses about twenty four thousand kilowatt hours per person. Saudi Arabia, the biggest Gulf country, uses about twelve thousand."
+    },
+    {
+      "year": null,
+      "text": "Every Gulf country uses more than twice the world average of about three thousand seven hundred."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-01T13:00:00Z",
+  "youtube": {
+    "title": "Most Electricity Per Person in the Gulf, 1990 to 2024 #shorts",
+    "description": "Which Gulf countries use the most electricity per person? From 1990 to 2024: Bahrain first every year, Kuwait and Qatar behind it, and Oman's steady climb.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Countries: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Gulf energy",
+      "GCC",
+      "kWh per capita",
+      "Bahrain",
+      "Kuwait",
+      "Qatar",
+      "Oman",
+      "bar chart race"
+    ]
+  }
+}

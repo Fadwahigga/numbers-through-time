@@ -1,0 +1,98 @@
+{
+  "slug": "367-bband100-europe",
+  "format": "short",
+  "title": "Most Broadband Per Person in Europe, 2002 to 2024",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2002,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND.P2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, Sweden led Europe in home broadband, with about nine lines for every hundred people."
+    },
+    {
+      "year": 2003,
+      "text": "Iceland took first place in 2003, the Netherlands in 2004, and Sweden again in 2005."
+    },
+    {
+      "year": 2005,
+      "text": "Denmark led in four of the next five years, then Switzerland from 2011 to 2021."
+    },
+    {
+      "year": null,
+      "text": "One home line serves a whole household, so forty to fifty lines for every hundred people means most homes are connected."
+    },
+    {
+      "year": 2019,
+      "text": "Portugal joined the top ten in 2020 and Greece in 2021. By 2024, both were ahead of Denmark."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, France took first place. In 2024, it has about forty nine lines for every hundred people."
+    },
+    {
+      "year": null,
+      "text": "Denmark, first in 2010, is ninth in 2024."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-26T13:00:00Z",
+  "youtube": {
+    "title": "Most Broadband Per Person in Europe, 2002 to 2024 #shorts",
+    "description": "Which European countries have the most home broadband lines per person? From 2002 to 2024: the Nordic countries and the Netherlands, Switzerland's long lead, then France.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. The United Kingdom has no figure for 2010. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "Europe internet",
+      "France",
+      "Switzerland",
+      "Denmark",
+      "Portugal",
+      "Greece",
+      "fixed broadband",
+      "bar chart race"
+    ]
+  }
+}

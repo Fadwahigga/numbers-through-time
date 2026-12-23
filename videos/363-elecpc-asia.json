@@ -1,0 +1,87 @@
+{
+  "slug": "363-elecpc-asia",
+  "format": "short",
+  "title": "Most Electricity Per Person in Asia, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Japan used the most electricity per person in Asia, about six thousand seven hundred kilowatt hours a year. Kazakhstan was second."
+    },
+    {
+      "year": 1992,
+      "text": "Kazakhstan fell to fifth by 1995. By 1999, its use per person had fallen by about half."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Singapore edged past Japan for first place."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, South Korea took the lead, and it has held it every year since."
+    },
+    {
+      "year": 2022,
+      "text": "China passed Hong Kong for fourth place in 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, South Korea uses about twelve thousand kilowatt hours per person, and Singapore about ten thousand."
+    },
+    {
+      "year": null,
+      "text": "China's figure is almost fourteen times what it was in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-25T13:00:00Z",
+  "youtube": {
+    "title": "Most Electricity Per Person in Asia, 1990 to 2024 #shorts",
+    "description": "Which Asian countries use the most electricity per person? From 1990 to 2024: Japan, then Singapore, then South Korea, with China climbing to fourth.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Asia energy",
+      "kWh per capita",
+      "South Korea",
+      "Singapore",
+      "Japan",
+      "China electricity",
+      "Kazakhstan",
+      "bar chart race"
+    ]
+  }
+}

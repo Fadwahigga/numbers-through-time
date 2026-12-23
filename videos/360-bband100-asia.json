@@ -1,0 +1,82 @@
+{
+  "slug": "360-bband100-asia",
+  "format": "short",
+  "title": "Most Broadband Per Person in Asia, 2002 to 2023",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2002,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND.P2). Ends in 2023: no later figure for Japan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, South Korea led Asia in home broadband, with twenty two lines for every hundred people, ahead of Hong Kong with about fifteen."
+    },
+    {
+      "year": null,
+      "text": "Japan had about seven. China had about one line for every four hundred people."
+    },
+    {
+      "year": 2016,
+      "text": "China climbed fast. It passed Singapore in 2017, Japan in 2021 and Hong Kong in 2022, for second place."
+    },
+    {
+      "year": 2019,
+      "text": "Uzbekistan rose too, from about eleven in 2019 to about thirty in 2023, passing Singapore."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, South Korea is still first, as in every year, with about forty seven lines per hundred people. China has about forty five."
+    },
+    {
+      "year": null,
+      "text": "One line serves a whole household, so in both countries that means most homes are connected."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-24T17:00:00Z",
+  "youtube": {
+    "title": "Most Broadband Per Person in Asia, 2002 to 2023 #shorts",
+    "description": "Which Asian countries have the most home broadband lines per person? From 2002 to 2023: South Korea first every year, and China's climb to second.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. Ends in 2023 because Japan has no later figure. Thailand, Kazakhstan and Uzbekistan have no 2002 figure; all were near zero then. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "Asia internet",
+      "South Korea",
+      "China internet",
+      "Hong Kong",
+      "Uzbekistan",
+      "fixed broadband",
+      "bar chart race"
+    ]
+  }
+}

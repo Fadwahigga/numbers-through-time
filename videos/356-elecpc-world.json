@@ -1,0 +1,59 @@
+{
+  "slug": "356-elecpc-world",
+  "format": "short",
+  "title": "Most Electricity Per Person, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Norway used the most electricity per person, about twenty three thousand kilowatt hours a year, ahead of Canada and Iceland."
+    },
+    {
+      "year": 1999,
+      "text": "In 2000, Iceland passed Norway for first place."
+    },
+    {
+      "year": 2006,
+      "text": "Then Iceland's use jumped, to about fifty thousand per person by 2008. Most of its electricity goes to aluminium smelters."
+    },
+    {
+      "year": 2010,
+      "text": "Bahrain, Qatar and Kuwait have stayed near the top, each above fifteen thousand every year since 2011."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Bahrain edges just past Norway into second place. Both use about twenty four thousand, about half as much as Iceland."
+    },
+    {
+      "year": null,
+      "text": "The world average in 2024 was about three thousand seven hundred."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-23T17:00:00Z",
+  "youtube": {
+    "title": "Most Electricity Per Person, 1990 to 2024 #shorts",
+    "description": "Which countries use the most electricity per person? From 1990 to 2024: Norway, then Iceland far ahead, with the Gulf states close behind Norway.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "electricity consumption",
+      "energy use",
+      "kWh per capita",
+      "Iceland",
+      "Norway",
+      "Bahrain",
+      "Qatar",
+      "bar chart race"
+    ]
+  }
+}

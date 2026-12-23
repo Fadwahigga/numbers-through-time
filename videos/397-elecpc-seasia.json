@@ -1,0 +1,133 @@
+{
+  "slug": "397-elecpc-seasia",
+  "format": "short",
+  "title": "Southeast Asia Electricity Per Person, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "drop": [
+    [
+      "LAO",
+      1990
+    ],
+    [
+      "LAO",
+      1991
+    ],
+    [
+      "LAO",
+      1992
+    ],
+    [
+      "LAO",
+      1993
+    ],
+    [
+      "LAO",
+      1994
+    ],
+    [
+      "LAO",
+      1995
+    ],
+    [
+      "LAO",
+      1996
+    ],
+    [
+      "LAO",
+      1997
+    ],
+    [
+      "LAO",
+      1998
+    ],
+    [
+      "LAO",
+      1999
+    ],
+    [
+      "KHM",
+      1990
+    ],
+    [
+      "KHM",
+      1991
+    ],
+    [
+      "KHM",
+      1992
+    ],
+    [
+      "KHM",
+      1993
+    ],
+    [
+      "KHM",
+      1994
+    ]
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC). Laos before 2000 and Cambodia before 1995 left out: recorded as zero",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Singapore used the most electricity per person in Southeast Asia, about five thousand kilowatt hours a year, just ahead of Brunei."
+    },
+    {
+      "year": 1994,
+      "text": "Brunei passed it in 1995. Since then, the two have traded first place several times, often by only a few hundred kilowatt hours."
+    },
+    {
+      "year": 2002,
+      "text": "Vietnam's use climbed fast. It passed Indonesia in 2003 and the Philippines in 2005."
+    },
+    {
+      "year": 2021,
+      "text": "Malaysia, third in every year, passed five thousand in 2022."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brunei uses about eleven thousand kilowatt hours per person, and Singapore about ten thousand."
+    },
+    {
+      "year": null,
+      "text": "Vietnam's figure is almost twenty eight times what it was in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-02T21:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia Electricity Per Person, 1990 to 2024 #shorts",
+    "description": "Which Southeast Asian countries use the most electricity per person? From 1990 to 2024: Singapore and Brunei trading first place, and Vietnam's fast climb.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Laos before 2000 and Cambodia before 1995 are recorded as zero, which is not a real figure, so those years are left out. Timor-Leste has no data. Countries: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Southeast Asia energy",
+      "kWh per capita",
+      "Brunei",
+      "Singapore",
+      "Malaysia",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}

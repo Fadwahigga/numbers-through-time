@@ -1,0 +1,71 @@
+{
+  "slug": "388-bband100-gulf",
+  "format": "short",
+  "title": "Most Broadband Per Person in the Gulf, 2015 to 2024",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2015,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND.P2). Starts 2015: no Saudi Arabia data for 2013 and 2014",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2015,
+      "text": "In 2015, Saudi Arabia led the Gulf in home broadband, with about twenty one lines for every hundred people."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, the UAE more than doubled its figure and took first place."
+    },
+    {
+      "year": 2017,
+      "text": "Bahrain went the other way: from about eighteen in 2015 to about eight in 2018, then back to eighteen by 2022."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Saudi Arabia took first place back."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, it has about forty four lines for every hundred people, and the UAE about forty one."
+    },
+    {
+      "year": null,
+      "text": "A home line is shared by everyone who lives there, so that means most homes in both countries are connected."
+    },
+    {
+      "year": null,
+      "text": "Kuwait was last every year. In 2024, it had fewer than one line for every hundred people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-31T17:00:00Z",
+  "youtube": {
+    "title": "Most Broadband Per Person in the Gulf, 2015 to 2024 #shorts",
+    "description": "Which Gulf countries have the most home broadband lines per person? From 2015 to 2024: Saudi Arabia and the UAE trade first place, while Bahrain falls and recovers.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. Starts in 2015 because Saudi Arabia has no figures for 2013 and 2014. Countries: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "Gulf internet",
+      "Saudi Arabia internet",
+      "UAE internet",
+      "Bahrain",
+      "Kuwait",
+      "fixed broadband",
+      "GCC",
+      "bar chart race"
+    ]
+  }
+}

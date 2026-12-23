@@ -1,0 +1,61 @@
+{
+  "slug": "377-elecpc-latam",
+  "format": "short",
+  "title": "Latin America Electricity Per Person, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC). Places over 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Trinidad and Tobago used the most electricity per person in Latin America, about two thousand six hundred kilowatt hours, just ahead of Venezuela."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Trinidad and Tobago pulled away. It has been first in every year."
+    },
+    {
+      "year": 2010,
+      "text": "By 2013, it used almost seven thousand per person, almost twice as much as Chile, in second place."
+    },
+    {
+      "year": 2016,
+      "text": "Venezuela, second in 1990, was tenth by 2019."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Trinidad and Tobago uses about six thousand eight hundred kilowatt hours per person., and Chile about four thousand four hundred."
+    },
+    {
+      "year": null,
+      "text": "Brazil, the biggest country here, uses about three thousand, less than half of Trinidad and Tobago."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-28T21:00:00Z",
+  "youtube": {
+    "title": "Latin America Electricity Per Person, 1990 to 2024 #shorts",
+    "description": "Which countries in Latin America and the Caribbean use the most electricity per person? From 1990 to 2024: Trinidad and Tobago first every year, with Chile and Uruguay behind.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC), from the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. World Bank Latin America and Caribbean region, places with more than 1 million people only, so small island states and territories such as Curacao are left out.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "Latin America energy",
+      "kWh per capita",
+      "Trinidad and Tobago",
+      "Chile",
+      "Uruguay",
+      "Venezuela",
+      "Brazil",
+      "bar chart race"
+    ]
+  }
+}
