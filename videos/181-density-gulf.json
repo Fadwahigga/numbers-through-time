@@ -1,0 +1,71 @@
+{
+  "slug": "181-density-gulf",
+  "format": "short",
+  "title": "The Most Crowded in the Gulf, 1961 to 2024",
+  "subtitle": "People per square kilometer of land",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (EN.POP.DNST)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Bahrain was by far the most crowded Gulf country, about two hundred and fifty people per square kilometer. Kuwait had about nineteen."
+    },
+    {
+      "year": 1963,
+      "text": "By 1985, Kuwait's density had grown more than five times."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, the year of the Iraqi invasion, Kuwait's population fell, its density down almost forty percent by 1991."
+    },
+    {
+      "year": 2005,
+      "text": "From 2005 to 2015, Qatar grew fastest, its density up more than two and a half times."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, Qatar passed Kuwait for second, until Kuwait took it back in 2018."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Bahrain has about two thousand, over seven times Kuwait and Qatar, now almost level."
+    },
+    {
+      "year": null,
+      "text": "Since 1961, Qatar and the UAE have each grown about eighty times more crowded."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-24T15:00:00Z",
+  "youtube": {
+    "title": "The Most Crowded in the Gulf, 1961 to 2024 #shorts",
+    "description": "The most crowded countries in the Gulf from 1961 to 2024: people per square kilometer of land, Bahrain far ahead, Kuwait's fall in 1990, and Qatar's fast climb.\n\nData: World Bank, Population density, people per sq. km of land area (EN.POP.DNST). Countries: Bahrain, Kuwait, Qatar, UAE, Oman, Saudi Arabia.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "most crowded",
+      "Gulf",
+      "Bahrain",
+      "Kuwait",
+      "Qatar",
+      "UAE",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}
