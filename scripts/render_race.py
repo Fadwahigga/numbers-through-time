@@ -70,6 +70,10 @@ SHORT = {
     "Syrian Arab Republic": "Syria", "Lao PDR": "Laos",
     "Korea, Dem. People's Rep.": "North Korea", "Kyrgyz Republic": "Kyrgyzstan", "Gambia, The": "Gambia",
     "Cote d'Ivoire": "Ivory Coast", "Czechia": "Czech Republic", "United Arab Emirates": "UAE",
+    "Somalia, Fed. Rep.": "Somalia", "Bahamas, The": "Bahamas", "Micronesia, Fed. Sts.": "Micronesia",
+    "Macao SAR, China": "Macao", "St. Martin (French part)": "St. Martin", "Puerto Rico (US)": "Puerto Rico",
+    "Sint Maarten (Dutch part)": "Sint Maarten", "Virgin Islands (U.S.)": "US Virgin Islands",
+    "St. Vincent and the Grenadines": "St. Vincent", "Central African Republic": "Central African Rep.",
 }
 
 for f in os.listdir("fonts"):
