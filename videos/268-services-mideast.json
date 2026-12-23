@@ -1,0 +1,89 @@
+{
+  "slug": "268-services-mideast",
+  "format": "short",
+  "title": "Middle East's Biggest Service Economies, 1995 to 2024",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "drop": [
+    [
+      "IRQ",
+      1995
+    ],
+    [
+      "IRQ",
+      1996
+    ]
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 1995: no Israel data before; ends 2024: no Israel data after. Kuwait from 2010",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Turkey had the Middle East's biggest service economy: shops, banks, transport and more."
+    },
+    {
+      "year": null,
+      "text": "About one hundred and five billion dollars, ahead of Israel and Saudi Arabia."
+    },
+    {
+      "year": 2001,
+      "text": "Saudi Arabia passed Israel in 2003, and in 2006, Iran passed Saudi Arabia for second place."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, Iran's figure fell by more than a quarter in dollars, and Saudi Arabia took second place back."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Saudi Arabia passed Turkey for first place, and held it for three years."
+    },
+    {
+      "year": 2022,
+      "text": "Turkey moved back ahead in 2023, and in 2024 it leads at about seven hundred and eighty billion dollars."
+    },
+    {
+      "year": null,
+      "text": "In Israel, third in 2024, services are almost three quarters of the economy, the highest share here."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-01T17:00:00Z",
+  "youtube": {
+    "title": "Middle East's Biggest Service Economies, 1995 to 2024 #shorts",
+    "description": "The Middle East's ten biggest service economies from 1995 to 2024: Turkey leads, Saudi Arabia takes first place from 2020 to 2022, and Israel has the biggest services share.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1995 and ends in 2024, the first and last years with Israel figures. Iraq's figures for 1995 and 1996 are left out (official exchange rate). Kuwait's figures start in 2010, Oman's in 1998 and Bahrain's in 2006. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria (to 2022), Yemen (to 2018).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Middle East economy",
+      "service economy",
+      "services sector",
+      "Turkey economy",
+      "Saudi Arabia economy",
+      "Israel economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "242-services-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Service Economies, 1995 to 2025",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Venezuela (no data after 2011) and Cuba (official rate) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Brazil had Latin America's biggest service economy: shops, banks, transport and more. About four hundred and fifty billion dollars, twice Mexico's."
+    },
+    {
+      "year": 1997,
+      "text": "In 1999, as Brazil's currency lost value, Mexico passed it, just barely."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Argentina's figure fell by more than two thirds in dollars, and Colombia passed it for a year."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, Brazil moved back ahead, and by 2011 its services reached about one point five trillion dollars."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Brazil's figure fell by a quarter in dollars, but it stayed first."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil leads at about one point four trillion dollars, ahead of Mexico at about one point one trillion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Mexico's services are now almost five times what they were in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-23T09:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Service Economies, 1995 to 2025 #shorts",
+    "description": "The biggest service economies in Latin America and the Caribbean from 1995 to 2025: Brazil and Mexico trade first place, and currency swings move the race.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. Venezuela is left out because its series ends in 2011 and shows zero for many years, and Cuba because its figures use an official exchange rate. Starts in 1995: Argentina's figures before 1991 use an official exchange rate, and Peru's start in 1991.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Latin America economy",
+      "service economy",
+      "services sector",
+      "Brazil economy",
+      "Mexico economy",
+      "Argentina crisis",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

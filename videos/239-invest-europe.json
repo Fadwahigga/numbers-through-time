@@ -1,0 +1,102 @@
+{
+  "slug": "239-invest-europe",
+  "format": "short",
+  "title": "Europe's Biggest Investment Spending, 1970 to 2025",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. No Soviet Union data; Russia from 1988. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Germany spent the most in Europe on investment: new buildings, roads, machines and stock. About seventy two billion dollars, a third of its economy."
+    },
+    {
+      "year": 1986,
+      "text": "Russia's figures start in 1988, in fifth place."
+    },
+    {
+      "year": 2007,
+      "text": "From 2008 to 2013, after its housing boom ended, Spain's investment fell by about half."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, Russia passed Italy and Britain for third place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Ireland's figure almost doubled, to more than half the size of its whole economy."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Britain passed France for second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Germany is first at about one point one trillion dollars, as it has been every year since 1970."
+    },
+    {
+      "year": null,
+      "text": "As a share of its economy, Switzerland invests the most of all these countries, almost thirty percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-22T13:00:00Z",
+  "youtube": {
+    "title": "Europe's Biggest Investment Spending, 1970 to 2025 #shorts",
+    "description": "Which European countries invest the most in new buildings, roads, machines and stock? From 1970 to 2025: Germany first every year, Spain's fall after 2007, and Russia's rise.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. No series for the Soviet Union; Russia appears from 1988, Poland from 1995. Ireland's figures include the investment of large foreign companies based there. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland. Turkey is not included.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Europe economy",
+      "investment",
+      "gross capital formation",
+      "Germany economy",
+      "Spain housing",
+      "Russia economy",
+      "Ireland",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

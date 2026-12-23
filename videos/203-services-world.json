@@ -1,0 +1,58 @@
+{
+  "slug": "203-services-world",
+  "format": "short",
+  "title": "The Biggest Service Economies, 1997 to 2022",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1997,
+  "last_year": 2022,
+  "top_n": 10,
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 1997: no US data before; ends 2022: no Canada data after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1997,
+      "text": "In 1997, the United States had the world's biggest service economy: shops, banks, transport, tourism and more, worth about six trillion dollars, twice Japan's."
+    },
+    {
+      "year": 2005,
+      "text": "China started tenth. It passed Italy in 2007, France in 2008, and Germany and the United Kingdom in 2009."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, China passed Japan for second place, three years after it did so in total GDP."
+    },
+    {
+      "year": 2014,
+      "text": "India entered the top ten in 2015, and by 2019 it had passed Brazil and Italy."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, American services reached about twenty trillion dollars, more than three quarters of the whole US economy."
+    },
+    {
+      "year": null,
+      "text": "China's services were about half that, even though China's whole economy was about seventy percent the size of America's."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-13T13:00:00Z",
+  "youtube": {
+    "title": "The Biggest Service Economies, 1997 to 2022 #shorts",
+    "description": "The world's ten biggest service economies from 1997 to 2022: China climbs from tenth to second, and India joins the top ten.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation. Starts in 1997, the first year with US figures, and ends in 2022, the last year with figures for Canada. No series for the Soviet Union.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "service economy",
+      "services sector",
+      "biggest economies",
+      "China vs USA",
+      "India economy",
+      "bar chart race",
+      "World Bank",
+      "economic data"
+    ]
+  }
+}

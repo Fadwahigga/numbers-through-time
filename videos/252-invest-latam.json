@@ -1,0 +1,67 @@
+{
+  "slug": "252-invest-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Investment, 1991 to 2025",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Mexico spent the most in Latin America on investment: new buildings, roads, machines and stock. About seventy three billion dollars."
+    },
+    {
+      "year": 1993,
+      "text": "In 1995, after its peso crisis, Mexico's figure fell by almost half in dollars, and Brazil took first place."
+    },
+    {
+      "year": 1997,
+      "text": "Mexico led again from 1999 to 2006."
+    },
+    {
+      "year": 2006,
+      "text": "Then Brazil pulled ahead, reaching about five hundred and seventy billion dollars in 2011."
+    },
+    {
+      "year": 2013,
+      "text": "From 2014 to 2016, Brazil's figure fell by almost half in dollars, and the two swapped places four years in a row."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Mexico took first place, and in 2025 it leads at about four hundred and fifteen billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Mexico puts about twenty three percent of its economy into investment. Brazil, about seventeen percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-25T17:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Investment, 1991 to 2025 #shorts",
+    "description": "Which countries in Latin America invest the most in new buildings, roads, machines and stock? From 1991 to 2025, Mexico and Brazil trade first place again and again.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. Starts in 1991 because Argentina's earlier figures use an official exchange rate. Venezuela is left out because its series shows zero from 1991 to 2011, and Cuba because its figures use an official exchange rate.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Latin America economy",
+      "investment",
+      "gross capital formation",
+      "Mexico vs Brazil",
+      "Mexico economy",
+      "Brazil economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "255-services-africa",
+  "format": "short",
+  "title": "Africa's Biggest Service Economies, 2006 to 2025",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2006,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "drop": [
+    [
+      "ZWE",
+      2017
+    ]
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 2006: no Kenya or Libya data before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2006,
+      "text": "In 2006, South Africa had Africa's biggest service economy: shops, banks, transport and more. About one hundred and ninety billion dollars, ahead of Nigeria."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, Nigeria passed South Africa."
+    },
+    {
+      "year": 2015,
+      "text": "Then the lead changed hands three more times: South Africa in 2017, Nigeria in 2019, and South Africa again in 2023."
+    },
+    {
+      "year": 2022,
+      "text": "From 2022 to 2024, Nigeria's services fell by almost sixty percent in dollars, as the naira lost value. Egypt passed it in 2024."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, South Africa leads at about two hundred and ninety billion dollars, ahead of Egypt and Nigeria."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Ethiopia's services are almost eight times their size in 2006, the fastest growth in the top ten."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-26T13:00:00Z",
+  "youtube": {
+    "title": "Africa's Biggest Service Economies, 2006 to 2025 #shorts",
+    "description": "Africa's ten biggest service economies from 2006 to 2025: South Africa and Nigeria swap first place four times, and Egypt moves up as the naira falls.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2006, the first year with figures for Kenya and Libya; Algeria's start in 1999 and Angola's in 2002, and Nigeria's figures before 1999 use an official exchange rate. Zimbabwe's 2017 figure is left out (official exchange rate). Countries: 53 African countries, all of Africa except Djibouti.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Africa economy",
+      "service economy",
+      "services sector",
+      "Nigeria vs South Africa",
+      "Egypt economy",
+      "Ethiopia economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

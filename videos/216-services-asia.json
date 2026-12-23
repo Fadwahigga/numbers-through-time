@@ -1,0 +1,86 @@
+{
+  "slug": "216-services-asia",
+  "format": "short",
+  "title": "Asia's Biggest Service Economies, 2000 to 2024",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 2000: no Hong Kong data before; ends 2024: no Japan data for 2025",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Japan had Asia's biggest service economy: shops, banks, transport and more. About three point three trillion dollars, almost seven times China's."
+    },
+    {
+      "year": 2007,
+      "text": "In 2009, India passed South Korea."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, China passed Japan, with services more than nine times their size in 2000."
+    },
+    {
+      "year": 2014,
+      "text": "In dollars, Japan's services fell from about four and a half trillion in 2012 to under three trillion in 2024, as the yen weakened."
+    },
+    {
+      "year": 2019,
+      "text": "Bangladesh joined the top ten in 2020, and in 2022 Singapore passed Hong Kong."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China's services are worth about ten point six trillion dollars, more than three and a half times Japan's."
+    },
+    {
+      "year": null,
+      "text": "In Hong Kong, services are over ninety percent of the economy, the highest share here."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-16T17:00:00Z",
+  "youtube": {
+    "title": "Asia's Biggest Service Economies, 2000 to 2024 #shorts",
+    "description": "Asia's ten biggest service economies from 2000 to 2024: China passes Japan in 2013, and Japan's services shrink in dollars as the yen weakens.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation. Starts in 2000, the first year with Hong Kong figures, and ends in 2024, the last year with Japan figures. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar (from 2008), Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Asia economy",
+      "service economy",
+      "services sector",
+      "China vs Japan",
+      "Japanese yen",
+      "Hong Kong",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

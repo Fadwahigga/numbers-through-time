@@ -1,0 +1,86 @@
+{
+  "slug": "226-invest-asia",
+  "format": "short",
+  "title": "Asia's Biggest Investment Spending, 1981 to 2024",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1981,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. Starts 1981: no Philippines data before; ends 2024: no Japan data for 2025",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, Japan spent the most in Asia on investment: new buildings, roads, machines and stock. About four hundred and fifty billion dollars."
+    },
+    {
+      "year": 1989,
+      "text": "In 1991, South Korea passed China for one year, investing forty two percent of its economy."
+    },
+    {
+      "year": 1996,
+      "text": "In 1998, in the Asian financial crisis, South Korea's figure halved in dollars, and Indonesia's fell by more than half."
+    },
+    {
+      "year": 2005,
+      "text": "In 2007, China passed Japan for first place, three years before it passed Japan in total GDP."
+    },
+    {
+      "year": 2008,
+      "text": "Vietnam joined the top ten in 2009. By 2024, it and Bangladesh had passed Singapore and Thailand."
+    },
+    {
+      "year": 2022,
+      "text": "In 2024, India passed Japan for second place."
+    },
+    {
+      "year": 2024,
+      "text": "China invested about seven point six trillion dollars, more than all the other eighteen countries here combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-19T09:00:00Z",
+  "youtube": {
+    "title": "Asia's Biggest Investment Spending, 1981 to 2024 #shorts",
+    "description": "Which Asian countries invest the most in new buildings, roads, machines and stock? From 1981 to 2024: the 1998 crisis, China passing Japan in 2007, and India passing Japan in 2024.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation. Starts in 1981, the first year with figures for the Philippines, and ends in 2024, the last year with Japan figures. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam (from 1995), Bangladesh, Pakistan, Hong Kong, Sri Lanka, Kazakhstan (from 1992), Uzbekistan (from 1992), Nepal, Cambodia, Mongolia, Laos. No figures for Myanmar or North Korea.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Asia economy",
+      "investment",
+      "gross capital formation",
+      "China vs Japan",
+      "India economy",
+      "Asian financial crisis",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

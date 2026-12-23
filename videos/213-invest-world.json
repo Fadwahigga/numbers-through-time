@@ -1,0 +1,65 @@
+{
+  "slug": "213-invest-world",
+  "format": "short",
+  "title": "The Biggest Investment Spending, 1970 to 2024",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "exclude": [
+    "IRN"
+  ],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. Russia from 1988. Iran left out: official exchange rate before 1995",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States spent the most on investment: new buildings, roads, machines and stock, about two hundred and thirty billion dollars."
+    },
+    {
+      "year": null,
+      "text": "More than Japan, Germany and France together."
+    },
+    {
+      "year": 1989,
+      "text": "In 1991, Japan passed the United States, investing more than a third of its economy. It stayed first until 1995."
+    },
+    {
+      "year": 1999,
+      "text": "China passed Germany in 2001, and Japan in 2007."
+    },
+    {
+      "year": 2008,
+      "text": "In 2010, China passed the United States, with an economy less than half the size of America's."
+    },
+    {
+      "year": 2022,
+      "text": "In 2024, India passed Japan for third place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China invested about seven point six trillion dollars, a fifth more than the United States, whose economy is about one and a half times bigger."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-15T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Investment Spending, 1970 to 2024 #shorts",
+    "description": "Which countries invest the most in new buildings, roads, machines and stock? From 1970 to 2024: Japan's lead in the early 1990s, and China passing the United States in 2010.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation. No series for the Soviet Union; Russia appears from 1988. Iran is left out because its figures before 1995 use an official exchange rate far from the market rate.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "investment",
+      "gross capital formation",
+      "China economy",
+      "Japan economy",
+      "China vs USA",
+      "infrastructure",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

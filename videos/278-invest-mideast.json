@@ -1,0 +1,64 @@
+{
+  "slug": "278-invest-mideast",
+  "format": "short",
+  "title": "Middle East's Biggest Investment, 2001 to 2022",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 10,
+  "countries": ["SAU", "ARE", "ISR", "TUR", "IRN", "IRQ", "QAT", "KWT", "EGY", "OMN", "BHR", "JOR", "LBN", "SYR", "YEM"],
+  "drop": [["IRQ", 2001], ["IRQ", 2002], ["IRQ", 2003]],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. Starts 2001: no UAE data before; ends 2022: no Qatar data after. Iraq from 2004",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Iran spent the most in the Middle East on investment: new buildings, roads, machines and stock. About forty five billion dollars."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, Turkey passed Iran, and by 2008 its figure was almost six times what it was in 2001."
+    },
+    {
+      "year": 2008,
+      "text": "Iran led once more in 2009, and Turkey took first place back in 2010."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Iran's figure fell by a quarter in dollars as its currency lost value, and Saudi Arabia passed it for second place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Saudi Arabia passed Turkey for one year."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, Turkey leads at about three hundred and sixty billion dollars, just ahead of Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "Iran puts about forty one percent of its economy into investment, the highest share here."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-04T09:00:00Z",
+  "youtube": {
+    "title": "Middle East's Biggest Investment, 2001 to 2022 #shorts",
+    "description": "Which Middle Eastern countries invest the most in new buildings, roads, machines and stock? From 2001 to 2022: Iran, Turkey and Saudi Arabia trade first place.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2001, the first year with UAE figures, and ends in 2022, the last year with Qatar figures. Iraq is shown from 2004: its figures for 2001 to 2003 swing from about sixteen to two billion dollars and are left out. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan (no figures after 2007), Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Middle East economy",
+      "investment",
+      "gross capital formation",
+      "Turkey economy",
+      "Saudi Arabia economy",
+      "Iran economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

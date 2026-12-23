@@ -1,0 +1,97 @@
+{
+  "slug": "229-services-europe",
+  "format": "short",
+  "title": "Europe's Biggest Service Economies, 1995 to 2025",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 1995: no Spain or Poland data before. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Germany had Europe's biggest service economy: shops, banks, transport and more, about one point six trillion dollars."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, the United Kingdom passed France for second place."
+    },
+    {
+      "year": 2005,
+      "text": "By 2007, Britain was within one percent of Germany. Then, in dollars, its services fell by almost a fifth in two years, as the pound weakened."
+    },
+    {
+      "year": 2010,
+      "text": "Russia passed Spain in 2011, fell back in 2015 as the rouble lost value, and passed it again in 2021."
+    },
+    {
+      "year": 2021,
+      "text": "Poland joined the top ten in 2022."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Germany is still first, at about three point three trillion dollars, and Britain second, at about two point nine."
+    },
+    {
+      "year": null,
+      "text": "But services are a bigger part of Britain's economy: almost three quarters, against under two thirds in Germany."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-19T21:00:00Z",
+  "youtube": {
+    "title": "Europe's Biggest Service Economies, 1995 to 2025 #shorts",
+    "description": "Europe's ten biggest service economies from 1995 to 2025: Germany first every year, Britain close behind, and Russia and Spain trading places.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1995, the first year with figures for Spain and Poland. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland. Turkey is not included.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Europe economy",
+      "service economy",
+      "services sector",
+      "Germany economy",
+      "UK economy",
+      "Russia vs Spain",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}
