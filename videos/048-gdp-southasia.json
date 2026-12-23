@@ -1,0 +1,79 @@
+{
+  "slug": "048-gdp-southasia",
+  "format": "short",
+  "title": "The Biggest Economies in South Asia, 1960 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "AFG"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Afghanistan not shown (no data for most years)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, India had by far the biggest economy in South Asia, more than three times all the others combined."
+    },
+    {
+      "year": 1965,
+      "text": "In 1966, India devalued the rupee, and in dollars its economy fell by almost a quarter."
+    },
+    {
+      "year": 1975,
+      "text": "From 1976, Pakistan held second place for more than forty years."
+    },
+    {
+      "year": 2005,
+      "text": "In 2007, India's economy passed one trillion dollars."
+    },
+    {
+      "year": 2017,
+      "text": "Then, in 2019, Bangladesh passed Pakistan, by the World Bank's count."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, in Sri Lanka's economic crisis, its economy fell by about a sixth in dollars."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India is at about three point nine trillion dollars, with Bangladesh second and Pakistan third."
+    },
+    {
+      "year": null,
+      "text": "India, Pakistan and Bangladesh are each more than a hundred times their 1960 size, in dollars."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-16T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in South Asia, 1960 to 2025 #shorts",
+    "description": "The biggest economies in South Asia from 1960 to 2025: India's long lead, its pass of one trillion dollars, and Bangladesh moving past Pakistan.\n\nData: World Bank, GDP (current US$) (NY.GDP.MKTP.CD). Not adjusted for inflation. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan and the Maldives. Afghanistan is left out because the World Bank has its GDP only for 2000 to 2024. Bhutan and the Maldives have data from 1970. Figures before 1971 are the World Bank's estimates for today's Pakistan and Bangladesh. Pakistan's figures jump between 1999 and 2000, where its data series changes.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia economy",
+      "biggest economies in South Asia",
+      "India economy",
+      "Bangladesh economy",
+      "Pakistan economy",
+      "Sri Lanka economy",
+      "GDP",
+      "bar chart race"
+    ]
+  }
+}
