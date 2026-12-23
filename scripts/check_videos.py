@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check every video config before it is queued: required keys, header fits above the chart,
-voice line years inside the data range and in order, no two videos in the same publish slot.
+voice line years inside the data range and in order, no two videos in the same publish slot, and
+the estimated speech length (from word counts, so no voice has to be generated to size a script).
 
 Usage: check_videos.py [videos/*.json ...]   (default: all of videos/)
 Exits 1 when any config fails.
@@ -13,6 +14,16 @@ import matplotlib.pyplot as plt
 
 import render_race as R
 
+SEC_PER_WORD, SEC_PER_LINE = 0.422, 0.042  # fitted on 1,784 Kokoro af_heart lines; about 3 s error per Short
+SHORT_TARGET, SHORT_MAX = 52, 62  # estimated seconds: aim at or under 52 (warning above), refuse only above 62
+LONG_MIN, LONG_MAX = 400, 720  # estimates for long videos run about 5% low; these only catch scripts far off
+
+
+def speech_estimate(races):
+    """Estimated seconds of speech, from word counts, so scripts can be sized without running the voice."""
+    return sum(SEC_PER_WORD * len(l["text"].split()) + SEC_PER_LINE for r in races for l in r["lines"])
+
+
 REQUIRED = ["slug", "title", "subtitle", "indicator", "first_year", "last_year", "top_n", "source", "voice",
             "lines", "youtube"]
 
@@ -24,6 +35,13 @@ def check(path, slots):
         errors.append("file name does not match slug")
     for c in R.parts(top):
         errors += [f"{c['slug']}: {e}" if top.get("segments") else e for e in check_race(c)]
+    est = speech_estimate(R.parts(top))
+    if top.get("format", "short") == "short" and est > SHORT_MAX:
+        errors.append(f"estimated speech {est:.0f} s is over {SHORT_MAX} s: shorten the lines")
+    elif top.get("format", "short") == "short" and est > SHORT_TARGET:
+        print(f"note {path}: estimated speech {est:.0f} s, above the {SHORT_TARGET} s target")
+    if top.get("format") == "long" and not LONG_MIN <= est <= LONG_MAX:
+        errors.append(f"estimated speech {est:.0f} s is outside {LONG_MIN} to {LONG_MAX} s")
     yt = top.get("youtube") or {}
     if not yt.get("title") or len(yt["title"]) > 100:
         errors.append("youtube.title missing or over 100 characters")
