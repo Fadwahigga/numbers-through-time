@@ -1,0 +1,86 @@
+{
+  "slug": "372-ghg-seasia",
+  "format": "short",
+  "title": "Greenhouse Gas Emitters in Southeast Asia, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "drop": [
+    [
+      "MYS",
+      1970
+    ],
+    [
+      "MYS",
+      1971
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use. Malaysia from 1972",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Indonesia emitted the most greenhouse gases in Southeast Asia, about one hundred and thirty five million tons of CO2 equivalent."
+    },
+    {
+      "year": null,
+      "text": "Thailand was second, ahead of the Philippines, which emitted more carbon dioxide: about two thirds of Thailand's total was methane."
+    },
+    {
+      "year": 1983,
+      "text": "Vietnam passed the Philippines for third in 1984."
+    },
+    {
+      "year": 1990,
+      "text": "Between 1990 and 1998, Vietnam, Malaysia and the Philippines kept passing one another."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Vietnam passed Thailand for second place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Indonesia emits about one point three billion tons, more than twice Vietnam."
+    },
+    {
+      "year": null,
+      "text": "Malaysia passed Thailand on carbon dioxide alone in 2023, but not here: other gases, such as methane, are about a third of Thailand's total."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-27T17:00:00Z",
+  "youtube": {
+    "title": "Greenhouse Gas Emitters in Southeast Asia, 1970 to 2024 #shorts",
+    "description": "Which Southeast Asian countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: Indonesia first throughout, Thailand second until Vietnam passed it in 2018.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Malaysia is shown from 1972 (its 1970 and 1971 figures are inconsistent with later years). Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "Southeast Asia",
+      "methane",
+      "Indonesia emissions",
+      "Vietnam",
+      "Thailand",
+      "Malaysia",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

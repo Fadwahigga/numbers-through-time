@@ -1,0 +1,146 @@
+{
+  "slug": "365-ghg-mideast",
+  "format": "short",
+  "title": "Middle East's Top Greenhouse Emitters, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "drop": [
+    [
+      "ISR",
+      1970
+    ],
+    [
+      "ISR",
+      1971
+    ],
+    [
+      "ISR",
+      1972
+    ],
+    [
+      "ISR",
+      1973
+    ],
+    [
+      "ISR",
+      1974
+    ],
+    [
+      "ISR",
+      1975
+    ],
+    [
+      "OMN",
+      1970
+    ],
+    [
+      "OMN",
+      1971
+    ],
+    [
+      "OMN",
+      1972
+    ],
+    [
+      "OMN",
+      1973
+    ],
+    [
+      "OMN",
+      1974
+    ],
+    [
+      "OMN",
+      1975
+    ],
+    [
+      "OMN",
+      1976
+    ],
+    [
+      "OMN",
+      1977
+    ],
+    [
+      "OMN",
+      1978
+    ],
+    [
+      "OMN",
+      1979
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use. Israel from 1976, Oman from 1980",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Iran emitted the most greenhouse gases in the Middle East, about two hundred and twenty million tons of CO2 equivalent, twice Iraq."
+    },
+    {
+      "year": null,
+      "text": "Iraq was second, but sixth on carbon dioxide alone: about three quarters of its total was other gases, such as methane."
+    },
+    {
+      "year": 1979,
+      "text": "Saudi Arabia took first place in 1980, and Iran took it back in 1983."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, the year of the Gulf War, Iraq's emissions fell by more than half, and Egypt and the UAE passed it."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Iraq passed Egypt for fourth."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Iran emits about one point one billion tons, about a quarter more than Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "Iran now emits almost five times as much as in 1970, and more than ten times as much carbon dioxide."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-25T21:00:00Z",
+  "youtube": {
+    "title": "Middle East's Top Greenhouse Emitters, 1970 to 2024 #shorts",
+    "description": "Which Middle Eastern countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: Iran first in all but three years, Saudi Arabia second today, and Iraq's fall in 1991.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Israel is shown from 1976 (its earlier figures are about three times its later ones, a break in the series). Oman is shown from 1980 (its figures for 1975 to 1979 more than double and then fall back, which looks like a change in counting). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "Middle East",
+      "methane",
+      "Iran emissions",
+      "Saudi Arabia",
+      "Iraq",
+      "Turkey",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

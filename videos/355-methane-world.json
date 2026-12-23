@@ -1,0 +1,63 @@
+{
+  "slug": "355-methane-world",
+  "format": "short",
+  "title": "The Biggest Methane Emitters, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use. Russia and Ukraine before 1992: their present territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States emitted the most methane, about eight hundred and seventy five million tons of CO2 equivalent, ahead of China and India."
+    },
+    {
+      "year": null,
+      "text": "India was third on methane, but only twelfth on carbon dioxide alone."
+    },
+    {
+      "year": 1983,
+      "text": "In 1984, China passed the United States for first place, twenty one years before it did on carbon dioxide."
+    },
+    {
+      "year": 1993,
+      "text": "Brazil passed Russia for fourth in 1994, and has stayed ahead since."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, India passed the United States for second, and in 2024 Indonesia passed Russia for fifth."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China emits about one point five billion tons, about one point seven times India."
+    },
+    {
+      "year": null,
+      "text": "World methane emissions are up about sixty percent since 1970, while carbon dioxide has grown about two and a half times."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-23T13:00:00Z",
+  "youtube": {
+    "title": "The Biggest Methane Emitters, 1970 to 2024 #shorts",
+    "description": "Which countries emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: the United States, then China from 1984, and India, Brazil and Indonesia far higher than on carbon dioxide alone.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Russia, Ukraine and other former Soviet countries are shown on their present borders for the years before 1992.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "greenhouse gases",
+      "China",
+      "India",
+      "United States",
+      "Brazil",
+      "climate change",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

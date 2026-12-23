@@ -1,0 +1,113 @@
+{
+  "slug": "386-ghg-gulf",
+  "format": "short",
+  "title": "Greenhouse Gas Emitters in the Gulf, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "drop": [
+    [
+      "OMN",
+      1970
+    ],
+    [
+      "OMN",
+      1971
+    ],
+    [
+      "OMN",
+      1972
+    ],
+    [
+      "OMN",
+      1973
+    ],
+    [
+      "OMN",
+      1974
+    ],
+    [
+      "OMN",
+      1975
+    ],
+    [
+      "OMN",
+      1976
+    ],
+    [
+      "OMN",
+      1977
+    ],
+    [
+      "OMN",
+      1978
+    ],
+    [
+      "OMN",
+      1979
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use. Oman from 1980",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Saudi Arabia emitted the most greenhouse gases in the Gulf, about eighty five million tons of CO2 equivalent, just ahead of Kuwait."
+    },
+    {
+      "year": null,
+      "text": "Half of Kuwait's total then was methane."
+    },
+    {
+      "year": 1974,
+      "text": "By 1980, Saudi emissions had more than tripled."
+    },
+    {
+      "year": 1982,
+      "text": "Kuwait and the UAE swapped second place four times in the 1980s, and the UAE has held it since 1990."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Qatar passed Oman and Bahrain for fourth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia emits about eight hundred and forty million tons, just over half the Gulf's total."
+    },
+    {
+      "year": null,
+      "text": "Kuwait is still third here. Qatar passed it on carbon dioxide alone in 2012, but Kuwait emits more methane."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-31T09:00:00Z",
+  "youtube": {
+    "title": "Greenhouse Gas Emitters in the Gulf, 1970 to 2024 #shorts",
+    "description": "Which Gulf countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: Saudi Arabia first throughout, the UAE second since 1990, and Kuwait still ahead of Qatar.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Oman is shown from 1980 (its figures for 1975 to 1979 more than double and then fall back, which looks like a change in counting). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Kuwait",
+      "Qatar",
+      "methane",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

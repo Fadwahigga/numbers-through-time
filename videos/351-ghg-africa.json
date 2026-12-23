@@ -1,0 +1,114 @@
+{
+  "slug": "351-ghg-africa",
+  "format": "short",
+  "title": "Biggest Greenhouse Gas Emitters in Africa, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, South Africa emitted the most greenhouse gases in Africa, about two hundred and forty million tons of CO2 equivalent."
+    },
+    {
+      "year": null,
+      "text": "Nigeria was second, but only third on carbon dioxide alone: about four fifths of its total was methane."
+    },
+    {
+      "year": 1973,
+      "text": "Nigeria passed South Africa for first place in 1974, and again in 1979, each time for a single year."
+    },
+    {
+      "year": 2008,
+      "text": "From 2009, Egypt and Nigeria traded second place, and Egypt has held it since 2020."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, South Africa emits about five hundred and seventy million tons, almost one and a half times Egypt."
+    },
+    {
+      "year": null,
+      "text": "Chad is tenth here, but thirty sixth on carbon dioxide alone: about three quarters of its emissions are methane."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-22T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Greenhouse Gas Emitters in Africa, 1970 to 2024 #shorts",
+    "description": "Which African countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: South Africa first in all but two years, and Nigeria, Ethiopia and Chad higher than on carbon dioxide alone.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "Africa",
+      "methane",
+      "South Africa emissions",
+      "Nigeria",
+      "Egypt",
+      "Chad",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

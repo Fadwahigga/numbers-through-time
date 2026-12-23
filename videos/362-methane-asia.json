@@ -1,0 +1,87 @@
+{
+  "slug": "362-methane-asia",
+  "format": "short",
+  "title": "The Biggest Methane Emitters in Asia, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, China emitted the most methane in Asia, about six hundred and eighty million tons of CO2 equivalent, ahead of India."
+    },
+    {
+      "year": null,
+      "text": "Japan was third then. Methane was only a tenth of its emissions, and it has since dropped out of the top ten."
+    },
+    {
+      "year": 1971,
+      "text": "Indonesia passed Japan for third in 1972, and has held third ever since."
+    },
+    {
+      "year": 1985,
+      "text": "In 1986, Pakistan passed Japan for fourth place, where it has stayed."
+    },
+    {
+      "year": 1994,
+      "text": "Vietnam climbed from eighth in 1970 to fifth by 1995, and has stayed there."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China emits about one point five billion tons of methane, more than twice its 1970 level."
+    },
+    {
+      "year": null,
+      "text": "Indonesia's methane emissions are five times their 1970 level, and Pakistan's four and a half times."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-25T09:00:00Z",
+  "youtube": {
+    "title": "The Biggest Methane Emitters in Asia, 1970 to 2024 #shorts",
+    "description": "Which Asian countries emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: China first throughout, India second, and Indonesia, Pakistan and Vietnam climbing past Japan.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Kazakhstan and Uzbekistan are shown on their present borders before 1992. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "Asia",
+      "China",
+      "India",
+      "Indonesia",
+      "Pakistan",
+      "Vietnam",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

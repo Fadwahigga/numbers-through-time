@@ -1,0 +1,60 @@
+{
+  "slug": "383-methane-latam",
+  "format": "short",
+  "title": "Latin America's Top Methane Emitters, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Brazil emitted the most methane in Latin America, about one hundred and eighty million tons of CO2 equivalent, ahead of Argentina."
+    },
+    {
+      "year": null,
+      "text": "Mexico, the region's biggest emitter of carbon dioxide then, was third."
+    },
+    {
+      "year": 1995,
+      "text": "In 1996, Mexico passed Argentina for second. Argentina took it back in 2004, and Mexico again in 2005."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil emits about six hundred and twenty million tons, about four times Mexico."
+    },
+    {
+      "year": null,
+      "text": "That is almost half of all the methane in the region, up from less than a third in 1970."
+    },
+    {
+      "year": null,
+      "text": "Uruguay is sixth here, but eighteenth in the region on carbon dioxide alone."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-30T13:00:00Z",
+  "youtube": {
+    "title": "Latin America's Top Methane Emitters, 1970 to 2024 #shorts",
+    "description": "Which countries in Latin America and the Caribbean emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: Brazil first every year, and Mexico and Argentina trading second.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Argentina",
+      "Uruguay",
+      "greenhouse gases",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

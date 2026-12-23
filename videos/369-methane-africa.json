@@ -1,0 +1,118 @@
+{
+  "slug": "369-methane-africa",
+  "format": "short",
+  "title": "The Biggest Methane Emitters in Africa, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Nigeria emitted the most methane in Africa, about one hundred and thirty seven million tons of CO2 equivalent, ahead of Libya."
+    },
+    {
+      "year": null,
+      "text": "South Africa, the continent's biggest emitter of carbon dioxide, was only third."
+    },
+    {
+      "year": 1980,
+      "text": "In 1981, South Africa passed Libya for second."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Ethiopia passed South Africa for second place, and has held it since."
+    },
+    {
+      "year": 2018,
+      "text": "Chad passed Algeria, Egypt and Kenya between 2019 and 2022, to fifth. On carbon dioxide alone, it ranks thirty sixth."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Nigeria is still first, at about one hundred and seventy five million tons, with Ethiopia at about one hundred and thirty."
+    },
+    {
+      "year": null,
+      "text": "Africa's methane emissions have more than doubled since 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-26T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Methane Emitters in Africa, 1970 to 2024 #shorts",
+    "description": "Which African countries emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: Nigeria first every year, Ethiopia second from 2013, and Chad's climb to fifth.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "Africa",
+      "Nigeria",
+      "Ethiopia",
+      "South Africa",
+      "Chad",
+      "greenhouse gases",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

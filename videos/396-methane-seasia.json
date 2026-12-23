@@ -1,0 +1,76 @@
+{
+  "slug": "396-methane-seasia",
+  "format": "short",
+  "title": "Methane Emitters in Southeast Asia, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Indonesia emitted the most methane in Southeast Asia, about eighty five million tons of CO2 equivalent, ahead of Thailand."
+    },
+    {
+      "year": 1974,
+      "text": "Vietnam and Myanmar swapped third place six times between 1975 and 1982."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, Vietnam passed Thailand for second place, and has held it since."
+    },
+    {
+      "year": 2005,
+      "text": "Myanmar and Thailand then traded third place four times between 2006 and 2018."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Indonesia emits about four hundred and thirty million tons, more than three and a half times Vietnam."
+    },
+    {
+      "year": null,
+      "text": "That is five times its 1970 level, and about half the region's methane."
+    },
+    {
+      "year": null,
+      "text": "Malaysia, third in the region on carbon dioxide alone, is only seventh on methane."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-02T17:00:00Z",
+  "youtube": {
+    "title": "Methane Emitters in Southeast Asia, 1970 to 2024 #shorts",
+    "description": "Which Southeast Asian countries emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: Indonesia first throughout, and Vietnam second since 1995.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Top 10 of the 11 countries shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "Southeast Asia",
+      "Indonesia",
+      "Vietnam",
+      "Thailand",
+      "Myanmar",
+      "greenhouse gases",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

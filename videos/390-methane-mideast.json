@@ -1,0 +1,102 @@
+{
+  "slug": "390-methane-mideast",
+  "format": "short",
+  "title": "Top Methane Emitters in the Middle East, 1970 to 2024",
+  "subtitle": "Methane emissions, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.CH4.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "drop": [
+    [
+      "ISR",
+      1970
+    ],
+    [
+      "ISR",
+      1971
+    ],
+    [
+      "ISR",
+      1972
+    ],
+    [
+      "ISR",
+      1973
+    ],
+    [
+      "ISR",
+      1974
+    ],
+    [
+      "ISR",
+      1975
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.CH4.MT.CE.AR5). Excluding land use. Israel from 1976",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Iran emitted the most methane in the Middle East, about one hundred and thirty million tons of CO2 equivalent, ahead of Iraq."
+    },
+    {
+      "year": 1978,
+      "text": "Between 1979 and 1990, first place changed hands five times, between Iraq, Saudi Arabia and Iran."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, Iraq's methane fell by almost four fifths, and it dropped to eighth."
+    },
+    {
+      "year": 2014,
+      "text": "Iraq took first place in 2015, and Iran took it back in 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Iran emits about one hundred and seventy five million tons, just ahead of Iraq, at about one hundred and sixty."
+    },
+    {
+      "year": null,
+      "text": "Iraq is second on methane, but fifth on carbon dioxide alone, and its methane is more than twice its 1970 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-01T09:00:00Z",
+  "youtube": {
+    "title": "Top Methane Emitters in the Middle East, 1970 to 2024 #shorts",
+    "description": "Which Middle Eastern countries emit the most methane, measured in tonnes of CO2 equivalent? From 1970 to 2024: Iran and Iraq trading first place, Iraq's fall in 1991 and its return to the top.\n\nData: World Bank, Methane (CH4) emissions (total) excluding LULUCF (EN.GHG.CH4.MT.CE.AR5). In tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Israel is shown from 1976 (its earlier figures are more than ten times its later ones). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "methane emissions",
+      "Middle East",
+      "Iran",
+      "Iraq",
+      "Saudi Arabia",
+      "Turkey",
+      "greenhouse gases",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}

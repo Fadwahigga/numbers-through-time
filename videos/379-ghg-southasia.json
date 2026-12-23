@@ -1,0 +1,68 @@
+{
+  "slug": "379-ghg-southasia",
+  "format": "short",
+  "title": "South Asia's Top Greenhouse Emitters, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, India emitted the most greenhouse gases in South Asia, about seven hundred and thirty million tons of CO2 equivalent, almost nine times Pakistan."
+    },
+    {
+      "year": null,
+      "text": "Less than a third of India's total was carbon dioxide. Most was other gases, such as methane."
+    },
+    {
+      "year": 1982,
+      "text": "India passed one billion tons in 1983."
+    },
+    {
+      "year": 2003,
+      "text": "It passed two billion in 2004, three billion in 2012 and four billion in 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, India emits about four point four billion tons, more than eight times Pakistan."
+    },
+    {
+      "year": null,
+      "text": "Carbon dioxide is now almost three quarters of India's total. In Pakistan, almost half is methane."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-29T13:00:00Z",
+  "youtube": {
+    "title": "South Asia's Top Greenhouse Emitters, 1970 to 2024 #shorts",
+    "description": "Which South Asian countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: India first throughout, with carbon dioxide growing from under a third to almost three quarters of its total.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "South Asia",
+      "India emissions",
+      "Pakistan",
+      "Bangladesh",
+      "methane",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}
