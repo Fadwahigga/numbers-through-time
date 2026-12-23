@@ -1,0 +1,74 @@
+{
+  "slug": "310-health-southasia",
+  "format": "short",
+  "title": "Most Spent on Health in South Asia, 2002 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2002,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. Starts 2002: no Afghanistan data before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, the Maldives spent the most on health in South Asia, about two hundred and fifty dollars per person."
+    },
+    {
+      "year": null,
+      "text": "Sri Lanka was second, at about forty. Bangladesh spent about nine."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Afghanistan passed India, and it stayed ahead until 2022."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, Bangladesh passed Pakistan, which has spent the least per person here every year since."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, in Sri Lanka's economic crisis, its spending fell by over a third in dollars, and Bhutan took second."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the Maldives spent about one thousand one hundred and sixty dollars per person, about seven times Bhutan."
+    },
+    {
+      "year": null,
+      "text": "India's spending per person is more than four times its 2002 figure, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-12T09:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in South Asia, 2002 to 2023 #shorts",
+    "description": "Health spending per person in South Asia from 2002 to 2023: the Maldives far ahead, Afghanistan passing India, and Sri Lanka's fall in 2022.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. Starts in 2002, the first year with Afghanistan figures. The Maldives and Bhutan have under a million people each. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "healthcare",
+      "South Asia",
+      "Maldives",
+      "India",
+      "Sri Lanka",
+      "Bangladesh",
+      "Pakistan",
+      "Bhutan",
+      "bar chart race"
+    ]
+  }
+}

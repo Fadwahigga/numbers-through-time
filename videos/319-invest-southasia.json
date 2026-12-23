@@ -1,0 +1,72 @@
+{
+  "slug": "319-invest-southasia",
+  "format": "short",
+  "title": "South Asia's Biggest Investment Spending, 2000 to 2025",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2000,
+  "last_year": 2025,
+  "top_n": 3,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. From 2000 (Pakistan break). Bangladesh revised from 2016. Top three shown",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, India spent the most in South Asia on investment: new buildings, roads, machines and stock. About one hundred and twenty billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Pakistan was second, at about sixteen billion, ahead of Bangladesh at about thirteen."
+    },
+    {
+      "year": 2009,
+      "text": "Bangladesh passed Pakistan in 2011. They swapped once more, and since 2013 Bangladesh has led."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, Bangladesh's figure jumped by over forty percent, mostly because its statistics were revised."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, India's investment passed one trillion dollars for the first time."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India invested about one point three six trillion dollars, about ten times Bangladesh."
+    },
+    {
+      "year": null,
+      "text": "India invests more than a third of its economy each year. Pakistan, about a seventh."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-14T13:00:00Z",
+  "youtube": {
+    "title": "South Asia's Biggest Investment Spending, 2000 to 2025 #shorts",
+    "description": "Investment spending in South Asia from 2000 to 2025: new buildings, roads, machines and stock. India far ahead, and Bangladesh passing Pakistan for second.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2000, when Pakistan's series breaks. Bangladesh's series is revised from 2016. The top three are shown: Sri Lanka, usually fourth, has no figures for 2010 to 2014, and Afghanistan has none for 1979 to 2019 or for 2025. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "investment",
+      "capital formation",
+      "South Asia",
+      "India",
+      "Bangladesh",
+      "Pakistan",
+      "economy",
+      "bar chart race"
+    ]
+  }
+}

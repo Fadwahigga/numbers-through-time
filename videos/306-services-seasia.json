@@ -1,0 +1,77 @@
+{
+  "slug": "306-services-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Top Service Economies, 1993 to 2025",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1993,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 1993: no Thailand data before. Myanmar from 2008",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1993,
+      "text": "In 1993, Thailand had Southeast Asia's biggest service economy: shops, banks, transport and more. About seventy one billion dollars, just ahead of Indonesia."
+    },
+    {
+      "year": 1996,
+      "text": "Indonesia led in 1997. Then, in the Asian financial crisis, its services fell by almost sixty percent in dollars, and it dropped to fifth."
+    },
+    {
+      "year": 2000,
+      "text": "Indonesia took first back in 2002, and has held it since."
+    },
+    {
+      "year": 2009,
+      "text": "Singapore took second from Thailand in 2011, lost it in 2015, and took it back in 2021."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, the Philippines passed Malaysia for fourth."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia's services are worth about six hundred and thirty five billion dollars, almost one and a half times Singapore's."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Vietnam's services are about forty times their 1993 size."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-11T09:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Top Service Economies, 1993 to 2025 #shorts",
+    "description": "Southeast Asia's biggest service economies from 1993 to 2025: Thailand first, Indonesia's fall in the 1998 crisis and its long lead since, and Singapore and Thailand trading second place.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1993, the first year with Thailand figures; Indonesia's start in 1983 and Malaysia's in 1987. Myanmar's figures start in 2008. The top six are shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "services",
+      "service economy",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Thailand",
+      "Singapore",
+      "Philippines",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}

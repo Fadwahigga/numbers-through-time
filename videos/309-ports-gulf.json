@@ -1,0 +1,68 @@
+{
+  "slug": "309-ports-gulf",
+  "format": "short",
+  "title": "The Gulf's Busiest Container Ports, 2010 to 2023",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2023,
+  "top_n": 4,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). Hubs count containers that only change ships. Top four shown. Ends 2023 (see description)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, the UAE's ports handled about fifteen million containers, counted in twenty-foot units, the most in the Gulf."
+    },
+    {
+      "year": null,
+      "text": "That was almost three times Saudi Arabia, in second. Oman was third, and Kuwait fourth."
+    },
+    {
+      "year": 2014,
+      "text": "Oman's traffic dipped to about three million in 2015, then climbed to almost five million by 2019."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Qatar's traffic jumped by about three quarters, and it passed Kuwait for fourth."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the UAE handled about twenty one and a half million, almost twice Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "And Qatar's traffic is almost four times its 2010 figure."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-11T21:00:00Z",
+  "youtube": {
+    "title": "The Gulf's Busiest Container Ports, 2010 to 2023 #shorts",
+    "description": "The Gulf's busiest container ports by country, 2010 to 2023: the UAE far ahead, Saudi Arabia second, and Qatar's jump in 2018.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. The top four are shown. Kuwait's series ends in 2020, after it had dropped to fifth; Bahrain is sixth or fifth every year. Ends in 2023: the 2024 figure for Saudi Arabia falls by almost a third in one year and could not be checked. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "Gulf",
+      "GCC",
+      "TEU",
+      "UAE",
+      "Saudi Arabia",
+      "Oman",
+      "Qatar",
+      "shipping",
+      "bar chart race"
+    ]
+  }
+}

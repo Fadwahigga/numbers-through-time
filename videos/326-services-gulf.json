@@ -1,0 +1,67 @@
+{
+  "slug": "326-services-gulf",
+  "format": "short",
+  "title": "The Gulf's Biggest Service Economies, 2010 to 2025",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2010,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. Starts 2010: no Kuwait data before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Saudi Arabia had the Gulf's biggest service economy: shops, banks, transport and more. About two hundred billion dollars."
+    },
+    {
+      "year": null,
+      "text": "The UAE was second, and Kuwait third."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Qatar passed Kuwait for third place, and has kept it since."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the first year of the pandemic, the UAE's services fell by more than an eighth."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia's services are worth about six hundred and twenty five billion dollars, about three times their 2010 size."
+    },
+    {
+      "year": null,
+      "text": "Services are now almost half of Saudi Arabia's economy, up from under two fifths in 2010."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-16T09:00:00Z",
+  "youtube": {
+    "title": "The Gulf's Biggest Service Economies, 2010 to 2025 #shorts",
+    "description": "The Gulf's biggest service economies from 2010 to 2025: Saudi Arabia first, Qatar passing Kuwait, and Saudi services tripling.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2010, the first year with Kuwait figures; Bahrain's start in 2006. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "services",
+      "service economy",
+      "Gulf",
+      "GCC",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "Kuwait",
+      "bar chart race"
+    ]
+  }
+}

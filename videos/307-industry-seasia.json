@@ -1,0 +1,90 @@
+{
+  "slug": "307-industry-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Biggest Industries, 1983 to 2025",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1983,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "drop": [
+    [
+      "VNM",
+      1986
+    ],
+    [
+      "VNM",
+      1987
+    ],
+    [
+      "VNM",
+      1988
+    ]
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. Starts 1983: no Indonesia data before. Vietnam from 1989",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1983,
+      "text": "In 1983, Indonesia had Southeast Asia's biggest industry, counting oil and gas, about thirty four billion dollars, more than twice the Philippines, in second."
+    },
+    {
+      "year": 1996,
+      "text": "In 1998, in the Asian financial crisis, Indonesia's figure fell by more than half in dollars, but it stayed first."
+    },
+    {
+      "year": 2011,
+      "text": "Vietnam kept climbing. It passed Singapore in 2013, and the Philippines in 2017."
+    },
+    {
+      "year": 2019,
+      "text": "It passed Malaysia in 2020, fell back a year later, and passed it again in 2022."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Vietnam passed Thailand for second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia's industry is worth about five hundred and sixty billion dollars, almost three times Vietnam's."
+    },
+    {
+      "year": null,
+      "text": "That is more than Thailand, Malaysia and Singapore combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-11T13:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Biggest Industries, 1983 to 2025 #shorts",
+    "description": "Southeast Asia's biggest industrial economies from 1983 to 2025, counting factories, mines, oil and gas, construction and energy: Indonesia first every year, and Vietnam's climb to second.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, oil and gas, construction, and electricity, gas and water. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1983, the first year with Indonesia figures. Vietnam's figures for 1986 to 1988 are left out (exchange rate swings), so it appears from 1989. Myanmar's figures start in 2000. The top six are shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "manufacturing",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Vietnam",
+      "Thailand",
+      "Malaysia",
+      "bar chart race"
+    ]
+  }
+}

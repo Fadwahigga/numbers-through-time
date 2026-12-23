@@ -1,0 +1,70 @@
+{
+  "slug": "320-ports-southasia",
+  "format": "short",
+  "title": "South Asia's Busiest Container Ports, 2010 to 2024",
+  "subtitle": "Containers handled, in twenty-foot units",
+  "indicator": "IS.SHP.GOOD.TU",
+  "unit": "count",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 4,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (IS.SHP.GOOD.TU). Hubs count containers that only change ships. No data for Nepal, Afghanistan, Bhutan. Top four shown",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, India's ports handled about nine million containers, counted in twenty-foot units, the most in South Asia."
+    },
+    {
+      "year": null,
+      "text": "Sri Lanka was second, at about four million. Most of them only changed ships in Colombo."
+    },
+    {
+      "year": 2017,
+      "text": "By 2019, Bangladesh had almost caught Pakistan, both at about three point one million."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Bangladesh passed Pakistan for third, and in 2024 it kept the place by about sixteen thousand."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, India handled about twenty four million, more than the other three combined."
+    },
+    {
+      "year": null,
+      "text": "Sri Lanka, second every year, handled almost eight million, almost twice its 2010 figure."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-14T17:00:00Z",
+  "youtube": {
+    "title": "South Asia's Busiest Container Ports, 2010 to 2024 #shorts",
+    "description": "South Asia's busiest container ports by country, 2010 to 2024: India first, Sri Lanka's hub at Colombo second, and Bangladesh passing Pakistan.\n\nData: World Bank, Container port traffic (TEU: 20 foot equivalent units) (IS.SHP.GOOD.TU), all ports of each country together. Transshipment hubs count containers that only change ships there. The top four are shown; the Maldives, fifth, has figures only to 2019. Nepal, Afghanistan and Bhutan have no sea ports and no figures. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "container ports",
+      "South Asia",
+      "TEU",
+      "India",
+      "Sri Lanka",
+      "Colombo port",
+      "Bangladesh",
+      "Pakistan",
+      "shipping",
+      "bar chart race"
+    ]
+  }
+}

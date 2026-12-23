@@ -1,0 +1,68 @@
+{
+  "slug": "308-invest-gulf",
+  "format": "short",
+  "title": "Biggest Investment Spending in the Gulf, 2001 to 2022",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. Starts 2001: no UAE data before; ends 2022: no Qatar data after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Saudi Arabia spent the most in the Gulf on investment: new buildings, roads, machines and stock, about thirty six billion dollars."
+    },
+    {
+      "year": 2004,
+      "text": "Qatar's investment grew more than nine times by 2008, and in 2005 it moved up to third."
+    },
+    {
+      "year": 2014,
+      "text": "After oil prices fell, Saudi investment dropped by about a sixth from 2015 to 2017."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the first year of the pandemic, the UAE's figure fell by a third, and Qatar passed it for one year."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, Saudi Arabia invested about three hundred and thirty billion dollars, more than the other five countries combined."
+    },
+    {
+      "year": null,
+      "text": "That year, Qatar put about thirty percent of its economy into investment, the highest share here."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-11T17:00:00Z",
+  "youtube": {
+    "title": "Biggest Investment Spending in the Gulf, 2001 to 2022 #shorts",
+    "description": "Investment spending in the Gulf from 2001 to 2022: new buildings, roads, machines and stock. Saudi Arabia first every year, Qatar's rise, and the 2020 dip.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2001, the first year with UAE figures, and ends in 2022, the last year with Qatar figures. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "investment",
+      "capital formation",
+      "Gulf",
+      "GCC",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "Kuwait",
+      "Oman",
+      "bar chart race"
+    ]
+  }
+}

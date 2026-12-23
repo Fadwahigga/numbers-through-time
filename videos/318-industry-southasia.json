@@ -1,0 +1,71 @@
+{
+  "slug": "318-industry-southasia",
+  "format": "short",
+  "title": "South Asia's Biggest Industries, 2003 to 2025",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2003,
+  "last_year": 2025,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "AFG"
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. From 2003 (Pakistan break 2000). Bangladesh revised from 2016. Afghanistan left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2003,
+      "text": "In 2003, India had South Asia's biggest industry: factories, mines, building and energy. About one hundred and sixty seven billion dollars."
+    },
+    {
+      "year": null,
+      "text": "That was more than four times the other six countries here combined."
+    },
+    {
+      "year": 2014,
+      "text": "In 2016, Bangladesh revised its official statistics. Its figure jumped by more than half, and it passed Pakistan for second."
+    },
+    {
+      "year": 2020,
+      "text": "By 2022, Bangladesh's industry was about twice the size of Pakistan's, in dollars."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India's industry is worth almost one trillion dollars, more than three and a half times the other six combined."
+    },
+    {
+      "year": null,
+      "text": "Industry is now about a third of Bangladesh's economy, a bigger share than in India or Pakistan."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-14T09:00:00Z",
+  "youtube": {
+    "title": "South Asia's Biggest Industries, 2003 to 2025 #shorts",
+    "description": "South Asia's biggest industrial economies from 2003 to 2025, counting factories, mines, construction and energy: India far ahead, and Bangladesh passing Pakistan for second.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, oil and gas, construction, and electricity, gas and water. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2003, the first year with Maldives figures; Pakistan's series breaks in 2000. Bangladesh's series is revised from 2016. Afghanistan is left out because its series breaks in 2016 and ends in 2024. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "manufacturing",
+      "South Asia",
+      "India",
+      "Bangladesh",
+      "Pakistan",
+      "Sri Lanka",
+      "bar chart race"
+    ]
+  }
+}

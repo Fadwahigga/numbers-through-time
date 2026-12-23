@@ -1,0 +1,69 @@
+{
+  "slug": "317-services-southasia",
+  "format": "short",
+  "title": "South Asia's Biggest Service Economies, 2003 to 2024",
+  "subtitle": "Value of services: shops, banks, transport",
+  "indicator": "NV.SRV.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2003,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (NV.SRV.TOTL.CD). Not adjusted for inflation. From 2003 (Pakistan break 2000). Bangladesh revised from 2016",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2003,
+      "text": "In 2003, India had South Asia's biggest service economy: shops, banks, transport and more. About two hundred and seventy billion dollars."
+    },
+    {
+      "year": null,
+      "text": "That was almost two and a half times the other seven countries combined."
+    },
+    {
+      "year": 2015,
+      "text": "Bangladesh revised its official statistics in 2016, and its figure rose by almost thirty percent that year."
+    },
+    {
+      "year": 2017,
+      "text": "In 2019, Bangladesh passed Pakistan for second place, and it has stayed ahead since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, India's services reached about one point eight trillion dollars, about three and a half times the other seven combined."
+    },
+    {
+      "year": null,
+      "text": "In dollars, that is about six and a half times India's figure in 2003."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-13T21:00:00Z",
+  "youtube": {
+    "title": "South Asia's Biggest Service Economies, 2003 to 2024 #shorts",
+    "description": "South Asia's biggest service economies from 2003 to 2024: India far ahead, and Bangladesh passing Pakistan for second in 2019.\n\nData: World Bank, Services, value added (current US$) (NV.SRV.TOTL.CD). Services include trade, transport, finance, tourism, health, education and government. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2003, the first year with Maldives figures; Pakistan's series breaks in 2000 and Afghanistan's starts in 2002. Ends in 2024, the last year with Afghanistan figures. Bangladesh's series is revised from 2016. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "services",
+      "service economy",
+      "South Asia",
+      "India",
+      "Bangladesh",
+      "Pakistan",
+      "Sri Lanka",
+      "Nepal",
+      "bar chart race"
+    ]
+  }
+}
