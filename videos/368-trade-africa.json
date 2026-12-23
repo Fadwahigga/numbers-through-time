@@ -1,0 +1,269 @@
+{
+  "slug": "368-trade-africa",
+  "format": "short",
+  "title": "Most Trade-Dependent in Africa, 1970 to 2024",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 500000,
+  "drop": [
+    [
+      "LSO",
+      1970
+    ],
+    [
+      "LSO",
+      1971
+    ],
+    [
+      "LSO",
+      1972
+    ],
+    [
+      "LSO",
+      1973
+    ],
+    [
+      "LSO",
+      1974
+    ],
+    [
+      "LSO",
+      1975
+    ],
+    [
+      "LSO",
+      1976
+    ],
+    [
+      "LSO",
+      1977
+    ],
+    [
+      "LSO",
+      1978
+    ],
+    [
+      "LSO",
+      1979
+    ],
+    [
+      "LSO",
+      1980
+    ],
+    [
+      "LSO",
+      1981
+    ],
+    [
+      "SOM",
+      1970
+    ],
+    [
+      "SOM",
+      1971
+    ],
+    [
+      "SOM",
+      1972
+    ],
+    [
+      "SOM",
+      1973
+    ],
+    [
+      "SOM",
+      1974
+    ],
+    [
+      "SOM",
+      1975
+    ],
+    [
+      "SOM",
+      1976
+    ],
+    [
+      "SOM",
+      1977
+    ],
+    [
+      "SOM",
+      1978
+    ],
+    [
+      "SOM",
+      1979
+    ],
+    [
+      "SOM",
+      1980
+    ],
+    [
+      "SOM",
+      1981
+    ],
+    [
+      "SOM",
+      1982
+    ],
+    [
+      "SOM",
+      1983
+    ],
+    [
+      "SOM",
+      1984
+    ],
+    [
+      "SOM",
+      1985
+    ],
+    [
+      "SOM",
+      1986
+    ],
+    [
+      "SOM",
+      1987
+    ],
+    [
+      "SOM",
+      1988
+    ],
+    [
+      "SOM",
+      1989
+    ],
+    [
+      "SOM",
+      1990
+    ],
+    [
+      "ZWE",
+      2008
+    ],
+    [
+      "ZWE",
+      2017
+    ],
+    [
+      "RWA",
+      1994
+    ]
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). Places over 500,000 people. Lesotho from 2007, Somalia from 2012 (gaps); Zimbabwe 2008, 2017 and Rwanda 1994 dropped",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Congo had Africa's highest trade share: exports plus imports worth about ninety two percent of its economy."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent: trade counts the full value of goods crossing the border, the economy only what is made at home."
+    },
+    {
+      "year": 1974,
+      "text": "Botswana took first place in 1975, and led in most years until 1986."
+    },
+    {
+      "year": 1986,
+      "text": "From 1987, Mauritius led for seven years in a row."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007, Lesotho enters the race in first place. Mauritius led from 2013, and Lesotho again from 2016."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Libya jumped to first, as its currency was devalued and its economy shrank in dollars."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Libya and Mauritius are level, at about one hundred and forty percent."
+    },
+    {
+      "year": null,
+      "text": "Of the top ten in 1970, only Congo is still there."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-26T17:00:00Z",
+  "youtube": {
+    "description": "Which African economies depend most on trade? Exports plus imports as a share of the economy, from 1970 to 2024, for countries with more than 500,000 people: Congo and Botswana early on, then Mauritius, Lesotho and, since 2021, Libya.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. A share can pass 100% because trade counts the full value of goods crossing the border, while GDP counts only value added at home. A high share is not better or worse, it shows how open an economy is. Only countries with more than 500,000 people are shown, so Seychelles and Sao Tome and Principe are left out. Libya's share jumped from about 58% to 167% in 2021, when its currency was devalued and its economy shrank in dollars. Lesotho is shown from 2007 and Somalia from 2012, after long gaps in their data. Zimbabwe 2008 and 2017 and Rwanda 1994 are dropped. Countries counted: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "Africa trade",
+      "Mauritius",
+      "Lesotho",
+      "Libya",
+      "Botswana",
+      "exports and imports",
+      "bar chart race"
+    ],
+    "title": "Most Trade-Dependent in Africa, 1970 to 2024 #shorts"
+  }
+}
