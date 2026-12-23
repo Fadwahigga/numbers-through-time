@@ -1,0 +1,71 @@
+{
+  "slug": "366-healthgdp-gulf",
+  "format": "short",
+  "title": "Biggest Health Spending Share in the Gulf, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Saudi Arabia spent the largest share of its economy on health among the Gulf states, about four percent."
+    },
+    {
+      "year": 2007,
+      "text": "Bahrain took first in 2008, and again in 2010 and 2011."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, oil prices fell and every Gulf economy shrank in dollars, so all six shares rose."
+    },
+    {
+      "year": 2014,
+      "text": "After oil prices fell again in 2014, Kuwait's economy shrank in dollars, and its share rose to second by 2016."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Saudi Arabia reached about six and a half percent, its highest."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Saudi Arabia leads at about five and a half percent, ahead of the UAE and Kuwait, both about five."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia has been first every year since 2012."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-26T09:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in the Gulf, 2000 to 2023 #shorts",
+    "description": "Which Gulf states spend the largest share of their economy on health? From 2000 to 2023, Saudi Arabia leads in most years, and shares rise when oil prices fall and economies shrink.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year. In the Gulf, oil and gas prices move GDP a lot, so the shares rise in years when prices fall (2009, 2015 to 2016, 2020). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "Gulf states",
+      "Saudi Arabia",
+      "Kuwait",
+      "Bahrain",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

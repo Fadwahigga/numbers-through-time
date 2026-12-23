@@ -1,0 +1,68 @@
+{
+  "slug": "398-elecpc-southasia",
+  "format": "short",
+  "title": "Most Electricity Per Person in South Asia, 1990 to 2024",
+  "subtitle": "Electricity used per person, kWh a year",
+  "indicator": "EG.USE.ELEC.KH.PC",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 5,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (EG.USE.ELEC.KH.PC). No data for Afghanistan, Bhutan or the Maldives",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, India used the most electricity per person in South Asia, about two hundred and seventy kilowatt hours a year, just ahead of Pakistan."
+    },
+    {
+      "year": 1991,
+      "text": "Pakistan edged ahead in 1992, but India took first back in 1993 and has led ever since."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Sri Lanka passed Pakistan for second place, and it has stayed second."
+    },
+    {
+      "year": 2018,
+      "text": "Bangladesh passed Pakistan in 2019, and for good in 2021."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, India uses about one thousand two hundred kilowatt hours per person, and Sri Lanka about seven hundred."
+    },
+    {
+      "year": null,
+      "text": "Nepal's figure is more than eleven times what it was in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-03T09:00:00Z",
+  "youtube": {
+    "title": "Most Electricity Per Person in South Asia, 1990 to 2024 #shorts",
+    "description": "Which South Asian countries use the most electricity per person? India leads in every year but one from 1990 to 2024, and Bangladesh climbs past Pakistan.\n\nData: World Bank, Electric power consumption (kWh per capita) (EG.USE.ELEC.KH.PC). From the IEA. Covers all electricity used in a country, by homes, industry and services, divided by its population. Countries: India, Pakistan, Bangladesh, Sri Lanka and Nepal. No data for Afghanistan, Bhutan or the Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "electricity per person",
+      "South Asia energy",
+      "kWh per capita",
+      "India electricity",
+      "Sri Lanka",
+      "Bangladesh",
+      "Pakistan",
+      "bar chart race"
+    ]
+  }
+}

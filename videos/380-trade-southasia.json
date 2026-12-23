@@ -1,0 +1,72 @@
+{
+  "slug": "380-trade-southasia",
+  "format": "short",
+  "title": "Most Trade-Dependent in South Asia, 2015 to 2024",
+  "subtitle": "Exports plus imports, as a share of the economy",
+  "indicator": "NE.TRD.GNFS.ZS",
+  "unit": "percent",
+  "first_year": 2015,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (NE.TRD.GNFS.ZS). Starts 2015: no Maldives data before 2014, Sri Lanka missing 2010 to 2014. Afghanistan from 2020",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2015,
+      "text": "In 2015, the Maldives' exports plus imports were worth about one hundred and forty four percent of its economy, the most in South Asia."
+    },
+    {
+      "year": null,
+      "text": "A share can pass one hundred percent: the Maldives imports most of what it uses, and tourist spending counts as exports."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, as tourism collapsed, its share fell to about one hundred and fourteen percent, then bounced back in 2021."
+    },
+    {
+      "year": 2020,
+      "text": "Afghanistan's figures start in 2020, in third place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Afghanistan passed Bhutan for second, at about eighty four percent."
+    },
+    {
+      "year": 2024,
+      "text": "The Maldives leads at about one hundred and fifty three percent."
+    },
+    {
+      "year": null,
+      "text": "Pakistan and Bangladesh trade the least for the size of their economies, about twenty seven percent each."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-29T17:00:00Z",
+  "youtube": {
+    "title": "Most Trade-Dependent in South Asia, 2015 to 2024 #shorts",
+    "description": "Which South Asian economies depend most on trade? From 2015 to 2024, the Maldives leads every year, and Afghanistan climbs to second in 2024.\n\nData: World Bank, Trade (% of GDP) (NE.TRD.GNFS.ZS). Exports plus imports of goods and services, divided by GDP. Shares above 100% happen when a country imports and exports a lot compared with what it produces; tourist spending counts as an export of services. A high share is not better or worse, it shows how open an economy is. Starts in 2015 because the Maldives has no data before 2014 and Sri Lanka has none for 2010 to 2014; Afghanistan has data only from 2020. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "trade as share of GDP",
+      "trade openness",
+      "South Asia trade",
+      "Maldives",
+      "Bhutan",
+      "Afghanistan",
+      "exports and imports",
+      "bar chart race"
+    ]
+  }
+}

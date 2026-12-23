@@ -4201,14 +4201,14 @@
    "publish_at": "2027-03-22T13:00:00Z"
   },
   {
-   "slug": "352-renelec-world",
+   "slug": "352-healthgdp-seasia",
    "format": "short",
-   "topic": "The Most Renewable Electricity in the World",
-   "indicator": "EG.ELC.RNEW.ZS",
+   "topic": "The Biggest Health Spending Share in Southeast Asia",
+   "indicator": "SH.XPD.CHEX.GD.ZS",
    "unit": "percent",
-   "first_year": 1990,
-   "last_year": 2021,
-   "scope": "world",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "seasia",
    "publish_at": "2027-03-22T17:00:00Z"
   },
   {
@@ -4278,14 +4278,14 @@
    "publish_at": "2027-03-24T09:00:00Z"
   },
   {
-   "slug": "359-renelec-asia",
+   "slug": "359-healthgdp-southasia",
    "format": "short",
-   "topic": "The Most Renewable Electricity in Asia",
-   "indicator": "EG.ELC.RNEW.ZS",
+   "topic": "The Biggest Health Spending Share in South Asia",
+   "indicator": "SH.XPD.CHEX.GD.ZS",
    "unit": "percent",
-   "first_year": 1990,
-   "last_year": 2021,
-   "scope": "asia",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "southasia",
    "publish_at": "2027-03-24T13:00:00Z"
   },
   {
@@ -4355,14 +4355,14 @@
    "publish_at": "2027-03-25T21:00:00Z"
   },
   {
-   "slug": "366-renelec-africa",
+   "slug": "366-healthgdp-gulf",
    "format": "short",
-   "topic": "The Most Renewable Electricity in Africa",
-   "indicator": "EG.ELC.RNEW.ZS",
+   "topic": "The Biggest Health Spending Share in the Gulf",
+   "indicator": "SH.XPD.CHEX.GD.ZS",
    "unit": "percent",
-   "first_year": 1990,
-   "last_year": 2021,
-   "scope": "africa",
+   "first_year": 2000,
+   "last_year": 2023,
+   "scope": "gulf",
    "publish_at": "2027-03-26T09:00:00Z"
   },
   {
@@ -4509,14 +4509,14 @@
    "publish_at": "2027-03-29T13:00:00Z"
   },
   {
-   "slug": "380-renelec-latam",
+   "slug": "380-trade-southasia",
    "format": "short",
-   "topic": "The Most Renewable Electricity in Latin America",
-   "indicator": "EG.ELC.RNEW.ZS",
+   "topic": "The Most Trade-Dependent Economies in South Asia",
+   "indicator": "NE.TRD.GNFS.ZS",
    "unit": "percent",
-   "first_year": 1990,
-   "last_year": 2021,
-   "scope": "latam",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "southasia",
    "publish_at": "2027-03-29T17:00:00Z"
   },
   {
@@ -4707,13 +4707,13 @@
    "publish_at": "2027-04-02T21:00:00Z"
   },
   {
-   "slug": "398-renelec-southasia",
+   "slug": "398-elecpc-southasia",
    "format": "short",
-   "topic": "The Most Renewable Electricity in South Asia",
-   "indicator": "EG.ELC.RNEW.ZS",
-   "unit": "percent",
+   "topic": "The Most Electricity Used Per Person in South Asia",
+   "indicator": "EG.USE.ELEC.KH.PC",
+   "unit": "count",
    "first_year": 1990,
-   "last_year": 2021,
+   "last_year": 2024,
    "scope": "southasia",
    "publish_at": "2027-04-03T09:00:00Z"
   },

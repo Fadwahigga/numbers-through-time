@@ -1,0 +1,73 @@
+{
+  "slug": "359-healthgdp-southasia",
+  "format": "short",
+  "title": "Biggest Health Spending Share in South Asia, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, the Maldives spent the largest share of its economy on health in South Asia, almost eight percent."
+    },
+    {
+      "year": 2001,
+      "text": "Afghanistan's figures start in 2002, already first, at about nine and a half percent."
+    },
+    {
+      "year": 2007,
+      "text": "The Maldives took first back in 2008 and 2012, but Afghanistan has led every year since 2013."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, as tourism collapsed, the Maldives' share jumped from seven and a half to eleven and a half percent."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, as Afghanistan's economy shrank sharply, its share passed twenty percent."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Afghanistan is first at about fifteen percent, then the Maldives and Nepal."
+    },
+    {
+      "year": null,
+      "text": "Nepal's share has almost doubled since 2000."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-24T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in South Asia, 2000 to 2023 #shorts",
+    "description": "Which South Asian countries spend the largest share of their economy on health? From 2000 to 2023, the Maldives and Afghanistan lead, and both shares jump when their economies shrink.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives. Afghanistan has data from 2002.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "South Asia",
+      "Afghanistan",
+      "Maldives",
+      "Nepal",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}
