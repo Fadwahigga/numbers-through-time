@@ -1,0 +1,580 @@
+{
+  "slug": "L029-europe-wealth-age",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Europe's Richest Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 1 million people, so not Luxembourg or Iceland. Not adjusted for inflation. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Europe in five more races: wealth per person, ageing, air travel, grain, and the reserves that central banks hold."
+        },
+        {
+          "year": 1961,
+          "text": "In 1960, among countries with more than one million people, Sweden was the richest per person, at about two thousand one hundred dollars."
+        },
+        {
+          "year": null,
+          "text": "That was about two and a half times the figure of Italy, in twelfth place."
+        },
+        {
+          "year": 1962,
+          "text": "Denmark rose to third in 1962. It has been in the top five in every year of this race."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Switzerland took first place, and kept it for thirty years."
+        },
+        {
+          "year": 1985,
+          "text": "When the dollar fell after 1985, figures in dollars jumped. Switzerland's almost doubled in three years."
+        },
+        {
+          "year": 1993,
+          "text": "Germany reached fourth place in 1993, its best in this race, and held it for three years."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Ireland entered the top twelve, and Italy dropped out. Since then, the same twelve countries have filled this list every year."
+        },
+        {
+          "year": 2001,
+          "text": "Ireland climbed fast, to fourth by 2001, and third by 2003."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Norway, rich in oil and gas, took first place."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, Norway reached about ninety nine thousand dollars a person, more than twice the figure of France, in twelfth."
+        },
+        {
+          "year": 2009,
+          "text": "After the financial crisis, Ireland fell from third in 2007 to sixth by 2010."
+        },
+        {
+          "year": 2015,
+          "text": "When oil prices fell in 2015, Switzerland took first place back."
+        },
+        {
+          "year": 2020,
+          "text": "Ireland took first place in 2021. Norway led for one more year in 2022, and Ireland has led since 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Ireland leads at about one hundred and twenty four thousand dollars a person, two and a half times France, in twelfth place."
+        },
+        {
+          "year": null,
+          "text": "So the gap between first and twelfth is the same as in 1960. And eleven of the twelve countries on this list in 1960 are still on it."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Countries over 1 million people. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, ageing. In 1960, Austria had the oldest population in Europe: about twelve percent of its people were sixty five or older."
+        },
+        {
+          "year": 1961,
+          "text": "The whole top twelve was within about two percentage points."
+        },
+        {
+          "year": 1962,
+          "text": "Ireland was eighth. Today, it has the youngest population of all thirty one countries in this race."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Sweden took first place, and held it for twenty five years."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, almost eighteen percent of Swedes were sixty five or older. No country here had reached twenty percent yet."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Italy took first place. In 1960, it had been thirteenth, just off this list."
+        },
+        {
+          "year": 2000,
+          "text": "The south and east were ageing fast. By 2000, Greece, Spain, Bulgaria and Portugal were all in the top eight."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Italy became the first country here where one person in five was sixty five or older."
+        },
+        {
+          "year": 2008,
+          "text": "Germany led for three years from 2008, and in 2011 Italy took first place back."
+        },
+        {
+          "year": 2017,
+          "text": "Portugal, nineteenth in 1960, passed Germany in 2017 and Greece in 2018, for second place."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, every country in the top twelve was above twenty percent."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Italy leads at about twenty five percent, with Portugal just behind. Greece, twenty sixth in 1960, is third."
+        },
+        {
+          "year": null,
+          "text": "Serbia, twenty ninth in 1960, is now seventh."
+        },
+        {
+          "year": null,
+          "text": "In twenty four of these thirty one countries, at least one person in five is now sixty five or older."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Europe, 1970 to 2023",
+      "subtitle": "Passengers flown by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1970,
+      "last_year": 2023,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "exclude": [
+        "NOR",
+        "DNK",
+        "SWE"
+      ],
+      "drop": [
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "UKR",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010. Norway, Denmark, Sweden left out. Russia from 1993",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Now, air travel. In 1970, airlines based in the United Kingdom carried about sixteen million passengers, far ahead of France at about nine million."
+        },
+        {
+          "year": 1971,
+          "text": "Each bar counts the passengers of airlines registered in that country, wherever they fly."
+        },
+        {
+          "year": 1972,
+          "text": "Spain passed Germany and Italy by 1972, and by 1980 its count had more than doubled, to about fifteen million."
+        },
+        {
+          "year": 1988,
+          "text": "Ireland's count almost doubled from 1987 to 1989, and it passed Portugal, Belgium and Finland."
+        },
+        {
+          "year": 1993,
+          "text": "Russia's airlines appear in 1993, in second place, with about thirty six million passengers. By 1998, they carried fewer than half as many."
+        },
+        {
+          "year": 1997,
+          "text": "Germany passed France in 1997 for second place."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002, Ireland climbed fast: past Russia and the Netherlands in 2003, Italy in 2005, and France and Spain in 2008."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Germany took first place, ending thirty six years of British lead."
+        },
+        {
+          "year": 2010,
+          "text": "The United Kingdom took it back in 2010. Hungary joined the top twelve that year."
+        },
+        {
+          "year": 2016,
+          "text": "Ireland passed Germany in 2016, and the United Kingdom in 2017, for first place."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, the airlines on this chart carried about one billion passengers, about sixteen times as many as in 1970."
+        },
+        {
+          "year": 2020,
+          "text": "Then the pandemic. In 2020, the total fell by more than two thirds, and Russia led for two years."
+        },
+        {
+          "year": 2022,
+          "text": "Ireland took first place back in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Irish airlines carried about one hundred and ninety three million passengers, forty times their count of 1990."
+        },
+        {
+          "year": null,
+          "text": "Hungary, seventh, now counts about fifty six million, more than Italy and Greece combined."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Grain Producers, 1992 to 2024",
+      "subtitle": "Cereal production, per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1992,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from the FAO. Starts 1992: no Soviet Union series. Turkey not included",
+      "lines": [
+        {
+          "year": 1992,
+          "text": "Next, grain. In 1992, Russia harvested about one hundred and four million tons of cereals, the most in Europe, ahead of France and Ukraine."
+        },
+        {
+          "year": 1993,
+          "text": "There is no Soviet Union series, so this race starts in 1992."
+        },
+        {
+          "year": 1995,
+          "text": "Through the 1990s, Russia's harvests shrank. In 1998, it reaped about forty seven million tons, less than half of 1992, and France took first place."
+        },
+        {
+          "year": 2001,
+          "text": "Russia took first place back in 2001."
+        },
+        {
+          "year": 2007,
+          "text": "Romania's harvest fell to about eight million tons in 2007. Eleven years later, it was about four times as big."
+        },
+        {
+          "year": 2008,
+          "text": "Ukraine's harvest almost doubled in 2008, and it passed Germany for third place."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, a drought cut Russia's harvest by more than a third, and France led for one year."
+        },
+        {
+          "year": 2016,
+          "text": "Ukraine passed France for second place in 2016. The two have swapped places four more times since."
+        },
+        {
+          "year": 2018,
+          "text": "Romania passed Poland for fifth place in 2018."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Ukraine harvested about eighty five million tons, more than three and a half times its low of 1996."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the year of Russia's full scale invasion, Ukraine's harvest fell by more than a third. Russia's reached about one hundred and fifty three million tons, its biggest in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, in a drought, Spain's harvest fell to about twelve million tons, its smallest since 1995."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia harvested about one hundred and twenty million tons, more than Ukraine and France together. France's harvest was its smallest since 1994."
+        },
+        {
+          "year": null,
+          "text": "Russia alone grew about a quarter of all the grain on this chart."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Reserves, 1970 to 2024",
+      "subtitle": "Foreign reserves including gold, US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. No Soviet Union; Russia from 1993. Ends 2024: no 2025 data for Russia. Turkey not included",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, reserves: the foreign currency and gold that central banks hold. In 1970, Germany had the most in Europe, about fourteen billion dollars."
+        },
+        {
+          "year": 1971,
+          "text": "That was almost three in every ten dollars of reserves on this chart."
+        },
+        {
+          "year": 1980,
+          "text": "Germany stayed first for thirty four years, through 2003."
+        },
+        {
+          "year": 1998,
+          "text": "Around the start of the euro in 1999, several countries' reserves dropped. Spain's fell by about half from 1997 to 1999."
+        },
+        {
+          "year": 2000,
+          "text": "Russia entered the top twelve in 2000, with about twenty eight billion dollars."
+        },
+        {
+          "year": 2003,
+          "text": "Then, with high oil prices, Russia's reserves soared. It took first place in 2004, and by 2007 it held about four hundred and eighty billion dollars."
+        },
+        {
+          "year": 2008,
+          "text": "In the financial crisis, Russia's reserves fell by about fifty billion dollars in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Switzerland's reserves grew about seven times from 2008 to 2012, as its central bank bought foreign currency to hold down the franc."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Switzerland passed Russia for first place."
+        },
+        {
+          "year": 2014,
+          "text": "When the ruble fell in 2014, Russia's reserves dropped by about a quarter."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, the Czech Republic's reserves jumped by more than two thirds, to about one hundred and forty eight billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Switzerland's reserves passed one trillion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "Germany, Italy and France hold much of their reserves in gold. As gold prices rose, Germany's reserves grew by more than a quarter from 2022 to 2024."
+        },
+        {
+          "year": 2023,
+          "text": "Poland climbed to sixth in 2023, with almost two hundred billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Switzerland holds about nine hundred and ten billion dollars, half again as much as Russia."
+        },
+        {
+          "year": null,
+          "text": "Five races, and only one leader at the end is the same as at the start: Russia, in grain. Ireland now leads in wealth and air travel, Italy in age, and Switzerland in reserves."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-07-10T14:00:00Z",
+  "youtube": {
+    "title": "Europe in Data: Richest Per Person, Oldest Populations, Air Travel, Grain and Reserves",
+    "description": "Five bar chart races of Europe: Ireland's climb to the top in wealth per person and air passengers, Italy's ageing, Russia and Ukraine in grain, and Switzerland's rise to more than a trillion dollars in reserves.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per capita (NY.GDP.PCAP.CD), Population ages 65 and above (SP.POP.65UP.TO.ZS), Air transport passengers carried (IS.AIR.PSGR), Cereal production (AG.PRD.CREL.MT) and Total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Wealth and ageing chapters: countries with more than 1 million people. Air passengers are counted for the country where each airline is registered; Norway, Denmark and Sweden are left out (years missing), Russia appears from 1993 and some counts jump in 2010. Grain starts in 1992 because there is no Soviet Union series. Reserves end in 2024 because there is no 2025 figure for Russia. Ireland's GDP includes large profits of multinational companies.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe in data",
+      "richest countries in Europe",
+      "GDP per capita Europe",
+      "oldest populations Europe",
+      "Europe air passengers",
+      "Ireland air travel",
+      "Europe grain production",
+      "Ukraine grain",
+      "Switzerland reserves",
+      "bar chart race"
+    ]
+  }
+}

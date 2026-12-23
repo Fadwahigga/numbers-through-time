@@ -1,0 +1,404 @@
+{
+  "slug": "L030-latin-america",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Latin America's Biggest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "PER",
+          1987
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Cuba (official exchange rate) and Peru 1987 left out. Venezuela after 2015 uncertain",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Latin America in five races: the size of its economies, its people, how long they live, who got online, and carbon dioxide."
+        },
+        {
+          "year": 1961,
+          "text": "In 1960, Brazil, Argentina and Mexico had the biggest economies, each between about thirteen and seventeen billion dollars."
+        },
+        {
+          "year": 1962,
+          "text": "All twenty eight economies with data added up to about seventy six billion dollars."
+        },
+        {
+          "year": 1964,
+          "text": "Argentina led in 1961, and again from 1964 to 1966. It has not led since."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Argentina was level with Mexico, at about seventy two billion dollars. Two years later, in dollars, its economy was about thirty percent smaller."
+        },
+        {
+          "year": 1981,
+          "text": "Brazil and Mexico then traded first place six times, between 1981 and 2006."
+        },
+        {
+          "year": 1985,
+          "text": "Puerto Rico, a United States territory, rose to sixth in 1986."
+        },
+        {
+          "year": 2001,
+          "text": "In 2002, Argentina's economy in dollars fell so far that Colombia passed it, for one year."
+        },
+        {
+          "year": 2005,
+          "text": "Brazil took first place in 2006, and has kept it since."
+        },
+        {
+          "year": 2010,
+          "text": "In 2011, Brazil's economy reached about two point six trillion dollars, its highest in this race. When the real fell in 2015, it lost more than a quarter in one year."
+        },
+        {
+          "year": 2013,
+          "text": "Colombia rose to fourth in 2013, Chile to fifth, and Peru to sixth in 2015. They have held those places every year since."
+        },
+        {
+          "year": 2015,
+          "text": "Venezuela, fourth in most years until 2012, had fallen to seventh by 2015. Its figures after that are uncertain."
+        },
+        {
+          "year": 2019,
+          "text": "The Dominican Republic climbed from thirteenth in 1960 to eighth in 2023."
+        },
+        {
+          "year": 2023,
+          "text": "Mexico's economy reached about one point eight trillion dollars in 2023, and has stayed near that level."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil leads at about two point three trillion dollars. Brazil and Mexico together make up more than half the region's total, up from two fifths in 1960."
+        },
+        {
+          "year": null,
+          "text": "In dollars of each year, the region's economies together are now almost a hundred times their 1960 size. Next, the people."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (SP.POP.TOTL), from UN estimates. Latin America and Caribbean region",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Brazil had about seventy two million people, about a third of everyone in the region, and twice as many as Mexico."
+        },
+        {
+          "year": 1961,
+          "text": "Brazil and Mexico have held first and second place in every year since."
+        },
+        {
+          "year": 1972,
+          "text": "Brazil passed one hundred million people in 1972."
+        },
+        {
+          "year": 1980,
+          "text": "In the 1980s alone, Brazil added about twenty eight million people, more than the whole of Argentina in 1960."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Colombia passed Argentina for third place. Its population has more than tripled since 1960."
+        },
+        {
+          "year": 1998,
+          "text": "Guatemala passed Cuba in 1998. Since 1960, it has grown about four and a half times, faster than any other country in today's top twelve."
+        },
+        {
+          "year": 2001,
+          "text": "Mexico passed one hundred million people in 2001."
+        },
+        {
+          "year": 2012,
+          "text": "Venezuela passed Peru in 2012. Its population peaked in 2016, at about thirty one million, as many people left, and Peru took fifth place back."
+        },
+        {
+          "year": 2014,
+          "text": "Brazil passed two hundred million in 2014."
+        },
+        {
+          "year": 2020,
+          "text": "Colombia passed fifty million people in 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, the Dominican Republic passed Cuba, whose population has been shrinking since 2012."
+        },
+        {
+          "year": 2022,
+          "text": "Brazil's growth has slowed. From 2020 to 2025, it added about four million people, while Mexico added about five million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil has about two hundred and thirteen million people, and Mexico about one hundred and thirty two million."
+        },
+        {
+          "year": null,
+          "text": "Argentina, third in 1960, has grown the least of this top twelve, from about twenty million to about forty six million."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Longest Lives, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "min_population": 500000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries and territories with more than 500,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, how long people live. In 1960, among places with more than half a million people, Puerto Rico had the longest lives, about sixty nine years at birth."
+        },
+        {
+          "year": 1961,
+          "text": "Uruguay was second. Chile was twelfth, at about fifty seven years."
+        },
+        {
+          "year": 1962,
+          "text": "Cuba climbed fast, from sixth in 1960 to second by 1974."
+        },
+        {
+          "year": 1975,
+          "text": "Costa Rica rose too. In 1981, it passed Puerto Rico for first place, and led for thirty two years, until 2012."
+        },
+        {
+          "year": 1987,
+          "text": "Chile, twelfth in 1960, passed Uruguay in 1987 and Cuba in 1991, for second place."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, the gap between first and twelfth place had shrunk from about eleven years in 1960 to about six."
+        },
+        {
+          "year": 2005,
+          "text": "Peru joined the top twelve in 2005, and Brazil in 2008."
+        },
+        {
+          "year": 2013,
+          "text": "Puerto Rico took first place back in 2013. Since then, Puerto Rico, Costa Rica and Chile have traded the lead."
+        },
+        {
+          "year": 2017,
+          "text": "Chile led for one year, in 2017. Puerto Rico has led every year since 2018."
+        },
+        {
+          "year": 2019,
+          "text": "Then came the pandemic. From 2019 to 2021, Peru lost almost five years of life expectancy, and Colombia about four."
+        },
+        {
+          "year": 2021,
+          "text": "Cuba fell from fifth to seventh in 2021, losing more than four years, then recovered the next year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Panama rose to second, only a fraction behind Puerto Rico."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Puerto Rico leads at almost eighty two years, just ahead of Chile and Costa Rica."
+        },
+        {
+          "year": null,
+          "text": "Peru, now seventh, has gained about twenty seven years since 1960."
+        },
+        {
+          "year": null,
+          "text": "In 1960, the longest lives here were about sixty nine years. Today, even twelfth place, Mexico, is above seventy five."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Latin America, 2000 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2000,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "min_population": 1000000,
+      "exclude": [
+        "PRI",
+        "VEN"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Countries over 1 million people. Puerto Rico and Venezuela left out (gaps in the data)",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "Next, the internet. In 2000, among countries with more than one million people, Chile had the largest share online, about seventeen percent."
+        },
+        {
+          "year": 2001,
+          "text": "Brazil, the region's biggest country, was eleventh, at about three percent."
+        },
+        {
+          "year": 2003,
+          "text": "Trinidad and Tobago took first place in 2003, and again from 2009 to 2013."
+        },
+        {
+          "year": 2004,
+          "text": "Chile took first place back in 2004, and Brazil climbed to fourth."
+        },
+        {
+          "year": 2008,
+          "text": "Uruguay led in 2008. That year, no country here had half its people online yet."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Trinidad and Tobago, Chile, Uruguay and Argentina all passed half."
+        },
+        {
+          "year": 2014,
+          "text": "Argentina took first place in 2014. Then, in 2015, Chile's share jumped by about fifteen points, and it has led every year since."
+        },
+        {
+          "year": 2016,
+          "text": "Mexico, seventh in 2000, slipped out of the top twelve in 2017, and came back in 2019."
+        },
+        {
+          "year": 2017,
+          "text": "Cuba joined the top twelve in 2017, in eleventh place, and stayed for four years."
+        },
+        {
+          "year": 2018,
+          "text": "The Dominican Republic rose to fourth in 2018, and Jamaica's share jumped by about thirteen points in one year."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, seventeen of these twenty one countries had at least half their people online."
+        },
+        {
+          "year": 2023,
+          "text": "Jamaica reached third place in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Chile leads at about ninety six percent, and the Dominican Republic is third, at about ninety one."
+        },
+        {
+          "year": null,
+          "text": "Bolivia, now twelfth at about eighty percent, had only about one and a half percent online in 2000."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, carbon dioxide. In 1970, Mexico emitted about one hundred and twenty million tons, the most in Latin America, just ahead of Brazil."
+        },
+        {
+          "year": 1971,
+          "text": "Puerto Rico was fifth, ahead of Chile and Colombia."
+        },
+        {
+          "year": 1977,
+          "text": "Puerto Rico's emissions peaked in 1978, at about forty seven million tons. By 2010, they had fallen to about thirteen million."
+        },
+        {
+          "year": 1980,
+          "text": "Mexico's emissions more than doubled from 1970 to 1982."
+        },
+        {
+          "year": 1989,
+          "text": "Cuba's emissions peaked in 1989, at about forty two million tons. After Soviet support ended, they almost halved by 1993."
+        },
+        {
+          "year": 2003,
+          "text": "Trinidad and Tobago, an island nation of about one point four million people with a big gas industry, climbed to eighth in 2003."
+        },
+        {
+          "year": 2010,
+          "text": "Its emissions grew about six times from 1970 to 2010."
+        },
+        {
+          "year": 2012,
+          "text": "Mexico's emissions peaked in 2012, at about five hundred and six million tons, and Venezuela's peaked the same year."
+        },
+        {
+          "year": 2013,
+          "text": "Brazil passed Mexico in 2013, and its emissions peaked in 2014, at about five hundred and forty six million tons."
+        },
+        {
+          "year": 2014,
+          "text": "The region's total also peaked in 2014, at almost one point nine billion tons."
+        },
+        {
+          "year": 2016,
+          "text": "Mexico led again from 2016 to 2019."
+        },
+        {
+          "year": 2019,
+          "text": "Chile's emissions peaked in 2019, at about ninety five million tons, and in 2020 it reached fourth place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the region's total fell by about a tenth, and Brazil took first place again."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brazil emits about four hundred and ninety million tons, and Mexico about four hundred and seventy six. Together, they emit more than half the region's total."
+        },
+        {
+          "year": null,
+          "text": "Per person, though, Trinidad and Tobago emits more than eight times as much as Brazil."
+        },
+        {
+          "year": null,
+          "text": "Five races: Brazil and Mexico lead three of them, while the longest lives and the most people online are in smaller places, Puerto Rico and Chile."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-07-17T14:00:00Z",
+  "youtube": {
+    "title": "Latin America in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
+    "description": "Five bar chart races of Latin America and the Caribbean: Brazil and Mexico trading first place, Argentina's swings, Guatemala's fast growth, Costa Rica and Puerto Rico's long lives, Chile's lead online, and the region's carbon dioxide peak in 2014.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Total population (SP.POP.TOTL), Life expectancy at birth (SP.DYN.LE00.IN), Individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). All chapters use the World Bank Latin America and Caribbean region. Economies: in US dollars of each year, not adjusted for inflation; Cuba is left out (official exchange rate, no data after 2020) and so is Peru's 1987 figure (exchange rate outlier); Venezuela's figures after 2015 are uncertain. Life expectancy: countries and territories with more than 500,000 people. Internet: countries with more than 1 million people; Puerto Rico and Venezuela are left out because of gaps in their data. Puerto Rico is a United States territory.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America in data",
+      "Latin America economy",
+      "Brazil vs Mexico",
+      "Latin America population",
+      "life expectancy Latin America",
+      "internet users Latin America",
+      "CO2 emissions Latin America",
+      "Argentina economy",
+      "Chile internet",
+      "bar chart race"
+    ]
+  }
+}

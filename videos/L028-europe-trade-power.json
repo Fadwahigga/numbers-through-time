@@ -1,0 +1,581 @@
+{
+  "slug": "L028-europe-trade-power",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Europe's Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Soviet Union; Russia from 1994, Poland from 1995. Turkey not included",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Europe in five races: exports, factories, cities, mobile phones and military budgets. In 1970, Germany was Europe's biggest exporter, at about thirty three billion dollars, just ahead of the United Kingdom and France."
+        },
+        {
+          "year": 1971,
+          "text": "Germany has been first in every year of this race, fifty five years in a row."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, France passed the United Kingdom for second place. The two kept swapping places for the next forty years, until 2014."
+        },
+        {
+          "year": 1985,
+          "text": "After 1985, the dollar fell, and in dollars Germany's exports rose by about sixty percent in just two years."
+        },
+        {
+          "year": 1994,
+          "text": "Russia appears in 1994, in eighth place, at about one hundred and ten billion dollars. There is no Soviet Union series, and its first years are left out."
+        },
+        {
+          "year": 1998,
+          "text": "Ireland entered the top twelve in 1998, with about seventy six billion dollars of exports."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Germany became the first country on this chart to export more than one trillion dollars in a year."
+        },
+        {
+          "year": 2008,
+          "text": "Then came the financial crisis. In 2009, Germany's exports fell by about a fifth."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Russia, a big seller of oil and gas, passed Italy for fifth place."
+        },
+        {
+          "year": 2015,
+          "text": "When the ruble fell, Russia dropped to eighth in 2015, and to tenth in 2016."
+        },
+        {
+          "year": 2019,
+          "text": "Ireland kept climbing. In 2020, it passed Italy for fifth place, and it has stayed there."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, the United Kingdom, France and the Netherlands each passed one trillion dollars for the first time."
+        },
+        {
+          "year": 2022,
+          "text": "Russia's exports reached about six hundred and thirty five billion dollars in 2022, then fell by more than a quarter in 2023, and Poland passed it."
+        },
+        {
+          "year": 2023,
+          "text": "Poland's exports in dollars are now almost fifteen times what they were in 1995."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Germany exported almost two trillion dollars, while the United Kingdom, France and the Netherlands each sold about one trillion."
+        },
+        {
+          "year": null,
+          "text": "And Ireland, with about five million people, now exports more than Italy, with about fifty nine million. Next, what Europe's factories make."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Manufacturers, 1995 to 2025",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Russia from 2002. Turkey not included",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Germany's factories added about five hundred and twenty billion dollars of value, more than France and Italy combined."
+        },
+        {
+          "year": 1996,
+          "text": "Germany has led every year of this race too."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, the United Kingdom passed Italy and France for second place."
+        },
+        {
+          "year": 1999,
+          "text": "In dollars, Germany's figure fell by about a quarter from 1995 to 2001, as its currency lost value against the dollar."
+        },
+        {
+          "year": 2002,
+          "text": "Russia's figures start in 2002, in eighth place, at about fifty two billion dollars."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Italy took second place. It has held it every year since, but one."
+        },
+        {
+          "year": 2006,
+          "text": "Russia climbed fast, to fifth by 2007, almost four times its figure of 2002."
+        },
+        {
+          "year": 2008,
+          "text": "Then the financial crisis hit. In 2009, Germany's figure fell by a fifth, and Russia's by more than a third."
+        },
+        {
+          "year": 2013,
+          "text": "Poland passed the Netherlands in 2014, for eighth place."
+        },
+        {
+          "year": 2014,
+          "text": "In 2015, Ireland's figure doubled in one year, to about one hundred and five billion dollars, lifted by large foreign companies based there."
+        },
+        {
+          "year": 2015,
+          "text": "That same year, the United Kingdom rose to second, for one year only."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, as the ruble rose against the dollar, Russia jumped past France and the United Kingdom to third."
+        },
+        {
+          "year": 2023,
+          "text": "It slipped to fifth in 2023, and climbed back to third by 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany's manufacturing is worth about eight hundred and ninety billion dollars, its highest yet, and more than a fifth of the total on this chart."
+        },
+        {
+          "year": null,
+          "text": "Poland's figure is now about five and a half times its 1995 level. And Ireland, sixth, makes more than Spain, which has about nine times as many people."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country's own definition of urban. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now, cities. In 1960, Russia had about sixty five million people in cities and towns, the most in Europe, ahead of Germany at about fifty five million."
+        },
+        {
+          "year": 1961,
+          "text": "Russia has led every year since."
+        },
+        {
+          "year": 1962,
+          "text": "In 1962, France passed Italy for fourth place."
+        },
+        {
+          "year": 1970,
+          "text": "Russia's cities grew fast. By 1991, they held about one hundred and nine million people, about forty four million more than in 1960."
+        },
+        {
+          "year": 1991,
+          "text": "That was Russia's peak. In 2025, it is still just below it, at about one hundred and eight million."
+        },
+        {
+          "year": 1993,
+          "text": "Ukraine's urban population peaked in 1993, at about thirty six million. By 2025, it was about twenty seven million, almost a quarter lower."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, France passed the United Kingdom for third place. The two stayed almost level, and the United Kingdom took third back in 2007."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Spain passed Ukraine for sixth place."
+        },
+        {
+          "year": 2014,
+          "text": "Italy's urban population peaked in 2014, at about forty two million."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Belgium passed Romania for tenth place. Romania's urban population has fallen from about thirteen million in 1990 to about ten million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads with about one hundred and eight million city dwellers. Spain, with about forty million, is now only about one point three million behind Italy."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Spain's urban population has more than doubled, and the Netherlands' has grown about two and a half times. Germany's grew by only about a quarter."
+        },
+        {
+          "year": null,
+          "text": "Cities grew slowly. The next race moved much faster."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Europe, 1990 to 2025",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Counts subscriptions, not people. Turkey not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, all these countries together had only about three point four million mobile subscriptions. The United Kingdom led, with about one point one million."
+        },
+        {
+          "year": 1991,
+          "text": "Sweden was second, with about five subscriptions for every hundred people, far more per person than anyone else in the top five."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Italy took first place. Its count more than tripled from 1996 to 1998, to about twenty million."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Germany took over, with about forty eight million, about thirteen times its count of five years before."
+        },
+        {
+          "year": 2001,
+          "text": "Russia started late. In 2000, it had only about three million subscriptions."
+        },
+        {
+          "year": 2003,
+          "text": "Then it grew faster than anyone. In 2004, with about seventy four million, it passed Germany for first place."
+        },
+        {
+          "year": 2005,
+          "text": "Ukraine rose fast too, from about two million in 2001 to about fifty five million in 2007, sixth in Europe."
+        },
+        {
+          "year": 2009,
+          "text": "By 2010, Russia counted about two hundred and thirty eight million subscriptions, about one point seven for every person."
+        },
+        {
+          "year": 2011,
+          "text": "Its count dropped to about two hundred and four million in 2011, then climbed again."
+        },
+        {
+          "year": 2012,
+          "text": "Poland passed Spain in 2012, and Spain took the place back in 2017."
+        },
+        {
+          "year": 2013,
+          "text": "Ukraine's count peaked at about sixty two million in 2013. By 2025, it was about forty seven million."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, the United Kingdom passed Italy for third place."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Poland passed Ukraine for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads with about two hundred and seventy eight million, almost two for every person, ahead of Germany at about one hundred and six million."
+        },
+        {
+          "year": null,
+          "text": "Across these countries, the total has stayed close to one billion since 2009: about nine hundred and twenty five million then, about one billion now."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Military Budgets, 1995 to 2025",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Turkey not included",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Last, military budgets. In 1995, France spent about forty billion dollars, the most in Europe, just ahead of Germany and the United Kingdom."
+        },
+        {
+          "year": 1996,
+          "text": "That year, all thirty two countries with data spent about two hundred and ten billion dollars together."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, the United Kingdom took first place, and it kept it until 2010."
+        },
+        {
+          "year": 1998,
+          "text": "In the ruble crisis of 1998, Russia's spending in dollars fell by more than half, to about eight billion."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, the total for all these countries had fallen to about one hundred and seventy six billion dollars, the lowest in this race."
+        },
+        {
+          "year": 2003,
+          "text": "Then Russia's spending climbed fast. In 2008, it caught France for second place."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Russia took first place, and it has led every year since."
+        },
+        {
+          "year": 2014,
+          "text": "When the ruble fell in 2015, Russia's spending in dollars dropped by about a fifth."
+        },
+        {
+          "year": 2019,
+          "text": "Ukraine entered the top twelve in 2019, in tenth place."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, after Russia's full scale invasion, Ukraine's spending rose about six times, to about forty two billion dollars, fifth in Europe."
+        },
+        {
+          "year": 2022,
+          "text": "That year, Russia's own spending rose to about one hundred and four billion."
+        },
+        {
+          "year": 2023,
+          "text": "Germany passed France in 2022, and the United Kingdom in 2025, for second place."
+        },
+        {
+          "year": 2024,
+          "text": "Poland's budget more than tripled from 2022 to 2025, to about forty seven billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads at about one hundred and ninety billion dollars, almost three times its 2021 figure. Germany, at about one hundred and fourteen billion, has doubled its own."
+        },
+        {
+          "year": null,
+          "text": "In four years, the total for all these countries more than doubled, from about four hundred and fifteen billion dollars to about eight hundred and fifty billion."
+        },
+        {
+          "year": null,
+          "text": "Five races, two kinds of leader: Germany leads Europe in exports and factories, while Russia leads in city dwellers, phones and military spending."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-07-03T14:00:00Z",
+  "youtube": {
+    "title": "Europe in Data: Exports, Factories, Cities, Mobile Phones and Military Budgets, 1960 to 2025",
+    "description": "Five bar chart races of Europe: Germany's run as the biggest exporter and manufacturer, Ireland's climb, Russia's rise in cities, mobile phones and military spending, and the jump in Europe's military budgets since 2021.\n\nChapters:\n{chapters}\n\nData: World Bank, Exports of goods and services (NE.EXP.GNFS.CD), Manufacturing value added (NV.IND.MANF.CD), Urban population (SP.URB.TOTL), Mobile cellular subscriptions (IT.CEL.SETS) and Military expenditure (MS.MIL.XPND.CD, from SIPRI). Money is in US dollars of each year, not adjusted for inflation, so currency swings show up as rises and falls. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). No data for the Soviet Union. Exports: Russia from 1994 (its 1989 to 1993 figures are left out), Poland from 1995. Manufacturing: Russia from 2002. Urban population uses each country's own definition of urban. Mobile phones count subscriptions, not people. Ireland's figures include large profits of multinational companies.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe in data",
+      "Europe exports by country",
+      "Germany exports",
+      "Europe manufacturing",
+      "Europe urban population",
+      "mobile phones Europe",
+      "Europe military spending",
+      "Russia military budget",
+      "Ireland economy",
+      "bar chart race"
+    ]
+  }
+}
