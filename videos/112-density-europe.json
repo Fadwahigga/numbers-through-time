@@ -1,0 +1,102 @@
+{
+  "slug": "112-density-europe",
+  "format": "short",
+  "title": "The Most Crowded Countries in Europe, 2000 to 2024",
+  "subtitle": "People per square kilometer of land",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (EN.POP.DNST). Countries with more than 5 million people. Starts in 2000, the first year with a figure for Belgium. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among European countries with more than five million people, the Netherlands was the most crowded, with about four hundred and seventy people per square kilometer."
+    },
+    {
+      "year": 2003,
+      "text": "Belgium was second, at about three hundred and forty, then the United Kingdom and Germany."
+    },
+    {
+      "year": 2007,
+      "text": "Germany barely changed: about two hundred and thirty six in 2000, and two hundred and thirty nine in 2024."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Switzerland passed Italy for fifth place."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, France passed Poland."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Portugal joined the top ten, and Poland dropped out."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, the Netherlands has about five hundred and thirty four people per square kilometer, more than twice as many as Germany."
+    },
+    {
+      "year": null,
+      "text": "Across all of Russia, there are fewer than nine."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-17T21:00:00Z",
+  "youtube": {
+    "title": "The Most Crowded Countries in Europe, 2000 to 2024 #shorts",
+    "description": "The most densely populated countries in Europe from 2000 to 2024, in people per square kilometer of land, among countries with more than 5 million people.\n\nData: World Bank, Population density, people per square kilometer of land area (EN.POP.DNST). Countries with more than 5 million people. The race starts in 2000, the first year with a figure for Belgium. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "most crowded countries",
+      "Europe",
+      "Netherlands",
+      "Belgium",
+      "United Kingdom",
+      "people per square kilometer",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "120-imports-latam",
+  "format": "short",
+  "title": "The Biggest Importers in Latin America, 1974 to 2024",
+  "subtitle": "Imports of goods and services, US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1974,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1974,
+      "text": "In 1974, Brazil was Latin America's biggest importer, buying about fifteen billion dollars of goods and services, almost twice as much as Mexico."
+    },
+    {
+      "year": 1979,
+      "text": "In 1981, Mexico passed Brazil. Then the debt crisis hit, and in 1982 Mexico's imports fell by more than forty percent."
+    },
+    {
+      "year": 1983,
+      "text": "In 1984, Mexico moved back into first place, and it has stayed there every year since."
+    },
+    {
+      "year": 1994,
+      "text": "By 2000, Mexico was buying more than twice as much as Brazil."
+    },
+    {
+      "year": 2004,
+      "text": "From 2005, Chile and Argentina traded third place, with Colombia close behind."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Mexico imported about seven hundred and ten billion dollars, and Brazil about three hundred and ninety billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Mexico's imports are more than ninety times what they were in 1974."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "publish_at": "2027-02-21T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Importers in Latin America, 1974 to 2024 #shorts",
+    "description": "The biggest importers in Latin America and the Caribbean from 1974 to 2024: imports of goods and services in US dollars.\n\nData: World Bank, Imports of goods and services in current US dollars (NE.IMP.GNFS.CD). Not adjusted for inflation. World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. Venezuela (no figures from 1991 to 2011) and Cuba (figures at an official exchange rate) are left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "biggest importers",
+      "Latin America trade",
+      "Mexico",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "117-old-latam",
+  "format": "short",
+  "title": "The Oldest Populations in Latin America, 1960 to 2025",
+  "subtitle": "Share of people aged 65 and over",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Latin American countries with more than five million people, Argentina had the oldest population, with about five percent aged sixty five and over."
+    },
+    {
+      "year": 1975,
+      "text": "Argentina stayed first for almost forty years, with Cuba usually second."
+    },
+    {
+      "year": 1996,
+      "text": "In 1999, Cuba passed Argentina for first place."
+    },
+    {
+      "year": 2012,
+      "text": "In 2014, Chile passed Argentina too."
+    },
+    {
+      "year": 2016,
+      "text": "Brazil is aging fast: its share has more than quadrupled since 1960, reaching about eleven and a half percent in 2025."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Costa Rica passed five million people and came in fourth, and in 2025 it passed Argentina."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Cuba is first, with about seventeen percent of its people aged sixty five and over, ahead of Chile at about fifteen."
+    },
+    {
+      "year": null,
+      "text": "In Cuba, that share has almost quadrupled since 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-20T15:00:00Z",
+  "youtube": {
+    "title": "The Oldest Populations in Latin America, 1960 to 2025 #shorts",
+    "description": "The oldest populations in Latin America from 1960 to 2025: the share of people aged 65 and over, among countries with more than 5 million people.\n\nData: World Bank, Population ages 65 and above, percent of total population (SP.POP.65UP.TO.ZS). World Bank Latin America and Caribbean region; countries appear once they pass 5 million people (Costa Rica in 2020).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "population 65 and over",
+      "elderly",
+      "Latin America",
+      "Cuba",
+      "Chile",
+      "Argentina",
+      "bar chart race"
+    ]
+  }
+}

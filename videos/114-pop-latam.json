@@ -1,0 +1,67 @@
+{
+  "slug": "114-pop-latam",
+  "format": "short",
+  "title": "Latin America's Most Populated Countries, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.POP.TOTL). Latin America and Caribbean region",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Brazil had the most people in Latin America, about seventy two million, almost twice as many as Mexico."
+    },
+    {
+      "year": 1989,
+      "text": "In 1992, Colombia passed Argentina for third place."
+    },
+    {
+      "year": 2010,
+      "text": "Venezuela passed Peru in 2012, but Peru moved back ahead in 2016."
+    },
+    {
+      "year": 2016,
+      "text": "After 2016, Venezuela's population fell by more than two and a half million."
+    },
+    {
+      "year": 2017,
+      "text": "In 2017, Bolivia joined the top ten, and Cuba, whose population was shrinking, dropped out."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Guatemala passed Ecuador for eighth place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil has about two hundred and thirteen million people, and Mexico about one hundred and thirty two million."
+    },
+    {
+      "year": null,
+      "text": "Brazil's population has almost tripled since 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-18T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Populated Countries, 1960 to 2025 #shorts",
+    "description": "The most populated countries in Latin America and the Caribbean from 1960 to 2025.\n\nData: World Bank, Population, total (SP.POP.TOTL). World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population",
+      "Latin America population",
+      "most populated countries",
+      "Brazil population",
+      "Mexico population",
+      "Colombia",
+      "Venezuela",
+      "bar chart race"
+    ]
+  }
+}

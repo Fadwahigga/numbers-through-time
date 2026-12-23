@@ -1,0 +1,63 @@
+{
+  "slug": "115-urban-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Urban Populations, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.URB.TOTL). Latin America and Caribbean region",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Brazil had the biggest urban population in Latin America, about thirty two million people in cities and towns."
+    },
+    {
+      "year": 1962,
+      "text": "That was less than half of all Brazilians. Mexico was second, with about nineteen million."
+    },
+    {
+      "year": 1964,
+      "text": "In 1965, Venezuela passed Chile, and in 1968, Peru did too."
+    },
+    {
+      "year": 2003,
+      "text": "In 2005, Ecuador passed Cuba, where the urban population barely grew."
+    },
+    {
+      "year": 2016,
+      "text": "After 2016, Venezuela's urban population fell, and in 2019 Peru passed it for fifth place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil has about one hundred and eighty eight million people in cities and towns, almost nine in ten Brazilians."
+    },
+    {
+      "year": null,
+      "text": "Colombia is now almost level with Argentina for third place, at about forty two million each."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-19T15:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Urban Populations, 1960 to 2025 #shorts",
+    "description": "The biggest urban populations in Latin America and the Caribbean from 1960 to 2025: how many people live in cities and towns.\n\nData: World Bank, Urban population (SP.URB.TOTL). Each country uses its own definition of an urban area. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities",
+      "urbanization",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Colombia",
+      "bar chart race"
+    ]
+  }
+}

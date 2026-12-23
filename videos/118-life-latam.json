@@ -1,0 +1,68 @@
+{
+  "slug": "118-life-latam",
+  "format": "short",
+  "title": "The Longest Lives in Latin America, 1960 to 2024",
+  "subtitle": "Life expectancy at birth, in years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Latin American countries with more than five million people, Argentina had the longest lives, about sixty four years at birth."
+    },
+    {
+      "year": 1962,
+      "text": "In 1964, Cuba took first place, and it held it until 1990."
+    },
+    {
+      "year": 1989,
+      "text": "In 1991, Chile moved ahead, and it has been first in most years since."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Costa Rica passed five million people and came in first."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, during the COVID pandemic, Peru's figure fell by more than four and a half years from 2019, then recovered."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Chile moved back ahead of Costa Rica."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Chile leads at more than eighty one years, just ahead of Costa Rica at eighty one."
+    },
+    {
+      "year": null,
+      "text": "Peru's life expectancy is up by more than twenty seven years since 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-20T21:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives in Latin America, 1960 to 2024 #shorts",
+    "description": "The longest life expectancy in Latin America from 1960 to 2024, among countries with more than 5 million people.\n\nData: World Bank, Life expectancy at birth, total, in years (SP.DYN.LE00.IN). World Bank Latin America and Caribbean region; countries appear once they pass 5 million people (Costa Rica in 2020).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "longest lives",
+      "Latin America",
+      "Chile",
+      "Costa Rica",
+      "Cuba",
+      "health",
+      "bar chart race"
+    ]
+  }
+}

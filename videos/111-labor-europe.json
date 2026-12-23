@@ -1,0 +1,101 @@
+{
+  "slug": "111-labor-europe",
+  "format": "short",
+  "title": "The Biggest Workforces in Europe, 1990 to 2021",
+  "subtitle": "People working or looking for work",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SL.TLF.TOTL.IN), ILO estimates. Ends in 2021, the last year with figures for Ukraine. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Russia had the biggest workforce in Europe, about seventy seven million people working or looking for work."
+    },
+    {
+      "year": 1994,
+      "text": "Germany was next with about thirty nine million, ahead of the United Kingdom and France."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, Spain passed Poland for seventh place."
+    },
+    {
+      "year": 1999,
+      "text": "In 2000, Italy passed Ukraine, whose workforce kept shrinking."
+    },
+    {
+      "year": 2005,
+      "text": "Spain's workforce grew by about half between 1990 and 2008, and in 2008 it passed Ukraine too."
+    },
+    {
+      "year": 2015,
+      "text": "Russia stayed first every year, but by 2021 its workforce was smaller than in 1990."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Russia counts about seventy four million, Germany about forty three million, and the United Kingdom about thirty four million."
+    },
+    {
+      "year": null,
+      "text": "Russia's workforce alone is bigger than the United Kingdom's and France's together."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-17T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces in Europe, 1990 to 2021 #shorts",
+    "description": "The biggest labor forces in Europe from 1990 to 2021: everyone aged 15 and over who works or is looking for work.\n\nData: World Bank, Labor force, total (SL.TLF.TOTL.IN), from International Labour Organization estimates. The race ends in 2021, the last year with a figure for Ukraine. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "labor force",
+      "workforce",
+      "Europe",
+      "Russia",
+      "Germany",
+      "Spain",
+      "jobs",
+      "bar chart race"
+    ]
+  }
+}

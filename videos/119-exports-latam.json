@@ -1,0 +1,67 @@
+{
+  "slug": "119-exports-latam",
+  "format": "short",
+  "title": "The Biggest Exporters in Latin America, 1971 to 2024",
+  "subtitle": "Exports of goods and services, US dollars",
+  "indicator": "NE.EXP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1971,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1971,
+      "text": "In 1971, Brazil was Latin America's biggest exporter, at about three billion dollars, just ahead of Mexico."
+    },
+    {
+      "year": 1979,
+      "text": "In 1981, as its oil exports grew, Mexico passed Brazil."
+    },
+    {
+      "year": 1985,
+      "text": "Brazil led again in 1986 and 1987, but from 1988 Mexico was first every year."
+    },
+    {
+      "year": 1994,
+      "text": "After NAFTA began in 1994, Mexico's exports grew fast, and by 2000 they were more than two and a half times Brazil's."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Peru passed Puerto Rico, and in 2022, Colombia did too."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Mexico exported about six hundred and eighty billion dollars, and Brazil about three hundred and ninety billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Mexico's exports are more than two hundred times what they were in 1971."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "publish_at": "2027-02-21T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Exporters in Latin America, 1971 to 2024 #shorts",
+    "description": "The biggest exporters in Latin America and the Caribbean from 1971 to 2024: exports of goods and services in US dollars.\n\nData: World Bank, Exports of goods and services in current US dollars (NE.EXP.GNFS.CD). Not adjusted for inflation. World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. The race starts in 1971, the first year with a figure for Puerto Rico. Venezuela (no figures from 1991 to 2011) and Cuba (figures at an official exchange rate) are left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "exports",
+      "biggest exporters",
+      "Latin America trade",
+      "Mexico exports",
+      "Brazil exports",
+      "Chile",
+      "NAFTA",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "116-urbanpct-latam",
+  "format": "short",
+  "title": "The Most Urbanized in Latin America, 1960 to 2025",
+  "subtitle": "Share of people living in cities and towns",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.URB.TOTL.IN.ZS). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Latin American countries with more than five million people, Argentina was the most urban, with more than seven in ten people living in cities and towns."
+    },
+    {
+      "year": 1962,
+      "text": "Chile was second. In Brazil, fewer than half of people lived in cities and towns."
+    },
+    {
+      "year": 1975,
+      "text": "Then Brazil urbanized fast. It passed Colombia and Peru in 1977, Mexico in 1979, and Cuba in 1984."
+    },
+    {
+      "year": 1986,
+      "text": "In 1988, Venezuela passed Chile for second place."
+    },
+    {
+      "year": 2007,
+      "text": "In 2009, Peru jumped from eighth place to fifth."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Costa Rica passed five million people and joined the top ten."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Argentina is still first, at about ninety two percent, as it has been every year since 1960."
+    },
+    {
+      "year": null,
+      "text": "Uruguay, with fewer than five million people, is even higher, at almost ninety six percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-19T21:00:00Z",
+  "youtube": {
+    "title": "The Most Urbanized in Latin America, 1960 to 2025 #shorts",
+    "description": "The most urbanized countries in Latin America from 1960 to 2025: the share of people living in cities and towns, among countries with more than 5 million people.\n\nData: World Bank, Urban population, percent of total population (SP.URB.TOTL.IN.ZS). Each country uses its own definition of an urban area. World Bank Latin America and Caribbean region; countries appear once they pass 5 million people (Costa Rica in 2020).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urbanization",
+      "urban population",
+      "cities",
+      "Latin America",
+      "Argentina",
+      "Brazil",
+      "Venezuela",
+      "bar chart race"
+    ]
+  }
+}

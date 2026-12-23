@@ -1,0 +1,145 @@
+{
+  "slug": "113-gdppc-latam",
+  "format": "short",
+  "title": "The Richest Per Person in Latin America, 1960 to 2025",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 5 million people. Cuba, and Venezuela after 2007, left out (official exchange rates)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Latin American countries over five million people, Venezuela had the highest GDP per person, about nine hundred and forty dollars."
+    },
+    {
+      "year": 1963,
+      "text": "For almost thirty years, Venezuela and Argentina traded first place."
+    },
+    {
+      "year": 1988,
+      "text": "In 1989, Brazil was first for one year, then Argentina led through the 1990s."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, Mexico took the lead, and in 2002 Argentina's figure fell by almost two thirds, in dollars."
+    },
+    {
+      "year": 2006,
+      "text": "From 2007 to 2022, Chile was first in most years."
+    },
+    {
+      "year": 2019,
+      "text": "Costa Rica joined in 2020, after passing five million people, and took first place in 2023."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Costa Rica leads at about twenty thousand dollars, ahead of Chile at about eighteen thousand."
+    },
+    {
+      "year": null,
+      "text": "In dollars, that is more than twice Costa Rica's figure in 2010."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "exclude": [
+    "CUB"
+  ],
+  "publish_at": "2027-02-18T15:00:00Z",
+  "youtube": {
+    "title": "The Richest Per Person in Latin America, 1960 to 2025 #shorts",
+    "description": "The richest countries per person in Latin America from 1960 to 2025, by GDP per person, among countries with more than 5 million people.\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Not adjusted for inflation, so currency swings move the bars. World Bank Latin America and Caribbean region; countries appear once they pass 5 million people (Costa Rica in 2020). Cuba is left out: its figures use an official exchange rate.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita",
+      "richest countries in Latin America",
+      "Latin America economy",
+      "Costa Rica",
+      "Chile",
+      "Argentina",
+      "Venezuela",
+      "bar chart race"
+    ]
+  },
+  "drop": [
+    [
+      "VEN",
+      2008
+    ],
+    [
+      "VEN",
+      2009
+    ],
+    [
+      "VEN",
+      2010
+    ],
+    [
+      "VEN",
+      2011
+    ],
+    [
+      "VEN",
+      2012
+    ],
+    [
+      "VEN",
+      2013
+    ],
+    [
+      "VEN",
+      2014
+    ],
+    [
+      "VEN",
+      2015
+    ],
+    [
+      "VEN",
+      2016
+    ],
+    [
+      "VEN",
+      2017
+    ],
+    [
+      "VEN",
+      2018
+    ],
+    [
+      "VEN",
+      2019
+    ],
+    [
+      "VEN",
+      2020
+    ],
+    [
+      "VEN",
+      2021
+    ],
+    [
+      "VEN",
+      2022
+    ],
+    [
+      "VEN",
+      2023
+    ],
+    [
+      "VEN",
+      2024
+    ],
+    [
+      "VEN",
+      2025
+    ]
+  ]
+}

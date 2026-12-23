@@ -1,0 +1,67 @@
+{
+  "slug": "122-manuf-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Manufacturers, 1995 to 2025",
+  "subtitle": "Manufacturing value added, US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Venezuela (no data after 1990) and Cuba (official rate) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Brazil was Latin America's biggest manufacturer, at about one hundred and twelve billion dollars, ahead of Mexico at about eighty billion."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Mexico passed Brazil, and it stayed first for eleven years."
+    },
+    {
+      "year": 2000,
+      "text": "In 2002, Argentina's figure fell by more than half in dollars, and Puerto Rico passed it for third place."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Brazil moved back ahead, and in 2011 it reached about three hundred and ten billion dollars."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, measured in dollars, Brazil's figure fell by about a quarter, and Mexico took first place again."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Mexico's manufacturing is worth about three hundred and sixty seven billion dollars, and Brazil's about two hundred and sixty eight billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, that is about four and a half times Mexico's figure in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "publish_at": "2027-02-22T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Manufacturers, 1995 to 2025 #shorts",
+    "description": "The biggest manufacturers in Latin America and the Caribbean from 1995 to 2025: manufacturing value added in US dollars.\n\nData: World Bank, Manufacturing value added in current US dollars (NV.IND.MANF.CD). Not adjusted for inflation. World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. The race starts in 1995 because the series for Mexico and Brazil change method in 1993 and 1995. Venezuela (no figures after 1990) and Cuba (figures at an official exchange rate) are left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "manufacturing",
+      "biggest manufacturers",
+      "Latin America industry",
+      "Mexico manufacturing",
+      "Brazil manufacturing",
+      "Argentina",
+      "factories",
+      "bar chart race"
+    ]
+  }
+}

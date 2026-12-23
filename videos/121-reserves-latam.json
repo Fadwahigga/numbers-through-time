@@ -1,0 +1,67 @@
+{
+  "slug": "121-reserves-latam",
+  "format": "short",
+  "title": "The Biggest Reserves in Latin America, 1970 to 2025",
+  "subtitle": "Reserves including gold, in US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. No data for Venezuela after 2017",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Brazil had the biggest reserves in Latin America, about one point two billion dollars, just ahead of Venezuela."
+    },
+    {
+      "year": 1972,
+      "text": "In 1974, as oil prices soared, Venezuela jumped to first place."
+    },
+    {
+      "year": 1977,
+      "text": "Until 2006, the lead kept changing between Venezuela, Brazil and Mexico."
+    },
+    {
+      "year": 2005,
+      "text": "From 2006, Brazil was first every year, and in 2007 its reserves more than doubled."
+    },
+    {
+      "year": 2012,
+      "text": "By 2017, Peru was third, up from seventh in 2000."
+    },
+    {
+      "year": 2015,
+      "text": "Venezuela's reserves fell below ten billion dollars in 2017, its last year of data."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil holds about three hundred and sixty billion dollars, and Mexico about two hundred and fifty six billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Brazil's reserves are about three hundred times what they were in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-22T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Reserves in Latin America, 1970 to 2025 #shorts",
+    "description": "The biggest foreign reserves in Latin America and the Caribbean from 1970 to 2025, including gold.\n\nData: World Bank, Total reserves including gold, in current US dollars (FI.RES.TOTL.CD). Not adjusted for inflation. World Bank Latin America and Caribbean region. The World Bank has no figures for Venezuela after 2017.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign reserves",
+      "central bank reserves",
+      "gold reserves",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Venezuela",
+      "bar chart race"
+    ]
+  }
+}
