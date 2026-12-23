@@ -1,0 +1,582 @@
+{
+  "slug": "L133-europe-vs-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-07-07T14:00:00Z",
+  "segments": [
+    {
+      "title": "Europe vs Asia: Biggest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No Soviet Union data; Russia from 1988. Turkey and Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Europe against Asia in one race: their economies, their people and how long they live. First, the economies. In 1960, Germany led at about eighty five billion dollars, ahead of the United Kingdom and France."
+        },
+        {
+          "year": 1961,
+          "text": "China, fourth, Japan, fifth, and India, seventh, were the only Asian economies in the top twelve. The other nine were European."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, Japan passed France and the United Kingdom, and in 1968 it passed Germany for first place."
+        },
+        {
+          "year": 1971,
+          "text": "Germany took first place back in 1971, for one year. From 1972, Japan led for almost four decades."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Japan's economy was about one point two trillion dollars, about three times China's and India's together."
+        },
+        {
+          "year": 1983,
+          "text": "South Korea joined the top twelve in 1983, the fourth Asian economy there."
+        },
+        {
+          "year": 1987,
+          "text": "India passed China in 1987, and China passed it back the next year."
+        },
+        {
+          "year": 1988,
+          "text": "Russia appears in 1988, in sixth place, at about five hundred and fifty billion dollars. There is no data for the Soviet Union before that."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, China passed Russia, and in 1994 South Korea did too."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan's economy reached about five point six trillion dollars, more than twice Germany's."
+        },
+        {
+          "year": 2000,
+          "text": "China passed Italy in 2000, France in 2005, the United Kingdom in 2006 and Germany in 2007."
+        },
+        {
+          "year": 2008,
+          "text": "Russia's economy, down to about two hundred and sixty billion dollars in 2000, passed Spain in 2008."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China passed Japan for first place, and Indonesia joined the top twelve. Since then, five of the twelve have been Asian."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the Asian economies on this chart added up to more than the European ones for the first time. From 2014, they stayed ahead."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, India passed Italy and Russia, and in 2022 it passed the United Kingdom."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, as the yen stayed weak, Germany passed Japan for second place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's economy is about nineteen and a half trillion dollars, almost four times Germany's. The United Kingdom has passed India again, by about one hundred billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve are European and five Asian. In 1960, it was nine and three."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Asia: Richest Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "min_population": 1000000,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Countries over 1 million people, so not Luxembourg or Iceland",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, wealth per person, for countries with more than a million people. In 1960, Sweden led at about two thousand one hundred dollars per person, ahead of Switzerland."
+        },
+        {
+          "year": 1961,
+          "text": "All of the top twelve were European, from Sweden down to Italy, at about eight hundred and forty dollars."
+        },
+        {
+          "year": 1969,
+          "text": "Japan joined the top twelve in 1969, the first Asian country to do so."
+        },
+        {
+          "year": 1973,
+          "text": "Switzerland took first place in 1973."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Japan passed Belgium, Germany, the United Kingdom and Austria in one year."
+        },
+        {
+          "year": 1988,
+          "text": "By 1988, Japan was second, behind only Switzerland."
+        },
+        {
+          "year": 1993,
+          "text": "Hong Kong joined the top twelve in 1993, and Singapore in 1994."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan reached about forty five thousand dollars per person, still second to Switzerland."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Japan took first place, for one year only."
+        },
+        {
+          "year": 2003,
+          "text": "Norway led from 2003 to 2014."
+        },
+        {
+          "year": 2006,
+          "text": "From 2006 to 2008, no Asian country was in the top twelve. Japan came back in 2009."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Singapore returned in seventh place, passing Japan, Germany and three others in one year."
+        },
+        {
+          "year": 2015,
+          "text": "Ireland's figure jumps in 2015, when the profits of large foreign companies began to be counted there."
+        },
+        {
+          "year": 2021,
+          "text": "Ireland took first place in 2021."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Singapore passed Norway for third place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Ireland leads at about one hundred and twenty four thousand dollars per person, and Singapore is third at about ninety nine thousand."
+        },
+        {
+          "year": null,
+          "text": "Counting all their countries together, Europe produces about forty one thousand dollars per person, about five times as much as Asia. In 1990, it was more than seven and a half times."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Asia: Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Turkey and Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, China had about six hundred and seventy million and India about four hundred and forty million. Russia was third, at about one hundred and twenty million."
+        },
+        {
+          "year": 1961,
+          "text": "Six of the top twelve were European: Russia, Germany, the United Kingdom, Italy, France and Ukraine. All thirty three European countries together had about six hundred million people."
+        },
+        {
+          "year": 1963,
+          "text": "In 1963, Indonesia passed Japan, and Pakistan passed France. By 1967, Pakistan had passed Italy and the United Kingdom too."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, Indonesia passed Russia for third place, and Bangladesh passed Germany. Pakistan passed Germany in 1979."
+        },
+        {
+          "year": 1978,
+          "text": "Vietnam joined in 1978, and Ukraine dropped out. From then on, Asian countries outnumbered European ones in the top twelve."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, India alone passed the population of all thirty three European countries together."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, France passed Italy and the United Kingdom."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, the Philippines joined the top twelve, and Italy dropped out."
+        },
+        {
+          "year": 1992,
+          "text": "Russia's population peaked in 1992, at about one hundred and forty eight and a half million. It is about five million lower now."
+        },
+        {
+          "year": 1994,
+          "text": "Thailand joined in 1994, and the United Kingdom dropped out. Only three European countries were left: Russia, Germany and France."
+        },
+        {
+          "year": 1999,
+          "text": "Pakistan passed Russia in 1999, and Bangladesh did in 2005."
+        },
+        {
+          "year": 2002,
+          "text": "The Philippines passed Germany in 2002, and Vietnam did in 2007."
+        },
+        {
+          "year": 2010,
+          "text": "Japan's population peaked in 2010, at about one hundred and twenty eight million."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, by the World Bank's count, India passed China for first place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the United Kingdom passed France and came back into the top twelve, at about sixty nine million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, twice as many as all thirty three European countries together."
+        },
+        {
+          "year": null,
+          "text": "Germany, tenth, has about eighty three and a half million, its most yet."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Europe's population here grew by less than a quarter, to about seven hundred and thirty million. The Asian countries grew about two and three quarter times, to about four point three billion."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Asia: Longest Lives, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). All countries, including small ones. Turkey and Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, how long people live. In 1960, Iceland led at about seventy four years, and all of the top twelve were European."
+        },
+        {
+          "year": 1961,
+          "text": "Weighted by population, the European countries on this chart averaged about sixty nine years, and the Asian ones about forty three."
+        },
+        {
+          "year": 1963,
+          "text": "Iceland, the Netherlands and Sweden traded first place through the 1960s."
+        },
+        {
+          "year": 1967,
+          "text": "In 1967, Japan became the first Asian country in the top twelve, at about seventy one and a half years."
+        },
+        {
+          "year": 1973,
+          "text": "Hong Kong joined in 1973, at about seventy two years."
+        },
+        {
+          "year": 1975,
+          "text": "Iceland led again from 1975 to 1982."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Japan took first place for the first time. From 1986, it held it until 2001."
+        },
+        {
+          "year": 1990,
+          "text": "The European average fell in the early 1990s, from about seventy three point two years in 1990 to seventy two point eight in 1995, while the Asian one kept rising."
+        },
+        {
+          "year": 2000,
+          "text": "Singapore joined in 2000, the third Asian country in the top twelve."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Hong Kong passed Japan for first place. Since 2010, it has led every year but one."
+        },
+        {
+          "year": 2014,
+          "text": "South Korea joined in 2014. In 1960, it had been at about fifty four years."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, from 2019 to 2021, the European and Asian averages both fell by about one and a half years."
+        },
+        {
+          "year": 2022,
+          "text": "Japan led again in 2022, for one year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Hong Kong leads at about eighty five and a half years, ahead of Switzerland and Sweden. Four of the top twelve are Asian."
+        },
+        {
+          "year": null,
+          "text": "South Korea gained about thirty years since 1960, the most of anyone in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "The European average is now about seventy nine and a half years, the Asian one about seventy four and a half. The gap has shrunk from about twenty six years to five."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Asia's count in the top twelve grew in all four races: three to five in economies, none to two in wealth per person, six to nine in people, and none to four in long lives."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Europe vs Asia: Biggest Economies, Richest Countries, Populations and Lives, 1960 to 2025",
+    "description": "European and Asian countries in the same race since 1960: the biggest economies, the richest per person, the most people and the longest lives, and where Asia overtook Europe.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), GDP per person (NY.GDP.PCAP.CD, countries over 1 million people), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). GDP is not adjusted for inflation, so currency changes move the bars; there is no data for the Soviet Union, so Russia appears from 1988, and several Eastern European countries from 1990. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe vs Asia",
+      "Europe vs Asia economy",
+      "biggest economies",
+      "China vs Germany economy",
+      "most populated countries",
+      "life expectancy by country",
+      "Japan economy history",
+      "India vs Europe population",
+      "bar chart race",
+      "GDP 1960 to 2025"
+    ]
+  }
+}

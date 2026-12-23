@@ -1,0 +1,515 @@
+{
+  "slug": "L132-asia-vs-africa-emissions-cities-grain",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-06-30T14:00:00Z",
+  "segments": [
+    {
+      "title": "Asia vs Africa: Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "drop": [
+        [
+          "MYS",
+          1970
+        ],
+        [
+          "MYS",
+          1971
+        ]
+      ],
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BWA",
+        "CAF",
+        "CHN",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MNG",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "PHL",
+        "PRK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UZB",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Middle East not included. Malaysia from 1972. Ex-Soviet states: today's territory",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Asia against Africa in one race: emissions, cities and grain. First, carbon dioxide from fuels and industry. In 1970, China emitted about nine hundred million tonnes, just ahead of Japan."
+        },
+        {
+          "year": 1971,
+          "text": "South Africa was fourth, at about one hundred and eighty five million tonnes. With Libya and Nigeria, three of the top twelve were African."
+        },
+        {
+          "year": 1972,
+          "text": "Kazakhstan and Uzbekistan, then part of the Soviet Union, are counted within today's borders. Kazakhstan was fifth in 1970."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, Egypt joined the top twelve. From then until 1988, four of the twelve were African: South Africa, Nigeria, Algeria and Egypt."
+        },
+        {
+          "year": 1978,
+          "text": "Nigeria's emissions more than tripled from 1970 to 1979, to about one hundred million tonnes."
+        },
+        {
+          "year": 1988,
+          "text": "From 1970 to 1990, China's emissions grew more than two and a half times, while Japan's grew by less than forty percent."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, South Korea passed Kazakhstan, and Thailand passed Egypt and Nigeria. Thailand's emissions had grown almost five times since 1970."
+        },
+        {
+          "year": 1992,
+          "text": "South Korea passed South Africa in 1992. Until then, South Africa had been fourth or fifth every year."
+        },
+        {
+          "year": 1994,
+          "text": "Nigeria left the top twelve in 1994, came back in 1996 and 1997, and has been out ever since."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, India passed Japan for second place. By 2024, India emitted more than three times as much as Japan."
+        },
+        {
+          "year": 2008,
+          "text": "South Africa's emissions peaked in 2008, at about four hundred and ninety million tonnes. In 2024, they were about a tenth lower."
+        },
+        {
+          "year": 2009,
+          "text": "Vietnam joined the top twelve in 2009. By 2024, its emissions had about tripled, to about four hundred and thirty million tonnes."
+        },
+        {
+          "year": 2011,
+          "text": "Indonesia passed South Africa in 2011, and for good in 2014. In 1970, South Africa had emitted about six times as much as Indonesia."
+        },
+        {
+          "year": 2016,
+          "text": "Lower down, Egypt and Malaysia passed each other thirteen times from 2000 to 2022."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the African emissions here fell by about four percent, and the Asian ones by about one percent."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Indonesia passed South Korea for fourth place. Its emissions grew about five times from 1990 to 2024."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China emitted about thirteen point one billion tonnes, about eight and a half times all the African countries on this chart together."
+        },
+        {
+          "year": null,
+          "text": "Africa's share of the emissions on this chart fell from about thirteen percent in 1970 to about seven percent."
+        }
+      ]
+    },
+    {
+      "title": "Asia vs Africa: Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BWA",
+        "CAF",
+        "CHN",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MNG",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "PHL",
+        "PRK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UZB",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban in its own way. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, cities. In 1960, China had about one hundred and thirty million people living in cities and towns, India about eighty million, and Japan about sixty million."
+        },
+        {
+          "year": 1961,
+          "text": "Egypt, sixth, had about ten million city dwellers, the most in Africa. South Africa and Nigeria were also in the top twelve."
+        },
+        {
+          "year": 1962,
+          "text": "China's urban population fell in 1961 and 1962, by about sixteen million, before it grew again."
+        },
+        {
+          "year": 1968,
+          "text": "Nigeria passed South Africa in 1968, and Egypt in 1979, to become Africa's biggest urban population."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Nigeria passed South Korea for sixth place."
+        },
+        {
+          "year": 1988,
+          "text": "Algeria joined the top twelve in 1988. Until 1997, four of the twelve were African."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Nigeria had about thirty four million city dwellers, more than five times as many as in 1960."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Nigeria passed Pakistan for fifth place."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the city dwellers of all fifty three African countries together passed India's, at about two hundred and seventy eight million."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, China alone had about four hundred and sixty million people in cities and towns, about one and a half times all of Africa's."
+        },
+        {
+          "year": 2007,
+          "text": "Indonesia passed Japan in 2007. Japan's urban population peaked in 2017, at about one hundred and sixteen million."
+        },
+        {
+          "year": 2011,
+          "text": "By the World Bank's count, more than half of China's people lived in cities and towns from 2011."
+        },
+        {
+          "year": 2015,
+          "text": "DR Congo joined the top twelve in 2015, the fourth African country there, with Nigeria, Egypt and South Africa."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Nigeria passed Japan for fourth place. In 1960, Japan had had about nine times as many city dwellers as Nigeria."
+        },
+        {
+          "year": 2020,
+          "text": "DR Congo passed Thailand in 2020 and South Korea in 2021. Its urban population almost doubled from 2010 to 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China has about nine hundred and thirty million city dwellers, and India about five hundred and twenty million."
+        },
+        {
+          "year": null,
+          "text": "Nigeria, fourth, has about one hundred and fifty million, more than Japan."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the urban population of the Asian countries here grew about six and a half times. The African one grew almost fourteen times, to about seven hundred and twenty million."
+        }
+      ]
+    },
+    {
+      "title": "Asia vs Africa: Biggest Grain Producers, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BWA",
+        "CAF",
+        "CHN",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MNG",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "PHL",
+        "PRK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UZB",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. Rice, wheat, maize and other cereals. Kazakhstan from 1992. Middle East not included",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Last, grain: rice, wheat, maize and other cereals. In 1961, China harvested about one hundred and seven million tonnes, and India about eighty seven million."
+        },
+        {
+          "year": null,
+          "text": "Nigeria, eighth, and South Africa, eleventh, were the only African countries in the top twelve, at about eight and seven million tonnes."
+        },
+        {
+          "year": 1969,
+          "text": "In 1969, Indonesia passed Japan, whose harvest was slowly shrinking. Indonesia's harvest about tripled from 1961 to 1985."
+        },
+        {
+          "year": 1975,
+          "text": "From 1975 to 1979, South Africa was the only African country in the top twelve, and in 1983 and 1984, Nigeria was."
+        },
+        {
+          "year": 1980,
+          "text": "Japan's harvest fell to about thirteen million tonnes in 1980. It left the top twelve for good after 1998."
+        },
+        {
+          "year": 1983,
+          "text": "Nigeria's harvest more than doubled from 1983 to 1989, to about eighteen million tonnes."
+        },
+        {
+          "year": 1990,
+          "text": "Vietnam's harvest more than doubled from 1980 to 1995, to about twenty six million tonnes."
+        },
+        {
+          "year": 1992,
+          "text": "Kazakhstan's figures start in 1992, after the Soviet Union. That first year, it harvested about thirty million tonnes, fourth on the chart."
+        },
+        {
+          "year": 1998,
+          "text": "Its harvests swing widely: about six million tonnes in 1998, about twenty seven million in 2011."
+        },
+        {
+          "year": 2000,
+          "text": "China's harvest fell from about four hundred and fifty six million tonnes in 1998 to about three hundred and seventy five million in 2003, then climbed again."
+        },
+        {
+          "year": 2010,
+          "text": "Ethiopia joined the top twelve in 2010. Its harvest had grown from about four million tonnes in 1961 to about nineteen million."
+        },
+        {
+          "year": 2012,
+          "text": "From 2012 to 2017, three of the top twelve were African: Nigeria, Egypt and Ethiopia."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Ethiopia passed Nigeria to become Africa's biggest grain producer on this chart."
+        },
+        {
+          "year": 2021,
+          "text": "By 2021, Ethiopia was eighth, ahead of Myanmar and Nigeria."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China harvested about six hundred and fifty million tonnes, its most yet, about six times 1961. India harvested about three hundred and ninety million, four and a half times."
+        },
+        {
+          "year": null,
+          "text": "Ethiopia's harvest, about thirty two million tonnes, is more than seven and a half times its 1961 one. Together, the African countries here grew their harvests almost five times, about as much as the Asian ones."
+        },
+        {
+          "year": null,
+          "text": "Across the three races, Africa's share fell in emissions, from about thirteen percent to seven, held at about thirteen percent in grain, and almost doubled in cities, to about a quarter."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Asia vs Africa: CO2 Emissions, City Populations and Grain Harvests, 1960 to 2025",
+    "description": "Asian and African countries in the same race: the biggest CO2 emitters since 1970, the biggest city populations since 1960 and the biggest grain harvests since 1961, and how each region's share changed.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5), urban population from UN estimates (SP.URB.TOTL) and cereal production from the FAO (AG.PRD.CREL.MT). Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa means all 53 African countries in the data, north and south of the Sahara. Kazakhstan and Uzbekistan emissions before 1992 are for today's territory; Malaysia's emissions start in 1972 (earlier figures inconsistent); Kazakhstan's grain starts in 1992. Each country defines urban in its own way.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Asia vs Africa",
+      "CO2 emissions by country",
+      "biggest CO2 emitters",
+      "urban population",
+      "biggest cities by country",
+      "grain production",
+      "cereal production by country",
+      "Nigeria",
+      "Ethiopia",
+      "bar chart race"
+    ]
+  }
+}

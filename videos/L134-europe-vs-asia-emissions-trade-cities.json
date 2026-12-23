@@ -1,0 +1,587 @@
+{
+  "slug": "L134-europe-vs-asia-emissions-trade-cities",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-07-14T14:00:00Z",
+  "segments": [
+    {
+      "title": "Europe vs Asia: Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Ex-Soviet states before 1992: today's territory. No data for Serbia",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Europe against Asia in one race: emissions, exports, cities and ageing. First, CO2 from fuels and industry. In 1970, Russia, counted within today's borders, emitted the most, about one point three billion tonnes."
+        },
+        {
+          "year": 1971,
+          "text": "Germany was second, China third and Japan fourth. Eight of the top twelve were European, and the other Asian countries were India and Kazakhstan."
+        },
+        {
+          "year": 1975,
+          "text": "China passed Germany for second place in 1975."
+        },
+        {
+          "year": 1979,
+          "text": "Germany's emissions peaked in 1979, at about one point two billion tonnes."
+        },
+        {
+          "year": 1983,
+          "text": "India passed Italy in 1983, France in 1984 and Poland in 1986."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, China passed Russia for first place. Russia took it back in 1990, and China passed it for good in 1991."
+        },
+        {
+          "year": 1990,
+          "text": "The European emissions on this chart peaked in 1990, at about seven point eight billion tonnes."
+        },
+        {
+          "year": 1992,
+          "text": "After the Soviet Union broke up, Russia's emissions fell by about a third from 1990 to 1998, and Ukraine's by more than half."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, the Asian emissions here passed the European ones for the first time."
+        },
+        {
+          "year": 1999,
+          "text": "India passed Germany in 1999."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, China alone passed all the European countries on this chart together, and India passed Japan."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, India passed Russia for second place, and Indonesia passed the United Kingdom."
+        },
+        {
+          "year": 2014,
+          "text": "Ukraine left the top twelve in 2014, and Thailand joined. From then on, at least half of the twelve were Asian."
+        },
+        {
+          "year": 2019,
+          "text": "Vietnam passed Italy, France and Poland in 2019."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Indonesia passed Germany and South Korea, and in 2023 South Korea passed Germany too."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China emitted about thirteen point one billion tonnes, more than two and a half times all the European countries on this chart together."
+        },
+        {
+          "year": null,
+          "text": "Only four of the top twelve are European now: Russia, Germany, Italy and the United Kingdom. Germany emits about half as much as in 1970, the United Kingdom less than half."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Asia: Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Soviet Union; Russia from 1994. No data for Myanmar or North Korea",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Next, exports of goods and services. In 1970, Germany led at about thirty three billion dollars, ahead of the United Kingdom and France."
+        },
+        {
+          "year": 1971,
+          "text": "Japan, fourth, was the only Asian country in the top twelve. The other eleven were European."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Japan passed France and the United Kingdom for second place."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Japan passed Germany for first place, and Hong Kong and Singapore joined the top twelve."
+        },
+        {
+          "year": 1987,
+          "text": "Germany and Japan traded first place until 1987. From then, Germany led for more than two decades."
+        },
+        {
+          "year": 1993,
+          "text": "Hong Kong passed Belgium in 1993, and Singapore passed Spain and South Korea."
+        },
+        {
+          "year": 1994,
+          "text": "Russia appears in 1994. Its earlier figures swing with the ruble and are left out."
+        },
+        {
+          "year": 1996,
+          "text": "China joined the top twelve in 1996, in tenth place, at about one hundred and fifty five billion dollars."
+        },
+        {
+          "year": 2002,
+          "text": "China passed Italy and the Netherlands in 2002, the United Kingdom and France in 2004, and Japan in 2005."
+        },
+        {
+          "year": 2008,
+          "text": "Russia's exports reached about five hundred and twenty billion dollars in 2008, then fell by about a third in 2009."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, China passed Germany for first place, as Germany's exports fell by about a fifth."
+        },
+        {
+          "year": 2015,
+          "text": "India joined the top twelve in 2015. From then on, six of the twelve were Asian."
+        },
+        {
+          "year": 2019,
+          "text": "Ireland joined in 2019. Its exports had more than doubled since 2008."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Singapore and the Netherlands passed Japan. Japan took the place back from Singapore in 2023, and lost it again in 2024."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China's exports were about three point eight trillion dollars, almost twice Germany's."
+        },
+        {
+          "year": null,
+          "text": "Together, the European countries here still export more than the Asian ones, about twelve and a half trillion dollars against ten, much of it to each other."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Asia: Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban in its own way. Turkey and Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, cities. In 1960, China had about one hundred and thirty million people living in cities and towns, India about eighty million and Russia about sixty five million."
+        },
+        {
+          "year": 1961,
+          "text": "Eight of the top twelve were European. All thirty three European countries together had about three hundred and forty four million city dwellers, almost exactly as many as the Asian countries here."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, the Asian countries passed Europe's total, and they never fell behind again."
+        },
+        {
+          "year": 1975,
+          "text": "Indonesia passed Spain in 1975, Ukraine in 1979 and Italy in 1983."
+        },
+        {
+          "year": 1977,
+          "text": "Pakistan joined the top twelve in 1977."
+        },
+        {
+          "year": 1986,
+          "text": "Indonesia passed the United Kingdom in 1986, and Germany in 1993."
+        },
+        {
+          "year": 1988,
+          "text": "South Korea joined in 1988. From then on, at least half of the twelve were Asian."
+        },
+        {
+          "year": 1997,
+          "text": "Pakistan passed France in 1997 and the United Kingdom in 1998."
+        },
+        {
+          "year": 2002,
+          "text": "Bangladesh joined the top twelve in 2002."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Japan passed Russia for third place, and Indonesia passed Russia the next year."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Pakistan passed Germany, and the Philippines joined in tenth place, passing Bangladesh and Italy."
+        },
+        {
+          "year": 2014,
+          "text": "The Philippines passed France in 2014 and the United Kingdom in 2015."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, South Korea took Italy's place. Since then, eight of the twelve have been Asian."
+        },
+        {
+          "year": 2022,
+          "text": "Thailand took South Korea's place in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "Bangladesh passed France in 2023, and the United Kingdom in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China alone has about nine hundred and thirty million city dwellers, about two thirds more than all thirty three European countries together."
+        },
+        {
+          "year": null,
+          "text": "The Asian countries here have about four times as many city dwellers as the European ones. Russia, fifth, has the most in Europe."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Asia: Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BLR",
+        "CHE",
+        "CHN",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRK",
+        "PRT",
+        "ROU",
+        "RUS",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Turkey and Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, ageing: the share of people aged sixty five and over. In 1960, Austria led at about twelve percent, and all of the top twelve were European."
+        },
+        {
+          "year": 1961,
+          "text": "Weighted by population, about nine percent of people in the European countries here were sixty five or older, and less than four percent in the Asian ones."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Sweden passed Austria for first place. It led for twenty five years."
+        },
+        {
+          "year": 1981,
+          "text": "Italy joined the top twelve in 1981."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Italy passed Austria, Belgium and Germany on its way up the chart."
+        },
+        {
+          "year": 1992,
+          "text": "Portugal joined in 1992, and Bulgaria in 1993."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Japan joined the top twelve in sixth place, passing six European countries in one year."
+        },
+        {
+          "year": 1998,
+          "text": "Italy took first place from Sweden in 1998."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Japan passed Italy for first place, at about nineteen percent. It has led every year since."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, more than a fifth of Japan's people were sixty five or older, and Germany, second, was not far behind."
+        },
+        {
+          "year": 2011,
+          "text": "Italy passed Germany in 2011."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Japan's share was almost twenty nine percent, about five and a half points above Italy's. Portugal was third."
+        },
+        {
+          "year": 2023,
+          "text": "Hong Kong joined the top twelve in 2023, only the second Asian place to do so in this race."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan leads at about thirty percent. Hong Kong has climbed to seventh, at about twenty four percent, from thirteenth in 2022."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the European share is now about twenty one percent and the Asian one almost eleven. Both are more than twice what they were in 1960."
+        },
+        {
+          "year": null,
+          "text": "Asian countries now lead all four races: China in emissions since 1991, in exports since 2009 and in cities every year since 1960, and Japan in ageing since 2003."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Europe vs Asia: CO2 Emissions, Exports, City Populations and Ageing, 1960 to 2025",
+    "description": "European and Asian countries in the same race: the biggest CO2 emitters and exporters since 1970, and the biggest city populations and oldest populations since 1960, and when Asia took the lead in each.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), urban population from UN estimates (SP.URB.TOTL) and the share of people aged 65 and over, from UN estimates (SP.POP.65UP.TO.ZS). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland (Turkey not included). Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Emissions of former Soviet states before 1992 are for today's territory; no emissions data for Serbia. Exports are not adjusted for inflation; there is no Soviet Union series, and Russia's figures before 1994 are left out because they swing with the ruble. Each country defines urban in its own way. Regional shares of older people are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe vs Asia",
+      "CO2 emissions by country",
+      "biggest CO2 emitters",
+      "biggest exporters",
+      "China vs Germany exports",
+      "urban population",
+      "oldest populations",
+      "aging population Japan",
+      "bar chart race",
+      "Europe vs Asia economy"
+    ]
+  }
+}

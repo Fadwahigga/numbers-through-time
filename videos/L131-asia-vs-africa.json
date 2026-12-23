@@ -1,0 +1,505 @@
+{
+  "slug": "L131-asia-vs-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-06-23T14:00:00Z",
+  "segments": [
+    {
+      "title": "Asia vs Africa: Biggest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BWA",
+        "CAF",
+        "CHN",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MNG",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "PHL",
+        "PRK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UZB",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Nigeria revised up from 2019. Middle East not included",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Asia against Africa in one race: their economies, their people and how long they live. First, the economies. In 2000, Japan's was about five trillion dollars, about four times China's."
+        },
+        {
+          "year": 2001,
+          "text": "South Africa, seventh, and Egypt, ninth, were the only African economies in the top twelve, at about one hundred and fifty and one hundred billion dollars."
+        },
+        {
+          "year": 2002,
+          "text": "Nigeria joined the top twelve in 2002, at about ninety five billion dollars. By 2008, its economy had grown more than three and a half times in dollars."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, South Africa passed Indonesia for fifth place, the highest any African economy reached in this race. Indonesia took the place back the next year."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Nigeria passed South Africa to become the biggest African economy here, and India passed South Korea for third place."
+        },
+        {
+          "year": null,
+          "text": "That year, the African economies on this chart added up to about one point nine trillion dollars, more than an eighth of the Asian ones, their biggest share in this race."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China passed Japan. From 2009 to 2016, three of the top twelve were African: Nigeria, South Africa and Egypt."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, the Philippines joined the top twelve, and Thailand passed South Africa."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Nigeria's economy shrank by more than a quarter in dollars in two years."
+        },
+        {
+          "year": 2017,
+          "text": "Egypt floated its currency in late 2016. In 2017, its economy fell by about a quarter in dollars, and it left the top twelve."
+        },
+        {
+          "year": 2019,
+          "text": "Nigeria's figure jumps in 2019, the year its revised official statistics begin."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Bangladesh joined the top twelve in ninth place. Its economy had grown about seven times in dollars since 2000."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Singapore, a single city, passed South Africa, Egypt, Bangladesh and the Philippines in one year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Nigeria was sixth, at about six hundred and fifty billion dollars, and Vietnam joined the top twelve."
+        },
+        {
+          "year": 2023,
+          "text": "Then the naira lost much of its value. In dollars, Nigeria's economy fell by about a quarter in 2023 and almost halved in 2024."
+        },
+        {
+          "year": 2024,
+          "text": "Egypt's economy also shrank in dollars. In 2024, South Africa, twelfth, was the only African economy left in the top twelve."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's economy is about nineteen and a half trillion dollars, about six times all the African economies on this chart put together."
+        },
+        {
+          "year": null,
+          "text": "Vietnam, about thirty one billion dollars in 2000, is now eighth, at more than half a trillion. Eleven of the top twelve are Asian."
+        }
+      ]
+    },
+    {
+      "title": "Asia vs Africa: Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BWA",
+        "CAF",
+        "CHN",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MNG",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "PHL",
+        "PRK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UZB",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, China had about six hundred and seventy million, and India about four hundred and forty million. Nigeria, seventh, was Africa's most populous, at about forty five million."
+        },
+        {
+          "year": 1961,
+          "text": "Nigeria and Egypt were the only African countries in the top twelve. All fifty three African countries together had about two hundred and eighty million people, less than half of China."
+        },
+        {
+          "year": 1963,
+          "text": "In 1963, Indonesia passed Japan for third place."
+        },
+        {
+          "year": 1980,
+          "text": "From 1960 to 1990, Japan's population grew by about a third, while Pakistan's and Bangladesh's more than doubled."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Ethiopia joined the top twelve, the third African country, with Nigeria and Egypt."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Nigeria had about ninety seven million people, more than twice as many as in 1960."
+        },
+        {
+          "year": 1993,
+          "text": "Pakistan passed Japan in 1993, and Bangladesh did in 1997."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Nigeria passed Japan too, and in 2005 it passed Bangladesh for fifth place."
+        },
+        {
+          "year": 2008,
+          "text": "Ethiopia passed Vietnam in 2008 and Egypt in 2009."
+        },
+        {
+          "year": 2010,
+          "text": "Japan's population peaked in 2010, at about one hundred and twenty eight million. It has shrunk to about one hundred and twenty three million since."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, DR Congo joined the top twelve. Since then, four of the twelve have been African."
+        },
+        {
+          "year": 2017,
+          "text": "Ethiopia passed the Philippines in 2017. In 1960, it had fewer people than both the Philippines and Vietnam."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, by the World Bank's count, India passed China for first place."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Ethiopia passed Japan, and all fifty three African countries together passed both China and India, at about one point four four billion people."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt passed the Philippines."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people and China about one point four one. China's population has shrunk every year since 2022."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Asian countries on this chart have grown about two and three quarter times, to about four point three billion. The African ones have grown about five and a half times, to about one point five billion."
+        },
+        {
+          "year": null,
+          "text": "Nigeria, at about two hundred and thirty eight million, is now fifth, ahead of Bangladesh and Japan."
+        }
+      ]
+    },
+    {
+      "title": "Asia vs Africa: Longest Lives, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BWA",
+        "CAF",
+        "CHN",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KHM",
+        "KOR",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MNG",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "PHL",
+        "PRK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UZB",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). All countries, including small island nations. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, how long people live. In 1960, Japan led at about sixty eight years, ahead of Hong Kong and Singapore, both near sixty six."
+        },
+        {
+          "year": 1961,
+          "text": "Seychelles and Mauritius, two small island nations, were the only African countries in the top twelve."
+        },
+        {
+          "year": 1963,
+          "text": "Weighted by population, the Asian countries on this chart averaged about forty three years in 1960, and the African ones about forty two."
+        },
+        {
+          "year": 1967,
+          "text": "South Korea joined the top twelve in 1967, at about sixty one years, and has stayed in it every year since."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, Libya joined, the first African country in the top twelve that is not an island."
+        },
+        {
+          "year": 1977,
+          "text": "China joined in 1977, at about sixty two years. In 1960, during a famine, its life expectancy had been about thirty three."
+        },
+        {
+          "year": 1984,
+          "text": "Tunisia joined in 1984. For the rest of the decade, four of the top twelve were African."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, the Asian average, weighted by population, was about sixty four years, and the African one about fifty three."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Hong Kong passed Japan for first place. The two traded the lead several times after that."
+        },
+        {
+          "year": 2002,
+          "text": "Algeria joined the top twelve in 2002. In 1960, its life expectancy had been about forty one years."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, the gap between the two averages had grown to about twelve years: about seventy one in Asia and fifty nine in Africa."
+        },
+        {
+          "year": 2016,
+          "text": "Cabo Verde, another island nation, joined the top twelve in 2016."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, from 2019 to 2021, the Asian average fell by about one and a half years, and the African one by more than half a year."
+        },
+        {
+          "year": 2023,
+          "text": "Hong Kong took first place back from Japan in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Hong Kong leads at about eighty five years. Four of the top twelve are African: Tunisia, Algeria, Seychelles and Cabo Verde, all around seventy six."
+        },
+        {
+          "year": null,
+          "text": "China gained the most here since 1960, about forty five years. The Asian average is now about seventy four and a half, the African one about sixty four."
+        },
+        {
+          "year": null,
+          "text": "In all three races, Asian countries hold most of the top places, while Africa's share of the people on these charts rose from about fifteen percent to more than a quarter."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Asia vs Africa: Biggest Economies, Populations and Longest Lives, 1960 to 2025",
+    "description": "Asian and African countries in the same race: who has the biggest economies since 2000, the most people since 1960, and the longest lives since 1960, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 2000 because earlier figures for Nigeria and others swing with official exchange rates, and Nigeria's figures were revised up from 2019. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Asia vs Africa",
+      "Asia vs Africa economy",
+      "biggest economies",
+      "most populated countries",
+      "life expectancy by country",
+      "Nigeria economy",
+      "China vs India population",
+      "Africa population growth",
+      "bar chart race",
+      "GDP by country"
+    ]
+  }
+}
