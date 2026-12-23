@@ -1,0 +1,64 @@
+{
+  "slug": "208-renew-world",
+  "format": "short",
+  "title": "Most Renewable Energy in the World, 1990 to 2021",
+  "subtitle": "Share of energy used that is renewable",
+  "indicator": "EG.FEC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (EG.FEC.RNEW.ZS). Includes wood and charcoal. Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among countries with over twenty million people, Ethiopia had the highest renewable share, about ninety six percent."
+    },
+    {
+      "year": null,
+      "text": "This counts wood and charcoal used for cooking, so countries that use little modern energy often rank highest."
+    },
+    {
+      "year": 1993,
+      "text": "In 1994, Uganda passed twenty million people and joined at the top, level with DR Congo and Ethiopia."
+    },
+    {
+      "year": 1995,
+      "text": "Vietnam, seventh in 1990 at about seventy six percent, was down to about twenty four by 2021."
+    },
+    {
+      "year": 2014,
+      "text": "DR Congo has been at or near the top since 1995, and well ahead since 2015."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, DR Congo is at about ninety six percent, ahead of Uganda and Ethiopia, both about ninety one."
+    },
+    {
+      "year": null,
+      "text": "Nine of the top ten are in Africa. The tenth is Nepal."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-14T17:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Energy in the World, 1990 to 2021 #shorts",
+    "description": "Which large countries get the largest share of their energy from renewable sources? From 1990 to 2021, the top of the list is mostly in Africa, where wood and charcoal are used for cooking.\n\nData: World Bank, renewable energy consumption (% of total final energy consumption) (EG.FEC.RNEW.ZS). The share counts traditional biomass, such as wood and charcoal used for cooking, so countries that use little modern energy often have the highest shares, while countries with large hydro, geothermal or wind power also rank high. Ends in 2021, the latest year with data for most countries. Countries with more than 20 million people only, so countries join when they pass that size (Uganda in 1994).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable energy",
+      "renewable energy share",
+      "energy data",
+      "biomass",
+      "DR Congo",
+      "Ethiopia",
+      "Uganda",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

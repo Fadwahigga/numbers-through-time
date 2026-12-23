@@ -1,0 +1,98 @@
+{
+  "slug": "232-health-europe",
+  "format": "short",
+  "title": "Most Spent on Health in Europe, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among European countries with over one million people, Switzerland spent the most on health, about three thousand five hundred dollars per person."
+    },
+    {
+      "year": null,
+      "text": "Norway was second, then Denmark and Germany."
+    },
+    {
+      "year": 2001,
+      "text": "Ireland joined the top ten in 2002, and kept climbing."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, Norway took first place, and the two traded the lead until 2013."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, every country here fell in dollars, as European currencies lost value against it."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Switzerland leads at about eleven thousand eight hundred dollars per person, about forty percent more than Norway. Ireland is third."
+    },
+    {
+      "year": null,
+      "text": "That is more than three times what Switzerland spent in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-20T17:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in Europe, 2000 to 2023 #shorts",
+    "description": "Health spending per person in Europe from 2000 to 2023: Switzerland and Norway trade first place until 2013, and Switzerland leads since.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. Countries with more than 1 million people, so Luxembourg and Iceland are not shown. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Europe healthcare",
+      "Switzerland",
+      "Norway",
+      "Ireland",
+      "health expenditure per capita",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

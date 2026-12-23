@@ -1,0 +1,64 @@
+{
+  "slug": "260-renew-latam",
+  "format": "short",
+  "title": "Most Renewable Energy in Latin America, 1990 to 2021",
+  "subtitle": "Share of energy used that is renewable",
+  "indicator": "EG.FEC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (EG.FEC.RNEW.ZS). Includes wood and charcoal. Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among Latin American and Caribbean countries with over a million people, Haiti had the highest renewable share, about eighty seven percent."
+    },
+    {
+      "year": null,
+      "text": "This counts wood and charcoal used for cooking, so countries that use little modern energy often rank highest."
+    },
+    {
+      "year": null,
+      "text": "Paraguay and Guatemala were next."
+    },
+    {
+      "year": 2004,
+      "text": "Uruguay climbed from about thirty nine percent in 2000 to about sixty in 2015."
+    },
+    {
+      "year": 2016,
+      "text": "Brazil stayed between about forty one and fifty percent the whole time."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Haiti is still first, at about seventy seven percent, ahead of Guatemala and Paraguay."
+    },
+    {
+      "year": null,
+      "text": "Uruguay rose from ninth place in 1990 to fourth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-27T17:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Energy in Latin America, 1990 to 2021 #shorts",
+    "description": "The share of energy from renewable sources in Latin America and the Caribbean from 1990 to 2021, for countries with more than 1 million people: Haiti leads every year, and Uruguay climbs from ninth to fourth.\n\nData: World Bank, renewable energy consumption (% of total final energy consumption) (EG.FEC.RNEW.ZS). The share counts traditional biomass, such as wood and charcoal used for cooking, so countries that use little modern energy often have the highest shares, while countries with large hydro, geothermal or wind power also rank high. Ends in 2021, the latest year with data for most countries. Countries of the World Bank's Latin America and Caribbean region with more than 1 million people.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable energy",
+      "Latin America energy",
+      "Haiti",
+      "Uruguay",
+      "Paraguay",
+      "Brazil",
+      "renewable energy share",
+      "bar chart race"
+    ]
+  }
+}

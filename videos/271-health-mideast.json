@@ -1,0 +1,79 @@
+{
+  "slug": "271-health-mideast",
+  "format": "short",
+  "title": "Most Spent on Health in the Middle East, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Israel spent the most on health in the Middle East, about one thousand five hundred dollars per person."
+    },
+    {
+      "year": null,
+      "text": "That was about twice as much as the UAE, in second place."
+    },
+    {
+      "year": 2002,
+      "text": "From 2003, Qatar and the UAE traded second place, and the UAE has held it since 2020."
+    },
+    {
+      "year": 2017,
+      "text": "In 2018, Iran's currency lost much of its value, and in dollars its spending fell by almost half."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, during Lebanon's financial crisis, its spending in dollars fell by more than half."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Israel leads at about three thousand nine hundred dollars per person, ahead of the UAE and Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "That is more than two and a half times its figure in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-02T13:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in the Middle East, 2000 to 2023 #shorts",
+    "description": "Health spending per person in the Middle East from 2000 to 2023: Israel leads every year, Qatar and the UAE trade second place, and currency falls cut Iran's and Lebanon's figures in dollars.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. No data for Iraq before 2003. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Middle East",
+      "Israel",
+      "UAE",
+      "Qatar",
+      "Saudi Arabia",
+      "health expenditure per capita",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "234-renew-africa",
+  "format": "short",
+  "title": "Most Renewable Energy in Africa, 1990 to 2021",
+  "subtitle": "Share of energy used that is renewable",
+  "indicator": "EG.FEC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (EG.FEC.RNEW.ZS). Includes wood and charcoal. Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among African countries with over one million people, Uganda and Ethiopia had the highest renewable shares, both over ninety six percent."
+    },
+    {
+      "year": null,
+      "text": "This counts wood and charcoal used for cooking, so countries that use little modern energy often rank highest."
+    },
+    {
+      "year": 1995,
+      "text": "In 1996, Somalia joined the top ten, at about ninety one percent, and kept rising."
+    },
+    {
+      "year": 1999,
+      "text": "By 2000, DR Congo was clearly first, at about ninety eight percent."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, DR Congo is first, at about ninety six percent, with Somalia second, at about ninety five."
+    },
+    {
+      "year": null,
+      "text": "The whole top ten is between about eighty three and ninety six percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-21T09:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Energy in Africa, 1990 to 2021 #shorts",
+    "description": "The share of energy from renewable sources in Africa from 1990 to 2021, for countries with more than 1 million people: DR Congo leads for most of the period, with shares above ninety percent.\n\nData: World Bank, renewable energy consumption (% of total final energy consumption) (EG.FEC.RNEW.ZS). The share counts traditional biomass, such as wood and charcoal used for cooking, so countries that use little modern energy often have the highest shares, while countries with large hydro, geothermal or wind power also rank high. Ends in 2021, the latest year with data for most countries. Countries with more than 1 million people. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable energy",
+      "Africa energy",
+      "DR Congo",
+      "Somalia",
+      "Uganda",
+      "Ethiopia",
+      "biomass",
+      "bar chart race"
+    ]
+  }
+}

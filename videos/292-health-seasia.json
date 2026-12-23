@@ -1,0 +1,75 @@
+{
+  "slug": "292-health-seasia",
+  "format": "short",
+  "title": "Most Spent on Health in Southeast Asia, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. Timor-Leste from 2003",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Singapore spent the most on health in Southeast Asia, about eight hundred dollars per person."
+    },
+    {
+      "year": null,
+      "text": "Brunei was second, at about five hundred and twenty."
+    },
+    {
+      "year": 2008,
+      "text": "Indonesia, the most populous country here, rose from about fifteen dollars per person in 2000 to about one hundred and thirty by 2023."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the first year of the pandemic, Singapore's spending rose by about a fifth."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Vietnam passed the Philippines for fifth place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Singapore spends about three thousand nine hundred dollars per person, more than five times as much as Brunei."
+    },
+    {
+      "year": null,
+      "text": "That is almost five times what Singapore spent in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-07T17:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in Southeast Asia, 2000 to 2023 #shorts",
+    "description": "Health spending per person in Southeast Asia from 2000 to 2023: Singapore leads every year, far ahead of Brunei and Malaysia.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. No data for Timor-Leste before 2003. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Brunei",
+      "Vietnam",
+      "health expenditure per capita",
+      "bar chart race"
+    ]
+  }
+}

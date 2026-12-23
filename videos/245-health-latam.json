@@ -1,0 +1,71 @@
+{
+  "slug": "245-health-latam",
+  "format": "short",
+  "title": "Most Spent on Health in Latin America, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "exclude": [
+    "CUB"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. Over 1 million people. Cuba left out (official exchange rate)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among Latin American and Caribbean countries with over a million people, Argentina and Uruguay spent the most on health."
+    },
+    {
+      "year": null,
+      "text": "Both spent about seven hundred dollars per person."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, both currencies fell sharply. In dollars, Argentina's spending fell by two thirds, and Uruguay's by over a third."
+    },
+    {
+      "year": 2002,
+      "text": "Mexico led in 2003 and 2004, then Trinidad and Tobago until 2007."
+    },
+    {
+      "year": 2007,
+      "text": "Uruguay took first place in 2008, and has led in most years since."
+    },
+    {
+      "year": 2016,
+      "text": "Panama, which uses the US dollar, rose almost every year, to second place in 2020."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Uruguay leads at almost two thousand one hundred dollars per person, ahead of Chile and Panama."
+    },
+    {
+      "year": null,
+      "text": "That is about three times what Uruguay spent in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-23T21:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in Latin America, 2000 to 2023 #shorts",
+    "description": "Health spending per person in Latin America and the Caribbean from 2000 to 2023: Argentina and Uruguay start on top, lose ground when their currencies fall in 2002, and Uruguay leads in most years from 2008.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. Countries of the World Bank's Latin America and Caribbean region with more than 1 million people. Cuba is left out because its dollar figures use the official exchange rate. Argentina's figures in some years use official exchange rates far from the market rate.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Latin America",
+      "Uruguay",
+      "Chile",
+      "Panama",
+      "Argentina",
+      "health expenditure per capita",
+      "bar chart race"
+    ]
+  }
+}

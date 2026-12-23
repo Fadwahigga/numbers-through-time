@@ -1,0 +1,63 @@
+{
+  "slug": "206-health-world",
+  "format": "short",
+  "title": "Most Spent on Health in the World, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among countries with over twenty million people, the United States spent the most on health, about four thousand five hundred dollars per person."
+    },
+    {
+      "year": null,
+      "text": "Japan was second, then Germany and France."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Argentina's peso collapsed, and in dollars its spending fell by two thirds."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, Australia passed twenty million people and joined in sixth place. It has been second since 2011."
+    },
+    {
+      "year": 2012,
+      "text": "In dollars, Japan fell from fourth in 2012 to sixth in 2013, as the yen weakened."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the United States spent about thirteen thousand five hundred dollars per person, almost twice as much as Australia, in second place."
+    },
+    {
+      "year": null,
+      "text": "That is almost three times its spending in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-14T09:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in the World, 2000 to 2023 #shorts",
+    "description": "Which large countries spend the most on health per person? From 2000 to 2023, the United States leads every year, and by 2023 spends almost twice as much as Australia, in second place.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. Countries with more than 20 million people only, so Australia joins in 2005.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure per capita",
+      "healthcare costs",
+      "United States healthcare",
+      "Australia",
+      "Japan",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "258-health-africa",
+  "format": "short",
+  "title": "Most Spent on Health in Africa, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among African countries with over one million people, Libya spent the most on health, about two hundred and fifty dollars per person."
+    },
+    {
+      "year": null,
+      "text": "South Africa, Namibia and Botswana were close behind, all above two hundred."
+    },
+    {
+      "year": 2002,
+      "text": "South Africa led in 2003, Namibia from 2004 to 2008, then South Africa again until 2012."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Mauritius took first place, and it has held it every year since."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Libya's currency was devalued, and in dollars its spending fell by more than a third."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Mauritius spends about six hundred and fifteen dollars per person, ahead of South Africa and Botswana."
+    },
+    {
+      "year": null,
+      "text": "That is more than five times what it spent in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-27T09:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in Africa, 2000 to 2023 #shorts",
+    "description": "Health spending per person in Africa from 2000 to 2023, for countries with more than 1 million people: Libya, South Africa and Namibia take turns in first place, and Mauritius leads from 2014.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. Countries with more than 1 million people, so Seychelles and Cabo Verde are not shown. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Africa healthcare",
+      "Mauritius",
+      "South Africa",
+      "Botswana",
+      "Namibia",
+      "health expenditure per capita",
+      "bar chart race"
+    ]
+  }
+}

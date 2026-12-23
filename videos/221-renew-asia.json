@@ -1,0 +1,82 @@
+{
+  "slug": "221-renew-asia",
+  "format": "short",
+  "title": "Most Renewable Energy in Asia, 1990 to 2021",
+  "subtitle": "Share of energy used that is renewable",
+  "indicator": "EG.FEC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EG.FEC.RNEW.ZS). Includes wood and charcoal. Cambodia from 1995",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Nepal got the largest share of its energy from renewable sources in Asia, about ninety five percent."
+    },
+    {
+      "year": null,
+      "text": "This counts wood and charcoal used for cooking, so countries that use little modern energy often rank highest."
+    },
+    {
+      "year": 1994,
+      "text": "Cambodia's data starts in 1995, in fourth place, at over eighty percent."
+    },
+    {
+      "year": 2005,
+      "text": "Vietnam fell from fifth place in 1990, at about seventy six percent, to tenth in 2021, at about twenty four."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Nepal is still first, at about seventy four percent, with Myanmar second, at about sixty three."
+    },
+    {
+      "year": null,
+      "text": "Every country in this top ten has a lower share than when its data begins."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-17T21:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Energy in Asia, 1990 to 2021 #shorts",
+    "description": "The share of energy from renewable sources across Asia from 1990 to 2021: Nepal leads every year, and the shares fall almost everywhere as modern energy use grows.\n\nData: World Bank, renewable energy consumption (% of total final energy consumption) (EG.FEC.RNEW.ZS). The share counts traditional biomass, such as wood and charcoal used for cooking, so countries that use little modern energy often have the highest shares, while countries with large hydro, geothermal or wind power also rank high. Ends in 2021, the latest year with data for most countries. No data for Cambodia before 1995. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable energy",
+      "Asia energy",
+      "Nepal",
+      "Myanmar",
+      "Vietnam",
+      "biomass",
+      "renewable energy share",
+      "bar chart race"
+    ]
+  }
+}

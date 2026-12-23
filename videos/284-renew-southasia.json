@@ -1,0 +1,72 @@
+{
+  "slug": "284-renew-southasia",
+  "format": "short",
+  "title": "Most Renewable Energy in South Asia, 1990 to 2021",
+  "subtitle": "Share of energy used that is renewable",
+  "indicator": "EG.FEC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (EG.FEC.RNEW.ZS). Includes wood and charcoal",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Bhutan and Nepal got almost all their energy from renewable sources, about ninety six and ninety five percent."
+    },
+    {
+      "year": null,
+      "text": "This counts wood and charcoal used for cooking, so countries that use little modern energy often rank highest."
+    },
+    {
+      "year": 2001,
+      "text": "The two took turns in first place, and Nepal led from 2008 to 2015."
+    },
+    {
+      "year": 2005,
+      "text": "Bangladesh fell the furthest, from about seventy two percent in 1990 to about twenty five in 2021."
+    },
+    {
+      "year": 2015,
+      "text": "Bhutan took first place back in 2016, and still holds it."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Bhutan is at about eighty two percent, and Nepal about seventy four. The Maldives is last, at about one percent."
+    },
+    {
+      "year": null,
+      "text": "Every country here has a lower share than in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-05T17:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Energy in South Asia, 1990 to 2021 #shorts",
+    "description": "The share of energy from renewable sources in South Asia from 1990 to 2021: Bhutan and Nepal trade first place, and every country's share falls.\n\nData: World Bank, renewable energy consumption (% of total final energy consumption) (EG.FEC.RNEW.ZS). The share counts traditional biomass, such as wood and charcoal used for cooking, so countries that use little modern energy often have the highest shares, while countries with large hydro, geothermal or wind power also rank high. Ends in 2021, the latest year with data for most countries. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable energy",
+      "South Asia",
+      "Bhutan",
+      "Nepal",
+      "Bangladesh",
+      "India energy",
+      "renewable energy share",
+      "bar chart race"
+    ]
+  }
+}

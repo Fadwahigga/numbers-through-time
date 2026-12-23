@@ -1,0 +1,86 @@
+{
+  "slug": "219-health-asia",
+  "format": "short",
+  "title": "Most Spent on Health in Asia, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year. No data for Hong Kong and North Korea",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Japan spent the most on health in Asia, about two thousand seven hundred and fifty dollars per person."
+    },
+    {
+      "year": null,
+      "text": "Singapore was next, at about eight hundred. China spent about forty three."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, South Korea passed Singapore, but Singapore took second place back in 2008."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, China passed Malaysia and Kazakhstan for fourth place, and it has stayed fourth since."
+    },
+    {
+      "year": 2021,
+      "text": "In dollars, Japan's spending fell by a quarter from 2021 to 2023, as the yen weakened."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Singapore passed Japan for first place, at about three thousand nine hundred dollars per person."
+    },
+    {
+      "year": null,
+      "text": "China's figure is almost eighteen times what it was in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-17T13:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in Asia, 2000 to 2023 #shorts",
+    "description": "Health spending per person across Asia from 2000 to 2023: Japan leads for twenty three years, until Singapore passes it in 2023, while China climbs to fourth.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. No data for Hong Kong and North Korea. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Asia healthcare",
+      "Japan",
+      "Singapore",
+      "South Korea",
+      "China healthcare",
+      "health expenditure per capita",
+      "bar chart race"
+    ]
+  }
+}

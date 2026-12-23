@@ -1,0 +1,75 @@
+{
+  "slug": "273-renew-seasia",
+  "format": "short",
+  "title": "Most Renewable Energy in Southeast Asia, 1990 to 2021",
+  "subtitle": "Share of energy used that is renewable",
+  "indicator": "EG.FEC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (EG.FEC.RNEW.ZS). Includes wood and charcoal. Cambodia from 1995, Timor-Leste from 2002",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Myanmar got the largest share of its energy from renewable sources in Southeast Asia, about ninety one percent, with Laos close behind."
+    },
+    {
+      "year": null,
+      "text": "This counts wood and charcoal used for cooking, so countries that use little modern energy often rank highest."
+    },
+    {
+      "year": 1994,
+      "text": "Cambodia's data starts in 1995. For ten years, Myanmar, Laos and Cambodia were close together at the top."
+    },
+    {
+      "year": 2005,
+      "text": "From 2006, Myanmar was clearly first."
+    },
+    {
+      "year": 2010,
+      "text": "Vietnam fell from about seventy six percent in 1990 to about twenty four in 2021."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Myanmar is at about sixty three percent, ahead of Cambodia and Laos, both about fifty two."
+    },
+    {
+      "year": null,
+      "text": "Every country here has a lower share than when its data begins, except Singapore, at about one percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-02T21:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Energy in Southeast Asia, 1990 to 2021 #shorts",
+    "description": "The share of energy from renewable sources in Southeast Asia from 1990 to 2021: Myanmar, Laos and Cambodia at the top, and shares falling almost everywhere.\n\nData: World Bank, renewable energy consumption (% of total final energy consumption) (EG.FEC.RNEW.ZS). The share counts traditional biomass, such as wood and charcoal used for cooking, so countries that use little modern energy often have the highest shares, while countries with large hydro, geothermal or wind power also rank high. Ends in 2021, the latest year with data for most countries. No data for Cambodia before 1995 or Timor-Leste before 2002. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable energy",
+      "Southeast Asia",
+      "ASEAN",
+      "Myanmar",
+      "Cambodia",
+      "Laos",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}

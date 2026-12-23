@@ -1,0 +1,70 @@
+{
+  "slug": "282-health-gulf",
+  "format": "short",
+  "title": "Most Spent on Health in the Gulf, 2000 to 2023",
+  "subtitle": "Health spending per person, per year",
+  "indicator": "SH.XPD.CHEX.PC.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.PC.CD). US dollars of each year",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, the UAE spent the most on health in the Gulf, about seven hundred dollars per person."
+    },
+    {
+      "year": null,
+      "text": "Qatar was second. Oman spent the least, about two hundred and sixty."
+    },
+    {
+      "year": 2002,
+      "text": "Qatar took first place in 2003. The UAE took it back in 2008, and Qatar again in 2012."
+    },
+    {
+      "year": 2014,
+      "text": "Qatar peaked in 2015, at about two thousand four hundred dollars, then fell back."
+    },
+    {
+      "year": 2019,
+      "text": "The UAE took first place again in 2020, and in 2022 Saudi Arabia moved up to second."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the UAE leads at about two thousand four hundred dollars per person, ahead of Saudi Arabia and Qatar."
+    },
+    {
+      "year": null,
+      "text": "That is more than three times what it spent in 2000, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-05T09:00:00Z",
+  "youtube": {
+    "title": "Most Spent on Health in the Gulf, 2000 to 2023 #shorts",
+    "description": "Health spending per person in the six Gulf states from 2000 to 2023: the UAE and Qatar trade first place, and Saudi Arabia moves up to second in 2022.\n\nData: World Bank, current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD). Spending from all sources, public and private, in US dollars of each year, not adjusted for inflation, so currency moves change the figures. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "Gulf states",
+      "UAE",
+      "Qatar",
+      "Saudi Arabia",
+      "Kuwait",
+      "health expenditure per capita",
+      "bar chart race"
+    ]
+  }
+}
