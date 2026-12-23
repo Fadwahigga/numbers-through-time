@@ -1,0 +1,307 @@
+{
+  "slug": "L087-world-1990-2010",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The World's Biggest Economies, 1990 to 2010",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2010,
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Russia's figures start in 1988",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the world from 1990 to 2010, in four races: the biggest economies, the most people, the biggest exporters and the biggest military budgets."
+        },
+        {
+          "year": 1991,
+          "text": "In 1990, the United States was at about six trillion dollars, and Japan at about three point three trillion. China was eleventh, smaller than Spain."
+        },
+        {
+          "year": 1992,
+          "text": "Russia was ninth in 1992. Then its economy in dollars shrank, and by 1994 it had left the top twelve."
+        },
+        {
+          "year": 1993,
+          "text": "Mexico jumped to eighth in 1993. After the peso crisis of 1995, it fell to fourteenth."
+        },
+        {
+          "year": 1994,
+          "text": "In 1995, with a very strong yen, Japan's economy reached about five point six trillion dollars. In dollars, it did not reach that size again until 2010."
+        },
+        {
+          "year": 1996,
+          "text": "Brazil was seventh in 1995. After its currency was devalued in 1999, it fell to eleventh."
+        },
+        {
+          "year": 1997,
+          "text": "In the Asian financial crisis, South Korea's economy in dollars fell by about a third in 1998, and it dropped out of the top twelve for a year."
+        },
+        {
+          "year": 1999,
+          "text": "China kept growing through it all. Its economy passed one trillion dollars in 1998, two trillion in 2005, and four trillion in 2008."
+        },
+        {
+          "year": 2003,
+          "text": "With high oil prices, Russia's economy in dollars grew more than six times from 2000 to 2008, back to ninth place."
+        },
+        {
+          "year": 2006,
+          "text": "In 2007, China passed Germany for third place."
+        },
+        {
+          "year": 2008,
+          "text": "Then came the financial crisis. In 2009, America's economy in dollars shrank, for the only time since 1960 in this data."
+        },
+        {
+          "year": 2009,
+          "text": "Russia's fell by about a quarter that year, and it dropped to twelfth."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Brazil passed Italy for seventh, and India passed Canada and Spain for ninth. India's economy had grown about five times in dollars since 1990."
+        },
+        {
+          "year": null,
+          "text": "And China passed Japan for second, at about six point two trillion dollars, seventeen times its size in 1990."
+        },
+        {
+          "year": null,
+          "text": "The United States was at about fifteen trillion. The next eleven economies together were about twice its size."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries, 1990 to 2010",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2010,
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Now people. In 1990, the world had about five point three billion. China had about one point one four billion, and India about eight hundred and sixty five million."
+        },
+        {
+          "year": 1991,
+          "text": "Indonesia was fourth, and it stayed fourth through the whole era."
+        },
+        {
+          "year": 1993,
+          "text": "Japan was seventh in 1990. By 2001, Pakistan, Bangladesh and Nigeria had all passed it."
+        },
+        {
+          "year": 1996,
+          "text": "Russia was the only country in the top twelve whose population shrank over this era, by about five million."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Pakistan passed Russia. In 2005, Nigeria and Bangladesh passed it too."
+        },
+        {
+          "year": 2000,
+          "text": "China's growth kept slowing, from about one point four percent a year in 1991 to under half a percent by 2010."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, the Philippines joined the top twelve, and Germany, the last European country in it apart from Russia, dropped out."
+        },
+        {
+          "year": 2005,
+          "text": "From 1990 to 2010, India added about three hundred and eighty million people, almost twice as many as China."
+        },
+        {
+          "year": 2008,
+          "text": "Pakistan grew by more than seventy percent, and in 2009 it moved into fifth place, ahead of Brazil."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, the world had about seven billion people, about one point seven billion more than in 1990."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were in Asia. The United States, still third, had added about sixty million people."
+        },
+        {
+          "year": null,
+          "text": "China's population grew by less than a fifth in these twenty years. Its trade grew far faster."
+        }
+      ]
+    },
+    {
+      "title": "The World's Biggest Exporters, 1990 to 2010",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2010,
+      "drop": [
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Russia from 1994 (earlier figures swing with the ruble)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, trade. In 1990, the United States sold about five hundred and fifty billion dollars of goods and services abroad, ahead of Germany and Japan."
+        },
+        {
+          "year": 1991,
+          "text": "Russia's figures before 1994 swing with the ruble, so they are left out here."
+        },
+        {
+          "year": 1993,
+          "text": "Asian traders rose. Singapore joined the top twelve in 1993, and South Korea in 1995."
+        },
+        {
+          "year": 1995,
+          "text": "Japan's exports stalled. In 2002, they were lower than in 1995."
+        },
+        {
+          "year": 1996,
+          "text": "China joined the top twelve in 1996, with about one hundred and fifty five billion dollars."
+        },
+        {
+          "year": 2001,
+          "text": "After China joined the World Trade Organization at the end of 2001, its exports grew more than five times in seven years."
+        },
+        {
+          "year": 2004,
+          "text": "By 2005, China was third, behind only the United States and Germany."
+        },
+        {
+          "year": 2006,
+          "text": "High oil prices lifted Russia into the top twelve in 2007. By 2008, its exports were about four and a half times those of 2000."
+        },
+        {
+          "year": 2008,
+          "text": "Then world trade collapsed. In 2009, the exports of the countries in this data fell by about a fifth, and Japan's by a quarter."
+        },
+        {
+          "year": 2009,
+          "text": "China's exports fell less than Germany's, and it moved into second place."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, South Korea passed Italy for eighth. And Singapore, with about five million people, edged past Canada, with thirty four million."
+        },
+        {
+          "year": null,
+          "text": "The United States sold about one point nine trillion dollars abroad, and China about one point seven trillion, thirty four times its exports of 1990."
+        },
+        {
+          "year": null,
+          "text": "For Singapore and Hong Kong, exports were worth about twice their whole economies."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Military Budgets, 1990 to 2010",
+      "subtitle": "Military spending, US dollars",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2010,
+      "exclude": [
+        "IRN",
+        "MMR"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), SIPRI. Not adjusted for inflation. Russia from 1993. Iran and Myanmar left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, military budgets. In 1990, the United States spent about three hundred and twenty five billion dollars, more than the next eleven countries in this data combined."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, the year of the Gulf War, Kuwait's spending jumped to about thirteen billion dollars, eighth in the world."
+        },
+        {
+          "year": 1992,
+          "text": "There is no Soviet Union in this data. Russia appears in 1993, at about eight billion dollars."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Japan became second, ahead of Britain, France and Germany."
+        },
+        {
+          "year": 1994,
+          "text": "After the Cold War, budgets shrank. America's fell from about three hundred and twenty five billion dollars in 1992 to about two hundred and eighty eight billion in 1996."
+        },
+        {
+          "year": 1997,
+          "text": "Germany's, in dollars, fell by about a third from 1990 to 2000."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the United States spent about three cents of every dollar of its economy on its military, down from about five and a half cents in 1990."
+        },
+        {
+          "year": 2001,
+          "text": "Then, through the wars in Afghanistan and Iraq, its spending more than doubled in ten years, to about seven hundred and forty billion dollars in 2010."
+        },
+        {
+          "year": 2004,
+          "text": "China's budget grew every year from 1995 to 2010, and in 2008 it passed Britain for second place."
+        },
+        {
+          "year": 2007,
+          "text": "Russia's grew more than six times from 2000 to 2010, and in 2010 it was fourth."
+        },
+        {
+          "year": 2009,
+          "text": "India's more than tripled over the decade, and in 2010 it was seventh. Brazil passed Italy that year, for tenth."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, the United States still spent more than the next eleven countries combined. China, at about one hundred and six billion dollars, spent ten times its budget of 1990."
+        },
+        {
+          "year": null,
+          "text": "Four races, one era: in these twenty years, China's economy grew about seventeen times in dollars, its exports about thirty four times and its military budget about ten times."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-08-19T14:00:00Z",
+  "youtube": {
+    "title": "The World from 1990 to 2010: Economies, People, Trade and Military Budgets",
+    "description": "The world from 1990 to 2010 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest military budgets, with the end of the Cold War, the Asian financial crisis, China's rise after joining the WTO, Russia's oil boom and the 2009 financial crisis.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Military expenditure in current US dollars (MS.MIL.XPND.CD, from SIPRI). Money is not adjusted for inflation, so currency swings show up as rises and falls. There is no Soviet Union data: Russia's exports are shown from 1994 (earlier figures swing with the ruble) and its military spending from 1993. Iran and Myanmar are left out of the military chapter because their official exchange rates were far from market rates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "world 1990 to 2010",
+      "world history in data",
+      "biggest economies 1990s 2000s",
+      "China rise",
+      "world population 2010",
+      "biggest exporters",
+      "China WTO exports",
+      "military spending history",
+      "end of the Cold War",
+      "bar chart race"
+    ]
+  }
+}

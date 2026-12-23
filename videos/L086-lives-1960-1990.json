@@ -1,0 +1,278 @@
+{
+  "slug": "L086-lives-1960-1990",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Longest Lives, 1960 to 1990",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 1990,
+      "min_population": 17500000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 17.5 million people. Russia and Ukraine within today's borders",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the world from 1960 to 1990, in four races: how long people lived, how many lived in cities, how much carbon dioxide countries emitted, and how many people flew."
+        },
+        {
+          "year": 1961,
+          "text": "This chart shows countries with more than seventeen and a half million people. In 1960, Canada and Britain were level at the top, at about seventy one years."
+        },
+        {
+          "year": 1962,
+          "text": "Every country in the top twelve was in Europe or North America, apart from Japan. In 1962, Ukraine climbed to third, ahead of France and the United States."
+        },
+        {
+          "year": 1967,
+          "text": "Japan started ninth, at under sixty eight years. In 1972, it took first place, and it held it for the rest of this era."
+        },
+        {
+          "year": 1974,
+          "text": "In Russia, progress stalled. In 1977, it left the top twelve, and by 1980 its life expectancy was a little lower than in 1960."
+        },
+        {
+          "year": 1977,
+          "text": "That year, Argentina joined the top twelve, the first country from outside Europe, North America and Japan."
+        },
+        {
+          "year": 1979,
+          "text": "Spain kept climbing. In 1980, it was second, at about seventy five years, six more than in 1960."
+        },
+        {
+          "year": 1982,
+          "text": "The United States was fourth in 1960. Through the 1980s, it stayed between sixth and eighth."
+        },
+        {
+          "year": 1985,
+          "text": "In Eastern Europe, the gains were small. From 1960 to 1990, Ukraine gained only about one year, and Poland about three."
+        },
+        {
+          "year": 1988,
+          "text": "South Korea joined the top twelve in 1989, at about seventy one years, seventeen more than in 1960."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, a baby born in Japan could expect to live almost seventy nine years, eleven years more than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Canada was second, at about seventy seven, ahead of Italy, Spain and France."
+        },
+        {
+          "year": null,
+          "text": "Next, where people lived: the race for city dwellers."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Urban Populations, 1960 to 1990",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 1990,
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban. Russia and Ukraine within today's borders",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, China had the most people in cities and towns, about one hundred and thirty two million, just ahead of the United States."
+        },
+        {
+          "year": 1961,
+          "text": "Then, after the Great Leap Forward, millions of Chinese city dwellers were sent back to the countryside. By 1963, China's urban population had fallen by about seventeen million."
+        },
+        {
+          "year": 1964,
+          "text": "Half of the top twelve were in Europe: Russia, Germany, Britain, Italy, France and Ukraine."
+        },
+        {
+          "year": 1966,
+          "text": "Brazil's cities grew faster than any in the top twelve except Indonesia's. In 1960, fewer than half of Brazilians lived in them. By 1990, three in four did."
+        },
+        {
+          "year": 1975,
+          "text": "Mexico's cities grew fast too. Mexico passed Italy in 1975, France in 1977, and Britain in 1980."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, China took first place back from the United States."
+        },
+        {
+          "year": 1978,
+          "text": "After 1978, China's cities grew faster still, from about one hundred and seventy million people to almost three hundred million in 1990."
+        },
+        {
+          "year": 1981,
+          "text": "By 1982, India's cities and towns held more people than America's, and the United States was third."
+        },
+        {
+          "year": 1983,
+          "text": "Indonesia joined the top twelve in 1979. Then it passed Italy in 1983, France in 1985 and Britain in 1986."
+        },
+        {
+          "year": 1986,
+          "text": "Its urban population grew more than four times over this era, the fastest in the top twelve."
+        },
+        {
+          "year": 1988,
+          "text": "Britain barely changed: about forty one million city dwellers in 1960, and about forty five million in 1990."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, China's cities and towns held about three hundred million people, India's about two hundred and twenty million, and America's about one hundred and ninety million."
+        },
+        {
+          "year": null,
+          "text": "In these thirty years, the number of people living in cities and towns, across all countries, more than doubled, to about two and a quarter billion."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest CO2 Emitters, 1970 to 1990",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 1990,
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Starts in 1970. Former Soviet countries within today's borders",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "More cities, more industry, more fuel. This data starts in 1970, when the United States emitted about four point six billion tonnes of carbon dioxide, about three tenths of the total for all countries."
+        },
+        {
+          "year": 1971,
+          "text": "Russia, Ukraine and Kazakhstan are shown within today's borders, even though they were part of the Soviet Union then."
+        },
+        {
+          "year": 1973,
+          "text": "The same twelve countries made up the top twelve in every year of this race. Apart from China, Japan and India, all were in Europe, North America or the Soviet Union."
+        },
+        {
+          "year": 1975,
+          "text": "China passed Germany in 1975, for third place."
+        },
+        {
+          "year": 1976,
+          "text": "In France, after the oil shocks, nuclear power stations replaced much of the oil and coal. Its emissions fell by about three tenths from 1979 to 1987."
+        },
+        {
+          "year": 1979,
+          "text": "After the second oil shock, from 1979 to 1983, American emissions fell by about a tenth."
+        },
+        {
+          "year": 1980,
+          "text": "Britain's fell too, by almost a fifth from 1979 to 1984."
+        },
+        {
+          "year": 1983,
+          "text": "India rose the other way. It passed Italy in 1983, France in 1984, Canada in 1985 and Poland in 1986."
+        },
+        {
+          "year": 1986,
+          "text": "Ukraine's emissions grew by about two thirds over this era, and by 1990 it was sixth."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, China passed Russia for second place, and the two were almost level at the end of the era."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, Japan passed Germany for fourth. Germany's emissions were slightly lower in 1990 than in 1970."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Poland's economy went through a sharp transition. Its emissions fell by about a sixth, and Italy and France passed it."
+        },
+        {
+          "year": null,
+          "text": "That year, the United States emitted about five billion tonnes, about twenty tonnes for every American, and about seven hundred kilograms for every person in India."
+        }
+      ]
+    },
+    {
+      "title": "The Most Air Passengers, 1970 to 1990",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1970,
+      "last_year": 1990,
+      "source": "Source: World Bank (IS.AIR.PSGR), from ICAO. Airlines registered in each country. No Soviet Union data; Russia appears from 1992",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Finally, flying. In 1970, airlines registered in the United States carried about one hundred and sixty three million passengers. Japan and Britain carried about sixteen million each."
+        },
+        {
+          "year": 1971,
+          "text": "There is no data for the Soviet Union, whose airline flew huge numbers of people, so it is missing from this race."
+        },
+        {
+          "year": 1973,
+          "text": "Japan was second every year. Its count grew about two and a half times from 1970 to 1978."
+        },
+        {
+          "year": 1977,
+          "text": "Spain's airlines rose too, carrying about twice as many people in 1977 as in 1970."
+        },
+        {
+          "year": 1978,
+          "text": "Saudi Arabia's airline joined the top twelve in 1978. It carried about six hundred thousand passengers in 1970, and more than eleven million in 1984."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980 and 1981, during a recession, the American count fell two years in a row, from about three hundred and fourteen million to two hundred and eighty one million."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Mexico passed Australia, Germany and Brazil."
+        },
+        {
+          "year": 1985,
+          "text": "India joined the top twelve in 1985. China's airlines followed in 1988, straight into tenth place."
+        },
+        {
+          "year": 1987,
+          "text": "Britain's count grew fast in the late 1980s: from about twenty eight million in 1985 to about forty seven million in 1990."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, a dispute between Australia's airlines and their pilots cut its count by a fifth, and South Korea joined the top twelve."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, American airlines carried about four hundred and sixty five million passengers, still almost half of all passengers in this data. Japan's carried about seventy six million."
+        },
+        {
+          "year": null,
+          "text": "Four races, one era: by 1990, Japan had the longest lives, China the most city dwellers, and the United States the most emissions and the most air travel."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-08-12T14:00:00Z",
+  "youtube": {
+    "title": "The World from 1960 to 1990: Lives, Cities, Emissions and Air Travel",
+    "description": "The world from 1960 to 1990 in four bar chart races: the longest lives, the biggest urban populations, the biggest carbon dioxide emitters and the most air passengers, with Japan's rise to first place, China's cities, France's fall in emissions and the growth of flying.\n\nChapters:\n{chapters}\n\nData: World Bank, Life expectancy at birth, total (SP.DYN.LE00.IN), Urban population (SP.URB.TOTL, from UN estimates), Carbon dioxide (CO2) emissions excluding land use in million tonnes (EN.GHG.CO2.MT.CE.AR5), and Air transport, passengers carried (IS.AIR.PSGR, from ICAO). The life expectancy chapter shows countries with more than 17.5 million people. Each country uses its own definition of urban. Russia, Ukraine and Kazakhstan are shown within today's borders before 1991 in the life, urban and CO2 chapters. CO2 and air passenger data start in 1970. Air passengers count the airlines registered in each country; there is no Soviet Union data, and Russia appears only from 1992. A mobile phone chapter was planned, but that data starts in 1990, so air travel replaces it.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "world 1960 to 1990",
+      "world history in data",
+      "life expectancy history",
+      "urban population history",
+      "CO2 emissions history",
+      "air travel history",
+      "Japan life expectancy",
+      "China urbanization",
+      "1970s 1980s data",
+      "bar chart race"
+    ]
+  }
+}

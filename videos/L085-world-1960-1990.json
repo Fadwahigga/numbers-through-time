@@ -1,0 +1,307 @@
+{
+  "slug": "L085-world-1960-1990",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The World's Biggest Economies, 1960 to 1990",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 1990,
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No data for the Soviet Union; Russia appears from 1988",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the world from 1960 to 1990, in four races: the biggest economies, the most people, the biggest exporters and the biggest grain harvests."
+        },
+        {
+          "year": 1961,
+          "text": "In 1960, the United States produced about five hundred and forty billion dollars. Japan, in sixth place, was at less than a tenth of that."
+        },
+        {
+          "year": 1962,
+          "text": "During the famine that followed the Great Leap Forward, China's economy in dollars shrank by about a fifth in two years, and Japan and Italy passed it."
+        },
+        {
+          "year": 1965,
+          "text": "France was fourth in 1960. It stayed fourth in every single year of this race."
+        },
+        {
+          "year": 1972,
+          "text": "Japan passed Germany in 1968, swapped places with it once more, and from 1972 it held second place for the rest of the era."
+        },
+        {
+          "year": 1973,
+          "text": "After 1973, Brazil grew fast. It passed India in 1974, and China in 1977."
+        },
+        {
+          "year": 1977,
+          "text": "By 1978, China's economy, at about one hundred and fifty billion dollars, was smaller than Spain's or the Netherlands'."
+        },
+        {
+          "year": 1979,
+          "text": "Oil lifted Mexico into the top twelve in 1980, and in 1981 it passed Brazil and Spain, for eighth place."
+        },
+        {
+          "year": 1982,
+          "text": "Then came the debt crisis. By 1983, measured in dollars, Mexico's economy had lost about two fifths of its size."
+        },
+        {
+          "year": 1983,
+          "text": "That year, China and India both passed Brazil."
+        },
+        {
+          "year": 1985,
+          "text": "From 1985, the yen rose. By 1990, Japan's economy was more than half the size of America's. In 1960, it had been less than a tenth."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, measured in dollars, India's economy was briefly bigger than China's. China moved back ahead the next year."
+        },
+        {
+          "year": 1988,
+          "text": "Russia's figures start only in 1988, so the Soviet Union is missing from most of this race. By 1990, Canada and Spain were both ahead of Russia."
+        },
+        {
+          "year": 1989,
+          "text": "Spain joined the top twelve in 1965. By 1990, it was eighth, more than forty times its size of 1960, in dollars."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the United States was at about six trillion dollars. In 1960 it had been bigger than the next eleven together. Now they were almost twice its size."
+        },
+        {
+          "year": null,
+          "text": "Japan's economy grew about sixty seven times in dollars. Its population grew by only about a third. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries, 1960 to 1990",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 1990,
+      "source": "Source: World Bank (SP.POP.TOTL). Russia shown within today's borders",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, the world had about three billion people. China had about six hundred and seventy million, and India about four hundred and forty million."
+        },
+        {
+          "year": 1961,
+          "text": "In 1961, China's population fell by almost seven million, in the last year of the famine."
+        },
+        {
+          "year": 1962,
+          "text": "Five of the top twelve were in Europe: Russia, Germany, Britain, Italy and France."
+        },
+        {
+          "year": 1965,
+          "text": "Pakistan joined the top twelve in 1963, passed Italy in 1965, and Britain in 1967."
+        },
+        {
+          "year": 1968,
+          "text": "In the late 1960s, China grew by more than two and a half percent a year, adding about twenty million people a year."
+        },
+        {
+          "year": 1972,
+          "text": "Then it slowed. As China pushed for later marriages and fewer children, its growth fell to about one and a third percent a year by 1978."
+        },
+        {
+          "year": 1974,
+          "text": "Mexico joined the top twelve in 1974."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Pakistan passed Germany. Germany's population barely moved in this era: about seventy three million in 1960, about seventy nine million in 1990."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, Nigeria passed Germany too, and by 1990 it had about ninety seven million people, more than twice its count of 1960."
+        },
+        {
+          "year": 1986,
+          "text": "In 1987, Pakistan passed Bangladesh, and Mexico passed Germany."
+        },
+        {
+          "year": 1988,
+          "text": "Pakistan grew the fastest of the top twelve. From about forty six million in 1960, it reached about one hundred and sixteen million in 1990, two and a half times as many."
+        },
+        {
+          "year": 1989,
+          "text": "By 1990, only two European countries were left in the top twelve: Russia and Germany. And in 1990, Brazil passed Russia for fifth place."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the world had about five point three billion people. China had added about four hundred and seventy million since 1960, and India about four hundred and thirty million."
+        },
+        {
+          "year": null,
+          "text": "Together, China and India held almost two fifths of the world's people, but only about three percent of the world's economy in dollars."
+        }
+      ]
+    },
+    {
+      "title": "The World's Biggest Exporters, 1970 to 1990",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 1990,
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Starts in 1970. Russia's 1989 and 1990 figures left out (Soviet exchange rate)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Next, trade. For most countries, the data starts in 1970. That year, the United States sold about sixty billion dollars of goods and services abroad, almost twice as much as Germany."
+        },
+        {
+          "year": 1971,
+          "text": "Small countries traded far above their size. In 1971, the Netherlands passed Italy, a country with four times as many people."
+        },
+        {
+          "year": 1973,
+          "text": "Then oil prices jumped. In 1974, Saudi Arabia's exports almost doubled, to about twenty nine billion dollars."
+        },
+        {
+          "year": 1974,
+          "text": "That same year, Japan passed France and Britain for the first time, for third place."
+        },
+        {
+          "year": 1979,
+          "text": "After the second oil shock, Saudi Arabia sold more abroad in 1980 than Italy, Canada or the Netherlands."
+        },
+        {
+          "year": 1981,
+          "text": "Then oil prices fell. By 1986, Saudi exports were about twenty three billion dollars, about a fifth of their 1981 peak."
+        },
+        {
+          "year": 1982,
+          "text": "While the dollar was strong, American exports stalled. In 1985, they were about three hundred billion dollars, no more than in 1981."
+        },
+        {
+          "year": 1985,
+          "text": "From 1985, the dollar fell. Over the next five years, Germany's exports, measured in dollars, grew about two and a half times."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Germany took second place back from Japan, and Hong Kong joined the top twelve."
+        },
+        {
+          "year": 1988,
+          "text": "Much of Hong Kong's trade was goods from China passing through. By 1990, its exports were bigger than its whole economy."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the United States sold about five hundred and fifty billion dollars abroad, about nine times its exports of 1970. Its economy had grown about five and a half times."
+        },
+        {
+          "year": null,
+          "text": "Belgium's exports were worth about three fifths of its economy. For the United States, they were less than a tenth."
+        }
+      ]
+    },
+    {
+      "title": "The Biggest Grain Harvests, 1961 to 1990",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 1990,
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. Starts in 1961. No Soviet Union data; Russia appears only from 1992",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Finally, food: wheat, rice, maize and other grains. This data starts in 1961, and it has no Soviet Union, one of the biggest growers of the time."
+        },
+        {
+          "year": 1962,
+          "text": "In 1961, American farms harvested about one hundred and sixty four million tons. China harvested about one hundred and seven million, in the last year of its famine."
+        },
+        {
+          "year": 1965,
+          "text": "Japan was fifth in 1961. Its harvest shrank over the decade, and by 1971 it had left the top twelve."
+        },
+        {
+          "year": 1969,
+          "text": "China's harvest grew fast. In 1970, it passed the United States for the first time."
+        },
+        {
+          "year": 1971,
+          "text": "For sixteen years, the two traded first place, as weather and farm policy moved the American harvest up and down."
+        },
+        {
+          "year": 1978,
+          "text": "After China's farm reforms began in 1978, its harvest grew by about a third in six years, to about three hundred and sixty three million tons in 1984."
+        },
+        {
+          "year": 1979,
+          "text": "Indonesia climbed too. Its grain harvest more than tripled over this era, and in 1980 it was sixth in the world."
+        },
+        {
+          "year": 1983,
+          "text": "India's harvest more than doubled, from about eighty seven million tons in 1961 to about one hundred and ninety four million in 1990."
+        },
+        {
+          "year": 1986,
+          "text": "From 1986, China stayed in first place."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, a drought cut Canada's harvest by about a third, and it fell from fifth to eighth."
+        },
+        {
+          "year": 1989,
+          "text": "China's harvest almost quadrupled from 1961 to 1990, while its population grew by about seventy percent."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, China harvested about four hundred million tons, the United States about three hundred and twelve million, and India about one hundred and ninety four million."
+        },
+        {
+          "year": null,
+          "text": "Across the countries in this data, the harvest grew about two and a third times, while the world's population grew by about three quarters."
+        },
+        {
+          "year": null,
+          "text": "Four races, one era: the United States led every year in money and trade, and China every year in people. By 1990, China grew the most grain too."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2028-08-05T14:00:00Z",
+  "youtube": {
+    "title": "The World from 1960 to 1990: Economies, People, Trade and Grain",
+    "description": "The world from 1960 to 1990 in four bar chart races: the biggest economies, the most populated countries, the biggest exporters and the biggest grain harvests, with Japan's rise, the oil shocks, Mexico's debt crisis, China's slowing population growth and its farm reforms.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), Population, total (SP.POP.TOTL), Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), and Cereal production in metric tons (AG.PRD.CREL.MT, from FAO). Money is not adjusted for inflation, so currency changes move the bars. There is no Soviet Union data: Russia's GDP appears from 1988 and its grain from 1992, and its 1989 and 1990 export figures (Soviet exchange rate) are left out. Population shows Russia within today's borders. Exports start in 1970 and grain in 1961, when those series begin. A military spending chapter was planned, but that data has no Soviet Union before 1990, so grain replaces it.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "world 1960 to 1990",
+      "world history in data",
+      "biggest economies 1960s 1970s 1980s",
+      "world population history",
+      "biggest exporters",
+      "oil shock 1973",
+      "Japan economic rise",
+      "grain production",
+      "China farm reforms",
+      "bar chart race"
+    ]
+  }
+}
