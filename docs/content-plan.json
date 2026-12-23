@@ -375,6 +375,14 @@
    "last_year": 2019,
    "per_person_or_share": false,
    "phrase": "Biggest Tourist Spenders Abroad"
+  },
+  "ghg": {
+   "code": "EN.GHG.ALL.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Greenhouse Gas Emitters"
   }
  },
  "scope_names": {
@@ -3628,13 +3636,13 @@
    "publish_at": "2027-03-10T17:00:00Z"
   },
   {
-   "slug": "305-tourspend-world",
+   "slug": "305-ghg-world",
    "format": "short",
-   "topic": "The Biggest Tourist Spenders Abroad in the World",
-   "indicator": "ST.INT.XPND.CD",
-   "unit": "usd",
-   "first_year": 1995,
-   "last_year": 2019,
+   "topic": "The Biggest Greenhouse Gas Emitters in the World",
+   "indicator": "EN.GHG.ALL.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
    "scope": "world",
    "publish_at": "2027-03-10T21:00:00Z"
   },
@@ -3749,13 +3757,13 @@
    "publish_at": "2027-03-13T13:00:00Z"
   },
   {
-   "slug": "316-tourspend-asia",
+   "slug": "316-ghg-asia",
    "format": "short",
-   "topic": "The Biggest Tourist Spenders Abroad in Asia",
-   "indicator": "ST.INT.XPND.CD",
-   "unit": "usd",
-   "first_year": 1995,
-   "last_year": 2019,
+   "topic": "The Biggest Greenhouse Gas Emitters in Asia",
+   "indicator": "EN.GHG.ALL.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
    "scope": "asia",
    "publish_at": "2027-03-13T17:00:00Z"
   },
@@ -3848,13 +3856,13 @@
    "publish_at": "2027-03-15T17:00:00Z"
   },
   {
-   "slug": "325-tourspend-europe",
+   "slug": "325-ghg-europe",
    "format": "short",
-   "topic": "The Biggest Tourist Spenders Abroad in Europe",
-   "indicator": "ST.INT.XPND.CD",
-   "unit": "usd",
-   "first_year": 1995,
-   "last_year": 2019,
+   "topic": "The Biggest Greenhouse Gas Emitters in Europe",
+   "indicator": "EN.GHG.ALL.MT.CE.AR5",
+   "unit": "mt_co2",
+   "first_year": 1970,
+   "last_year": 2024,
    "scope": "europe",
    "publish_at": "2027-03-15T21:00:00Z"
   },

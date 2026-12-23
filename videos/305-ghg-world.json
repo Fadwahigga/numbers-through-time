@@ -1,0 +1,67 @@
+{
+  "slug": "305-ghg-world",
+  "format": "short",
+  "title": "The Biggest Greenhouse Gas Emitters, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use. Russia and Ukraine before 1992: their present territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States emitted the most greenhouse gases, about five point eight billion tons of CO2 equivalent, more than three times China."
+    },
+    {
+      "year": null,
+      "text": "Counting methane and other gases moves India up: seventh here, not twelfth as on carbon dioxide alone."
+    },
+    {
+      "year": 1976,
+      "text": "China passed Russia for second place in 1977."
+    },
+    {
+      "year": 2004,
+      "text": "China took first place in 2005, the year Brazil passed Germany."
+    },
+    {
+      "year": null,
+      "text": "Most of Brazil's emissions are gases other than carbon dioxide, such as methane."
+    },
+    {
+      "year": 2016,
+      "text": "Indonesia passed Germany in 2017, and Japan in 2022."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China emitted about fifteen and a half billion tons, more than two and a half times the United States."
+    },
+    {
+      "year": null,
+      "text": "All countries together now emit more than twice as much as in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-10T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Greenhouse Gas Emitters, 1970 to 2024 #shorts",
+    "description": "Which countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: the United States, then China from 2005, and Brazil, India and Indonesia higher than on carbon dioxide alone.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Russia, Ukraine and other former Soviet countries are shown on their present borders for the years before 1992.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "methane",
+      "climate change",
+      "China emissions",
+      "United States emissions",
+      "Brazil",
+      "Indonesia",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

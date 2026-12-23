@@ -1,0 +1,97 @@
+{
+  "slug": "316-ghg-asia",
+  "format": "short",
+  "title": "Biggest Greenhouse Gas Emitters in Asia, 1970 to 2024",
+  "subtitle": "All greenhouse gases, in tonnes of CO2 equivalent",
+  "indicator": "EN.GHG.ALL.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "drop": [
+    [
+      "MYS",
+      1970
+    ],
+    [
+      "MYS",
+      1971
+    ]
+  ],
+  "source": "Source: World Bank (EN.GHG.ALL.MT.CE.AR5). Excluding land use. Malaysia from 1972. Before 1992: present borders",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, China emitted the most greenhouse gases in Asia, about one point seven billion tons of CO2 equivalent, ahead of Japan and India."
+    },
+    {
+      "year": null,
+      "text": "Most of Indonesia's emissions then were methane and other gases, so it ranks fifth here, but eighth on carbon dioxide alone."
+    },
+    {
+      "year": 1985,
+      "text": "By 1986, India had passed Japan for second place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Indonesia passed Japan for third."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Vietnam passed Pakistan for sixth."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China emits about fifteen and a half billion tons, about three and a half times India."
+    },
+    {
+      "year": null,
+      "text": "Pakistan is seventh here, but tenth on carbon dioxide alone: most of its emissions are other gases, such as methane."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-13T17:00:00Z",
+  "youtube": {
+    "title": "Biggest Greenhouse Gas Emitters in Asia, 1970 to 2024 #shorts",
+    "description": "Which Asian countries emit the most greenhouse gases, counting methane, nitrous oxide and fluorinated gases as well as carbon dioxide? From 1970 to 2024: China first throughout, India second from 1986, and Indonesia third by 2022.\n\nData: World Bank, Total greenhouse gas emissions excluding LULUCF (EN.GHG.ALL.MT.CE.AR5). Carbon dioxide, methane, nitrous oxide and fluorinated gases, in tonnes of CO2 equivalent (AR5 weights), excluding land use and forestry. Malaysia is shown from 1972 (its 1970 and 1971 figures are inconsistent with later years). Kazakhstan and Uzbekistan are shown on their present borders before 1992. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "greenhouse gas emissions",
+      "Asia",
+      "methane",
+      "China emissions",
+      "India emissions",
+      "Indonesia",
+      "Pakistan",
+      "climate change",
+      "bar chart race"
+    ]
+  }
+}
