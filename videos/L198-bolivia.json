@@ -1,0 +1,415 @@
+{
+  "slug": "L198-bolivia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-15T14:00:00Z",
+  "segments": [
+    {
+      "title": "Bolivia and Its Closest Economies, 2000 to 2022",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2022,
+      "countries": [
+        "AZE",
+        "BOL",
+        "CMR",
+        "JOR",
+        "KHM",
+        "LVA",
+        "MMR",
+        "SDN",
+        "SVN",
+        "TKM",
+        "TUN",
+        "UGA"
+      ],
+      "drop": [
+        [
+          "MMR",
+          2000
+        ],
+        [
+          "MMR",
+          2001
+        ],
+        [
+          "MMR",
+          2002
+        ],
+        [
+          "MMR",
+          2003
+        ],
+        [
+          "MMR",
+          2004
+        ],
+        [
+          "MMR",
+          2005
+        ],
+        [
+          "MMR",
+          2006
+        ],
+        [
+          "MMR",
+          2007
+        ],
+        [
+          "MMR",
+          2008
+        ],
+        [
+          "MMR",
+          2009
+        ],
+        [
+          "MMR",
+          2010
+        ],
+        [
+          "MMR",
+          2011
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Ends 2022 (Bolivia at official rate after). Myanmar from 2012",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Bolivia in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Bolivia on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Bolivia's economy was about eight point four billion dollars, sixth of the eleven on the chart. Tunisia led, with about two and a half times as much."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000. Earlier dollar figures swing, with Bolivia's hyperinflation in the mid-1980s and with official exchange rates in several rivals."
+        },
+        {
+          "year": null,
+          "text": "They end in 2022. From 2023, Bolivia's dollar figures are counted at a fixed official exchange rate far from the market rate, so its place would not be comparable."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001 and 2002, Bolivia's economy shrank in dollars, and Latvia passed it. Bolivia was seventh."
+        },
+        {
+          "year": 2005,
+          "text": "From 2004, it grew fast, by about a fifth in 2006 and more than a quarter in 2008. But Azerbaijan passed it in 2005, and Turkmenistan in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Uganda's figures moved to a revised, larger series, and Uganda passed it too. Bolivia was tenth of eleven."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, its economy grew by more than a fifth in dollars, to about twenty four billion."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Myanmar joins the chart in second place, after it let its currency float. Bolivia was eleventh of twelve, its lowest place on this chart."
+        },
+        {
+          "year": 2013,
+          "text": "Then it climbed: past Latvia and Uganda in 2013, Cameroon in 2015 and Turkmenistan in 2016, for seventh."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Bolivia's figures move to a revised, larger series, and its bar jumps by more than a third. It passed four countries in a single year, for third, its best place on this chart."
+        },
+        {
+          "year": 2018,
+          "text": "It stayed third until 2019, behind Myanmar and Slovenia, at about forty nine billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its economy shrank by almost fourteen percent in dollars, more than any rival but Sudan, and Jordan, Azerbaijan and Tunisia passed it."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it grew by about thirteen percent and passed Tunisia back, for fifth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Sudan passed it. Bolivia's economy was about fifty one billion dollars, sixth of twelve, the same place as in 2000. Azerbaijan led, at about seventy nine billion."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Bolivia's economy has grown about six times in dollars. Azerbaijan, smaller than Bolivia in 2000, grew almost fifteen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Bolivia's Income Per Person, 2000 to 2022",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2022,
+      "countries": [
+        "BOL",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "JOR",
+        "LKA",
+        "MAR",
+        "NAM",
+        "SLV",
+        "TUN",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. 2000 to 2022, as above. Bolivia revised up from 2017",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Bolivia's income per person was about nine hundred and seventy five dollars, eighth of these twelve. Tunisia led, with more than twice as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from El Salvador and Iraq to Vietnam and Uzbekistan. This race also ends in 2022."
+        },
+        {
+          "year": 2001,
+          "text": "Bolivia's figure fell in 2001 and 2002, to about eight hundred and ninety dollars, and in 2003 Indonesia and Sri Lanka passed it."
+        },
+        {
+          "year": 2005,
+          "text": "Iraq moved back ahead in 2005, and Bolivia was tenth, ahead of only Uzbekistan and Vietnam."
+        },
+        {
+          "year": 2006,
+          "text": "From 2005 to 2008, its figure rose by about two thirds, to about one thousand seven hundred dollars. Others rose too, and in 2010 Uzbekistan passed it."
+        },
+        {
+          "year": 2012,
+          "text": "Bolivia moved back to tenth in 2012, and its figure passed three thousand dollars in 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its figure dipped, and Uzbekistan moved ahead again. Bolivia was eleventh in 2015 and 2016, ahead of only Vietnam."
+        },
+        {
+          "year": 2017,
+          "text": "Then, with the revised series in 2017, Bolivia's figure jumped by a third, and it passed five countries in a single year, from eleventh to sixth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed Sri Lanka and Iran, for fifth, its best place on this chart, at about four thousand two hundred dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its figure fell by about fifteen percent, and Indonesia and Sri Lanka passed it. Bolivia was seventh."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it rose by twelve percent. Iran moved ahead, but Bolivia passed Sri Lanka again and stayed seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Bolivia's income per person was about four thousand two hundred and twenty dollars, seventh of twelve. Iraq led, at about five thousand eight hundred and seventy five."
+        },
+        {
+          "year": null,
+          "text": "That is more than four times Bolivia's 2000 figure in dollars. Only Vietnam, Indonesia and Uzbekistan grew faster here."
+        },
+        {
+          "year": null,
+          "text": "Vietnam, with less than half of Bolivia's figure in 2000, was only about seventy dollars behind it in 2022. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Bolivia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BDI",
+        "BEL",
+        "BOL",
+        "CUB",
+        "DOM",
+        "HND",
+        "HTI",
+        "JOR",
+        "PRT",
+        "SSD",
+        "TUN"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Bolivia had about three point seven million people, sixth of these twelve. Belgium led, with about nine point two million."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Cuba, Haiti and Honduras to Burundi, Tunisia and Portugal."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, Bolivia grew by a little more than two percent every year."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, it passed Haiti, for fifth."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, the Dominican Republic passed it, and Bolivia was sixth every year until 1997."
+        },
+        {
+          "year": 1996,
+          "text": "Bolivia passed eight million people in 1996, and in 1998 it passed the Dominican Republic back, for fifth."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it passed ten million."
+        },
+        {
+          "year": 2012,
+          "text": "From 2012 to 2016, Bolivia traded places with South Sudan, Portugal and Burundi, and moved between fifth and sixth."
+        },
+        {
+          "year": 2017,
+          "text": "Then it climbed: past Cuba, whose population was shrinking, in 2017, and Belgium in 2018, for third."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Bolivia passed Tunisia, for second, its best place on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Bolivia has about twelve point six million people, second of twelve, almost three and a half times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Burundi leads, with about fourteen point four million. In 1960, it had about a quarter fewer people than Bolivia."
+        },
+        {
+          "year": null,
+          "text": "Bolivia's growth has slowed, from more than two percent a year in the 1970s to about one and a half percent now. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Bolivia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BOL",
+        "BWA",
+        "ERI",
+        "GAB",
+        "LAO",
+        "MRT",
+        "PSE",
+        "RWA",
+        "SEN",
+        "TLS",
+        "UGA",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Bolivia could expect about forty three years, sixth of the eleven with figures. Botswana led, at about fifty one."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, seven in Africa and four in Asia. The West Bank and Gaza has figures only from 1990."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Bolivia gained less than half a year a year, and it was sixth in every year but one."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, it passed Uganda and Rwanda, for fourth, and it stayed fourth until 1982."
+        },
+        {
+          "year": 1983,
+          "text": "In the 1980s, Yemen and Senegal, gaining faster, passed it, and by 1988 Bolivia was sixth again."
+        },
+        {
+          "year": 1990,
+          "text": "From the late 1980s, it gained about half a year or more every year. It passed Senegal in 1990, Botswana in 1993 and Mauritania in 1994, for fourth."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Bolivia passed Gabon, for third, at about sixty two years. It was third every year until 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Yemen, for second, behind only the West Bank and Gaza."
+        },
+        {
+          "year": 2019,
+          "text": "But its gains slowed to less than a quarter of a year a year, and in 2019 Laos passed it."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Bolivia's figure fell by almost five years, and nine countries passed it in a single year. It dropped from third to last."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it fell by almost one and a half years more, to about sixty one point four, its lowest since 1998."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it recovered by about six years, and in 2023 Bolivia passed five countries in a single year, for sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Bolivia can expect about sixty eight point seven years, seventh of twelve. Yemen leads, at about sixty nine point four."
+        },
+        {
+          "year": null,
+          "text": "Only about one and a half years now separate first from last."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Bolivia has gained about twenty five and a half years. Timor-Leste and Yemen, the two lowest in 1960, gained about thirty five and a half and thirty six."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Bolivia climbed furthest in people, from sixth to second. It ended sixth in the economy, as it began, and seventh in income per person and in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Bolivia vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Bolivia in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Bolivia runs against the eleven countries closest to it on that measure today. How its economy reached third among its peers, how its population climbed to second, how far the pandemic pushed back its life expectancy, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Bolivia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2022, in US dollars of each year, not adjusted for inflation. They start in 2000, after Bolivia's hyperinflation of the mid-1980s and years when official exchange rates distort several rivals in dollars. They end in 2022 because from 2023 Bolivia's figures are converted at a fixed official exchange rate far from the market rate. Bolivia's series moves to revised, larger figures in 2017, and Uganda's in 2009. Myanmar is shown from 2012, after the kyat was floated. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates; the West Bank and Gaza from 1990.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Bolivia",
+      "Bolivia economy",
+      "Bolivia GDP",
+      "Bolivia GDP per capita",
+      "Bolivia population",
+      "Bolivia life expectancy",
+      "South America",
+      "Latin America economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

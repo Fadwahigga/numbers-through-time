@@ -1,0 +1,365 @@
+{
+  "slug": "L199-bulgaria",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-18T14:00:00Z",
+  "segments": [
+    {
+      "title": "Bulgaria and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BGR",
+        "DOM",
+        "ECU",
+        "ETH",
+        "GHA",
+        "GTM",
+        "KEN",
+        "KWT",
+        "OMN",
+        "PRI",
+        "SVK"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Ghana revised in 2006 and 2013",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Bulgaria in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Bulgaria on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Bulgaria's economy was about thirteen billion dollars, eighth of these twelve. Puerto Rico led, with more than four and a half times as much."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000. Bulgaria's earlier dollar figures use an official exchange rate until 1990, fall by almost two thirds in 1991, and swing again with the hyperinflation of 1996 and 1997."
+        },
+        {
+          "year": 2001,
+          "text": "From 2000 to 2008, its economy grew more than four times in dollars, to about fifty four and a half billion. Its currency was tied to the euro, which rose against the dollar in these years."
+        },
+        {
+          "year": 2003,
+          "text": "Bulgaria passed Angola in 2003, and Guatemala and the Dominican Republic in 2004. It was seventh or eighth every year until 2011."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009 and 2010, after the global financial crisis, its economy shrank in dollars, and the Dominican Republic moved ahead."
+        },
+        {
+          "year": 2012,
+          "text": "Then Bulgaria slipped. Kenya passed it in 2012, Ghana in 2013 and Guatemala in 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the euro fell against the dollar, its economy shrank by about eleven percent in dollars, and Ethiopia passed it."
+        },
+        {
+          "year": 2016,
+          "text": "Ghana moved ahead again in 2016, and Bulgaria was last of the twelve for three years, from 2016 to 2018."
+        },
+        {
+          "year": 2019,
+          "text": "It passed Ghana in 2019 and Angola in 2020, and in 2021 its economy grew by about a fifth in dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Angola's figure jumped by almost two thirds in dollars, and Bulgaria was eleventh again."
+        },
+        {
+          "year": 2023,
+          "text": "Then Bulgaria grew fast: by about thirteen percent in 2023 and eleven percent in 2024, in dollars. In 2024, it passed Guatemala, Oman and Angola, for eighth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it grew by about fifteen percent and moved from eighth to fourth, past Ecuador, Puerto Rico, the Dominican Republic and Ethiopia. That is its best place on this chart."
+        },
+        {
+          "year": null,
+          "text": "Bulgaria's economy is now about one hundred and thirty one billion dollars. Kuwait leads, at about one hundred and fifty seven billion."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, it has grown almost ten times in dollars. Kuwait, now first, grew a little over four times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Bulgaria's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "CHL",
+        "CRI",
+        "HUN",
+        "LVA",
+        "OMN",
+        "PAN",
+        "ROU",
+        "RUS",
+        "TTO",
+        "TUR",
+        "URY"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000, as above",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Bulgaria's income per person was about one thousand six hundred and twenty dollars, last of these twelve. Oman led, with about six times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Romania, Hungary, Latvia, Russia and Turkey, plus Oman and five in Latin America."
+        },
+        {
+          "year": 2001,
+          "text": "From 2000 to 2008, Bulgaria's figure grew about four and a half times in dollars, to about seven thousand two hundred and seventy."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, it passed Romania by about forty dollars, but Romania moved back ahead in 2004, and Bulgaria was last again."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it passed Costa Rica, for eleventh."
+        },
+        {
+          "year": 2009,
+          "text": "Its figure fell in 2009 and 2010, and Costa Rica moved back ahead. Bulgaria was last every year from 2010 to 2017."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the euro fell, its figure dropped by about a tenth in dollars, almost exactly to its 2008 level."
+        },
+        {
+          "year": 2016,
+          "text": "Then it rose every year. Bulgaria passed Turkey in 2018, and Russia in 2020, when its figure grew by about four percent, the most here."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it rose by about a fifth, and Bulgaria passed Costa Rica, by about fifteen dollars, for ninth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Russia's figure rose by about a quarter in dollars and moved ahead. In 2023, Costa Rica did too, while Bulgaria passed Russia back."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Chile, for ninth, and its figure passed seventeen thousand dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it rose by about fifteen percent, and Bulgaria passed Costa Rica, Oman, Panama, and Trinidad and Tobago, for fifth, its best place on this chart."
+        },
+        {
+          "year": null,
+          "text": "Its income per person is now about twenty thousand four hundred dollars. Latvia leads, at about twenty six thousand six hundred."
+        },
+        {
+          "year": null,
+          "text": "Oman, first in 2000 with six times Bulgaria's figure, is now about four hundred and sixty dollars behind it."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Bulgaria's figure has grown more than twelve times in dollars, second only to Romania's, at more than thirteen and a half times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Bulgaria's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "COG",
+        "DNK",
+        "FIN",
+        "KGZ",
+        "LBN",
+        "LBR",
+        "NIC",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SRB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Bulgaria had about seven point nine million people, first of these twelve, and more than seven times as many as Congo, last."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Denmark, Finland and Serbia to Singapore, Lebanon, Liberia and Nicaragua."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, Bulgaria grew by well under one percent a year, like Denmark, Finland and Serbia, while the others grew by about two to three percent."
+        },
+        {
+          "year": 1978,
+          "text": "By the late 1970s, its growth had almost stopped."
+        },
+        {
+          "year": 1988,
+          "text": "Bulgaria's population peaked in 1988, at almost nine million."
+        },
+        {
+          "year": 1989,
+          "text": "Then it began to fall, as many people emigrated and fewer children were born. It has fallen every year since 1989."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, it dropped below eight million, but Bulgaria still led this chart, ahead of Serbia."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Serbia, also shrinking but more slowly, passed it, and Bulgaria was second, after fifty three years in first place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Kyrgyzstan, Paraguay and Nicaragua, all growing, passed it in a single year, and Bulgaria was fifth."
+        },
+        {
+          "year": 2023,
+          "text": "Since 2023, its fall has slowed, to less than half a percent a year."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Congo passed it too. Bulgaria has about six point four million people, sixth of twelve, about one point four million fewer than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Bulgaria and Serbia are the only two here with fewer people than in 1960, and Bulgaria has lost the most, about eighteen percent."
+        },
+        {
+          "year": null,
+          "text": "Congo, last in 1960, has grown more than six times. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Bulgaria's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BGD",
+        "BGR",
+        "BRA",
+        "DZA",
+        "LVA",
+        "MAR",
+        "MEX",
+        "MKD",
+        "NIC",
+        "ROU",
+        "SRB",
+        "THA"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Bulgaria could expect about sixty nine and a quarter years, second of these twelve, just behind Latvia."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Romania, Serbia, Latvia and North Macedonia to Brazil, Mexico, Thailand and Bangladesh."
+        },
+        {
+          "year": 1961,
+          "text": "Bulgaria took first place in 1961, and led every year until 1974, fourteen years in a row."
+        },
+        {
+          "year": 1964,
+          "text": "It reached about seventy one in 1964, and then barely moved for thirty years, staying between about seventy point four and seventy one point seven."
+        },
+        {
+          "year": 1975,
+          "text": "Serbia passed it in 1975. The two traded first place four more times, until Serbia took it in 1987, and Bulgaria never led again. In all, it led for twenty one years."
+        },
+        {
+          "year": 1991,
+          "text": "In the 1990s, its figure fell, to about seventy point four in 1997, and North Macedonia, Mexico and Thailand passed it."
+        },
+        {
+          "year": 1998,
+          "text": "It recovered from 1998, and by 1999 Bulgaria was third."
+        },
+        {
+          "year": 2004,
+          "text": "But others gained faster. Its figure barely moved from 2004 to 2007, and by 2007 Bulgaria was seventh."
+        },
+        {
+          "year": 2011,
+          "text": "From 2007 to 2013, it rose by more than two years, and in 2013 Bulgaria was fifth. From 2014 to 2018, it was seventh every year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure fell by almost four years in all, to about seventy one point two, and Bulgaria was ninth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it recovered by about three years, but Nicaragua and Bangladesh passed it, and Bulgaria was eleventh, its lowest place on this chart."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it rose by another one point six years and passed five countries, for sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Bulgaria can expect about seventy five point eight years, eighth of twelve. North Macedonia leads, at about seventy six point six."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Bulgaria has gained about six and a half years, the least here. Algeria, last in 1960, gained more than five times as much."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Bulgaria moved up in money, from eighth to fourth in the economy and from last to fifth in income per person."
+        },
+        {
+          "year": null,
+          "text": "It moved down in people, from first to sixth, and in life expectancy, from second to eighth."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Bulgaria vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Bulgaria in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Bulgaria runs against the eleven countries closest to it on that measure today. How it climbed from last to fifth in income per person, why it lost first place in population after fifty three years, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Bulgaria with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because Bulgaria's earlier dollar figures use an official exchange rate until 1990 and then swing with the currency collapse of 1991 and the hyperinflation of 1996 and 1997. Ghana's series moves to revised, larger figures in 2006 and 2013. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, from UN estimates.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Bulgaria",
+      "Bulgaria economy",
+      "Bulgaria GDP",
+      "Bulgaria GDP per capita",
+      "Bulgaria population",
+      "Bulgaria life expectancy",
+      "Eastern Europe",
+      "European economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

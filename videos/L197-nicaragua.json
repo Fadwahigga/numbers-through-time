@@ -1,0 +1,479 @@
+{
+  "slug": "L197-nicaragua",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-11T14:00:00Z",
+  "segments": [
+    {
+      "title": "Nicaragua and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BWA",
+        "GAB",
+        "JAM",
+        "KGZ",
+        "MDA",
+        "MDG",
+        "MKD",
+        "MNG",
+        "MOZ",
+        "NER",
+        "NIC",
+        "TCD"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (inflation and currency swings before)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Nicaragua in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Nicaragua on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Nicaragua's economy was about four point one billion dollars, fifth of these twelve. Jamaica led, at about six point six billion."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 1995. Before that, after years of very high inflation, Nicaragua's dollar figures swing: they fall by more than three fifths in 1989 and more than double in 1994."
+        },
+        {
+          "year": 1996,
+          "text": "Madagascar passed it in 1996, but Nicaragua moved back ahead in 1997, and in 1998 it passed Gabon, for fourth."
+        },
+        {
+          "year": 1999,
+          "text": "It stayed fourth until 2000, behind Jamaica, Mozambique and Botswana, growing by about five percent a year in dollars."
+        },
+        {
+          "year": 2001,
+          "text": "Then others moved ahead: Madagascar in 2001, and Gabon in 2002, when Nicaragua's economy shrank by about two percent in dollars."
+        },
+        {
+          "year": 2004,
+          "text": "It passed Madagascar again in 2004. Then Chad, as its oil exports grew, passed it in 2005, North Macedonia in 2006 and Madagascar in 2007. Nicaragua was eighth."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its economy grew by about fourteen and a half percent in dollars, to about eight and a half billion. Mongolia passed it in 2011, and Nicaragua was ninth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015 and 2016, as several rivals shrank in dollars, Nicaragua kept growing, and it passed Mongolia, Madagascar, Chad and Mozambique, for fourth."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, at about thirteen point eight billion dollars, it was still fourth, its best place on this chart, which it had also held from 1998 to 2000."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, its economy shrank by about five and a half percent in dollars, and four countries passed it in a single year: Chad, Mozambique, Madagascar and Mongolia."
+        },
+        {
+          "year": 2019,
+          "text": "It shrank again in 2019, and in 2020 Niger passed it too. Nicaragua was tenth in 2020 and 2021, its lowest place on this chart."
+        },
+        {
+          "year": 2021,
+          "text": "Then, from 2021 to 2025, it grew by a tenth or more in dollars every year. Only Kyrgyzstan did the same."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Nicaragua passed Niger, Madagascar and North Macedonia, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it passed Chad and Niger, while Kyrgyzstan moved ahead. Nicaragua's economy is about twenty two point two billion dollars, sixth of twelve."
+        },
+        {
+          "year": null,
+          "text": "Mongolia leads, at about twenty five point four billion, and all twelve are within about six billion dollars of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, Nicaragua's economy has grown more than five times in dollars. Mongolia's grew about seventeen and a half times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Nicaragua's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "EGY",
+        "GHA",
+        "GIN",
+        "KGZ",
+        "KHM",
+        "NIC",
+        "PNG",
+        "PSE",
+        "VEN",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "AGO",
+          1995
+        ],
+        [
+          "AGO",
+          1996
+        ],
+        [
+          "AGO",
+          1997
+        ],
+        [
+          "AGO",
+          1998
+        ],
+        [
+          "AGO",
+          1999
+        ],
+        [
+          "VEN",
+          2008
+        ],
+        [
+          "VEN",
+          2009
+        ],
+        [
+          "VEN",
+          2010
+        ],
+        [
+          "VEN",
+          2011
+        ],
+        [
+          "VEN",
+          2012
+        ],
+        [
+          "VEN",
+          2013
+        ],
+        [
+          "VEN",
+          2014
+        ],
+        [
+          "VEN",
+          2015
+        ],
+        [
+          "VEN",
+          2016
+        ],
+        [
+          "VEN",
+          2017
+        ],
+        [
+          "VEN",
+          2018
+        ],
+        [
+          "VEN",
+          2019
+        ],
+        [
+          "VEN",
+          2020
+        ],
+        [
+          "VEN",
+          2021
+        ],
+        [
+          "VEN",
+          2022
+        ],
+        [
+          "VEN",
+          2023
+        ],
+        [
+          "VEN",
+          2024
+        ],
+        [
+          "VEN",
+          2025
+        ],
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Angola from 2000, Venezuela until 2007, no Zimbabwe 2017 (official rates)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Nicaragua's income per person was about eight hundred and ninety dollars, fifth of the eleven with figures. Venezuela led, with almost four times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, six of them in Africa."
+        },
+        {
+          "year": null,
+          "text": "Angola appears from 2000 and Venezuela until 2007, since their other years are converted at official exchange rates. Zimbabwe's 2017 figure is dropped for that reason."
+        },
+        {
+          "year": 1996,
+          "text": "In the late 1990s, Nicaragua's figure rose by only about a tenth in four years, and Ivory Coast passed it in 1996."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, its figure passed one thousand dollars, and it moved back ahead of Ivory Coast, for fourth."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, its figure dipped, and in 2003 Angola and Ivory Coast passed it. Nicaragua was sixth."
+        },
+        {
+          "year": 2008,
+          "text": "From 2008, with Venezuela off the chart, Angola led, and Nicaragua was sixth, at about one thousand five hundred dollars."
+        },
+        {
+          "year": 2011,
+          "text": "Its figure rose every year from 2010 to 2017. In 2011, it grew by a tenth, and Nicaragua passed Ivory Coast, for fifth."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, as Angola's figure fell with oil prices, Nicaragua passed it, for fourth, at about two thousand one hundred and thirty dollars."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, its figure fell by almost seven percent, and Ghana, Ivory Coast and Cambodia passed it in a single year. Cambodia moved ahead by less than two dollars."
+        },
+        {
+          "year": 2019,
+          "text": "It fell in 2019 and 2020 as well, to about one thousand nine hundred and forty dollars, below its 2014 figure. Nicaragua was eighth or ninth."
+        },
+        {
+          "year": 2021,
+          "text": "Then it rose by about nine to twelve percent every year from 2021 to 2025."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Nicaragua passed Ivory Coast, Cambodia and Zimbabwe in a single year, for fifth, and in 2024 Angola, for fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it passed Egypt, Papua New Guinea, and the West Bank and Gaza, by about two dollars. Its income per person is about three thousand one hundred and seventy dollars, second of eleven."
+        },
+        {
+          "year": null,
+          "text": "That is its best place on this chart. Only Ghana is ahead, at about three thousand two hundred and sixty, after its figure jumped by more than a third in 2025."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, Nicaragua's figure has grown about three and a half times in dollars. Ghana, Kyrgyzstan and Cambodia each grew more than eight times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Nicaragua's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "COG",
+        "HKG",
+        "KGZ",
+        "LAO",
+        "LBY",
+        "NIC",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SRB",
+        "TKM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Nicaragua had about one point eight million people, eighth of these twelve. Bulgaria led, with more than four times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Laos and Hong Kong to Serbia, Bulgaria and Singapore."
+        },
+        {
+          "year": 1961,
+          "text": "From 1960 to 1980, Nicaragua's population grew by about three percent a year, faster than every country here except Libya."
+        },
+        {
+          "year": 1969,
+          "text": "In 1969, it passed Paraguay, for seventh."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Libya passed it, and Nicaragua was eighth every year from 1979 to 1993."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, it passed Kyrgyzstan, for seventh, but Paraguay moved ahead in 1998, and Nicaragua was eighth again."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, its population had passed five million, and its growth had slowed to below one and a half percent a year."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Nicaragua passed Paraguay again, for seventh. In 2014, Turkmenistan and Paraguay moved ahead, and it was ninth."
+        },
+        {
+          "year": 2016,
+          "text": "It passed El Salvador in 2016, but Kyrgyzstan passed it in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "Meanwhile Bulgaria and Serbia, first and second in 1960, were shrinking. Nicaragua passed Bulgaria in 2020 and Serbia in 2022, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nicaragua has about seven million people, seventh of twelve, almost four times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Paraguay, sixth, is only about six thousand people ahead. Laos leads, with about seven point nine million."
+        },
+        {
+          "year": null,
+          "text": "Only Congo, Libya and Turkmenistan have grown faster since 1960. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Nicaragua's Life Expectancy, 1960 to 2023",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2023,
+      "countries": [
+        "AZE",
+        "BGD",
+        "BGR",
+        "BLR",
+        "GEO",
+        "KAZ",
+        "MAR",
+        "MEX",
+        "NIC",
+        "SRB",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Ends 2023 (Ukraine's 2024 figure uncertain)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Nicaragua could expect about forty six years, tenth of these twelve. Ukraine led, at about sixty nine point four, twenty three years more."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Mexico and Vietnam to Belarus and Ukraine. This race ends in 2023."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Nicaragua gained about seven and a half years, to almost fifty four by 1970."
+        },
+        {
+          "year": 1972,
+          "text": "In 1972, the year an earthquake destroyed much of Managua, its figure fell by more than six years, and Nicaragua was last. It recovered the next year."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978 and 1979, years of war in Nicaragua, it fell by more than five years in all, and Nicaragua was last again."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, it jumped back by about seven years, to almost fifty eight."
+        },
+        {
+          "year": 1983,
+          "text": "During the war of the 1980s, it fell again, and Nicaragua was eleventh every year from 1983 to 1988."
+        },
+        {
+          "year": 1988,
+          "text": "Then it climbed fast, by about four and a half years in 1988 and 1989 alone. Nicaragua passed Morocco in 1989, Azerbaijan in 1991 and Kazakhstan in 1994, for eighth."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the year of Hurricane Mitch, its figure fell by almost one and a half years, then recovered in 1999."
+        },
+        {
+          "year": 2002,
+          "text": "It passed Ukraine and Morocco in 2002, Belarus in 2003 and Georgia in 2007, for fifth."
+        },
+        {
+          "year": 2011,
+          "text": "But from 2007 to 2017, it gained only about a fifth of a year a year, and Georgia, Belarus, Ukraine and Morocco moved back ahead. By 2017, Nicaragua was ninth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure fell by three years, and Nicaragua was tenth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by almost four years, and Nicaragua passed six countries in a single year, for fourth, its best place on this chart."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Bulgaria and Mexico moved back ahead. A baby born in Nicaragua could expect almost seventy five years, fifth of twelve. Serbia leads, at about seventy six point one."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Nicaragua has gained about twenty eight and a half years, the third most here, after Morocco and Bangladesh. All twelve are now within less than three years of each other."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Nicaragua climbed in three: from fifth to second in income per person, eighth to seventh in people, and tenth to fifth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Only in the size of the economy did it slip, from fifth to sixth."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Nicaragua vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Nicaragua in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Nicaragua runs against the eleven countries closest to it on that measure today. How it climbed to second in income per person, why its life expectancy fell three times before 1980, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Nicaragua with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because Nicaragua's earlier dollar figures swing after years of very high inflation. In income per person, Angola is shown from 2000 and Venezuela only until 2007, and Zimbabwe's 2017 figure is left out, as those dollar figures rest on official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023, from UN estimates; it ends in 2023 because Ukraine's 2024 figure is uncertain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Nicaragua",
+      "Nicaragua economy",
+      "Nicaragua GDP",
+      "Nicaragua GDP per capita",
+      "Nicaragua population",
+      "Nicaragua life expectancy",
+      "Central America",
+      "Latin America economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
