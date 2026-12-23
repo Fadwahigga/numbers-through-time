@@ -1,0 +1,118 @@
+{
+  "slug": "235-fertility-africa",
+  "format": "short",
+  "title": "The Most Children Per Woman in Africa, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.DYN.TFRT.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Rwanda had the most children per woman in Africa, more than eight."
+    },
+    {
+      "year": null,
+      "text": "Every country in the top ten was above seven."
+    },
+    {
+      "year": 1984,
+      "text": "By 1987, Niger was first, at almost eight."
+    },
+    {
+      "year": 1987,
+      "text": "Rwanda left the top ten in 1989. By 2024, it was at about three and a half."
+    },
+    {
+      "year": 2017,
+      "text": "Niger stayed at or near the top, and in 2024 it fell below six for the first time."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, five countries are at about six: Chad, Somalia, DR Congo, the Central African Republic and Niger."
+    },
+    {
+      "year": null,
+      "text": "Of the top ten in 1960, only Niger has never left it."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-21T13:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in Africa, 1960 to 2024 #shorts",
+    "description": "Which African countries have the most children per woman? The fertility rate from 1960 to 2024.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia and Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "Africa",
+      "Niger",
+      "Rwanda",
+      "Chad",
+      "Somalia",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

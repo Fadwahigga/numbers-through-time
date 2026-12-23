@@ -1,0 +1,73 @@
+{
+  "slug": "299-fertility-southasia",
+  "format": "short",
+  "title": "The Most Children Per Woman in South Asia, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SP.DYN.TFRT.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Afghanistan had the most children per woman in South Asia, more than seven."
+    },
+    {
+      "year": null,
+      "text": "All eight countries were above five."
+    },
+    {
+      "year": 1992,
+      "text": "In 1995, Afghanistan reached almost eight, and it has been first every year."
+    },
+    {
+      "year": 2000,
+      "text": "Bangladesh went from about six point seven in 1960 to about two point one."
+    },
+    {
+      "year": 2010,
+      "text": "Bhutan, fifth in 1960, is now last, at about one point four."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Afghanistan is at about four point eight, and Pakistan second, at about three and a half."
+    },
+    {
+      "year": null,
+      "text": "India, Nepal and Sri Lanka are all just under two."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-09T13:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in South Asia, 1960 to 2024 #shorts",
+    "description": "Which South Asian countries have the most children per woman? The fertility rate from 1960 to 2024.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "South Asia",
+      "Afghanistan",
+      "Pakistan",
+      "India",
+      "Bangladesh",
+      "Bhutan",
+      "bar chart race"
+    ]
+  }
+}

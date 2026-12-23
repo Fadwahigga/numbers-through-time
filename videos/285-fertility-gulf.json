@@ -1,0 +1,71 @@
+{
+  "slug": "285-fertility-gulf",
+  "format": "short",
+  "title": "The Most Children Per Woman in the Gulf, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SP.DYN.TFRT.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Saudi Arabia had the most children per woman in the Gulf, more than seven and a half."
+    },
+    {
+      "year": null,
+      "text": "All six Gulf countries were above six."
+    },
+    {
+      "year": 1973,
+      "text": "By 1973, Oman was first, and in 1981 it reached almost eight."
+    },
+    {
+      "year": 1996,
+      "text": "By 1997, Saudi Arabia was first again."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Oman took first place back, and it still has it."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Oman is at about two and a half, and the UAE at about one point two, the lowest in the Gulf."
+    },
+    {
+      "year": null,
+      "text": "That is less than a fifth of the UAE's rate in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-05T21:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in the Gulf, 1960 to 2024 #shorts",
+    "description": "Which Gulf countries have the most children per woman? The fertility rate from 1960 to 2024.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman and Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "Gulf",
+      "Saudi Arabia",
+      "Oman",
+      "UAE",
+      "Kuwait",
+      "Qatar",
+      "bar chart race"
+    ]
+  }
+}

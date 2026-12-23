@@ -82,6 +82,7 @@ SHORT = {
     "Macao SAR, China": "Macao", "St. Martin (French part)": "St. Martin", "Puerto Rico (US)": "Puerto Rico",
     "Sint Maarten (Dutch part)": "Sint Maarten", "Virgin Islands (U.S.)": "US Virgin Islands",
     "St. Vincent and the Grenadines": "St. Vincent", "Central African Republic": "Central African Rep.",
+    "Brunei Darussalam": "Brunei",
 }
 
 for f in os.listdir("fonts"):

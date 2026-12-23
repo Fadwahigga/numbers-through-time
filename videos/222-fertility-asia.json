@@ -1,0 +1,91 @@
+{
+  "slug": "222-fertility-asia",
+  "format": "short",
+  "title": "The Most Children Per Woman in Asia, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.DYN.TFRT.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the Philippines had the most children per woman in Asia, about seven."
+    },
+    {
+      "year": null,
+      "text": "Every country in the top ten was above six."
+    },
+    {
+      "year": 1962,
+      "text": "In 1963, China jumped to first, at seven and a half, but only for one year."
+    },
+    {
+      "year": 1964,
+      "text": "Then Mongolia led for thirteen years, at more than seven for most of them."
+    },
+    {
+      "year": 1977,
+      "text": "By 1978, Pakistan was first, and it has stayed first ever since."
+    },
+    {
+      "year": 2019,
+      "text": "The Philippines, first in 1960, left the top ten in 2021."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Pakistan leads at about three and a half. Tenth place, India, is just under two."
+    },
+    {
+      "year": null,
+      "text": "In 1960, tenth place had more than six."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-18T09:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in Asia, 1960 to 2024 #shorts",
+    "description": "Which Asian countries have the most children per woman? The fertility rate from 1960 to 2024.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "Asia",
+      "Pakistan",
+      "Mongolia",
+      "Philippines",
+      "India",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

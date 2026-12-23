@@ -1,0 +1,98 @@
+{
+  "slug": "248-fertility-europe",
+  "format": "short",
+  "title": "The Most Children Per Woman in Europe, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.DYN.TFRT.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Iceland had the most children per woman in Europe, about four point three."
+    },
+    {
+      "year": 1964,
+      "text": "By 1964, Ireland was first, at about four, and it led for more than twenty years."
+    },
+    {
+      "year": 1966,
+      "text": "In 1967, Romania's rate almost doubled in one year, from about one point nine to three point seven."
+    },
+    {
+      "year": 1989,
+      "text": "By 1990, Iceland was first again, at about two point three."
+    },
+    {
+      "year": 2013,
+      "text": "France was first from 2013, at about two."
+    },
+    {
+      "year": 2023,
+      "text": "By 2023, Bulgaria was first. In 2024 it is at about one point seven, and none of these countries reaches two."
+    },
+    {
+      "year": null,
+      "text": "Ireland went from almost four children per woman in 1960 to under one and a half."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-24T17:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in Europe, 1960 to 2024 #shorts",
+    "description": "Which European countries have the most children per woman? The fertility rate from 1960 to 2024.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "Europe",
+      "Ireland",
+      "Iceland",
+      "France",
+      "Bulgaria",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

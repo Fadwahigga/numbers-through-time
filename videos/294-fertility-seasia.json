@@ -1,0 +1,72 @@
+{
+  "slug": "294-fertility-seasia",
+  "format": "short",
+  "title": "The Most Children Per Woman in Southeast Asia, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.DYN.TFRT.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Brunei had the most children per woman in Southeast Asia, more than seven."
+    },
+    {
+      "year": 1963,
+      "text": "By 1964, the Philippines was first, at almost seven."
+    },
+    {
+      "year": 1969,
+      "text": "In 1970, Laos took first place, and it held it for more than twenty years."
+    },
+    {
+      "year": 1992,
+      "text": "In 1993, Timor-Leste took over, and it has been first ever since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Timor-Leste is at about two point six. Thailand, tenth, is at about one point two."
+    },
+    {
+      "year": null,
+      "text": "In 1960, Thailand was above six, so its rate is now less than a fifth of what it was."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-08T09:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in Southeast Asia, 1960 to 2024 #shorts",
+    "description": "Which Southeast Asian countries have the most children per woman? The fertility rate from 1960 to 2024.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei Darussalam and Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "Southeast Asia",
+      "Timor-Leste",
+      "Laos",
+      "Philippines",
+      "Thailand",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

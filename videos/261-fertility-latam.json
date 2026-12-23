@@ -1,0 +1,65 @@
+{
+  "slug": "261-fertility-latam",
+  "format": "short",
+  "title": "The Most Children Per Woman in Latin America, 1960 to 2024",
+  "subtitle": "Children per woman (fertility rate)",
+  "indicator": "SP.DYN.TFRT.IN",
+  "unit": "decimal",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 1000000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (SP.DYN.TFRT.IN). Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Latin American countries with more than a million people, the Dominican Republic had the most children per woman, about seven and a half."
+    },
+    {
+      "year": null,
+      "text": "Every country in the top ten was above six and a half."
+    },
+    {
+      "year": 1963,
+      "text": "Then Honduras led for twenty five years."
+    },
+    {
+      "year": 1988,
+      "text": "Mexico, sixth in 1960, left the top ten in 1990."
+    },
+    {
+      "year": 2010,
+      "text": "By 2011, Haiti was first, at about three and a half."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Haiti is still first, at about two point six. Tenth place, Peru, is just under two."
+    },
+    {
+      "year": null,
+      "text": "The Dominican Republic, first in 1960, is now at about two point two."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-27T21:00:00Z",
+  "youtube": {
+    "title": "The Most Children Per Woman in Latin America, 1960 to 2024 #shorts",
+    "description": "Which Latin American countries have the most children per woman? The fertility rate from 1960 to 2024, for countries with more than 1 million people.\n\nData: World Bank, Fertility rate, total (births per woman) (SP.DYN.TFRT.IN). World Bank Latin America and Caribbean region, countries with more than 1 million people.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "fertility rate",
+      "children per woman",
+      "Latin America",
+      "Haiti",
+      "Honduras",
+      "Dominican Republic",
+      "Guatemala",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}
