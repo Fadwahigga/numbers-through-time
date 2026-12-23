@@ -1,0 +1,510 @@
+{
+  "slug": "L173-south-asia-vs-latam",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-19T14:00:00Z",
+  "segments": [
+    {
+      "title": "South Asia vs Latin America: Purchasing Power, 1990 to 2025",
+      "subtitle": "GDP at purchasing power (international dollars)",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AFG",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BTN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IND",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MDV",
+        "MEX",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "exclude": [
+        "AFG",
+        "VEN"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Venezuela (no data after 2011) and Afghanistan (2000 to 2024 only) left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is South Asia against Latin America in one race: their economies, their people, their children and their phones. First, economies, adjusted for what money buys."
+        },
+        {
+          "year": null,
+          "text": "In 1990, India led at about one trillion international dollars, only just ahead of Brazil. Mexico was third, at about seven hundred billion."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were South Asian: India, Pakistan, Bangladesh and Sri Lanka. The other eight were Latin American, and that split has never changed."
+        },
+        {
+          "year": null,
+          "text": "Latin America's economies together came to about two point six trillion, more than one and three quarter times South Asia's, at about one point four."
+        },
+        {
+          "year": 1995,
+          "text": "India pulled away from Brazil. By 2000, it was about a third bigger, and by 2010, about four fifths bigger."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Pakistan passed Argentina for fourth place. The two swapped places again in 2011 and 2012."
+        },
+        {
+          "year": 2005,
+          "text": "Sri Lanka passed Puerto Rico in 2005, and the Dominican Republic joined the top twelve in 2012."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Bangladesh passed Colombia. A year later, South Asia's economies together moved ahead of Latin America's."
+        },
+        {
+          "year": 2020,
+          "text": "Bangladesh passed Argentina in 2020, and Pakistan in 2023, for fourth place."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, India's economy alone just passed all the Latin American economies on this chart combined."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India leads at about seventeen point three trillion international dollars, about three and a half times Brazil. India has led every year, Brazil has been second and Mexico third."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh's figure has grown about seventeen times since 1990, and Argentina's about six and a half times."
+        },
+        {
+          "year": null,
+          "text": "South Asia's seven economies now add up to about twenty one point four trillion, about two fifths more than Latin America's, at about fourteen point nine."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Latin America: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AFG",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BTN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IND",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MDV",
+        "MEX",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, India had about four hundred and thirty six million, about six times Brazil, Latin America's most populous country, at about seventy two million."
+        },
+        {
+          "year": null,
+          "text": "Six of the top twelve were South Asian and six Latin American. South Asia had about five hundred and sixty million people, more than two and a half times Latin America's two hundred and twenty million."
+        },
+        {
+          "year": 1969,
+          "text": "Venezuela passed Afghanistan in 1969, Sri Lanka in 1978 and Nepal in 1986."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, as Afghanistan's population fell during its war, Chile joined the top twelve, giving Latin America seven of the twelve places."
+        },
+        {
+          "year": 1987,
+          "text": "Pakistan passed Bangladesh in 1987, and Colombia passed Argentina in 1992."
+        },
+        {
+          "year": 1993,
+          "text": "Afghanistan returned to the top twelve in 1993, and the split went back to six and six, where it has stayed."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Pakistan passed Brazil for second place."
+        },
+        {
+          "year": 2011,
+          "text": "Afghanistan passed Peru and Venezuela in 2011. Since 1993, its population has almost tripled, to about forty four million."
+        },
+        {
+          "year": 2016,
+          "text": "From 2016 to 2021, as many people left Venezuela, its population shrank by about two and a half million. Nepal passed it in 2020."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, and Pakistan, second, about two hundred and fifty five million. Brazil is third, at about two hundred and thirteen million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, South Asia's population has grown about three and a half times, and Latin America's about three times."
+        },
+        {
+          "year": null,
+          "text": "Pakistan grew the most of the top twelve, about five and a half times. Brazil grew about three times."
+        },
+        {
+          "year": null,
+          "text": "South Asia now has about three times as many people as Latin America, about two billion against about six hundred and seventy million."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Latin America: Under 15, 1960 to 2025",
+      "subtitle": "Share of people under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AFG",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BTN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IND",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MDV",
+        "MEX",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS). Countries with more than 1 million people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now, the youngest populations: the share of people under fifteen, in countries with more than a million people. In 1960, the Dominican Republic led, at almost half."
+        },
+        {
+          "year": null,
+          "text": "All twelve of the top places were Latin American. Bangladesh, the highest South Asian country, was sixteenth."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty three percent of Latin Americans were under fifteen, and about forty one percent of South Asians."
+        },
+        {
+          "year": 1971,
+          "text": "Bangladesh joined the top twelve in 1971, Afghanistan in 1972 and Pakistan in 1973."
+        },
+        {
+          "year": 1976,
+          "text": "Latin America's share was falling faster, as families there got smaller. In 1976, South Asia's average passed Latin America's."
+        },
+        {
+          "year": 1980,
+          "text": "Afghanistan passed Mexico in 1980 and took first place in 1986. It has led every year since."
+        },
+        {
+          "year": 1982,
+          "text": "Haiti joined the top twelve in 1982."
+        },
+        {
+          "year": 1985,
+          "text": "Nepal joined the top twelve in 1985. Mexico, third in 1960, left it in 1989."
+        },
+        {
+          "year": 1996,
+          "text": "India joined in 1996, making five of the twelve South Asian."
+        },
+        {
+          "year": 2003,
+          "text": "Afghanistan's share peaked in 2003, at about half its people. It has fallen to about forty three percent since."
+        },
+        {
+          "year": 2010,
+          "text": "Pakistan passed Guatemala in 2010 for second place. India left the top twelve for good in 2014."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Afghanistan leads at about forty three percent, and Pakistan is second, at about thirty six."
+        },
+        {
+          "year": null,
+          "text": "Guatemala, Haiti and Honduras follow, all between thirty and thirty one percent. Four of the top twelve are South Asian and eight Latin American."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about twenty six and a half percent of South Asians are now under fifteen, and about twenty two percent of Latin Americans."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Latin America: Mobile Phones, 1990 to 2022",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2022,
+      "countries": [
+        "ABW",
+        "AFG",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BTN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IND",
+        "JAM",
+        "KNA",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MDV",
+        "MEX",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Counts subscriptions, not people. Ends 2022: later years miss many countries",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, mobile phones. In 1990, Mexico led with about sixty four thousand subscriptions. Ten of the top twelve were Latin American, and two South Asian: Pakistan and Sri Lanka."
+        },
+        {
+          "year": null,
+          "text": "Latin America had about one hundred and twenty five thousand subscriptions in all, and South Asia about three thousand."
+        },
+        {
+          "year": 1994,
+          "text": "Brazil took first place in 1994, and India joined the top twelve in 1995."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Brazil had about twenty three million subscriptions. India, fifth, had about three and a half million."
+        },
+        {
+          "year": 2002,
+          "text": "Pakistan joined the top twelve in 2002. India passed Mexico in 2003, and Brazil in 2005, for first place."
+        },
+        {
+          "year": 2004,
+          "text": "Bangladesh joined in 2004, and in 2005 it passed Ecuador, Peru and Guatemala in one year."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, South Asia's subscriptions together passed Latin America's, and Pakistan passed Mexico."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010 alone, India added about two hundred and twenty seven million subscriptions, more than Brazil had in total."
+        },
+        {
+          "year": 2013,
+          "text": "Bangladesh passed Mexico in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Brazil's count fell from about two hundred and eighty one million in 2014 to about two hundred and two million in 2019."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, India passed one billion subscriptions, and Nepal and Sri Lanka passed Chile."
+        },
+        {
+          "year": 2016,
+          "text": "From 2015 to 2021, Bangladesh and Pakistan traded third place four times."
+        },
+        {
+          "year": 2017,
+          "text": "Since 2017, six of the top twelve have been South Asian and six Latin American."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, India has about one point one four billion subscriptions, more than five times Brazil, in second."
+        },
+        {
+          "year": null,
+          "text": "South Asia's countries together have about one point six billion, more than twice Latin America's, at about seven hundred million."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, South Asia started behind Latin America in total economy, in phones and in the share of children, and overtook it in all three. In people, it was ahead all along."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia vs Latin America: Economies, Population, Youngest Countries and Phones, 1960 to 2025",
+    "description": "South Asian and Latin American countries in the same race: the biggest economies at purchasing power since 1990, the most people since 1960, the youngest populations since 1960 and the most mobile phones from 1990 to 2022, and when South Asia moved ahead.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), population aged 0 to 14 as a share of the total (SP.POP.0014.TO.ZS) and mobile cellular subscriptions (IT.CEL.SETS, from the ITU). South Asia means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Latin America means the World Bank's Latin America and Caribbean region. GDP is not adjusted for inflation; Venezuela (no data after 2011) and Afghanistan (data for 2000 to 2024 only) are left out of it, Cuba has no figures, and regional totals count the countries with data each year. The under 15 chapter shows countries with more than 1 million people, and regional averages there are weighted by population. Mobile phones count subscriptions, not people, and end in 2022 because later years miss many countries. Population uses today's borders for all years.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "South Asia vs Latin America",
+      "India vs Brazil",
+      "Pakistan vs Brazil",
+      "GDP PPP by country",
+      "most populated countries",
+      "youngest countries",
+      "mobile phones by country",
+      "Afghanistan population",
+      "bar chart race",
+      "Latin America economy"
+    ]
+  }
+}

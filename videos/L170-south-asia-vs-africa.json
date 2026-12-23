@@ -1,0 +1,566 @@
+{
+  "slug": "L170-south-asia-vs-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-09T14:00:00Z",
+  "segments": [
+    {
+      "title": "South Asia vs Africa: Purchasing Power, 1990 to 2025",
+      "subtitle": "GDP at purchasing power (international dollars)",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BTN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IND",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MDV",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "AFG"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Afghanistan (data 2000 to 2024 only) and Zimbabwe 2017 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is South Asia against Africa in one race: their economies, their people, how long they live and the money their workers send home. First, economies, adjusted for what money buys."
+        },
+        {
+          "year": null,
+          "text": "In 1990, India led at about one trillion international dollars, more than three and a half times Nigeria, the biggest African economy."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were South Asian: India, Pakistan, Bangladesh and Sri Lanka. The other eight were African, and that split has held in every year since."
+        },
+        {
+          "year": null,
+          "text": "Africa's economies together came to about one point six trillion, and South Asia's to about one point four."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, South Asia's economies together moved ahead of Africa's, and they have stayed ahead ever since."
+        },
+        {
+          "year": 1999,
+          "text": "Second place behind India changed hands often. Pakistan took it in 1999, Egypt in 2000, and Nigeria in 2001. Nigeria then held it until 2019."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, India's economy alone grew bigger than all the African economies on this chart put together. It has stayed bigger since."
+        },
+        {
+          "year": 2013,
+          "text": "Bangladesh passed Algeria in 2013, and South Africa in 2018."
+        },
+        {
+          "year": null,
+          "text": "Ghana joined the top twelve in 2013, and Ethiopia in 2015."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Egypt passed Nigeria for second place, and it has held second since."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Bangladesh passed Pakistan, for fourth place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India leads at about seventeen point three trillion international dollars, about one and a half times all the African economies on this chart combined."
+        },
+        {
+          "year": null,
+          "text": "Sri Lanka, twelfth, with about twenty two million people, has been in the top twelve in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "South Asia's seven economies now add up to about twenty one point four trillion, and Africa's fifty one with data to about eleven point eight trillion."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Africa: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BTN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IND",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MDV",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, India had about four hundred and thirty six million, more than all fifty three African countries together, at about two hundred and eighty million."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh and Pakistan were second and third, just ahead of Nigeria, Africa's most populous country, at about forty five million."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were South Asian: India, Bangladesh, Pakistan and Nepal. The other eight were African."
+        },
+        {
+          "year": 1963,
+          "text": "Tanzania passed Nepal in 1963, and in 1974, Sudan pushed Nepal out of the top twelve. Since then, the split has been three South Asian countries and nine African."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Pakistan passed Bangladesh for second place, and it has stayed second since. Kenya joined the top twelve a year later."
+        },
+        {
+          "year": 1996,
+          "text": "DR Congo passed South Africa in 1996."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Nigeria passed Bangladesh, for third place."
+        },
+        {
+          "year": 2009,
+          "text": "Ethiopia passed Egypt in 2009, and Sudan passed Algeria in 2015."
+        },
+        {
+          "year": 2020,
+          "text": "Uganda joined the top twelve in 2020, and Tanzania passed South Africa."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the fifty three African countries together passed India."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people. Pakistan is second, at about two hundred and fifty five million, and Nigeria third, at about two hundred and thirty eight million."
+        },
+        {
+          "year": null,
+          "text": "South Asia's population has grown about three and a half times since 1960, and Africa's about five and a half times."
+        },
+        {
+          "year": null,
+          "text": "Pakistan grew about five and a half times, a little faster than Nigeria. Kenya grew the most of the top twelve, about seven and a half times."
+        },
+        {
+          "year": null,
+          "text": "In 1960, South Asia had twice as many people as Africa. Now it has about thirty percent more, about two billion against about one and a half billion."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Africa: Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BTN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IND",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MDV",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 1 million people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now, how long people live, in countries with more than a million people. In 1960, Sri Lanka led at about sixty and a half years, seven years ahead of Zimbabwe, in second."
+        },
+        {
+          "year": null,
+          "text": "India, eleventh, was the only other South Asian country in the top twelve. The other ten were African."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, South Asians could expect about forty five years, and Africans about forty one and a half."
+        },
+        {
+          "year": 1984,
+          "text": "In the mid 1980s, Mauritius and Sri Lanka traded first place, both near sixty nine years."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, Libya and Tunisia passed Sri Lanka. Libya took first place in 1993, and Tunisia in 1995."
+        },
+        {
+          "year": 1995,
+          "text": "Nepal joined the top twelve in 1995, and Bangladesh in 1998. That year, five of the twelve were South Asian."
+        },
+        {
+          "year": 2004,
+          "text": "The Indian Ocean tsunami struck at the end of 2004. That year, Sri Lanka's figure dropped from about seventy two years to sixty eight, before bouncing back in 2005."
+        },
+        {
+          "year": 2010,
+          "text": "Sri Lanka took first place back in 2010, and it has held it every year since."
+        },
+        {
+          "year": 2014,
+          "text": "Bangladesh passed Egypt in 2014."
+        },
+        {
+          "year": 2019,
+          "text": "Between 2019 and 2021, during the pandemic, South Asia's weighted average dropped by almost three years, and Africa's by a little over half a year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, India passed Egypt and Nepal, and Bangladesh passed Mauritius."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Sri Lanka leads at about seventy seven and a half years, and Bangladesh is fifth. Four of the top twelve are South Asian."
+        },
+        {
+          "year": null,
+          "text": "Of the eight African countries in the top twelve, five are in North Africa."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, South Asians can now expect about seventy two years, and Africans about sixty four and a half."
+        }
+      ]
+    },
+    {
+      "title": "South Asia vs Africa: Money Sent Home, 2005 to 2023",
+      "subtitle": "Personal remittances received, US dollars",
+      "indicator": "BX.TRF.PWKR.CD.DT",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2023,
+      "countries": [
+        "AFG",
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BGD",
+        "BTN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IND",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LKA",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MDV",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NPL",
+        "PAK",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "SSD"
+      ],
+      "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. New series: Ghana 2011, Algeria 2014. South Sudan left out",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "Last, money sent home by people working abroad. In 2005, India received about twenty two billion dollars, ahead of Nigeria, at about fifteen billion."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were South Asian and seven African, a split that held in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "South Asia's countries together received about thirty four billion dollars, and Africa's about thirty one billion."
+        },
+        {
+          "year": 2006,
+          "text": "India's figure more than doubled from 2005 to 2008, to about fifty billion dollars."
+        },
+        {
+          "year": 2008,
+          "text": "From 2008 to 2013, India alone received more than all the African countries on this chart together."
+        },
+        {
+          "year": 2011,
+          "text": "Ghana's figure jumps in 2011, and Algeria's in 2014, when new, larger series begin."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Pakistan passed Egypt, and in 2016 it passed Nigeria for second place."
+        },
+        {
+          "year": 2017,
+          "text": "Egypt took second place in 2017, at about twenty five billion dollars."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Nepal, a country of about twenty eight million people, passed Sri Lanka, at about eight billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Pakistan and Bangladesh both passed Nigeria."
+        },
+        {
+          "year": 2022,
+          "text": "Pakistan took second place back in 2022. In 2023, Egypt's figure fell by almost a third, and Bangladesh and Nigeria passed it."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, India received about one hundred and twenty billion dollars, more than five times its 2005 figure."
+        },
+        {
+          "year": null,
+          "text": "South Asia's countries together received about one hundred and eighty five billion, more than twice Africa's, at about eighty eight billion."
+        },
+        {
+          "year": null,
+          "text": "Since 2005, Pakistan's figure has grown about six times, and Nepal's almost nine times."
+        },
+        {
+          "year": null,
+          "text": "With only eight countries, South Asia never held more than five of the top twelve places in these races. Yet it leads Africa in total economy, life expectancy and money sent home, while Africa's population is catching up."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia vs Africa: Economies, Population, Life Expectancy and Money Sent Home, 1960 to 2025",
+    "description": "South Asian and African countries in the same race: the biggest economies at purchasing power since 1990, the most people since 1960, the longest lives since 1960 and the most money sent home by workers abroad from 2005 to 2023, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN) and personal remittances received in current US dollars (BX.TRF.PWKR.CD.DT). South Asia means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Africa means all 53 African countries in the data, north and south of the Sahara. GDP and remittances are not adjusted for inflation. Afghanistan is left out of the GDP chapter (data for 2000 to 2024 only), and Zimbabwe's 2017 figure is left out; regional GDP totals count the countries with data each year. Life expectancy shows countries with more than 1 million people, and regional averages are weighted by population. Remittances include the pay of cross-border workers; the chapter starts in 2005 because of breaks in earlier data and ends in 2023 because several countries have no later figures. Ghana's figures jump in 2011 and Algeria's in 2014 with new series, and South Sudan is left out. Population uses today's borders for all years.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "South Asia vs Africa",
+      "India vs Africa",
+      "India vs Nigeria",
+      "GDP PPP by country",
+      "Africa population growth",
+      "life expectancy by country",
+      "remittances by country",
+      "Pakistan vs Nigeria",
+      "bar chart race",
+      "South Asia economy"
+    ]
+  }
+}
