@@ -1,0 +1,133 @@
+{
+  "slug": "L189-sierra-leone",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-14T14:00:00Z",
+  "segments": [
+    {
+      "title": "Sierra Leone and Its Closest Economies, 2001 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": ["CAF", "DJI", "GNQ", "LBR", "MRT", "MWI", "NAM", "SLE", "SOM", "SWZ", "TGO", "XKX"],
+      "drop": [["MWI", 2001], ["SOM", 2001], ["SOM", 2002], ["SOM", 2003], ["SOM", 2004], ["SOM", 2005], ["SOM", 2006], ["SOM", 2007], ["SOM", 2008]],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2001 (Sierra Leone's series). Malawi from 2002, Somalia from 2009",
+      "lines": [
+        {"year": 2001, "text": "This is Sierra Leone against its peers in four races: the size of its economy, income per person, population and life expectancy. Each race has its own eleven rivals, the countries closest to Sierra Leone on that measure today."},
+        {"year": null, "text": "The economy race starts in 2001, because Sierra Leone's figures jump that year to a much larger series. Malawi joins in 2002, when its own series jumps, Kosovo in 2008 and Somalia in 2009."},
+        {"year": null, "text": "In 2001, near the end of a civil war that lasted from 1991 to 2002, Sierra Leone's economy was about one point seven billion dollars, fourth of the nine with figures. Namibia led, with about three point six billion."},
+        {"year": 2002, "text": "In 2002, it passed Mauritania, but Malawi joined the race in first place, and Sierra Leone was fourth of ten."},
+        {"year": 2003, "text": "Equatorial Guinea and Eswatini passed it in 2003, and Mauritania in 2004. Sierra Leone was seventh."},
+        {"year": 2005, "text": "Equatorial Guinea, with its growing oil output, led from 2005, and by 2008 its economy was almost five times Sierra Leone's."},
+        {"year": 2006, "text": "Sierra Leone grew too. From 2005 to 2008, its economy grew by almost two thirds in dollars, to about four point two billion."},
+        {"year": 2012, "text": "In 2012 and 2013, as iron ore exports began, its economy grew by more than half in dollars, to about seven and a half billion. It passed Togo, Mauritania and Kosovo, for fourth."},
+        {"year": 2014, "text": "In 2014, its economy reached about seven point seven billion dollars, still its highest."},
+        {"year": 2015, "text": "Then came the Ebola outbreak of 2014 to 2016, and iron ore prices fell. From 2014 to 2017, Sierra Leone's economy shrank by about a quarter in dollars."},
+        {"year": 2016, "text": "In 2016, Kosovo, Mauritania and Somalia passed it, and in 2017 Togo did too. Sierra Leone was eighth."},
+        {"year": 2018, "text": "It has been eighth every year since, just ahead of Eswatini."},
+        {"year": 2023, "text": "In 2023, as the leone lost value, its economy shrank by about a tenth in dollars."},
+        {"year": 2025, "text": "In 2025, Sierra Leone's economy is about seven and a half billion dollars, eighth of twelve, more than four times its 2001 size, but still a little below its 2014 peak."},
+        {"year": null, "text": "Namibia leads, at about fifteen billion, twice Sierra Leone's size. Equatorial Guinea, seventh in 2001, grew the most, almost nine times. Next, what that means per person."}
+      ]
+    },
+    {
+      "title": "Sierra Leone's Income Per Person, 2001 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": ["CAF", "COD", "ETH", "GMB", "GNB", "LBR", "LSO", "MOZ", "NER", "SLE", "SOM", "TCD"],
+      "drop": [["SOM", 2001], ["SOM", 2002], ["SOM", 2003], ["SOM", 2004], ["SOM", 2005], ["SOM", 2006], ["SOM", 2007], ["SOM", 2008]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2001, as above. Somalia from 2009",
+      "lines": [
+        {"year": 2001, "text": "In 2001, Sierra Leone's income per person was about three hundred and sixty dollars, fourth of eleven. Gambia led, at about four hundred and sixty."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Guinea-Bissau and Lesotho to Somalia and Mozambique. Somalia joins in 2009."},
+        {"year": 2002, "text": "In 2002, the year its civil war ended, Sierra Leone passed Lesotho and Gambia, for second."},
+        {"year": 2003, "text": "But by 2004 it had slipped to sixth, as Lesotho, Guinea-Bissau, Gambia and Chad passed it."},
+        {"year": 2006, "text": "In 2006, it passed the Central African Republic and Guinea-Bissau, for fourth."},
+        {"year": 2007, "text": "Chad, an oil exporter since 2003, led every year from 2007 to 2014."},
+        {"year": 2012, "text": "In 2012 and 2013, as iron ore exports began, Sierra Leone's figure grew by almost half in dollars, to about one thousand one hundred and twenty dollars in 2013 and 2014, still its highest. It was third."},
+        {"year": 2015, "text": "Then, during the Ebola outbreak and as iron ore prices fell, its figure fell by about three tenths in dollars by 2017."},
+        {"year": 2017, "text": "In 2017, Guinea-Bissau passed it by about four dollars. Sierra Leone moved back to third in 2018, and stayed there until 2020."},
+        {"year": 2021, "text": "In 2021, Guinea-Bissau and Ethiopia passed it, and in 2023, as the leone lost value, its figure fell by more than a tenth in dollars."},
+        {"year": 2023, "text": "Gambia, Liberia and the Central African Republic passed it that year, and Sierra Leone was eighth."},
+        {"year": 2025, "text": "In 2025, Sierra Leone's income per person is about eight hundred and forty six dollars, eighth of twelve, and still below its 2014 peak."},
+        {"year": null, "text": "It has grown about two and a third times since 2001. Ethiopia, last in 2001, grew almost eight times, and Guinea-Bissau now leads, at about one thousand one hundred and twenty dollars."},
+        {"year": null, "text": "Next, people."}
+      ]
+    },
+    {
+      "title": "Sierra Leone's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["AUT", "AZE", "BLR", "CHE", "GRC", "HKG", "HUN", "ISR", "LAO", "SLE", "TGO", "TKM"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Sierra Leone had about two point three million people, eighth of these twelve. Hungary led, with more than four times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Greece and Azerbaijan to Turkmenistan and Hong Kong."},
+        {"year": 1961, "text": "Through the 1960s and 1970s, it grew by less than two percent a year, and Israel and Laos, growing faster, passed it in 1964 and 1973."},
+        {"year": 1991, "text": "In 1991, the year Sierra Leone's civil war began, it had about four point two million people."},
+        {"year": 1992, "text": "During the war, which lasted until 2002, its population stopped growing. In 1999, it was about four point three million, almost the same as in 1991."},
+        {"year": 1995, "text": "Turkmenistan passed it in 1995 and Togo in 1996, and Sierra Leone was last of the twelve until 2000."},
+        {"year": 2000, "text": "Then it grew fast again. From 1999 to 2003, its population grew by about a fifth, and it passed Turkmenistan in 2001 and Togo in 2003."},
+        {"year": 2008, "text": "Togo moved back ahead in 2008, and Sierra Leone passed Laos in 2012."},
+        {"year": 2016, "text": "It passed Togo again in 2016, and Hong Kong in 2018, for eighth."},
+        {"year": 2021, "text": "In 2021, Sierra Leone passed eight million people."},
+        {"year": 2025, "text": "In 2025, it has about eight point eight million people, eighth of twelve, and less than three hundred thousand behind Belarus."},
+        {"year": null, "text": "That is almost four times its 1960 population. Only Togo, Israel and Turkmenistan grew more here, and Hungary, first in 1960, now has fewer people than it did then."},
+        {"year": null, "text": "Greece has led since 1992. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Sierra Leone's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BEN", "BFA", "CIV", "COD", "GIN", "LBR", "MLI", "MOZ", "NER", "SLE", "TGO", "ZWE"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Sierra Leone could expect about thirty three years, eleventh of these twelve, ahead of only Mali, and about twenty years less than in Zimbabwe, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, including its two neighbors, Guinea and Liberia."},
+        {"year": 1961, "text": "Through the 1960s and 1970s, its figure rose by about half a year every year, and it passed Niger in 1966 and Guinea in 1973."},
+        {"year": 1982, "text": "Then it stalled. From 1982 to 1997, it stayed between about forty two and a half and forty four."},
+        {"year": 1985, "text": "Mali passed it in 1985, and Mozambique in 1989."},
+        {"year": 1991, "text": "During the civil war, from 1991 to 2002, its figure fell to about forty two in 1999. From 1995 to 2000, Sierra Leone was last of the twelve."},
+        {"year": 2001, "text": "After the war, it climbed. From 1999 to 2010, its figure rose by about ten years, but Sierra Leone stayed eleventh, ahead of only Zimbabwe."},
+        {"year": 2011, "text": "Zimbabwe passed it in 2011, and Sierra Leone was last again for seven years."},
+        {"year": 2014, "text": "In 2014, during the Ebola outbreak, its figure barely rose, by about a quarter of a year."},
+        {"year": 2018, "text": "In 2018, it passed Guinea and Mali, for tenth."},
+        {"year": 2021, "text": "In 2021, Sierra Leone passed five countries in a single year, for fifth, its best place in this race."},
+        {"year": 2022, "text": "Zimbabwe moved back ahead in 2022, and DR Congo in 2023."},
+        {"year": 2024, "text": "In 2024, a baby born in Sierra Leone can expect about sixty two years, its highest yet, seventh of twelve, and less than two years less than in Mozambique, first."},
+        {"year": null, "text": "Since 1999, Sierra Leone has gained about twenty years, the most here. Since 1960, it has gained almost twenty nine years, second only to Mali."},
+        {"year": null, "text": "Across the four races, Sierra Leone started fourth in the economy and in income per person. In the latest figures, it is eighth in the economy, in income per person and in people, and seventh in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Sierra Leone vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Sierra Leone in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Sierra Leone runs against the eleven countries closest to it on that measure today. How the iron ore boom, the Ebola outbreak and the fall of the leone moved it, and how it climbed from last in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Sierra Leone with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2001 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2001 because Sierra Leone's series jumps to much larger figures that year. Malawi is shown from 2002, when its own series jumps, and Somalia from 2009, when its series halves; Kosovo has figures from 2008. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Sierra Leone",
+      "Sierra Leone economy",
+      "Sierra Leone GDP history",
+      "Sierra Leone GDP per capita",
+      "Sierra Leone population",
+      "Sierra Leone life expectancy",
+      "West Africa",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

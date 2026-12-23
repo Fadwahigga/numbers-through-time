@@ -1,0 +1,463 @@
+{
+  "slug": "L185-azerbaijan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-09-30T14:00:00Z",
+  "segments": [
+    {
+      "title": "Azerbaijan and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "AZE",
+        "BLR",
+        "BOL",
+        "COD",
+        "JOR",
+        "MMR",
+        "PAN",
+        "SDN",
+        "SVN",
+        "TZA",
+        "UGA",
+        "URY"
+      ],
+      "drop": [
+        [
+          "COD",
+          2000
+        ],
+        [
+          "SDN",
+          2024
+        ],
+        [
+          "SDN",
+          2025
+        ],
+        [
+          "MMR",
+          1995
+        ],
+        [
+          "MMR",
+          1996
+        ],
+        [
+          "MMR",
+          1997
+        ],
+        [
+          "MMR",
+          1998
+        ],
+        [
+          "MMR",
+          1999
+        ],
+        [
+          "MMR",
+          2000
+        ],
+        [
+          "MMR",
+          2001
+        ],
+        [
+          "MMR",
+          2002
+        ],
+        [
+          "MMR",
+          2003
+        ],
+        [
+          "MMR",
+          2004
+        ],
+        [
+          "MMR",
+          2005
+        ],
+        [
+          "MMR",
+          2006
+        ],
+        [
+          "MMR",
+          2007
+        ],
+        [
+          "MMR",
+          2008
+        ],
+        [
+          "MMR",
+          2009
+        ],
+        [
+          "MMR",
+          2010
+        ],
+        [
+          "MMR",
+          2011
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995. Myanmar from 2012, no Sudan after 2023, no DR Congo 2000",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Azerbaijan against its peers in four races: the size of its economy, income per person, population and life expectancy. Each race has its own eleven rivals, the countries closest to Azerbaijan on that measure today."
+        },
+        {
+          "year": null,
+          "text": "The economy race starts in 1995. Azerbaijan's earlier dollar figures come from the last Soviet years, a new currency and very high inflation. Myanmar joins in 2012, the year it let its currency float."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Azerbaijan's economy was about two point four billion dollars, last of the eleven with figures. Slovenia led, with almost nine times as much."
+        },
+        {
+          "year": 1996,
+          "text": "Through the late 1990s, its economy grew steadily, but Azerbaijan stayed last every year until 2001. In 2002, it passed Uganda."
+        },
+        {
+          "year": 2004,
+          "text": "Then oil changed the race. As its oil output rose fast, Azerbaijan's economy grew more than five and a half times in dollars from 2004 to 2008, to about forty nine billion."
+        },
+        {
+          "year": 2005,
+          "text": "It passed DR Congo, Jordan and Bolivia in 2005, for seventh, and Tanzania, Uruguay and Panama in 2006, for fourth."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it passed Slovenia, for third. In 2011, it passed Belarus and Sudan, and Azerbaijan led the race, at about sixty six billion dollars."
+        },
+        {
+          "year": 2013,
+          "text": "It led for two years. In 2013, Belarus moved ahead by less than one and a half billion dollars, and in 2014 Azerbaijan's economy reached about seventy five billion."
+        },
+        {
+          "year": 2015,
+          "text": "Then oil prices fell, and the manat lost much of its value. In 2015 and 2016, Azerbaijan's economy fell by about half in dollars, to about thirty eight billion."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016 alone, five countries passed it, and Azerbaijan was tenth of twelve."
+        },
+        {
+          "year": 2018,
+          "text": "It climbed back slowly, to ninth in 2018 and eighth in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, as oil and gas prices rose, its economy grew by more than forty percent in dollars, to about seventy nine billion, its highest yet. Azerbaijan passed six countries in a single year, for second, behind only Tanzania."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, its economy shrank by about eight percent in dollars, and Panama, Uruguay and Belarus passed it. It was fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Myanmar and DR Congo passed it, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Slovenia passed it too. Azerbaijan's economy is about seventy six billion dollars, eighth of eleven, and more than thirty one times its 1995 size, the most growth in this race."
+        },
+        {
+          "year": null,
+          "text": "Tanzania leads, at about ninety six billion. Next, what that means per person."
+        }
+      ]
+    },
+    {
+      "title": "Azerbaijan's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "AZE",
+        "BWA",
+        "ECU",
+        "GNQ",
+        "GTM",
+        "JAM",
+        "MNG",
+        "PRY",
+        "THA",
+        "TKM",
+        "XKX",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, as above. Kosovo from 2008",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Azerbaijan's income per person was about three hundred and fifteen dollars, tenth of eleven, and about a twelfth of South Africa's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Thailand and Jamaica to Mongolia and Turkmenistan. Kosovo joins in 2008."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Azerbaijan was last of the eleven, at about five hundred dollars. Until 2005, it moved between ninth and eleventh."
+        },
+        {
+          "year": 2005,
+          "text": "Then the oil money arrived. From 2004 to 2008, Azerbaijan's figure grew more than five times in dollars, to about five thousand six hundred."
+        },
+        {
+          "year": 2006,
+          "text": "It passed Paraguay, Guatemala and Turkmenistan in 2006, Ecuador in 2007, and Botswana, Jamaica and Thailand in 2008, for third."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its figure fell by more than a tenth, and Azerbaijan was fourth for three years."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed South Africa, for second, behind only Equatorial Guinea. In 2014, its figure reached about seven thousand nine hundred dollars, still its highest."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015 and 2016, as oil prices fell and the manat lost value, its figure fell by about half in dollars, to about three thousand nine hundred."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Azerbaijan was tenth of twelve, ahead of only Kosovo and Mongolia."
+        },
+        {
+          "year": 2018,
+          "text": "It climbed to eighth by 2018, fell back to tenth in the pandemic year of 2020, and was eighth again in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure grew by more than two fifths, to about seven thousand seven hundred and seventy dollars. Azerbaijan passed six countries in a single year, for second, behind Botswana."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Jamaica and Thailand passed it, and it was fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kosovo passed it too. Azerbaijan's income per person is about seven thousand four hundred dollars, fifth of twelve, and still below its 2014 peak in dollars."
+        },
+        {
+          "year": null,
+          "text": "That is more than twenty three times its 1995 figure. Only Equatorial Guinea grew more, from last place, and it is now tenth."
+        },
+        {
+          "year": null,
+          "text": "Thailand leads, and all twelve are now within about one thousand five hundred dollars of each other. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Azerbaijan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "AZE",
+        "CUB",
+        "CZE",
+        "GRC",
+        "HND",
+        "HUN",
+        "ISR",
+        "PNG",
+        "PRT",
+        "SWE",
+        "TJK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Azerbaijan had about three point nine million people, eighth of these twelve. Hungary led, with about ten million."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Portugal and Honduras to Austria."
+        },
+        {
+          "year": null,
+          "text": "Four of them, Israel, Tajikistan, Honduras and Papua New Guinea, had only about two million people each."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Azerbaijan's population grew by almost three percent a year, among the fastest here."
+        },
+        {
+          "year": 1970,
+          "text": "Still, it stayed eighth for forty years in a row, behind Austria."
+        },
+        {
+          "year": 1981,
+          "text": "Hungary, first, reached its highest population in 1981, at about ten point seven million. In 1989, Cuba took first place."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, the year Azerbaijan became independent, it had about seven point three million people."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, it passed Austria, for seventh, with about eight million."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Hungary, for sixth, its best place in this race."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Azerbaijan passed ten million people."
+        },
+        {
+          "year": 2020,
+          "text": "Then its growth slowed. Honduras passed it in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its population grew by only about four thousand people, and Papua New Guinea and Tajikistan passed it. Azerbaijan was ninth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Portugal passed Cuba, for first."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Azerbaijan has about ten point two million people, ninth of twelve, and about one point two million fewer than Portugal."
+        },
+        {
+          "year": null,
+          "text": "That is more than two and a half times its 1960 population. Papua New Guinea, Honduras and Tajikistan grew more than five times, and Hungary now has fewer people than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Azerbaijan's Life Expectancy, 1960 to 2023",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2023,
+      "countries": [
+        "AZE",
+        "BGD",
+        "BLR",
+        "DOM",
+        "GEO",
+        "KAZ",
+        "MEX",
+        "MUS",
+        "NIC",
+        "PRY",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Ends 2023 (Ukraine's 2024 estimate)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Azerbaijan could expect about fifty one years, tenth of these twelve, and about eighteen and a half years less than in Ukraine, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. Four of them, Ukraine, Belarus, Georgia and Kazakhstan, were then part of the Soviet Union, like Azerbaijan."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, its figure rose by almost six years, to about fifty six and a half in 1970."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, Vietnam passed it, and Azerbaijan was tenth every year until 1990."
+        },
+        {
+          "year": 1982,
+          "text": "From 1982 to 1990, its figure stopped rising, staying between about sixty two and sixty three."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Nicaragua passed it. After the Soviet Union broke up, its figure fell, to about sixty point three in 1994."
+        },
+        {
+          "year": 1995,
+          "text": "Then it climbed. From 1994 to 2004, Azerbaijan's figure rose by more than seven years."
+        },
+        {
+          "year": 1998,
+          "text": "It passed Kazakhstan in 1998, and Ukraine in 2004, for ninth."
+        },
+        {
+          "year": 2011,
+          "text": "From 2011 to 2016, it traded places with Ukraine and Belarus, ninth or tenth each year."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Kazakhstan passed it, and Azerbaijan was eleventh, ahead of only Bangladesh."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, its figure reached about seventy three point three, and it passed the Dominican Republic."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, it fell by almost three years, to about seventy point three, and Azerbaijan was last of the twelve."
+        },
+        {
+          "year": 2021,
+          "text": "It recovered fast. In 2021, it passed four countries, for eighth, and in 2022 its figure rose by more than three years, for sixth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, a baby born in Azerbaijan could expect about seventy four point four years, sixth of twelve, and less than a year less than in Mexico, first."
+        },
+        {
+          "year": null,
+          "text": "Azerbaijan has gained more than twenty three and a half years since 1960, the third most here, after Bangladesh and Nicaragua. All twelve are now less than two years apart."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Azerbaijan started last in the economy and tenth in income per person. In the latest figures, it is eighth in the economy, fifth in income per person, ninth in people and sixth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Azerbaijan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Azerbaijan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Azerbaijan runs against the eleven countries closest to it on that measure today. How oil took it from last to first in its economy race, how the fall of the manat pulled it back, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Azerbaijan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier Azerbaijani figures come from the Soviet years, a new currency and very high inflation. In the GDP race, Myanmar is shown from 2012 (official exchange rates before), Sudan until 2023, and DR Congo's 2000 figure is left out; Jordan's series is revised upward from 2008 and Uganda's from 2009, and Bolivia's recent figures use its official exchange rate. Kosovo has figures from 2008. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023; it stops a year before the latest data because Ukraine's newest wartime estimate jumps in a way the data does not explain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Azerbaijan",
+      "Azerbaijan economy",
+      "Azerbaijan GDP history",
+      "Azerbaijan GDP per capita",
+      "Azerbaijan population",
+      "Azerbaijan life expectancy",
+      "Azerbaijan oil",
+      "manat",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
