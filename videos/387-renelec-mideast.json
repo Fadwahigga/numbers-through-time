@@ -1,0 +1,76 @@
+{
+  "slug": "387-renelec-mideast",
+  "format": "short",
+  "title": "Most Renewable Power in the Middle East, 1990 to 2021",
+  "subtitle": "Share of electricity from renewable sources",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (EG.ELC.RNEW.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Turkey made the largest share of its electricity from renewables in the Middle East, about forty percent, mostly from hydropower."
+    },
+    {
+      "year": null,
+      "text": "Lebanon was second at about thirty three percent, then Egypt, with power from the Aswan High Dam, at twenty four."
+    },
+    {
+      "year": 2007,
+      "text": "Turkey's share fell to about seventeen percent in 2008, then climbed back to forty four in 2019."
+    },
+    {
+      "year": 2014,
+      "text": "Jordan was below one percent until 2014. Then solar and wind farms took it to second place by 2018."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Turkey leads at about thirty five percent, and Jordan is second, at twenty five."
+    },
+    {
+      "year": null,
+      "text": "Turkey has been first every year. Israel, mostly from solar, went from almost nothing in 2009 to about eight percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-31T13:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Power in the Middle East, 1990 to 2021 #shorts",
+    "description": "Which Middle Eastern countries make the largest share of their electricity from renewables? Turkey leads every year from 1990 to 2021, and Jordan climbs from under 1% to second.\n\nData: World Bank, renewable electricity output (% of total electricity output) (EG.ELC.RNEW.ZS). Renewables here are hydropower, wind, solar, geothermal, biomass and other renewable sources, as a share of all electricity produced in the country. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen. The Gulf states make almost all their electricity from oil and gas, so their shares stay low.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable electricity",
+      "hydropower",
+      "solar power",
+      "Middle East",
+      "Turkey",
+      "Jordan",
+      "Egypt",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

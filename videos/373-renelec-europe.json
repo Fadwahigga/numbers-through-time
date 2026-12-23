@@ -1,0 +1,99 @@
+{
+  "slug": "373-renelec-europe",
+  "format": "short",
+  "title": "Most Renewable Power in Europe, 1990 to 2021",
+  "subtitle": "Share of electricity from renewable sources",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (EG.ELC.RNEW.ZS). Countries over 1 million people, so Iceland and Luxembourg are left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among European countries with over one million people, Norway made almost all of its electricity from renewables, nearly all from hydropower."
+    },
+    {
+      "year": null,
+      "text": "Latvia was second at about sixty eight percent, then Austria at sixty five."
+    },
+    {
+      "year": 2003,
+      "text": "Denmark was at about three percent in 1990. Mostly through wind power, it reached the top ten in 2005."
+    },
+    {
+      "year": 2010,
+      "text": "Lithuania entered the top ten in 2011, after its nuclear power plant closed and its renewable share more than tripled."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Denmark reached second place, at about eighty two percent."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Norway still leads, at about ninety nine percent. Austria is second and Denmark third, both close to eighty."
+    },
+    {
+      "year": null,
+      "text": "Norway has been first every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-27T21:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Power in Europe, 1990 to 2021 #shorts",
+    "description": "Which European countries make the largest share of their electricity from renewables? Norway leads every year from 1990 to 2021, while Denmark climbs from about 3% to second place.\n\nData: World Bank, renewable electricity output (% of total electricity output) (EG.ELC.RNEW.ZS). Renewables here are hydropower, wind, solar, geothermal, biomass and other renewable sources, as a share of all electricity produced in the country. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland. Countries with more than 1 million people only, so Iceland and Luxembourg are left out (Iceland's series also ends in 2016).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable electricity",
+      "hydropower",
+      "wind power",
+      "Europe",
+      "Norway",
+      "Denmark",
+      "Lithuania",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

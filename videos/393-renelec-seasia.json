@@ -1,0 +1,90 @@
+{
+  "slug": "393-renelec-seasia",
+  "format": "short",
+  "title": "Most Renewable Power in Southeast Asia, 1990 to 2021",
+  "subtitle": "Share of electricity from renewable sources",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2021,
+  "top_n": 8,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "drop": [
+    [
+      "LAO",
+      2001
+    ],
+    [
+      "LAO",
+      2002
+    ],
+    [
+      "LAO",
+      2012
+    ]
+  ],
+  "source": "Source: World Bank (EG.ELC.RNEW.ZS). Laos from 2015: earlier years mostly missing",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Vietnam made the largest share of its electricity from renewables in Southeast Asia, about sixty two percent, mostly hydropower."
+    },
+    {
+      "year": 1993,
+      "text": "Vietnam peaked at about seventy five percent in 1994, then fell below forty by 2004."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, Myanmar passed Vietnam for first place."
+    },
+    {
+      "year": 2011,
+      "text": "Cambodia was at about four percent in 2010. By 2013 it was second, at fifty seven."
+    },
+    {
+      "year": 2014,
+      "text": "Laos joins in 2015, already first, at about ninety eight percent. Most earlier years are missing."
+    },
+    {
+      "year": 2021,
+      "text": "In 2021, Laos leads at about sixty three percent, with Cambodia second, at fifty six. Vietnam is fourth, at forty one."
+    },
+    {
+      "year": null,
+      "text": "Thailand more than tripled its share, from about six percent in 2010 to twenty in 2021."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-01T21:00:00Z",
+  "youtube": {
+    "title": "Most Renewable Power in Southeast Asia, 1990 to 2021 #shorts",
+    "description": "Which Southeast Asian countries make the largest share of their electricity from renewables? From 1990 to 2021, Vietnam, Myanmar and Laos take turns in first, and Cambodia climbs from almost nothing.\n\nData: World Bank, renewable electricity output (% of total electricity output) (EG.ELC.RNEW.ZS). Renewables here are hydropower, wind, solar, geothermal, biomass and other renewable sources, as a share of all electricity produced in the country. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste. Laos is shown from 2015, the start of its first unbroken run of years; it has single figures for 2001, 2002 and 2012. Cambodia from 1995 and Timor-Leste from 2002.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "renewable electricity",
+      "hydropower",
+      "Southeast Asia",
+      "Vietnam",
+      "Myanmar",
+      "Laos",
+      "Cambodia",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

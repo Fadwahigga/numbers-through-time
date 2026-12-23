@@ -1,0 +1,87 @@
+{
+  "slug": "364-healthgdp-asia",
+  "format": "short",
+  "title": "Biggest Health Spending Share in Asia, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Japan spent the largest share of its economy on health in Asia, about seven percent."
+    },
+    {
+      "year": null,
+      "text": "Cambodia was second, at about six and a half, and Mongolia third, at about six."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, as Japan's economy shrank, its share rose from about eight to nine percent. By 2011 it was over ten."
+    },
+    {
+      "year": 2011,
+      "text": "South Korea, eleventh in 2000, has been second every year since 2012."
+    },
+    {
+      "year": 2020,
+      "text": "Mongolia's share almost doubled from 2020 to 2022, to about nine percent, just behind South Korea."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Japan is still first, at about eleven percent, and South Korea second, at about eight and a half."
+    },
+    {
+      "year": null,
+      "text": "Japan has led every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-25T17:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in Asia, 2000 to 2023 #shorts",
+    "description": "Which Asian countries spend the largest share of their economy on health? Japan leads every year from 2000 to 2023, and South Korea climbs from eleventh to second.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year (for example 2009 and 2020). Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos. No data for Hong Kong or North Korea.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "Asia",
+      "Japan",
+      "South Korea",
+      "Mongolia",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

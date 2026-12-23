@@ -1,0 +1,80 @@
+{
+  "slug": "392-healthgdp-mideast",
+  "format": "short",
+  "title": "Biggest Health Spending Share in the Middle East, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Lebanon spent the largest share of its economy on health in the Middle East, about eleven percent."
+    },
+    {
+      "year": null,
+      "text": "Jordan was second, at about nine percent, and Israel third, at six and a half."
+    },
+    {
+      "year": 2002,
+      "text": "Jordan and Lebanon then traded first place until 2014."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Iran moved to first, at about eight percent."
+    },
+    {
+      "year": 2016,
+      "text": "From 2017, Yemen is first. Its economy had shrunk by more than a third in dollars since 2014, and a smaller economy makes the same spending a bigger share."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Yemen leads at about nine and a half percent, ahead of Jordan and Israel, both about seven."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia, the highest of the Gulf states, is at under six percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-01T17:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in the Middle East, 2000 to 2023 #shorts",
+    "description": "Which Middle Eastern countries spend the largest share of their economy on health? From 2000 to 2023, Lebanon and Jordan lead at first, then Iran, and Yemen from 2017 as its economy shrinks.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year (for example 2009 and 2020). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "Middle East",
+      "Yemen",
+      "Jordan",
+      "Lebanon",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

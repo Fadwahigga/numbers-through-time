@@ -1,0 +1,129 @@
+{
+  "slug": "371-healthgdp-africa",
+  "format": "short",
+  "title": "Biggest Health Spending Share in Africa, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "min_population": 1000000,
+  "drop": [
+    [
+      "SSD",
+      2017
+    ],
+    [
+      "LSO",
+      2019
+    ]
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS). Countries over 1 million people. Two one-year outliers left out: South Sudan 2017, Lesotho 2019",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among African countries with over one million people, Gambia spent the largest share of its economy on health, about eleven percent."
+    },
+    {
+      "year": null,
+      "text": "Namibia was second, at about ten, and led in eleven of the next twelve years."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, during the Ebola outbreak, Sierra Leone jumped to first, at about fifteen percent."
+    },
+    {
+      "year": 2017,
+      "text": "South Sudan enters the chart in 2018, in first place, at about twelve percent."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Liberia moved to first, at about thirteen percent, and has stayed there since."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Liberia leads at about thirteen percent, ahead of Lesotho, at twelve and a half."
+    },
+    {
+      "year": null,
+      "text": "South Africa has been in the top ten every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-27T13:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in Africa, 2000 to 2023 #shorts",
+    "description": "Which African countries spend the largest share of their economy on health? From 2000 to 2023, the lead passes from Gambia and Namibia to Sierra Leone, during the Ebola outbreak, and to Liberia.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year (for example 2009 and 2020). African countries with more than 1 million people. Two one-year outliers are left out: South Sudan 2017 (22%, its first year of data, so it is shown from 2018) and Lesotho 2019 (22%, about double the years either side), so Lesotho's bar is missing in 2019.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "Africa",
+      "Liberia",
+      "Namibia",
+      "Sierra Leone",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

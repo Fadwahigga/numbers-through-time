@@ -1,0 +1,98 @@
+{
+  "slug": "378-healthgdp-europe",
+  "format": "short",
+  "title": "Biggest Health Spending Share in Europe, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Germany spent the largest share of its economy on health in Europe, almost ten percent, just ahead of France."
+    },
+    {
+      "year": 2001,
+      "text": "Germany, France and Switzerland traded first until 2005. Then France led for fourteen years."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, Ireland's share jumped from about nine to ten and a half percent, as its economy shrank."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Germany drew level with Switzerland, and France slipped to third."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the UK jumped from ninth to third, at about twelve percent, as its economy shrank in the pandemic."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Germany leads at almost twelve percent, just ahead of Switzerland and France."
+    },
+    {
+      "year": null,
+      "text": "France has been in the top three every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-29T09:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in Europe, 2000 to 2023 #shorts",
+    "description": "Which European countries spend the largest share of their economy on health? From 2000 to 2023, France, Germany and Switzerland hold the top places, and the pandemic year 2020 pushes shares up.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year (for example 2009 and 2020). Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland. Sweden's jump in 2011 is a break in its series (a change in what its figures count), not a one-year rise in spending. Ukraine has no data after 2021.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "Europe",
+      "Germany",
+      "France",
+      "Switzerland",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

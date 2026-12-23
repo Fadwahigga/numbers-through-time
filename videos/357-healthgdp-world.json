@@ -1,0 +1,63 @@
+{
+  "slug": "357-healthgdp-world",
+  "format": "short",
+  "title": "Biggest Health Spending Share in the World, 2000 to 2023",
+  "subtitle": "Health spending as a share of the economy",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SH.XPD.CHEX.GD.ZS). Countries over 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among countries with over twenty million people, the United States spent the largest share of its economy on health, about twelve and a half percent."
+    },
+    {
+      "year": 2001,
+      "text": "Afghanistan's figures start in 2002, at about nine and a half percent."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, the US share passed sixteen percent as its economy shrank."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, economies shrank in the pandemic and health spending rose. The US reached about eighteen and a half percent."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Afghanistan's economy shrank sharply, and its share passed the US, at about twenty one and a half percent."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the US is first again, at about seventeen percent, ahead of Afghanistan."
+    },
+    {
+      "year": null,
+      "text": "The US led every year but 2021 and 2022."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-23T21:00:00Z",
+  "youtube": {
+    "title": "Biggest Health Spending Share in the World, 2000 to 2023 #shorts",
+    "description": "Which large countries spend the largest share of their economy on health? From 2000 to 2023, the United States leads in every year but two, when Afghanistan's shrinking economy pushed its share to first.\n\nData: World Bank, current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS). Spending on health from all sources, public and private, as a share of gross domestic product. When an economy shrinks, the same spending becomes a larger share, so the share can jump in a bad year (for example 2009 and 2020). Countries with more than 20 million people only, so countries join when they pass that size. Afghanistan has data from 2002.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "health spending",
+      "health expenditure",
+      "share of GDP",
+      "United States",
+      "Afghanistan",
+      "healthcare costs",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}
