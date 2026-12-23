@@ -1,0 +1,75 @@
+{
+  "slug": "170-life-gulf",
+  "format": "short",
+  "title": "The Longest Lives in the Gulf, 1960 to 2024",
+  "subtitle": "Life expectancy at birth, years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SP.DYN.LE00.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, people in Kuwait lived the longest in the Gulf, about fifty nine years. In Oman, about thirty five."
+    },
+    {
+      "year": 1961,
+      "text": "Over the next decades, Oman gained the fastest, and in 1989 it passed Saudi Arabia."
+    },
+    {
+      "year": 1998,
+      "text": "In 2000, the UAE took first place from Kuwait, and kept it until 2016."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Qatar passed the UAE."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, during the pandemic, life expectancy fell in every Gulf country."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Kuwait moved back to first, for the first time since 1999."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, a baby born in Kuwait can expect about eighty four and a half years. In Saudi Arabia, about seventy nine."
+    },
+    {
+      "year": null,
+      "text": "Oman has gained about forty five years since 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-18T21:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives in the Gulf, 1960 to 2024 #shorts",
+    "description": "In which Gulf countries do people live the longest? Life expectancy at birth from 1960 to 2024: Kuwait, then the UAE, Qatar and Kuwait again, while Oman gains about forty five years.\n\nData: World Bank, Life expectancy at birth, total (years) (SP.DYN.LE00.IN). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "Gulf",
+      "Kuwait",
+      "Qatar",
+      "UAE",
+      "Oman",
+      "Saudi Arabia",
+      "health",
+      "bar chart race"
+    ]
+  }
+}

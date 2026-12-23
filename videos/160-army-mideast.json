@@ -1,0 +1,84 @@
+{
+  "slug": "160-army-mideast",
+  "format": "short",
+  "title": "The Biggest Armed Forces in the Middle East, 1989 to 2020",
+  "subtitle": "Active military personnel",
+  "indicator": "MS.MIL.TOTL.P1",
+  "unit": "count",
+  "first_year": 1989,
+  "last_year": 2020,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (MS.MIL.TOTL.P1). Starts in 1989: no data for 1986 to 1988",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1989,
+      "text": "In 1989, Iraq had the biggest armed forces in the Middle East, about one million people."
+    },
+    {
+      "year": 1990,
+      "text": "In 1990, it reached about one point four million. After the Gulf War, it was under half a million, and Turkey moved to first."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, Iran passed Turkey for first place, and held it for three years."
+    },
+    {
+      "year": 1998,
+      "text": "Turkey took first back in 1998."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, Egypt moved to first place, and it has stayed there ever since."
+    },
+    {
+      "year": 2008,
+      "text": "Iraq rebuilt its forces, and from 2009 to 2012 it was second."
+    },
+    {
+      "year": 2020,
+      "text": "In 2020, Egypt has about eight hundred and thirty six thousand people under arms."
+    },
+    {
+      "year": null,
+      "text": "Iraq is fourth, with about a third of its count in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-13T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Armed Forces in the Middle East, 1989 to 2020 #shorts",
+    "description": "Which Middle Eastern countries have the most people in their armed forces? From 1989 to 2020: Iraq, Turkey and Iran trade first place, then Egypt leads from 2001.\n\nData: World Bank, Armed forces personnel, total (MS.MIL.TOTL.P1). Active duty military personnel, including paramilitary forces where they resemble regular units. Starts in 1989 because 1986 to 1988 have no data. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "armed forces",
+      "Middle East military",
+      "Egypt army",
+      "Iran army",
+      "Turkey army",
+      "Iraq army",
+      "military personnel",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

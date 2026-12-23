@@ -1,0 +1,76 @@
+{
+  "slug": "165-gdppc-gulf",
+  "format": "short",
+  "title": "The Richest Per Person in the Gulf, 1970 to 2025",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1970,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts in 1970: no earlier data for the UAE, Qatar and Bahrain",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Kuwait was the richest in the Gulf per person, at about three thousand five hundred dollars."
+    },
+    {
+      "year": 1971,
+      "text": "In 1973, the UAE took first, and by 1981 it was at about forty five thousand."
+    },
+    {
+      "year": 1981,
+      "text": "Then oil prices fell, and by 1988 the UAE's figure was less than half that."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Qatar took first place, and it has kept it ever since."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Qatar passed one hundred thousand dollars per person."
+    },
+    {
+      "year": 2014,
+      "text": "Oil prices fell again, and by 2016 Qatar was at about fifty eight thousand."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Qatar is at about seventy five thousand dollars per person."
+    },
+    {
+      "year": null,
+      "text": "That is about twenty nine times Qatar's figure in 1970, in dollars of each year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-16T15:00:00Z",
+  "youtube": {
+    "title": "The Richest Per Person in the Gulf, 1970 to 2025 #shorts",
+    "description": "Which Gulf countries are the richest per person? GDP per person from 1970 to 2025: Kuwait, then the UAE, then Qatar from 2002, through the oil booms and busts.\n\nData: World Bank, GDP per capita, current US$ (NY.GDP.PCAP.CD). In US dollars of each year, not adjusted for inflation. GDP per person counts everyone living in a country, including foreign workers. Starts in 1970 because the UAE, Qatar and Bahrain have no earlier data. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita",
+      "richest countries",
+      "Gulf",
+      "Qatar",
+      "UAE",
+      "Kuwait",
+      "Saudi Arabia",
+      "GCC",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

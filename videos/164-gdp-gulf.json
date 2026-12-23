@@ -1,0 +1,79 @@
+{
+  "slug": "164-gdp-gulf",
+  "format": "short",
+  "title": "The Biggest Economies in the Gulf, 1970 to 2025",
+  "subtitle": "GDP in US dollars of each year",
+  "indicator": "NY.GDP.MKTP.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts in 1970: no earlier data for the UAE, Qatar and Bahrain",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Saudi Arabia had the biggest economy in the Gulf, about five billion dollars."
+    },
+    {
+      "year": 1971,
+      "text": "Then oil prices jumped, and from 1973 to 1974, Saudi Arabia's economy tripled."
+    },
+    {
+      "year": 1975,
+      "text": "In 1975, the UAE passed Kuwait for second place."
+    },
+    {
+      "year": 1981,
+      "text": "Oil prices fell in the 1980s, and by 1986 Saudi Arabia's economy was less than half its 1981 size, in dollars."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, after the Iraqi invasion, Oman passed Kuwait for one year."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Qatar passed Kuwait for third place, and it has stayed there since."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Saudi Arabia's economy passed one trillion dollars."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, it is about one point three trillion, twice the UAE's."
+    },
+    {
+      "year": null,
+      "text": "Kuwait, second in 1970, is now fourth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-15T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies in the Gulf, 1970 to 2025 #shorts",
+    "description": "Which Gulf countries have the biggest economies? GDP from 1970 to 2025: Saudi Arabia leads all the way, through the oil booms and busts, and passes one trillion dollars in 2022.\n\nData: World Bank, GDP, current US$ (NY.GDP.MKTP.CD). In US dollars of each year, not adjusted for inflation. Starts in 1970 because the UAE, Qatar and Bahrain have no earlier data. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP",
+      "Gulf economies",
+      "Saudi Arabia economy",
+      "UAE economy",
+      "Qatar",
+      "Kuwait",
+      "GCC",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

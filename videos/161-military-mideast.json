@@ -1,0 +1,80 @@
+{
+  "slug": "161-military-mideast",
+  "format": "short",
+  "title": "Top Military Budgets in the Middle East, 2002 to 2014",
+  "subtitle": "Military spending in US dollars of each year",
+  "indicator": "MS.MIL.XPND.CD",
+  "unit": "usd",
+  "first_year": 2002,
+  "last_year": 2014,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (MS.MIL.XPND.CD). Ends in 2014: no UAE data after. Iraq from 2004, Qatar to 2010",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, Saudi Arabia had the biggest military budget in the Middle East, about eighteen and a half billion dollars, twice as much as Turkey."
+    },
+    {
+      "year": 2003,
+      "text": "From then on, Saudi spending rose every single year."
+    },
+    {
+      "year": 2005,
+      "text": "In 2005, Iraq's budget entered the top ten, at about one point one billion dollars."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, the UAE passed Iran, and in 2009 it passed Israel for third place."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, it passed Turkey for second, at about nineteen billion dollars."
+    },
+    {
+      "year": 2014,
+      "text": "In 2014, Saudi Arabia spent about eighty one billion dollars, more than four times as much as in 2002."
+    },
+    {
+      "year": null,
+      "text": "That is about three and a half times the UAE's budget, the next biggest."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-14T15:00:00Z",
+  "youtube": {
+    "title": "Top Military Budgets in the Middle East, 2002 to 2014 #shorts",
+    "description": "Which Middle Eastern countries spend the most on their militaries? From 2002 to 2014: Saudi Arabia's lead grows every year, and the UAE climbs to second.\n\nData: World Bank, Military expenditure, current US$ (MS.MIL.XPND.CD), from SIPRI. In US dollars of each year, not adjusted for inflation. Starts in 2002 because Iran's earlier dollar figures use a different official exchange rate; ends in 2014 because there is no UAE data after that year. Iraq has data from 2004 and Qatar only to 2010. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending",
+      "Middle East",
+      "Saudi Arabia military",
+      "UAE military",
+      "defense budget",
+      "Turkey",
+      "Israel",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

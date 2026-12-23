@@ -1,0 +1,84 @@
+{
+  "slug": "159-air-mideast",
+  "format": "short",
+  "title": "The Most Air Passengers in the Middle East, 2009 to 2023",
+  "subtitle": "Passengers flown by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 2009,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IS.AIR.PSGR). Starts in 2009: the UAE, Oman and Bahrain have no data for 2005 to 2008",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2009,
+      "text": "In 2009, airlines from the UAE carried the most passengers in the Middle East, about thirty two million, just ahead of Turkey's."
+    },
+    {
+      "year": 2010,
+      "text": "In 2010, Turkey's airlines took first place, and they have kept it every year since."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Qatar passed Iran for fourth place."
+    },
+    {
+      "year": 2019,
+      "text": "Then came 2020. The pandemic cut the UAE's count from about ninety four million to twenty six million."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Saudi Arabia briefly passed the UAE for second place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, the UAE took second back, and Qatar edged past Saudi Arabia for third, just for one year."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Turkey's airlines carried about one hundred and twenty six million passengers, a record, and the UAE's about ninety one million."
+    },
+    {
+      "year": null,
+      "text": "That is four times as many as Turkey's airlines carried in 2009."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-13T15:00:00Z",
+  "youtube": {
+    "title": "The Most Air Passengers in the Middle East, 2009 to 2023 #shorts",
+    "description": "Which Middle Eastern countries' airlines carry the most passengers? From 2009 to 2023: the UAE and Turkey's race for first, the 2020 drop and the record of 2023.\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR). Domestic and international passengers of airlines registered in each country. Starts in 2009 because the UAE, Oman and Bahrain have no data for 2005 to 2008. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air passengers",
+      "Middle East aviation",
+      "Turkey airlines",
+      "UAE airlines",
+      "Qatar",
+      "Saudi Arabia",
+      "airline passengers",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

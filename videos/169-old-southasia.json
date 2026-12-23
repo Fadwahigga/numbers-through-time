@@ -1,0 +1,73 @@
+{
+  "slug": "169-old-southasia",
+  "format": "short",
+  "title": "The Oldest Populations in South Asia, 1960 to 2025",
+  "subtitle": "Share of people aged 65 and over",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Sri Lanka had the oldest population in South Asia, with about four percent of people aged sixty five or over."
+    },
+    {
+      "year": 1961,
+      "text": "From 1981, Afghanistan had the youngest population on this list, and it still does."
+    },
+    {
+      "year": 1997,
+      "text": "Then Bhutan climbed. By 2005, it had passed four countries, India last, for second place."
+    },
+    {
+      "year": 2008,
+      "text": "Sri Lanka kept pulling ahead, and in 2018 its share passed ten percent."
+    },
+    {
+      "year": 2017,
+      "text": "That same year, India took second place back from Bhutan."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, about one in eight people in Sri Lanka are sixty five or over."
+    },
+    {
+      "year": null,
+      "text": "Sri Lanka's share is almost three times what it was in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-18T15:00:00Z",
+  "youtube": {
+    "title": "The Oldest Populations in South Asia, 1960 to 2025 #shorts",
+    "description": "Which South Asian countries have the oldest populations? The share of people aged 65 and over from 1960 to 2025: Sri Lanka leads all the way, and Bhutan climbs to second before India takes it back.\n\nData: World Bank, Population ages 65 and above, % of total population (SP.POP.65UP.TO.ZS). Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "South Asia",
+      "Sri Lanka",
+      "India",
+      "Bhutan",
+      "older people",
+      "population ageing",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

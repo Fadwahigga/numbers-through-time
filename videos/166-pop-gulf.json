@@ -1,0 +1,71 @@
+{
+  "slug": "166-pop-gulf",
+  "format": "short",
+  "title": "The Most Populated in the Gulf, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL). Everyone living in each country, including foreign residents",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Saudi Arabia had the most people in the Gulf, almost two and a half million. Oman was second, with about half a million."
+    },
+    {
+      "year": 1961,
+      "text": "In 1967, Kuwait passed Oman for second place."
+    },
+    {
+      "year": 1978,
+      "text": "The UAE grew fast, and in 1980 it passed Oman, with about one million people."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, after the Iraqi invasion, Kuwait's population fell, and the UAE and Oman passed it."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, Qatar passed Bahrain. In five years, its population had gone from about six hundred thousand to about nine hundred thousand."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia has about thirty seven million people, and the UAE about eleven and a half million."
+    },
+    {
+      "year": null,
+      "text": "Qatar has about eighty times as many people as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-16T21:00:00Z",
+  "youtube": {
+    "title": "The Most Populated in the Gulf, 1960 to 2025 #shorts",
+    "description": "Which Gulf countries have the most people? From 1960 to 2025: Saudi Arabia leads all the way, while the UAE and Qatar grow many times over.\n\nData: World Bank, Population, total (SP.POP.TOTL). Counts everyone living in each country, including foreign residents. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population",
+      "Gulf countries",
+      "Saudi Arabia population",
+      "UAE population",
+      "Qatar",
+      "Kuwait",
+      "Oman",
+      "GCC",
+      "bar chart race"
+    ]
+  }
+}

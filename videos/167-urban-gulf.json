@@ -1,0 +1,71 @@
+{
+  "slug": "167-urban-gulf",
+  "format": "short",
+  "title": "The Most City Dwellers in the Gulf, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL). Each country uses its own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Saudi Arabia had the most people living in cities in the Gulf, about seven hundred and seventy thousand. Kuwait was second, with about two hundred and thirty five thousand."
+    },
+    {
+      "year": 1961,
+      "text": "The UAE's cities grew fast. In 1969 and 1970, it passed Bahrain and Oman for third place."
+    },
+    {
+      "year": 1983,
+      "text": "In 1984, the UAE passed one million city dwellers."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, after the Iraqi invasion, Kuwait's city population fell, and in 1991 the UAE passed it for second."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, Qatar passed Bahrain."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia has about thirty one million city dwellers, about forty times as many as in 1960. The UAE has almost ten million."
+    },
+    {
+      "year": null,
+      "text": "Kuwait is third. By the World Bank's count, everyone there lives in a city."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-17T15:00:00Z",
+  "youtube": {
+    "title": "The Most City Dwellers in the Gulf, 1960 to 2025 #shorts",
+    "description": "Which Gulf countries have the most people living in cities? From 1960 to 2025: Saudi Arabia leads all the way, and the UAE climbs to second.\n\nData: World Bank, Urban population (SP.URB.TOTL). Each country uses its own definition of urban. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Kuwait",
+      "Qatar",
+      "urbanization",
+      "bar chart race"
+    ]
+  }
+}

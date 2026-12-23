@@ -1,0 +1,80 @@
+{
+  "slug": "163-density-mideast",
+  "format": "short",
+  "title": "The Most Crowded in the Middle East, 1961 to 2024",
+  "subtitle": "People per square kilometer",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (EN.POP.DNST). People per square kilometer of land area",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, Bahrain was the most crowded country in the Middle East, with about two hundred and fifty people per square kilometer. Lebanon was second."
+    },
+    {
+      "year": 1962,
+      "text": "Kuwait climbed fast, and by 1972 it was fourth."
+    },
+    {
+      "year": 1989,
+      "text": "During the Iraqi invasion and the Gulf War, Kuwait's population fell. Its density dropped from about one hundred and twenty four in 1989 to about seventy six in 1991."
+    },
+    {
+      "year": 2005,
+      "text": "Then Qatar grew fast. Between 2006 and 2008, it passed Egypt, Turkey and Syria."
+    },
+    {
+      "year": 2015,
+      "text": "Qatar and Kuwait traded fourth place, in 2016 and again in 2018."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Bahrain has about two thousand people per square kilometer, almost eight times as many as in 1961."
+    },
+    {
+      "year": null,
+      "text": "Lebanon is still second, with about five hundred and seventy."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-15T15:00:00Z",
+  "youtube": {
+    "title": "The Most Crowded in the Middle East, 1961 to 2024 #shorts",
+    "description": "Which Middle Eastern countries are the most crowded? People per square kilometer from 1961 to 2024: Bahrain leads all the way, while Kuwait and Qatar climb.\n\nData: World Bank, Population density, people per sq. km of land area (EN.POP.DNST). All fifteen countries are shown, whatever their size. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "Middle East",
+      "Bahrain",
+      "Lebanon",
+      "Kuwait",
+      "Qatar",
+      "most crowded countries",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

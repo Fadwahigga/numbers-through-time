@@ -1981,16 +1981,15 @@
    "min_population": 1000000
   },
   {
-   "slug": "169-old-gulf",
+   "slug": "169-old-southasia",
    "format": "short",
-   "topic": "The Oldest Populations in the Gulf",
+   "topic": "The Oldest Populations in South Asia",
    "indicator": "SP.POP.65UP.TO.ZS",
    "unit": "percent",
    "first_year": 1960,
    "last_year": 2025,
-   "scope": "gulf",
-   "publish_at": "2027-03-18T15:00:00Z",
-   "min_population": 1000000
+   "scope": "southasia",
+   "publish_at": "2027-03-18T15:00:00Z"
   },
   {
    "slug": "170-life-gulf",
