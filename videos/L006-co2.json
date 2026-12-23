@@ -1,0 +1,152 @@
+{
+  "slug": "L006-co2",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-01-30T14:00:00Z",
+  "segments": [
+    {
+      "title": "The World's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {"year": 1970, "text": "This is the story of the biggest carbon dioxide emitters, told in five races: the world, Asia, Africa, Europe and Latin America. In 1970, the United States emitted about four point six billion tonnes, three and a half times Russia in second place."},
+        {"year": 1971, "text": "Germany was third, and China fourth, at under one billion tonnes."},
+        {"year": 1975, "text": "China passed Germany in 1975."},
+        {"year": 1988, "text": "In 1988, China passed Russia for second place. Russia took it back for one year, but China has been ahead since 1991."},
+        {"year": 1991, "text": "After the Soviet Union broke up, emissions fell steeply in Russia and Ukraine. Ukraine's more than halved from 1990 to 1998."},
+        {"year": 1999, "text": "India passed Germany in 1999, Japan in 2006 and Russia in 2011, to become third in the world."},
+        {"year": 2000, "text": "US emissions peaked in 2000, at about five point nine billion tonnes."},
+        {"year": 2002, "text": "From 2002, China's emissions took off. They more than doubled in eight years."},
+        {"year": 2003, "text": "Iran joined the top twelve in 2003, Saudi Arabia in 2010 and Indonesia in 2011."},
+        {"year": 2005, "text": "In 2005, China passed the United States for first place."},
+        {"year": 2020, "text": "In 2020, the pandemic year, US emissions fell by about a tenth, while China's still rose."},
+        {"year": 2022, "text": "In 2022, Indonesia passed Germany and South Korea, and in 2023 Saudi Arabia passed Germany too."},
+        {"year": 2024, "text": "In 2024, China emits about thirteen point one billion tonnes, more than the United States, India and Russia combined."},
+        {"year": null, "text": "US emissions are now more than a fifth below their peak, and Germany, third in 1970, is tenth."},
+        {"year": null, "text": "China, India, Japan and Indonesia are all in today's top seven. Here is the race inside Asia."}
+      ]
+    },
+    {
+      "title": "Asia's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": ["CHN", "JPN", "IND", "KOR", "IDN", "THA", "MYS", "SGP", "PHL", "VNM", "BGD", "PAK", "HKG", "LKA", "MMR", "KAZ", "UZB", "NPL", "KHM", "MNG", "PRK", "LAO"],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use. Middle East shown separately",
+      "lines": [
+        {"year": 1970, "text": "In Asia, China and Japan were close in 1970, at about nine hundred and eight hundred and fifty million tonnes."},
+        {"year": 1971, "text": "Kazakhstan and Uzbekistan, then part of the Soviet Union, were fourth and seventh."},
+        {"year": 1975, "text": "In 1975, South Korea passed North Korea."},
+        {"year": 1985, "text": "North Korea's emissions peaked in 1985. By 2015 they had fallen by more than three quarters."},
+        {"year": 1990, "text": "In 1990, South Korea passed Kazakhstan for fourth place."},
+        {"year": 1992, "text": "After the Soviet breakup, Kazakhstan's emissions halved from 1992 to 1999, and Indonesia and Thailand moved past it."},
+        {"year": 2006, "text": "In 2006, India passed Japan for second place in Asia."},
+        {"year": 2010, "text": "By 2010, China emitted more than five times as much as India."},
+        {"year": 2016, "text": "Vietnam climbed fastest. Its emissions grew about twenty times from 1990 to 2024, and it passed Kazakhstan in 2016."},
+        {"year": 2018, "text": "In 2018, Vietnam passed Thailand and Malaysia too."},
+        {"year": 2022, "text": "In 2022, Indonesia passed South Korea for fourth place."},
+        {"year": 2023, "text": "In 2023, Malaysia passed Thailand."},
+        {"year": 2024, "text": "In 2024, Japan's emissions are below one billion tonnes, their lowest since 1983."},
+        {"year": null, "text": "India, second, emits about three point two billion tonnes, and China about thirteen."}
+      ]
+    },
+    {
+      "title": "Africa's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": ["AGO", "BDI", "BEN", "BFA", "BWA", "CAF", "CIV", "CMR", "COD", "COG", "COM", "CPV", "DZA", "EGY", "ERI", "ETH", "GAB", "GHA", "GIN", "GMB", "GNB", "GNQ", "KEN", "LBR", "LBY", "LSO", "MAR", "MDG", "MLI", "MOZ", "MRT", "MUS", "MWI", "NAM", "NER", "NGA", "RWA", "SDN", "SEN", "SLE", "SOM", "SSD", "STP", "SWZ", "SYC", "TCD", "TGO", "TUN", "TZA", "UGA", "ZAF", "ZMB", "ZWE"],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {"year": 1970, "text": "In Africa, South Africa emitted about one hundred and eighty six million tonnes in 1970, more than the next eleven countries combined."},
+        {"year": 1971, "text": "Libya was second, but Nigeria passed it in 1971, and Algeria and Egypt in 1972."},
+        {"year": 1980, "text": "By 1980, Nigeria was second, at about ninety million tonnes."},
+        {"year": 1983, "text": "Egypt passed Algeria in 1983 and Nigeria in 1986, and it has been second every year since."},
+        {"year": 1986, "text": "Nigeria and Algeria swapped third place five times between 1986 and 2006, and Algeria has stayed ahead since."},
+        {"year": 1998, "text": "Ghana joined the top twelve in 1998."},
+        {"year": 2000, "text": "From 2000 to 2024, the emissions of Egypt and Algeria both more than doubled."},
+        {"year": 2008, "text": "South Africa's emissions, mostly from coal power, peaked in 2008 at about four hundred and ninety million tonnes."},
+        {"year": 2011, "text": "In 2011, during the war in Libya, its emissions fell by almost a third, and Morocco passed it."},
+        {"year": 2014, "text": "Libya moved back ahead in 2012, but Morocco passed it for good in 2015. By 2024, Morocco's emissions were about ten times their 1970 level."},
+        {"year": 2015, "text": "Ethiopia joined the top twelve in 2015, and Tanzania in 2022."},
+        {"year": 2024, "text": "In 2024, Egypt emits about two hundred and ninety million tonnes, about two thirds of South Africa."},
+        {"year": null, "text": "All of Africa's top twelve together emit about one point three billion tonnes, less than half of India alone."}
+      ]
+    },
+    {
+      "title": "Europe's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": ["DEU", "GBR", "FRA", "ITA", "ESP", "NLD", "CHE", "POL", "SWE", "BEL", "IRL", "AUT", "NOR", "DNK", "FIN", "PRT", "GRC", "CZE", "ROU", "HUN", "UKR", "RUS", "SVK", "BGR", "HRV", "SRB", "LUX", "SVN", "LTU", "LVA", "EST", "BLR", "ISL"],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {"year": 1970, "text": "In Europe, Russia led in 1970, at about one point three billion tonnes, ahead of Germany and Britain."},
+        {"year": 1975, "text": "Poland passed Italy in 1975, and France in 1983."},
+        {"year": 1979, "text": "Germany's emissions peaked in 1979. France's fell by more than a quarter from 1979 to 1988, as it built nuclear power plants."},
+        {"year": 1989, "text": "When communism ended, Poland's emissions fell by about a sixth in 1990 alone."},
+        {"year": 1990, "text": "Russia peaked around 1990 at about two point four billion tonnes, then fell by a third by 1998."},
+        {"year": 1994, "text": "Ukraine, third for most of the 1980s, dropped to sixth by 1997."},
+        {"year": 2009, "text": "Greece joined the top twelve in 2009."},
+        {"year": 2012, "text": "Britain's emissions fell fastest after 2012, as it shut its coal power plants. By 2024 they were less than half of 1970."},
+        {"year": 2018, "text": "Poland, which still burns a lot of coal, passed France in 2018 and Italy in 2020."},
+        {"year": 2022, "text": "In 2022, the war cut Ukraine's emissions by about forty percent."},
+        {"year": 2024, "text": "In 2024, Italy, Britain, Poland and France are within about twenty five million tonnes of each other."},
+        {"year": null, "text": "Germany emits about half its 1970 level, and Russia, at about two billion tonnes, emits more than three times Germany."}
+      ]
+    },
+    {
+      "title": "Latin America's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {"year": 1970, "text": "Last, Latin America. In 1970, Mexico led at about one hundred and twenty million tonnes, just ahead of Brazil."},
+        {"year": 1971, "text": "Argentina and Venezuela were third and fourth."},
+        {"year": 1975, "text": "Mexico's emissions doubled during the 1970s."},
+        {"year": 1990, "text": "Venezuela and Argentina swapped third place twelve times between 1990 and 2015."},
+        {"year": 2010, "text": "Trinidad and Tobago, a small island gas producer, was eighth in 2010."},
+        {"year": 2012, "text": "Venezuela's emissions peaked in 2012, at about one hundred and ninety four million tonnes."},
+        {"year": 2013, "text": "In 2013, Brazil passed Mexico for first place for the first time."},
+        {"year": 2015, "text": "Mexico took it back in 2016."},
+        {"year": 2016, "text": "As Venezuela's economy shrank, its emissions fell by more than half from 2014 to 2021."},
+        {"year": 2020, "text": "In 2020, Brazil passed Mexico again."},
+        {"year": 2024, "text": "In 2024, Brazil emits about four hundred and ninety million tonnes, and Mexico about four hundred and seventy five."},
+        {"year": null, "text": "Together, the top two in Latin America emit less than a third of India."},
+        {"year": null, "text": "Across all five races, the biggest emitters of Europe fell back, while China, India, Indonesia and Vietnam rose, and the center of the race moved to Asia."},
+        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Biggest CO2 Emitters in the World, Asia, Africa, Europe and Latin America, 1970 to 2024",
+    "description": "Which countries emit the most carbon dioxide? Five bar chart races: the world, Asia, Africa, Europe and Latin America, with China passing the United States, Europe's long decline and the rise of India, Indonesia and Vietnam.\n\nChapters:\n1. The World's Biggest CO2 Emitters, 1970 to 2024\n2. Asia's Biggest CO2 Emitters, 1970 to 2024\n3. Africa's Biggest CO2 Emitters, 1970 to 2024\n4. Europe's Biggest CO2 Emitters, 1970 to 2024\n5. Latin America's Biggest CO2 Emitters, 1970 to 2024\n\nData: World Bank, Carbon dioxide (CO2) emissions excluding land use, in million tonnes (EN.GHG.CO2.MT.CE.AR5), used in all five chapters. Russia, Ukraine, Kazakhstan and the other former Soviet countries are shown within today's borders before 1991. Total emissions per country, not per person. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "CO2 emissions",
+      "biggest CO2 emitters",
+      "carbon emissions by country",
+      "China emissions",
+      "India emissions",
+      "climate data",
+      "Europe emissions",
+      "Africa emissions",
+      "greenhouse gas",
+      "bar chart race"
+    ]
+  }
+}
