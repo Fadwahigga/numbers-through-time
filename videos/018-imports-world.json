@@ -1,0 +1,65 @@
+{
+  "slug": "018-imports-world",
+  "format": "short",
+  "title": "The Biggest Importers, 1974 to 2024",
+  "subtitle": "Imports of goods and services, in US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1974,
+  "last_year": 2024,
+  "top_n": 10,
+  "exclude": [
+    "RUS"
+  ],
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Russia left out: its early 1990s figures reflect exchange rates",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1974,
+      "text": "In 1974, the United States was the biggest importer, buying about one hundred and twenty seven billion dollars of goods and services from abroad."
+    },
+    {
+      "year": 1975,
+      "text": "Germany was second, with Japan, the United Kingdom and France close behind."
+    },
+    {
+      "year": 1999,
+      "text": "China joined the top ten in 2000, in ninth place."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, it passed France and Japan. In 2010, it passed Germany and became the second biggest importer."
+    },
+    {
+      "year": 2011,
+      "text": "India entered the top ten in 2012, and by 2024 it was seventh."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, the United States bought about four point one trillion dollars from abroad, ahead of China at about three point three trillion."
+    },
+    {
+      "year": null,
+      "text": "The United States has been the biggest importer every year since 1974."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-01T21:00:00Z",
+  "youtube": {
+    "description": "Which countries buy the most from the rest of the world? Imports of goods and services from 1974 to 2024, in US dollars of each year.\n\nData: World Bank, imports of goods and services in current US dollars (NE.IMP.GNFS.CD). Not adjusted for inflation. Russia is left out because its early 1990s figures reflect exchange rates rather than trade.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "biggest importers",
+      "world trade",
+      "United States imports",
+      "China imports",
+      "India imports",
+      "trade",
+      "bar chart race"
+    ],
+    "title": "The Biggest Importers, 1974 to 2024 #shorts"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "019-reserves-world",
+  "format": "short",
+  "title": "The Biggest Reserves, 1970 to 2024",
+  "subtitle": "Reserves including gold, in US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States held the biggest reserves of gold and foreign money, about fifteen billion dollars, just ahead of Germany."
+    },
+    {
+      "year": 1971,
+      "text": "In the 1970s, Germany and the United States traded first place four times."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, Japan took the lead."
+    },
+    {
+      "year": 2005,
+      "text": "Then China passed Japan in 2006, with more than one trillion dollars."
+    },
+    {
+      "year": 2009,
+      "text": "Switzerland's reserves grew about fifteen times from 2008 to 2021, passing one trillion dollars in 2020."
+    },
+    {
+      "year": 2013,
+      "text": "China's reserves peaked in 2014, at about three point nine trillion dollars."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China still leads with about three and a half trillion, ahead of Japan at one point two trillion. The United States is just ahead of Switzerland for third."
+    },
+    {
+      "year": null,
+      "text": "In 1970, the top ten together held only about sixty four billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-02T15:00:00Z",
+  "youtube": {
+    "description": "Which countries hold the biggest reserves of gold and foreign currency? Total reserves from 1970 to 2024, in US dollars of each year.\n\nData: World Bank, total reserves including gold, in current US dollars (FI.RES.TOTL.CD). Not adjusted for inflation. 2025 is left out because many countries have not reported it yet.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign exchange reserves",
+      "gold reserves",
+      "China reserves",
+      "Japan reserves",
+      "Switzerland",
+      "central banks",
+      "bar chart race",
+      "data visualization"
+    ],
+    "title": "The Biggest Reserves, 1970 to 2024 #shorts"
+  }
+}

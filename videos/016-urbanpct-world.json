@@ -1,0 +1,63 @@
+{
+  "slug": "016-urbanpct-world",
+  "format": "short",
+  "title": "The Most Urbanized Countries, 1960 to 2025",
+  "subtitle": "Share of people living in cities and towns",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SP.URB.TOTL.IN.ZS). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among countries with more than twenty million people, the United Kingdom was the most urban, with almost four in five people in cities and towns."
+    },
+    {
+      "year": 1964,
+      "text": "Germany moved ahead in 1965."
+    },
+    {
+      "year": 1971,
+      "text": "Then, in 1972, Argentina took first place, and it has held it ever since."
+    },
+    {
+      "year": 1979,
+      "text": "Brazil joined the top ten in 1980. In 1960, fewer than half of Brazilians lived in cities."
+    },
+    {
+      "year": 1989,
+      "text": "South Korea followed in 1990, after climbing from under three in ten in 1960 to about three in four."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Argentina and Japan are both at about ninety two percent, with Argentina just ahead."
+    },
+    {
+      "year": null,
+      "text": "Across the whole world, more than half of all people have lived in cities since 2007."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-31T21:00:00Z",
+  "youtube": {
+    "description": "Which large countries are the most urban? The share of people living in cities and towns from 1960 to 2025, for countries with more than 20 million people.\n\nData: World Bank, urban population as a share of the total (SP.URB.TOTL.IN.ZS). Each country uses its own definition of urban, so the fast rises for Japan in the 2000s and Turkey in the early 2010s come largely from changes in what they count as urban.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urbanization",
+      "urban population",
+      "cities",
+      "Argentina",
+      "Japan",
+      "most urban countries",
+      "bar chart race",
+      "data visualization"
+    ],
+    "title": "The Most Urbanized Countries, 1960 to 2025 #shorts"
+  }
+}

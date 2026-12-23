@@ -1,0 +1,63 @@
+{
+  "slug": "017-old-world",
+  "format": "short",
+  "title": "The Oldest Populations, 1960 to 2025",
+  "subtitle": "Share of people aged 65 and over",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among countries with more than twenty million people, the United Kingdom had the oldest population, with about twelve percent aged sixty five or over."
+    },
+    {
+      "year": 1961,
+      "text": "Germany took the lead in 1962 and held it for twenty years."
+    },
+    {
+      "year": 1981,
+      "text": "The United Kingdom was back on top in 1982, and then Italy in 1993."
+    },
+    {
+      "year": 1996,
+      "text": "Japan was only tenth in 1960, at under six percent. In 2003, it took first place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, South Korea joined the top ten. In 1960, only about three percent of Koreans were that old."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, about three in ten people in Japan are sixty five or older, the most of any large country."
+    },
+    {
+      "year": null,
+      "text": "Italy is second, at about one in four."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-01T15:00:00Z",
+  "youtube": {
+    "description": "Which large countries have the oldest populations? The share of people aged 65 and over from 1960 to 2025, for countries with more than 20 million people.\n\nData: World Bank, population ages 65 and above as a share of the total (SP.POP.65UP.TO.ZS).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "oldest populations",
+      "Japan aging",
+      "Italy",
+      "South Korea",
+      "demographics",
+      "bar chart race",
+      "data visualization"
+    ],
+    "title": "The Oldest Populations, 1960 to 2025 #shorts"
+  }
+}

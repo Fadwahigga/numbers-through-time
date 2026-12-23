@@ -1,0 +1,62 @@
+{
+  "slug": "022-remit-world",
+  "format": "short",
+  "title": "The Most Money Sent Home, 2005 to 2024",
+  "subtitle": "Remittances received, in US dollars",
+  "indicator": "BX.TRF.PWKR.CD.DT",
+  "unit": "usd",
+  "first_year": 2005,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Starts in 2005 (breaks in earlier data)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2005,
+      "text": "In 2005, Mexico received the most money sent home by people working abroad, about twenty three billion dollars, just ahead of India."
+    },
+    {
+      "year": 2006,
+      "text": "India took first place in 2006, and it has kept it every year since."
+    },
+    {
+      "year": 2008,
+      "text": "By 2008, India received about fifty billion dollars, almost twice as much as Mexico."
+    },
+    {
+      "year": 2012,
+      "text": "France stays near the top because this count also includes wages of people who cross a border to work for a short time."
+    },
+    {
+      "year": 2019,
+      "text": "Pakistan's total grew about eight times from 2005 to 2024, lifting it to fifth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, India received about one hundred and thirty eight billion dollars, about twice as much as Mexico."
+    },
+    {
+      "year": null,
+      "text": "That is more than six times what India received in 2005."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-03T21:00:00Z",
+  "youtube": {
+    "description": "Which countries receive the most money sent home by people working abroad? Personal remittances received from 2005 to 2024, in US dollars of each year.\n\nData: World Bank, personal remittances received in current US dollars (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Remittances here include the pay of border, seasonal and other short-term workers, which is why France, Germany and Belgium rank high. The race starts in 2005 because several large series (Nigeria, China, France, Russia) have breaks before then, and ends in 2024, the latest year with wide coverage.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "remittances",
+      "money sent home",
+      "India remittances",
+      "Mexico remittances",
+      "migrant workers",
+      "Philippines",
+      "Pakistan",
+      "bar chart race"
+    ],
+    "title": "The Most Money Sent Home, 2005 to 2024 #shorts"
+  }
+}

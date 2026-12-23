@@ -336,25 +336,26 @@
    "publish_at": "2027-01-03T21:00:00Z"
   },
   {
-   "slug": "023-tourists-world",
+   "slug": "023-internet-seasia",
    "format": "short",
-   "topic": "The Most Visited Countries",
-   "indicator": "ST.INT.ARVL",
-   "unit": "count",
+   "topic": "Who Got Online First in Southeast Asia",
+   "indicator": "IT.NET.USER.ZS",
+   "unit": "percent",
    "first_year": 1995,
-   "last_year": 2019,
-   "scope": "world",
-   "publish_at": "2027-01-04T15:00:00Z"
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-01-04T15:00:00Z",
+   "min_population": 1000000
   },
   {
-   "slug": "024-tourmoney-world",
+   "slug": "024-tourmoney-africa",
    "format": "short",
-   "topic": "The Biggest Tourism Earners",
+   "topic": "The Biggest Tourism Earners in Africa",
    "indicator": "ST.INT.RCPT.CD",
    "unit": "usd",
    "first_year": 1995,
    "last_year": 2019,
-   "scope": "world",
+   "scope": "africa",
    "publish_at": "2027-01-04T21:00:00Z"
   },
   {

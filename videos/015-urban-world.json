@@ -1,0 +1,62 @@
+{
+  "slug": "015-urban-world",
+  "format": "short",
+  "title": "The Biggest Urban Populations, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "source": "Source: World Bank (SP.URB.TOTL)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, China had the most people living in cities and towns, about one hundred and thirty two million, just ahead of the United States."
+    },
+    {
+      "year": 1961,
+      "text": "A year later, the United States moved ahead, and it stayed first for fifteen years."
+    },
+    {
+      "year": 1975,
+      "text": "In 1976, China took first place back, and it has never lost it."
+    },
+    {
+      "year": 1981,
+      "text": "In 1982, India passed the United States for second place."
+    },
+    {
+      "year": 1996,
+      "text": "Nigeria joined the top ten in 1997, and by 2018 its cities held more people than Japan's."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, about nine hundred and thirty million people live in China's cities, seven times as many as in 1960."
+    },
+    {
+      "year": null,
+      "text": "India is second, with about five hundred and twenty million, almost twice the United States."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2026-12-31T15:00:00Z",
+  "youtube": {
+    "description": "Which countries have the most people living in cities and towns? Urban population from 1960 to 2025.\n\nData: World Bank, urban population (SP.URB.TOTL). Each country's own definition of urban.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities",
+      "urbanization",
+      "China cities",
+      "India cities",
+      "Nigeria",
+      "bar chart race",
+      "data visualization"
+    ],
+    "title": "The Biggest Urban Populations, 1960 to 2025 #shorts"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "025-co2-world",
+  "format": "short",
+  "title": "The Biggest CO2 Emitters, 1970 to 2024",
+  "subtitle": "Carbon dioxide emissions, per year",
+  "indicator": "EN.GHG.CO2.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, the United States emitted the most carbon dioxide, about four point six billion tons, more than three times as much as Russia."
+    },
+    {
+      "year": 1974,
+      "text": "China passed Germany in 1975, and by 1991 it had passed Russia for second place."
+    },
+    {
+      "year": 1999,
+      "text": "American emissions peaked in 2000, at almost six billion tons."
+    },
+    {
+      "year": 2004,
+      "text": "In 2005, China passed the United States and became the biggest emitter."
+    },
+    {
+      "year": 2005,
+      "text": "India passed Japan in 2006, and Russia in 2011."
+    },
+    {
+      "year": 2010,
+      "text": "By 2010, China emitted more than the United States and Russia together."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China emitted about thirteen billion tons, almost three times as much as the United States."
+    },
+    {
+      "year": null,
+      "text": "India is third, at about three point two billion tons, almost fifteen times its level in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-05T15:00:00Z",
+  "youtube": {
+    "description": "Which countries emit the most carbon dioxide? Yearly CO2 emissions from 1970 to 2024.\n\nData: World Bank, carbon dioxide emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Emissions are counted where they happen, not where the goods are used.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "CO2 emissions",
+      "carbon dioxide",
+      "climate",
+      "China emissions",
+      "United States emissions",
+      "India emissions",
+      "greenhouse gases",
+      "bar chart race"
+    ],
+    "title": "The Biggest CO2 Emitters, 1970 to 2024 #shorts"
+  }
+}

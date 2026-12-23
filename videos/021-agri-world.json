@@ -1,0 +1,69 @@
+{
+  "slug": "021-agri-world",
+  "format": "short",
+  "title": "The Biggest Farm Economies, 1997 to 2024",
+  "subtitle": "Farming, forestry and fishing, in US dollars",
+  "indicator": "NV.AGR.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1997,
+  "last_year": 2024,
+  "top_n": 10,
+  "exclude": [
+    "NGA"
+  ],
+  "source": "Source: World Bank (NV.AGR.TOTL.CD). Not adjusted for inflation. Nigeria left out (2019 revision breaks its series)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1997,
+      "text": "In 1997, China had the biggest farm economy, with about one hundred and seventy billion dollars of value from farming, forestry and fishing."
+    },
+    {
+      "year": 1998,
+      "text": "The United States was second, with India close behind."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, India passed the United States for second place."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, Indonesia rose to fourth, and it has stayed there."
+    },
+    {
+      "year": 2014,
+      "text": "Pakistan climbed to sixth in 2015."
+    },
+    {
+      "year": 2021,
+      "text": "Japan was fourth in 1997. In 2022, measured in dollars, it fell out of the top ten."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China's farm economy was worth about one point three trillion dollars, almost twice India's and more than four times America's."
+    },
+    {
+      "year": null,
+      "text": "In dollars, that is more than seven times China's figure in 1997."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-03T15:00:00Z",
+  "youtube": {
+    "description": "Which countries have the biggest farm economies? Value added by farming, forestry and fishing from 1997 to 2024, in US dollars of each year.\n\nData: World Bank, agriculture, forestry, and fishing value added in current US dollars (NV.AGR.TOTL.CD). Not adjusted for inflation. The race starts in 1997 because the series for the United States begins that year (Japan's in 1994), and ends in 2024 because many countries have no 2025 figure yet. Nigeria is left out because a statistical revision from 2019 onward nearly doubles its figures overnight, followed by a currency fall.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "agriculture",
+      "farming",
+      "biggest farm economies",
+      "China agriculture",
+      "India agriculture",
+      "food production",
+      "economy",
+      "bar chart race"
+    ],
+    "title": "The Biggest Farm Economies, 1997 to 2024 #shorts"
+  }
+}

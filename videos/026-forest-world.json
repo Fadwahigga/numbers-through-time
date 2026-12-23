@@ -1,0 +1,62 @@
+{
+  "slug": "026-forest-world",
+  "format": "short",
+  "title": "The Most Forest, 1992 to 2025",
+  "subtitle": "Forest area, in square kilometers",
+  "indicator": "AG.LND.FRST.K2",
+  "unit": "km2",
+  "first_year": 1992,
+  "last_year": 2025,
+  "top_n": 10,
+  "source": "Source: World Bank (AG.LND.FRST.K2). Starts in 1992, the first year with data for Russia",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1992,
+      "text": "In 1992, Russia had the most forest of any country, about eight point one million square kilometers."
+    },
+    {
+      "year": 1993,
+      "text": "Brazil was second, with about six million, followed by Canada and the United States."
+    },
+    {
+      "year": 2000,
+      "text": "Since 1992, Brazil has lost about one point two million square kilometers of forest, more than all the forest in Peru."
+    },
+    {
+      "year": 2008,
+      "text": "China went the other way. Its forest grew by about six hundred and sixty thousand square kilometers, almost as much as all of Peru's."
+    },
+    {
+      "year": 2011,
+      "text": "India joined the top ten in 2012, as its forest kept growing."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Russia still has the most forest, about eight point three million square kilometers, ahead of Brazil, Canada and the United States."
+    },
+    {
+      "year": null,
+      "text": "Those four and China together hold more than half of all the world's forest."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-05T21:00:00Z",
+  "youtube": {
+    "description": "Which countries have the most forest? Forest area from 1992 to 2025, and how Brazil's shrank while China's grew.\n\nData: World Bank, forest area in square kilometers (AG.LND.FRST.K2), from the FAO. The race starts in 1992 because there is no figure for Russia before then. The world share uses the World Bank's latest world total (2023).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "forest area",
+      "forests",
+      "deforestation",
+      "Brazil forest",
+      "Amazon",
+      "Russia forest",
+      "China forest",
+      "bar chart race"
+    ],
+    "title": "The Most Forest, 1992 to 2025 #shorts"
+  }
+}

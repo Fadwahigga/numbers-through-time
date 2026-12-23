@@ -1,0 +1,62 @@
+{
+  "slug": "020-manuf-world",
+  "format": "short",
+  "title": "The Biggest Manufacturers, 2004 to 2024",
+  "subtitle": "Manufacturing value added, in US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 2004,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts in 2004, the first year with data for China",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2004,
+      "text": "In 2004, the United States was the biggest manufacturer, adding about one point six trillion dollars of value, ahead of Japan and China."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007, China passed Japan, and India joined the top ten."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, China passed the United States, and it has led every year since."
+    },
+    {
+      "year": 2013,
+      "text": "By 2014, China's manufacturing was more than one and a half times as big as America's."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, measured in dollars, Germany passed Japan for third place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China's manufacturing was worth about four point seven trillion dollars, more than the United States, Germany and Japan together."
+    },
+    {
+      "year": null,
+      "text": "That is more than seven times China's figure in 2004."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-02T21:00:00Z",
+  "youtube": {
+    "description": "Which countries manufacture the most? Manufacturing value added from 2004 to 2024, in US dollars of each year.\n\nData: World Bank, manufacturing value added in current US dollars (NV.IND.MANF.CD). Not adjusted for inflation. The race starts in 2004 because the World Bank series for China begins that year (and for the United States in 1997), and ends in 2024 because many countries, including the United States and Japan, have no 2025 figure yet.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "manufacturing",
+      "biggest manufacturers",
+      "China manufacturing",
+      "factories",
+      "industry",
+      "United States manufacturing",
+      "Germany",
+      "bar chart race"
+    ],
+    "title": "The Biggest Manufacturers, 2004 to 2024 #shorts"
+  }
+}
