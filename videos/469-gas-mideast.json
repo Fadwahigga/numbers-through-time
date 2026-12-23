@@ -1,0 +1,81 @@
+{
+  "slug": "469-gas-mideast",
+  "format": "short",
+  "title": "Most Gas Electricity in the Middle East, 1990 to 2023",
+  "subtitle": "Share of electricity made from natural gas",
+  "indicator": "EG.ELC.NGAS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (EG.ELC.NGAS.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Qatar and Bahrain made all of their electricity from natural gas. The UAE was close behind, at about ninety five percent."
+    },
+    {
+      "year": 2003,
+      "text": "Jordan rose from about twenty percent in 2003 to ninety one in 2009."
+    },
+    {
+      "year": 2004,
+      "text": "Oman jumped from eighty two percent in 2004 to ninety eight in 2005."
+    },
+    {
+      "year": 2012,
+      "text": "Israel, with almost no gas power before 2004, entered the top ten in 2013."
+    },
+    {
+      "year": 2019,
+      "text": "From 2020, the UAE's share fell to about seventy one percent, as its nuclear power rose from zero to about twenty."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Bahrain is at almost one hundred percent, Qatar at ninety seven and Oman at ninety three."
+    },
+    {
+      "year": null,
+      "text": "Iran is fourth, at about seventy nine percent, up from fifty two in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-20T21:00:00Z",
+  "youtube": {
+    "title": "Most Gas Electricity in the Middle East, 1990 to 2023 #shorts",
+    "description": "Which Middle Eastern countries make the largest share of their electricity from natural gas? Qatar and Bahrain stay near 100% from 1990 to 2023, while Jordan, Israel and Egypt climb and the UAE adds nuclear power.\n\nData: World Bank, electricity production from natural gas sources (% of total) (EG.ELC.NGAS.ZS). Each bar is the share of a country's own electricity production, not the amount produced. The UAE's nuclear share is from the World Bank's nuclear electricity series (EG.ELC.NUCL.ZS). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "natural gas",
+      "gas power",
+      "Middle East",
+      "Qatar",
+      "Bahrain",
+      "UAE",
+      "Jordan",
+      "Israel",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

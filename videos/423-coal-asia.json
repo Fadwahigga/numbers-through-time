@@ -1,0 +1,87 @@
+{
+  "slug": "423-coal-asia",
+  "format": "short",
+  "title": "Most Coal Electricity in Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from coal",
+  "indicator": "EG.ELC.COAL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EG.ELC.COAL.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Hong Kong made the largest share of its electricity from coal in Asia, about ninety eight percent. Mongolia was second at ninety two."
+    },
+    {
+      "year": 1995,
+      "text": "Hong Kong began making power from natural gas in 1996, and its coal share fell to about fifty nine percent in 1997. Mongolia took first place."
+    },
+    {
+      "year": 2009,
+      "text": "Kazakhstan was second in 2010, at about eighty one percent."
+    },
+    {
+      "year": 2014,
+      "text": "India moved up to second in 2015, at seventy six percent."
+    },
+    {
+      "year": 2020,
+      "text": "Indonesia, seventh in 1990 at thirty percent, was third by 2021."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Mongolia still leads at about eighty five percent, ahead of India at seventy four and Indonesia at seventy."
+    },
+    {
+      "year": null,
+      "text": "China, second every year from 1997 to 2009, is fifth, at about sixty two."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-09T13:00:00Z",
+  "youtube": {
+    "title": "Most Coal Electricity in Asia, 1990 to 2023 #shorts",
+    "description": "Which Asian countries make the largest share of their electricity from coal? Hong Kong leads until 1995, Mongolia from 1996 to 2023, and India and Indonesia climb to second and third.\n\nData: World Bank, electricity production from coal sources (% of total) (EG.ELC.COAL.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Cambodia's series starts in 1995. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "coal power",
+      "coal electricity",
+      "Asia",
+      "Mongolia",
+      "India",
+      "Indonesia",
+      "China",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

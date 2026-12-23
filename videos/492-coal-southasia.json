@@ -1,0 +1,72 @@
+{
+  "slug": "492-coal-southasia",
+  "format": "short",
+  "title": "Most Coal Electricity in South Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from coal",
+  "indicator": "EG.ELC.COAL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 4,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "NPL"
+  ],
+  "source": "Source: World Bank (EG.ELC.COAL.ZS). Top 4: few countries here use coal. Nepal left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, India made about sixty five percent of its electricity from coal. No other South Asian country made even one percent."
+    },
+    {
+      "year": 2010,
+      "text": "Sri Lanka began making power from coal in 2011. By 2016 it was at about thirty five percent."
+    },
+    {
+      "year": 2016,
+      "text": "Pakistan rose from under one percent in 2016 to about nineteen in 2019."
+    },
+    {
+      "year": 2020,
+      "text": "Bangladesh went from under four percent in 2020 to about eleven in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, India leads at about seventy four percent. Sri Lanka is second at thirty, Pakistan third at thirteen."
+    },
+    {
+      "year": null,
+      "text": "India has been first every year, always between sixty five and seventy six percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-26T17:00:00Z",
+  "youtube": {
+    "title": "Most Coal Electricity in South Asia, 1990 to 2023 #shorts",
+    "description": "Which South Asian countries make the largest share of their electricity from coal? India leads every year from 1990 to 2023, while Sri Lanka, Pakistan and Bangladesh start using coal.\n\nData: World Bank, electricity production from coal sources (% of total) (EG.ELC.COAL.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Only the top 4 are shown, since the other countries make little or no electricity from coal. Nepal is left out: its series shows small coal shares (under 3%) from 2000 to 2015 that could not be checked. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "coal power",
+      "coal electricity",
+      "South Asia",
+      "India",
+      "Sri Lanka",
+      "Pakistan",
+      "Bangladesh",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

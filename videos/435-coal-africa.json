@@ -1,0 +1,118 @@
+{
+  "slug": "435-coal-africa",
+  "format": "short",
+  "title": "Most Coal Electricity in Africa, 1990 to 2023",
+  "subtitle": "Share of electricity made from coal",
+  "indicator": "EG.ELC.COAL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (EG.ELC.COAL.ZS). Top 8: few African countries use coal for power",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, South Africa made the largest share of its electricity from coal in Africa, about ninety three percent. Botswana was second at eighty eight."
+    },
+    {
+      "year": 1991,
+      "text": "Botswana passed South Africa in 1991, at about ninety six percent."
+    },
+    {
+      "year": 1998,
+      "text": "Morocco, at twenty three percent in 1990, was third by 2000, at sixty eight."
+    },
+    {
+      "year": 2007,
+      "text": "Botswana reached one hundred percent in 2008 and 2009. South Africa led again in 2011 and 2012."
+    },
+    {
+      "year": 2014,
+      "text": "Niger, third in 1990 at about sixty five percent, fell to sixth, at twenty two."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Botswana leads at about ninety seven percent, ahead of South Africa at eighty two and Morocco at sixty two."
+    },
+    {
+      "year": null,
+      "text": "In 2021, forty one of fifty three African countries made under one percent of their power from coal."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-12T13:00:00Z",
+  "youtube": {
+    "title": "Most Coal Electricity in Africa, 1990 to 2023 #shorts",
+    "description": "Which African countries make the largest share of their electricity from coal? South Africa and Botswana trade first place, Morocco climbs to third, and Niger falls back.\n\nData: World Bank, electricity production from coal sources (% of total) (EG.ELC.COAL.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Only the top 8 are shown, since most African countries make little or no electricity from coal. Many countries' series start in 2000, and 2022 and 2023 list only the countries that use coal. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "coal power",
+      "coal electricity",
+      "Africa",
+      "South Africa",
+      "Botswana",
+      "Morocco",
+      "Niger",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

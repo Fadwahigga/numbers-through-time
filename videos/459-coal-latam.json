@@ -1,0 +1,67 @@
+{
+  "slug": "459-coal-latam",
+  "format": "short",
+  "title": "Most Coal Electricity in Latin America, 1990 to 2023",
+  "subtitle": "Share of electricity made from coal",
+  "indicator": "EG.ELC.COAL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 5,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "PRI"
+  ],
+  "source": "Source: World Bank (EG.ELC.COAL.ZS). Top 5: few countries here use coal. Puerto Rico left out (data 2000 to 2021 only)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Chile made the largest share of its electricity from coal in Latin America and the Caribbean, about thirty six percent. Most countries used none."
+    },
+    {
+      "year": 1991,
+      "text": "Chile's share swung widely: down to about twelve percent in 1992, when Colombia briefly led, at fourteen."
+    },
+    {
+      "year": 2000,
+      "text": "Guatemala, with no coal power before 1999, led in 2001 and 2002, at about fourteen percent."
+    },
+    {
+      "year": 2012,
+      "text": "Chile reached about forty one percent in 2013, its highest."
+    },
+    {
+      "year": 2019,
+      "text": "The Dominican Republic jumped from eighteen percent in 2019 to thirty three in 2020, passing Chile."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the Dominican Republic leads at about thirty one percent. Guatemala and Chile follow, at about seventeen and sixteen."
+    },
+    {
+      "year": null,
+      "text": "Panama, with no coal power before 2011, is fourth, at about fourteen percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-18T13:00:00Z",
+  "youtube": {
+    "title": "Most Coal Electricity in Latin America, 1990 to 2023 #shorts",
+    "description": "Which countries in Latin America and the Caribbean make the largest share of their electricity from coal? Chile leads most years until 2019; the Dominican Republic leads in 2023.\n\nData: World Bank, electricity production from coal sources (% of total) (EG.ELC.COAL.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Only the top 5 are shown, since most countries in the region make no electricity from coal. Puerto Rico is left out because its series covers only 2000 to 2021; it never ranks first. Countries: World Bank region Latin America & Caribbean.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "coal power",
+      "coal electricity",
+      "Latin America",
+      "Chile",
+      "Dominican Republic",
+      "Guatemala",
+      "Panama",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

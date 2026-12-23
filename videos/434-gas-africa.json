@@ -1,0 +1,117 @@
+{
+  "slug": "434-gas-africa",
+  "format": "short",
+  "title": "Most Gas Electricity in Africa, 2000 to 2023",
+  "subtitle": "Share of electricity made from natural gas",
+  "indicator": "EG.ELC.NGAS.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "exclude": [
+    "TCD"
+  ],
+  "source": "Source: World Bank (EG.ELC.NGAS.ZS). Starts in 2000, when most African countries have data. Chad left out: its series ends in 2021",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Algeria made the largest share of its electricity from natural gas in Africa, about ninety seven percent. Tunisia was second at eighty eight."
+    },
+    {
+      "year": 2002,
+      "text": "Over the next decade, Algeria and Tunisia traded first place, often less than one point apart."
+    },
+    {
+      "year": 2004,
+      "text": "Tanzania entered the top ten in 2005, and was sixth by 2023, at about seventy percent."
+    },
+    {
+      "year": 2007,
+      "text": "Equatorial Guinea jumped from about forty nine percent in 2006 to ninety one in 2009."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Algeria leads at about ninety nine percent, then Tunisia at ninety five and Egypt at seventy eight."
+    },
+    {
+      "year": null,
+      "text": "Algeria has been first every year since 2013."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-12T09:00:00Z",
+  "youtube": {
+    "title": "Most Gas Electricity in Africa, 2000 to 2023 #shorts",
+    "description": "Which African countries make the largest share of their electricity from natural gas? Algeria and Tunisia trade first place, both above 85% every year, while Equatorial Guinea and Tanzania climb.\n\nData: World Bank, electricity production from natural gas sources (% of total) (EG.ELC.NGAS.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Starts in 2000, when the series covers most African countries (before 2000 only 26 to 29 are included). Chad is left out because its series ends in 2021; it never ranks first. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "natural gas",
+      "gas power",
+      "Africa",
+      "Algeria",
+      "Tunisia",
+      "Egypt",
+      "Equatorial Guinea",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

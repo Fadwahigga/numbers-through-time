@@ -1,0 +1,72 @@
+{
+  "slug": "480-gas-seasia",
+  "format": "short",
+  "title": "Most Gas Electricity in Southeast Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from natural gas",
+  "indicator": "EG.ELC.NGAS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 8,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (EG.ELC.NGAS.ZS). Top 8",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Brunei made almost all of its electricity from natural gas, about ninety nine percent. Singapore and the Philippines made none."
+    },
+    {
+      "year": 1991,
+      "text": "Singapore's share climbed from about twelve percent in 1992 to seventy four in 2005, when it was second."
+    },
+    {
+      "year": 2001,
+      "text": "The Philippines went from under two percent in 2001 to eighteen in 2002."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Singapore passed Brunei, whose gas share fell to about seventy eight percent in 2020, as coal rose to about a fifth."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Singapore leads at about ninety four percent. Brunei is second at seventy nine, then Thailand at sixty four."
+    },
+    {
+      "year": null,
+      "text": "Malaysia, second for most of the 1990s, peaked at about seventy four percent in 1999, and is fifth, at thirty seven."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-23T17:00:00Z",
+  "youtube": {
+    "title": "Most Gas Electricity in Southeast Asia, 1990 to 2023 #shorts",
+    "description": "Which Southeast Asian countries make the largest share of their electricity from natural gas? Brunei leads until 2018, then Singapore, which climbs from nothing in 1990 to about 94%.\n\nData: World Bank, electricity production from natural gas sources (% of total) (EG.ELC.NGAS.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Brunei's coal share is from the World Bank's coal electricity series (EG.ELC.COAL.ZS). Cambodia, Laos and Timor-Leste make no electricity from gas in this data. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "natural gas",
+      "gas power",
+      "Southeast Asia",
+      "Singapore",
+      "Brunei",
+      "Thailand",
+      "Malaysia",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "422-gas-asia",
+  "format": "short",
+  "title": "Most Gas Electricity in Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from natural gas",
+  "indicator": "EG.ELC.NGAS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EG.ELC.NGAS.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Bangladesh made the largest share of its electricity from natural gas in Asia, about eighty four percent. Uzbekistan was second at seventy six."
+    },
+    {
+      "year": 1991,
+      "text": "Singapore made none in 1990. It entered the top ten in 1992, at about twelve percent."
+    },
+    {
+      "year": 2012,
+      "text": "By 2013, Singapore was first, at about ninety two percent, and it reached ninety five the next year."
+    },
+    {
+      "year": 2018,
+      "text": "Hong Kong jumped from about thirty seven percent in 2019 to sixty four in 2020."
+    },
+    {
+      "year": 2021,
+      "text": "Bangladesh fell from about ninety two percent in 2010 to sixty six in 2023, now third."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Singapore leads at about ninety four percent, and Uzbekistan is second, at seventy six."
+    },
+    {
+      "year": null,
+      "text": "Malaysia, second in 1999 at about seventy four percent, is seventh, at thirty seven."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-09T09:00:00Z",
+  "youtube": {
+    "title": "Most Gas Electricity in Asia, 1990 to 2023 #shorts",
+    "description": "Which Asian countries make the largest share of their electricity from natural gas? Bangladesh leads until 2011, then Singapore, which climbs from nothing in 1990 to about 94% in 2023.\n\nData: World Bank, electricity production from natural gas sources (% of total) (EG.ELC.NGAS.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "natural gas",
+      "gas power",
+      "Asia",
+      "Singapore",
+      "Bangladesh",
+      "Uzbekistan",
+      "Hong Kong",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

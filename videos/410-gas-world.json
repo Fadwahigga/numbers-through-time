@@ -1,0 +1,64 @@
+{
+  "slug": "410-gas-world",
+  "format": "short",
+  "title": "Most Gas Electricity in the World, 1990 to 2023",
+  "subtitle": "Share of electricity made from natural gas",
+  "indicator": "EG.ELC.NGAS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (EG.ELC.NGAS.ZS). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, among countries with over twenty million people, Algeria made the largest share of its electricity from natural gas, about ninety four percent."
+    },
+    {
+      "year": null,
+      "text": "Bangladesh was second at eighty four, then Uzbekistan at seventy six."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Uzbekistan and Nigeria both passed Bangladesh, which had been second every year until then."
+    },
+    {
+      "year": 2015,
+      "text": "Tanzania entered the top ten in 2016 and was sixth by 2023, at about seventy percent."
+    },
+    {
+      "year": 2017,
+      "text": "Egypt, at about forty six percent in 1990, was second by 2018 and reached eighty seven in 2020."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Algeria still leads at about ninety nine percent. Iran is second at seventy nine, just ahead of Egypt."
+    },
+    {
+      "year": null,
+      "text": "Algeria has been first every year, always above ninety three percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-06T09:00:00Z",
+  "youtube": {
+    "title": "Most Gas Electricity in the World, 1990 to 2023 #shorts",
+    "description": "Which countries make the largest share of their electricity from natural gas? Algeria leads every year from 1990 to 2023, while Egypt, Nigeria and Tanzania climb.\n\nData: World Bank, electricity production from natural gas sources (% of total) (EG.ELC.NGAS.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Countries with more than 20 million people only, so countries join when they pass that size (Malaysia in 1995, Saudi Arabia and Ivory Coast in 2005). Ends in 2023, the latest year with data for most countries.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "natural gas",
+      "gas power",
+      "electricity mix",
+      "Algeria",
+      "Egypt",
+      "Bangladesh",
+      "Tanzania",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

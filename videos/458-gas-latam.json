@@ -1,0 +1,67 @@
+{
+  "slug": "458-gas-latam",
+  "format": "short",
+  "title": "Most Gas Electricity in Latin America, 1990 to 2023",
+  "subtitle": "Share of electricity made from natural gas",
+  "indicator": "EG.ELC.NGAS.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "PRI"
+  ],
+  "source": "Source: World Bank (EG.ELC.NGAS.ZS). Puerto Rico left out (data 2000 to 2021 only)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Trinidad and Tobago made almost all its electricity from natural gas, about ninety nine percent. Bolivia was second, at forty one."
+    },
+    {
+      "year": 2004,
+      "text": "Mexico rose from about twelve percent in 1990 to third place in 2006, at forty six."
+    },
+    {
+      "year": 2012,
+      "text": "Peru, at about two percent in 1990, reached forty seven in 2016."
+    },
+    {
+      "year": 2015,
+      "text": "Jamaica made no electricity from gas before 2016. By 2020 it was third, at about fifty eight percent."
+    },
+    {
+      "year": 2021,
+      "text": "El Salvador made none until 2022, and reached about thirty percent in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Bolivia is second at sixty eight percent, then Mexico at sixty one."
+    },
+    {
+      "year": null,
+      "text": "Trinidad and Tobago has been first every year, and Bolivia second every year."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-18T09:00:00Z",
+  "youtube": {
+    "title": "Most Gas Electricity in Latin America, 1990 to 2023 #shorts",
+    "description": "Which countries in Latin America and the Caribbean make the largest share of their electricity from natural gas? Trinidad and Tobago leads every year from 1990 to 2023, while Mexico, Peru and Jamaica climb.\n\nData: World Bank, electricity production from natural gas sources (% of total) (EG.ELC.NGAS.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Puerto Rico is left out because its series covers only 2000 to 2021; it never ranks first. Countries: World Bank region Latin America & Caribbean.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "natural gas",
+      "gas power",
+      "Latin America",
+      "Trinidad and Tobago",
+      "Bolivia",
+      "Mexico",
+      "Jamaica",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}

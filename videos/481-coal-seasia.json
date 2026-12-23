@@ -1,0 +1,72 @@
+{
+  "slug": "481-coal-seasia",
+  "format": "short",
+  "title": "Most Coal Electricity in Southeast Asia, 1990 to 2023",
+  "subtitle": "Share of electricity made from coal",
+  "indicator": "EG.ELC.COAL.ZS",
+  "unit": "percent",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 5,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (EG.ELC.COAL.ZS). Top 5. Cambodia from 1995, Laos from 2000",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Indonesia made the largest share of its electricity from coal in Southeast Asia, about thirty percent. Thailand was second, at twenty five."
+    },
+    {
+      "year": 1999,
+      "text": "The Philippines, at about seven percent in 1990, was first in 2001, at forty."
+    },
+    {
+      "year": 2002,
+      "text": "Indonesia took first place back in 2002 and has held it since."
+    },
+    {
+      "year": 2013,
+      "text": "Cambodia had no coal power in this data before 2008. By 2015 it was second, at about fifty percent."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Indonesia leads at about seventy percent, ahead of the Philippines at sixty two and Cambodia at fifty nine."
+    },
+    {
+      "year": null,
+      "text": "Vietnam is fourth, at about forty four percent, up from twenty three in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-23T21:00:00Z",
+  "youtube": {
+    "title": "Most Coal Electricity in Southeast Asia, 1990 to 2023 #shorts",
+    "description": "Which Southeast Asian countries make the largest share of their electricity from coal? Indonesia leads almost every year and climbs from about 30% to 70%, while the Philippines and Cambodia rise fast.\n\nData: World Bank, electricity production from coal sources (% of total) (EG.ELC.COAL.ZS). Each bar is the share of a country's own electricity production, not the amount produced. Only the top 5 are shown, since several countries in the region make little or no electricity from coal. Cambodia's series starts in 1995 and Laos's in 2000. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "coal power",
+      "coal electricity",
+      "Southeast Asia",
+      "Indonesia",
+      "Philippines",
+      "Cambodia",
+      "Vietnam",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}
