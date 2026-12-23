@@ -10339,5 +10339,645 @@
    "UZB",
    "VNM"
   ]
+ },
+ "peers:DNK:gdp": {
+  "countries": [
+   "BGD",
+   "COL",
+   "DNK",
+   "HKG",
+   "IRN",
+   "MYS",
+   "NOR",
+   "PAK",
+   "PHL",
+   "ROU",
+   "VNM",
+   "ZAF"
+  ]
+ },
+ "peers:DNK:gdppc": {
+  "countries": [
+   "AUS",
+   "AUT",
+   "BEL",
+   "DEU",
+   "DNK",
+   "ISR",
+   "NLD",
+   "NOR",
+   "QAT",
+   "SGP",
+   "SWE",
+   "USA"
+  ]
+ },
+ "peers:DNK:pop": {
+  "countries": [
+   "BGR",
+   "CAF",
+   "COG",
+   "DNK",
+   "FIN",
+   "LBN",
+   "LBR",
+   "NOR",
+   "OMN",
+   "SGP",
+   "SLV",
+   "SRB"
+  ]
+ },
+ "peers:DNK:life": {
+  "countries": [
+   "AUT",
+   "BEL",
+   "CAN",
+   "DNK",
+   "FIN",
+   "GRC",
+   "NLD",
+   "NZL",
+   "PRI",
+   "PRT",
+   "QAT",
+   "SVN"
+  ]
+ },
+ "peers:FIN:gdp": {
+  "countries": [
+   "CHL",
+   "CZE",
+   "DZA",
+   "EGY",
+   "FIN",
+   "GRC",
+   "KAZ",
+   "NGA",
+   "NZL",
+   "PAK",
+   "PER",
+   "PRT"
+  ]
+ },
+ "peers:FIN:gdppc": {
+  "countries": [
+   "ARE",
+   "AUT",
+   "BEL",
+   "CAN",
+   "DEU",
+   "FIN",
+   "FRA",
+   "GBR",
+   "HKG",
+   "ISR",
+   "NZL",
+   "SWE"
+  ]
+ },
+ "peers:FIN:pop": {
+  "countries": [
+   "CAF",
+   "DNK",
+   "FIN",
+   "IRL",
+   "LBN",
+   "LBR",
+   "MRT",
+   "NOR",
+   "NZL",
+   "OMN",
+   "PSE",
+   "SVK"
+  ]
+ },
+ "peers:FIN:life": {
+  "countries": [
+   "AUT",
+   "BEL",
+   "CAN",
+   "DNK",
+   "FIN",
+   "GRC",
+   "NLD",
+   "NZL",
+   "PRI",
+   "PRT",
+   "QAT",
+   "SVN"
+  ]
+ },
+ "peers:NZL:gdp": {
+  "countries": [
+   "DZA",
+   "FIN",
+   "GRC",
+   "HUN",
+   "IRQ",
+   "KAZ",
+   "NGA",
+   "NZL",
+   "PER",
+   "PRT",
+   "QAT",
+   "UKR"
+  ]
+ },
+ "peers:NZL:gdppc": {
+  "countries": [
+   "ARE",
+   "BEL",
+   "CAN",
+   "CYP",
+   "FIN",
+   "FRA",
+   "GBR",
+   "HKG",
+   "ISR",
+   "ITA",
+   "NZL",
+   "PRI"
+  ]
+ },
+ "peers:NZL:pop": {
+  "countries": [
+   "CAF",
+   "CRI",
+   "FIN",
+   "IRL",
+   "KWT",
+   "LBR",
+   "MRT",
+   "NOR",
+   "NZL",
+   "OMN",
+   "PSE",
+   "SVK"
+  ]
+ },
+ "peers:NZL:life": {
+  "countries": [
+   "AUT",
+   "BEL",
+   "CAN",
+   "CYP",
+   "DNK",
+   "FIN",
+   "GRC",
+   "NLD",
+   "NZL",
+   "PRI",
+   "PRT",
+   "SVN"
+  ]
+ },
+ "peers:SRB:gdp": {
+  "countries": [
+   "BLR",
+   "CIV",
+   "COD",
+   "CRI",
+   "HRV",
+   "LKA",
+   "LTU",
+   "OMN",
+   "PAN",
+   "SRB",
+   "TZA",
+   "VEN"
+  ]
+ },
+ "peers:SRB:gdppc": {
+  "countries": [
+   "ALB",
+   "ARG",
+   "CHL",
+   "CHN",
+   "KAZ",
+   "MEX",
+   "MUS",
+   "MYS",
+   "RUS",
+   "SRB",
+   "TTO",
+   "TUR"
+  ]
+ },
+ "peers:SRB:pop": {
+  "countries": [
+   "BGR",
+   "COG",
+   "DNK",
+   "KGZ",
+   "LBN",
+   "LBR",
+   "LBY",
+   "NIC",
+   "PRY",
+   "SGP",
+   "SLV",
+   "SRB"
+  ]
+ },
+ "peers:SRB:life": {
+  "countries": [
+   "BGR",
+   "BRA",
+   "DZA",
+   "HUN",
+   "LVA",
+   "MAR",
+   "MEX",
+   "MKD",
+   "ROU",
+   "SRB",
+   "THA",
+   "TUN"
+  ]
+ },
+ "peers:SVK:gdp": {
+  "countries": [
+   "AGO",
+   "BGR",
+   "DOM",
+   "ECU",
+   "ETH",
+   "GTM",
+   "KEN",
+   "KWT",
+   "MAR",
+   "PRI",
+   "SVK",
+   "UZB"
+  ]
+ },
+ "peers:SVK:gdppc": {
+  "countries": [
+   "BHR",
+   "GRC",
+   "HRV",
+   "HUN",
+   "KWT",
+   "LTU",
+   "LVA",
+   "POL",
+   "PRT",
+   "SAU",
+   "SVK",
+   "URY"
+  ]
+ },
+ "peers:SVK:pop": {
+  "countries": [
+   "CAF",
+   "CRI",
+   "FIN",
+   "IRL",
+   "LBN",
+   "LBR",
+   "MRT",
+   "NOR",
+   "NZL",
+   "OMN",
+   "PSE",
+   "SVK"
+  ]
+ },
+ "peers:SVK:life": {
+  "countries": [
+   "ARM",
+   "BIH",
+   "CHN",
+   "COL",
+   "CUB",
+   "JOR",
+   "LBN",
+   "PER",
+   "POL",
+   "SVK",
+   "URY",
+   "XKX"
+  ]
+ },
+ "peers:CRI:gdp": {
+  "countries": [
+   "BLR",
+   "CIV",
+   "COD",
+   "CRI",
+   "GHA",
+   "HRV",
+   "LKA",
+   "LTU",
+   "OMN",
+   "SRB",
+   "TZA",
+   "VEN"
+  ]
+ },
+ "peers:CRI:gdppc": {
+  "countries": [
+   "BGR",
+   "CHL",
+   "CRI",
+   "HUN",
+   "OMN",
+   "PAN",
+   "ROU",
+   "RUS",
+   "SRB",
+   "TTO",
+   "TUR",
+   "URY"
+  ]
+ },
+ "peers:CRI:pop": {
+  "countries": [
+   "CAF",
+   "CRI",
+   "FIN",
+   "IRL",
+   "KWT",
+   "LBR",
+   "MRT",
+   "NOR",
+   "NZL",
+   "OMN",
+   "PSE",
+   "SVK"
+  ]
+ },
+ "peers:CRI:life": {
+  "countries": [
+   "AUT",
+   "BHR",
+   "CHL",
+   "CRI",
+   "CYP",
+   "DEU",
+   "GBR",
+   "GRC",
+   "NLD",
+   "NZL",
+   "OMN",
+   "PRI"
+  ]
+ },
+ "peers:PAN:gdp": {
+  "countries": [
+   "BLR",
+   "CIV",
+   "COD",
+   "CRI",
+   "LTU",
+   "MMR",
+   "PAN",
+   "SRB",
+   "SVN",
+   "TZA",
+   "URY",
+   "VEN"
+  ]
+ },
+ "peers:PAN:gdppc": {
+  "countries": [
+   "BGR",
+   "CHL",
+   "CRI",
+   "HUN",
+   "OMN",
+   "PAN",
+   "ROU",
+   "RUS",
+   "SRB",
+   "TTO",
+   "TUR",
+   "URY"
+  ]
+ },
+ "peers:PAN:pop": {
+  "countries": [
+   "CAF",
+   "CRI",
+   "GEO",
+   "HRV",
+   "IRL",
+   "KWT",
+   "MRT",
+   "NZL",
+   "OMN",
+   "PAN",
+   "PSE",
+   "SVK"
+  ]
+ },
+ "peers:PAN:life": {
+  "countries": [
+   "ALB",
+   "CRI",
+   "CZE",
+   "DEU",
+   "EST",
+   "HRV",
+   "OMN",
+   "PAN",
+   "POL",
+   "SAU",
+   "SVK",
+   "USA"
+  ]
+ },
+ "peers:URY:gdp": {
+  "countries": [
+   "AZE",
+   "BLR",
+   "CIV",
+   "COD",
+   "LTU",
+   "MMR",
+   "PAN",
+   "SRB",
+   "SVN",
+   "TZA",
+   "URY",
+   "VEN"
+  ]
+ },
+ "peers:URY:gdppc": {
+  "countries": [
+   "BGR",
+   "BHR",
+   "CRI",
+   "GRC",
+   "HRV",
+   "HUN",
+   "LVA",
+   "POL",
+   "PRT",
+   "ROU",
+   "SVK",
+   "URY"
+  ]
+ },
+ "peers:URY:pop": {
+  "countries": [
+   "ARM",
+   "BIH",
+   "ERI",
+   "GEO",
+   "HRV",
+   "JAM",
+   "LTU",
+   "MNG",
+   "NAM",
+   "PRI",
+   "QAT",
+   "URY"
+  ]
+ },
+ "peers:URY:life": {
+  "countries": [
+   "ARM",
+   "BIH",
+   "CHN",
+   "COL",
+   "CUB",
+   "JOR",
+   "LBN",
+   "PER",
+   "POL",
+   "SVK",
+   "URY",
+   "XKX"
+  ]
+ },
+ "peers:HRV:gdp": {
+  "countries": [
+   "AGO",
+   "BLR",
+   "CIV",
+   "CRI",
+   "GHA",
+   "HRV",
+   "LKA",
+   "LTU",
+   "OMN",
+   "SRB",
+   "TZA",
+   "VEN"
+  ]
+ },
+ "peers:HRV:gdppc": {
+  "countries": [
+   "BHR",
+   "GRC",
+   "HRV",
+   "HUN",
+   "KWT",
+   "LTU",
+   "LVA",
+   "POL",
+   "PRT",
+   "ROU",
+   "SVK",
+   "URY"
+  ]
+ },
+ "peers:HRV:pop": {
+  "countries": [
+   "ARM",
+   "BIH",
+   "CRI",
+   "ERI",
+   "GEO",
+   "HRV",
+   "KWT",
+   "MNG",
+   "NAM",
+   "PAN",
+   "PRI",
+   "URY"
+  ]
+ },
+ "peers:HRV:life": {
+  "countries": [
+   "ALB",
+   "ARM",
+   "CUB",
+   "EST",
+   "HRV",
+   "PAN",
+   "POL",
+   "SAU",
+   "SVK",
+   "URY",
+   "USA",
+   "XKX"
+  ]
+ },
+ "peers:SLV:gdp": {
+  "countries": [
+   "ALB",
+   "BIH",
+   "CYP",
+   "GEO",
+   "GIN",
+   "HND",
+   "HTI",
+   "LBN",
+   "PNG",
+   "SEN",
+   "SLV",
+   "ZMB"
+  ]
+ },
+ "peers:SLV:gdppc": {
+  "countries": [
+   "BOL",
+   "DZA",
+   "GNQ",
+   "GTM",
+   "IDN",
+   "JOR",
+   "LBN",
+   "LBY",
+   "SLV",
+   "TKM",
+   "UKR",
+   "VNM"
+  ]
+ },
+ "peers:SLV:pop": {
+  "countries": [
+   "BGR",
+   "COG",
+   "DNK",
+   "FIN",
+   "LBN",
+   "LBR",
+   "NIC",
+   "NOR",
+   "PRY",
+   "SGP",
+   "SLV",
+   "SRB"
+  ]
+ },
+ "peers:SLV:life": {
+  "countries": [
+   "EGY",
+   "GTM",
+   "IND",
+   "IRQ",
+   "JAM",
+   "KGZ",
+   "MNG",
+   "SLV",
+   "SYR",
+   "TJK",
+   "UZB",
+   "VEN"
+  ]
  }
 }

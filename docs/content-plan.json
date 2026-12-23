@@ -431,6 +431,102 @@
    "last_year": 2023,
    "per_person_or_share": true,
    "phrase": "Biggest Health Spending Share"
+  },
+  "landlines": {
+   "code": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Most Landlines"
+  },
+  "landline100": {
+   "code": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "per_person_or_share": true,
+   "phrase": "Most Landlines Per Person"
+  },
+  "nuclear": {
+   "code": "EG.ELC.NUCL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "per_person_or_share": true,
+   "phrase": "Most Nuclear Electricity"
+  },
+  "coal": {
+   "code": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "per_person_or_share": true,
+   "phrase": "Most Coal Electricity"
+  },
+  "hydro": {
+   "code": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "per_person_or_share": true,
+   "phrase": "Most Hydro Electricity"
+  },
+  "gas": {
+   "code": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "per_person_or_share": true,
+   "phrase": "Most Gas Electricity"
+  },
+  "farmland": {
+   "code": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "per_person_or_share": false,
+   "phrase": "Most Farmland"
+  },
+  "farmjobs": {
+   "code": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Most Jobs in Farming"
+  },
+  "industryjobs": {
+   "code": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Most Jobs in Industry"
+  },
+  "servicejobs": {
+   "code": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Most Jobs in Services"
+  },
+  "govspend": {
+   "code": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "per_person_or_share": false,
+   "phrase": "Biggest Government Spending"
+  },
+  "workingage": {
+   "code": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "per_person_or_share": true,
+   "phrase": "Biggest Working-Age Share"
   }
  },
  "scope_names": {
@@ -4738,6 +4834,1106 @@
    "last_year": 2024,
    "scope": "southasia",
    "publish_at": "2027-04-03T17:00:00Z"
+  },
+  {
+   "slug": "401-landlines-world",
+   "format": "short",
+   "topic": "The Most Landlines in the World",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-04-03T21:00:00Z"
+  },
+  {
+   "slug": "402-landline100-world",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in the World",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-04-04T09:00:00Z"
+  },
+  {
+   "slug": "403-workingage-world",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in the World",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-04-04T13:00:00Z"
+  },
+  {
+   "slug": "404-govspend-world",
+   "format": "short",
+   "topic": "The Biggest Government Spending in the World",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "world",
+   "publish_at": "2027-04-04T17:00:00Z"
+  },
+  {
+   "slug": "405-industryjobs-world",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in the World",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-04-04T21:00:00Z"
+  },
+  {
+   "slug": "406-farmjobs-world",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in the World",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-04-05T09:00:00Z"
+  },
+  {
+   "slug": "407-servicejobs-world",
+   "format": "short",
+   "topic": "The Most Jobs in Services in the World",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "world",
+   "publish_at": "2027-04-05T13:00:00Z"
+  },
+  {
+   "slug": "408-farmland-world",
+   "format": "short",
+   "topic": "The Most Farmland in the World",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-04-05T17:00:00Z"
+  },
+  {
+   "slug": "409-hydro-world",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in the World",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-04-05T21:00:00Z"
+  },
+  {
+   "slug": "410-gas-world",
+   "format": "short",
+   "topic": "The Most Gas Electricity in the World",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-04-06T09:00:00Z"
+  },
+  {
+   "slug": "411-coal-world",
+   "format": "short",
+   "topic": "The Most Coal Electricity in the World",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "world",
+   "publish_at": "2027-04-06T13:00:00Z"
+  },
+  {
+   "slug": "412-nuclear-world",
+   "format": "short",
+   "topic": "The Most Nuclear Electricity in the World",
+   "indicator": "EG.ELC.NUCL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "world",
+   "publish_at": "2027-04-06T17:00:00Z"
+  },
+  {
+   "slug": "413-landlines-asia",
+   "format": "short",
+   "topic": "The Most Landlines in Asia",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-04-06T21:00:00Z"
+  },
+  {
+   "slug": "414-landline100-asia",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in Asia",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-04-07T09:00:00Z"
+  },
+  {
+   "slug": "415-workingage-asia",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in Asia",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-04-07T13:00:00Z"
+  },
+  {
+   "slug": "416-govspend-asia",
+   "format": "short",
+   "topic": "The Biggest Government Spending in Asia",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "asia",
+   "publish_at": "2027-04-07T17:00:00Z"
+  },
+  {
+   "slug": "417-industryjobs-asia",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in Asia",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-04-07T21:00:00Z"
+  },
+  {
+   "slug": "418-farmjobs-asia",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in Asia",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-04-08T09:00:00Z"
+  },
+  {
+   "slug": "419-servicejobs-asia",
+   "format": "short",
+   "topic": "The Most Jobs in Services in Asia",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "asia",
+   "publish_at": "2027-04-08T13:00:00Z"
+  },
+  {
+   "slug": "420-farmland-asia",
+   "format": "short",
+   "topic": "The Most Farmland in Asia",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-04-08T17:00:00Z"
+  },
+  {
+   "slug": "421-hydro-asia",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in Asia",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-04-08T21:00:00Z"
+  },
+  {
+   "slug": "422-gas-asia",
+   "format": "short",
+   "topic": "The Most Gas Electricity in Asia",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-04-09T09:00:00Z"
+  },
+  {
+   "slug": "423-coal-asia",
+   "format": "short",
+   "topic": "The Most Coal Electricity in Asia",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "asia",
+   "publish_at": "2027-04-09T13:00:00Z"
+  },
+  {
+   "slug": "424-nuclear-asia",
+   "format": "short",
+   "topic": "The Most Nuclear Electricity in Asia",
+   "indicator": "EG.ELC.NUCL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "asia",
+   "publish_at": "2027-04-09T17:00:00Z"
+  },
+  {
+   "slug": "425-landlines-africa",
+   "format": "short",
+   "topic": "The Most Landlines in Africa",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-04-09T21:00:00Z"
+  },
+  {
+   "slug": "426-landline100-africa",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in Africa",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-04-10T09:00:00Z"
+  },
+  {
+   "slug": "427-workingage-africa",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in Africa",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-04-10T13:00:00Z"
+  },
+  {
+   "slug": "428-govspend-africa",
+   "format": "short",
+   "topic": "The Biggest Government Spending in Africa",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "africa",
+   "publish_at": "2027-04-10T17:00:00Z"
+  },
+  {
+   "slug": "429-industryjobs-africa",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in Africa",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-04-10T21:00:00Z"
+  },
+  {
+   "slug": "430-farmjobs-africa",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in Africa",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-04-11T09:00:00Z"
+  },
+  {
+   "slug": "431-servicejobs-africa",
+   "format": "short",
+   "topic": "The Most Jobs in Services in Africa",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "africa",
+   "publish_at": "2027-04-11T13:00:00Z"
+  },
+  {
+   "slug": "432-farmland-africa",
+   "format": "short",
+   "topic": "The Most Farmland in Africa",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-04-11T17:00:00Z"
+  },
+  {
+   "slug": "433-hydro-africa",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in Africa",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-04-11T21:00:00Z"
+  },
+  {
+   "slug": "434-gas-africa",
+   "format": "short",
+   "topic": "The Most Gas Electricity in Africa",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-04-12T09:00:00Z"
+  },
+  {
+   "slug": "435-coal-africa",
+   "format": "short",
+   "topic": "The Most Coal Electricity in Africa",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "africa",
+   "publish_at": "2027-04-12T13:00:00Z"
+  },
+  {
+   "slug": "436-nuclear-europe",
+   "format": "short",
+   "topic": "The Most Nuclear Electricity in Europe",
+   "indicator": "EG.ELC.NUCL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "europe",
+   "publish_at": "2027-04-12T17:00:00Z"
+  },
+  {
+   "slug": "437-landlines-europe",
+   "format": "short",
+   "topic": "The Most Landlines in Europe",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-04-12T21:00:00Z"
+  },
+  {
+   "slug": "438-landline100-europe",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in Europe",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-04-13T09:00:00Z"
+  },
+  {
+   "slug": "439-workingage-europe",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in Europe",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-04-13T13:00:00Z"
+  },
+  {
+   "slug": "440-govspend-europe",
+   "format": "short",
+   "topic": "The Biggest Government Spending in Europe",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "europe",
+   "publish_at": "2027-04-13T17:00:00Z"
+  },
+  {
+   "slug": "441-industryjobs-europe",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in Europe",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-04-13T21:00:00Z"
+  },
+  {
+   "slug": "442-farmjobs-europe",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in Europe",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-04-14T09:00:00Z"
+  },
+  {
+   "slug": "443-servicejobs-europe",
+   "format": "short",
+   "topic": "The Most Jobs in Services in Europe",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "europe",
+   "publish_at": "2027-04-14T13:00:00Z"
+  },
+  {
+   "slug": "444-farmland-europe",
+   "format": "short",
+   "topic": "The Most Farmland in Europe",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-04-14T17:00:00Z"
+  },
+  {
+   "slug": "445-hydro-europe",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in Europe",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-04-14T21:00:00Z"
+  },
+  {
+   "slug": "446-gas-europe",
+   "format": "short",
+   "topic": "The Most Gas Electricity in Europe",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-04-15T09:00:00Z"
+  },
+  {
+   "slug": "447-coal-europe",
+   "format": "short",
+   "topic": "The Most Coal Electricity in Europe",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "europe",
+   "publish_at": "2027-04-15T13:00:00Z"
+  },
+  {
+   "slug": "448-nuclear-latam",
+   "format": "short",
+   "topic": "The Most Nuclear Electricity in Latin America",
+   "indicator": "EG.ELC.NUCL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2021,
+   "scope": "latam",
+   "publish_at": "2027-04-15T17:00:00Z"
+  },
+  {
+   "slug": "449-landlines-latam",
+   "format": "short",
+   "topic": "The Most Landlines in Latin America",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-04-15T21:00:00Z"
+  },
+  {
+   "slug": "450-landline100-latam",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in Latin America",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-04-16T09:00:00Z"
+  },
+  {
+   "slug": "451-workingage-latam",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in Latin America",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-04-16T13:00:00Z"
+  },
+  {
+   "slug": "452-govspend-latam",
+   "format": "short",
+   "topic": "The Biggest Government Spending in Latin America",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "latam",
+   "publish_at": "2027-04-16T17:00:00Z"
+  },
+  {
+   "slug": "453-industryjobs-latam",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in Latin America",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-04-16T21:00:00Z"
+  },
+  {
+   "slug": "454-farmjobs-latam",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in Latin America",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-04-17T09:00:00Z"
+  },
+  {
+   "slug": "455-servicejobs-latam",
+   "format": "short",
+   "topic": "The Most Jobs in Services in Latin America",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "latam",
+   "publish_at": "2027-04-17T13:00:00Z"
+  },
+  {
+   "slug": "456-farmland-latam",
+   "format": "short",
+   "topic": "The Most Farmland in Latin America",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-04-17T17:00:00Z"
+  },
+  {
+   "slug": "457-hydro-latam",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in Latin America",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-04-17T21:00:00Z"
+  },
+  {
+   "slug": "458-gas-latam",
+   "format": "short",
+   "topic": "The Most Gas Electricity in Latin America",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-04-18T09:00:00Z"
+  },
+  {
+   "slug": "459-coal-latam",
+   "format": "short",
+   "topic": "The Most Coal Electricity in Latin America",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "latam",
+   "publish_at": "2027-04-18T13:00:00Z"
+  },
+  {
+   "slug": "460-landlines-mideast",
+   "format": "short",
+   "topic": "The Most Landlines in the Middle East",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-04-18T17:00:00Z"
+  },
+  {
+   "slug": "461-landline100-mideast",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in the Middle East",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-04-18T21:00:00Z"
+  },
+  {
+   "slug": "462-workingage-mideast",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in the Middle East",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-04-19T09:00:00Z"
+  },
+  {
+   "slug": "463-govspend-mideast",
+   "format": "short",
+   "topic": "The Biggest Government Spending in the Middle East",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "mideast",
+   "publish_at": "2027-04-19T13:00:00Z"
+  },
+  {
+   "slug": "464-industryjobs-mideast",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in the Middle East",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-04-19T17:00:00Z"
+  },
+  {
+   "slug": "465-farmjobs-mideast",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in the Middle East",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-04-19T21:00:00Z"
+  },
+  {
+   "slug": "466-servicejobs-mideast",
+   "format": "short",
+   "topic": "The Most Jobs in Services in the Middle East",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "mideast",
+   "publish_at": "2027-04-20T09:00:00Z"
+  },
+  {
+   "slug": "467-farmland-mideast",
+   "format": "short",
+   "topic": "The Most Farmland in the Middle East",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-04-20T13:00:00Z"
+  },
+  {
+   "slug": "468-hydro-mideast",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in the Middle East",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-04-20T17:00:00Z"
+  },
+  {
+   "slug": "469-gas-mideast",
+   "format": "short",
+   "topic": "The Most Gas Electricity in the Middle East",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-04-20T21:00:00Z"
+  },
+  {
+   "slug": "470-coal-mideast",
+   "format": "short",
+   "topic": "The Most Coal Electricity in the Middle East",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "mideast",
+   "publish_at": "2027-04-21T09:00:00Z"
+  },
+  {
+   "slug": "471-landlines-gulf",
+   "format": "short",
+   "topic": "The Most Landlines in the Gulf",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-04-21T13:00:00Z"
+  },
+  {
+   "slug": "472-landline100-gulf",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in the Gulf",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-04-21T17:00:00Z"
+  },
+  {
+   "slug": "473-workingage-gulf",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in the Gulf",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-04-21T21:00:00Z"
+  },
+  {
+   "slug": "474-govspend-gulf",
+   "format": "short",
+   "topic": "The Biggest Government Spending in the Gulf",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "gulf",
+   "publish_at": "2027-04-22T09:00:00Z"
+  },
+  {
+   "slug": "475-industryjobs-gulf",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in the Gulf",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-04-22T13:00:00Z"
+  },
+  {
+   "slug": "476-farmjobs-gulf",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in the Gulf",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-04-22T17:00:00Z"
+  },
+  {
+   "slug": "477-servicejobs-gulf",
+   "format": "short",
+   "topic": "The Most Jobs in Services in the Gulf",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "gulf",
+   "publish_at": "2027-04-22T21:00:00Z"
+  },
+  {
+   "slug": "478-farmland-seasia",
+   "format": "short",
+   "topic": "The Most Farmland in Southeast Asia",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "seasia",
+   "publish_at": "2027-04-23T09:00:00Z"
+  },
+  {
+   "slug": "479-hydro-seasia",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in Southeast Asia",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "seasia",
+   "publish_at": "2027-04-23T13:00:00Z"
+  },
+  {
+   "slug": "480-gas-seasia",
+   "format": "short",
+   "topic": "The Most Gas Electricity in Southeast Asia",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "seasia",
+   "publish_at": "2027-04-23T17:00:00Z"
+  },
+  {
+   "slug": "481-coal-seasia",
+   "format": "short",
+   "topic": "The Most Coal Electricity in Southeast Asia",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "seasia",
+   "publish_at": "2027-04-23T21:00:00Z"
+  },
+  {
+   "slug": "482-landlines-seasia",
+   "format": "short",
+   "topic": "The Most Landlines in Southeast Asia",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-04-24T09:00:00Z"
+  },
+  {
+   "slug": "483-landline100-seasia",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in Southeast Asia",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-04-24T13:00:00Z"
+  },
+  {
+   "slug": "484-workingage-seasia",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in Southeast Asia",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-04-24T17:00:00Z"
+  },
+  {
+   "slug": "485-govspend-seasia",
+   "format": "short",
+   "topic": "The Biggest Government Spending in Southeast Asia",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "seasia",
+   "publish_at": "2027-04-24T21:00:00Z"
+  },
+  {
+   "slug": "486-industryjobs-seasia",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in Southeast Asia",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-04-25T09:00:00Z"
+  },
+  {
+   "slug": "487-farmjobs-seasia",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in Southeast Asia",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-04-25T13:00:00Z"
+  },
+  {
+   "slug": "488-servicejobs-seasia",
+   "format": "short",
+   "topic": "The Most Jobs in Services in Southeast Asia",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "seasia",
+   "publish_at": "2027-04-25T17:00:00Z"
+  },
+  {
+   "slug": "489-farmland-southasia",
+   "format": "short",
+   "topic": "The Most Farmland in South Asia",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "southasia",
+   "publish_at": "2027-04-25T21:00:00Z"
+  },
+  {
+   "slug": "490-hydro-southasia",
+   "format": "short",
+   "topic": "The Most Hydro Electricity in South Asia",
+   "indicator": "EG.ELC.HYRO.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "southasia",
+   "publish_at": "2027-04-26T09:00:00Z"
+  },
+  {
+   "slug": "491-gas-southasia",
+   "format": "short",
+   "topic": "The Most Gas Electricity in South Asia",
+   "indicator": "EG.ELC.NGAS.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "southasia",
+   "publish_at": "2027-04-26T13:00:00Z"
+  },
+  {
+   "slug": "492-coal-southasia",
+   "format": "short",
+   "topic": "The Most Coal Electricity in South Asia",
+   "indicator": "EG.ELC.COAL.ZS",
+   "unit": "percent",
+   "first_year": 1990,
+   "last_year": 2023,
+   "scope": "southasia",
+   "publish_at": "2027-04-26T17:00:00Z"
+  },
+  {
+   "slug": "493-landlines-southasia",
+   "format": "short",
+   "topic": "The Most Landlines in South Asia",
+   "indicator": "IT.MLT.MAIN",
+   "unit": "count",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "southasia",
+   "publish_at": "2027-04-26T21:00:00Z"
+  },
+  {
+   "slug": "494-landline100-southasia",
+   "format": "short",
+   "topic": "The Most Landlines Per Person in South Asia",
+   "indicator": "IT.MLT.MAIN.P2",
+   "unit": "decimal",
+   "first_year": 1960,
+   "last_year": 2024,
+   "scope": "southasia",
+   "publish_at": "2027-04-27T09:00:00Z"
+  },
+  {
+   "slug": "495-workingage-southasia",
+   "format": "short",
+   "topic": "The Biggest Working-Age Share in South Asia",
+   "indicator": "SP.POP.1564.TO.ZS",
+   "unit": "percent",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-04-27T13:00:00Z"
+  },
+  {
+   "slug": "496-govspend-southasia",
+   "format": "short",
+   "topic": "The Biggest Government Spending in South Asia",
+   "indicator": "NE.CON.GOVT.CD",
+   "unit": "usd",
+   "first_year": 1970,
+   "last_year": 2024,
+   "scope": "southasia",
+   "publish_at": "2027-04-27T17:00:00Z"
+  },
+  {
+   "slug": "497-industryjobs-southasia",
+   "format": "short",
+   "topic": "The Most Jobs in Industry in South Asia",
+   "indicator": "SL.IND.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-04-27T21:00:00Z"
+  },
+  {
+   "slug": "498-farmjobs-southasia",
+   "format": "short",
+   "topic": "The Most Jobs in Farming in South Asia",
+   "indicator": "SL.AGR.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-04-28T09:00:00Z"
+  },
+  {
+   "slug": "499-servicejobs-southasia",
+   "format": "short",
+   "topic": "The Most Jobs in Services in South Asia",
+   "indicator": "SL.SRV.EMPL.ZS",
+   "unit": "percent",
+   "first_year": 1991,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-04-28T13:00:00Z"
+  },
+  {
+   "slug": "500-farmland-gulf",
+   "format": "short",
+   "topic": "The Most Farmland in the Gulf",
+   "indicator": "AG.LND.ARBL.HA",
+   "unit": "count",
+   "first_year": 1961,
+   "last_year": 2023,
+   "scope": "gulf",
+   "publish_at": "2027-04-28T17:00:00Z"
   }
  ],
  "longs": [
@@ -10077,6 +11273,266 @@
     ]
    ],
    "note": "One race per chapter with both regions together; compare gulf and asia countries directly. Suggested chapters; swap any whose data is not clean for both regions for another plan indicator."
+  },
+  {
+   "slug": "L201",
+   "format": "long",
+   "publish_at": "2028-11-25T14:00:00Z",
+   "theme": "focus:DNK",
+   "focus_country": "DNK",
+   "chapters": [
+    [
+     "gdp",
+     "peers:DNK:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:DNK:gdppc"
+    ],
+    [
+     "pop",
+     "peers:DNK:pop"
+    ],
+    [
+     "life",
+     "peers:DNK:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L202",
+   "format": "long",
+   "publish_at": "2028-11-29T14:00:00Z",
+   "theme": "focus:FIN",
+   "focus_country": "FIN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:FIN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:FIN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:FIN:pop"
+    ],
+    [
+     "life",
+     "peers:FIN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L203",
+   "format": "long",
+   "publish_at": "2028-12-02T14:00:00Z",
+   "theme": "focus:NZL",
+   "focus_country": "NZL",
+   "chapters": [
+    [
+     "gdp",
+     "peers:NZL:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:NZL:gdppc"
+    ],
+    [
+     "pop",
+     "peers:NZL:pop"
+    ],
+    [
+     "life",
+     "peers:NZL:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L204",
+   "format": "long",
+   "publish_at": "2028-12-06T14:00:00Z",
+   "theme": "focus:SRB",
+   "focus_country": "SRB",
+   "chapters": [
+    [
+     "gdp",
+     "peers:SRB:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:SRB:gdppc"
+    ],
+    [
+     "pop",
+     "peers:SRB:pop"
+    ],
+    [
+     "life",
+     "peers:SRB:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L205",
+   "format": "long",
+   "publish_at": "2028-12-09T14:00:00Z",
+   "theme": "focus:SVK",
+   "focus_country": "SVK",
+   "chapters": [
+    [
+     "gdp",
+     "peers:SVK:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:SVK:gdppc"
+    ],
+    [
+     "pop",
+     "peers:SVK:pop"
+    ],
+    [
+     "life",
+     "peers:SVK:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L206",
+   "format": "long",
+   "publish_at": "2028-12-13T14:00:00Z",
+   "theme": "focus:CRI",
+   "focus_country": "CRI",
+   "chapters": [
+    [
+     "gdp",
+     "peers:CRI:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:CRI:gdppc"
+    ],
+    [
+     "pop",
+     "peers:CRI:pop"
+    ],
+    [
+     "life",
+     "peers:CRI:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L207",
+   "format": "long",
+   "publish_at": "2028-12-16T14:00:00Z",
+   "theme": "focus:PAN",
+   "focus_country": "PAN",
+   "chapters": [
+    [
+     "gdp",
+     "peers:PAN:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:PAN:gdppc"
+    ],
+    [
+     "pop",
+     "peers:PAN:pop"
+    ],
+    [
+     "life",
+     "peers:PAN:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L208",
+   "format": "long",
+   "publish_at": "2028-12-20T14:00:00Z",
+   "theme": "focus:URY",
+   "focus_country": "URY",
+   "chapters": [
+    [
+     "gdp",
+     "peers:URY:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:URY:gdppc"
+    ],
+    [
+     "pop",
+     "peers:URY:pop"
+    ],
+    [
+     "life",
+     "peers:URY:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L209",
+   "format": "long",
+   "publish_at": "2028-12-23T14:00:00Z",
+   "theme": "focus:HRV",
+   "focus_country": "HRV",
+   "chapters": [
+    [
+     "gdp",
+     "peers:HRV:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:HRV:gdppc"
+    ],
+    [
+     "pop",
+     "peers:HRV:pop"
+    ],
+    [
+     "life",
+     "peers:HRV:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
+  },
+  {
+   "slug": "L210",
+   "format": "long",
+   "publish_at": "2028-12-27T14:00:00Z",
+   "theme": "focus:SLV",
+   "focus_country": "SLV",
+   "chapters": [
+    [
+     "gdp",
+     "peers:SLV:gdp"
+    ],
+    [
+     "gdppc",
+     "peers:SLV:gdppc"
+    ],
+    [
+     "pop",
+     "peers:SLV:pop"
+    ],
+    [
+     "life",
+     "peers:SLV:life"
+    ]
+   ],
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   }
  ]
 }
