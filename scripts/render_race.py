@@ -15,7 +15,8 @@ to show only those countries; optional "exclude" (ISO3 codes) to leave countries
 
 Chapters: a config with "segments" (a list of partial configs) renders each segment as its own race,
 with every key it does not set taken from the top level, and joins them into one video. Each segment
-needs at least title, subtitle, indicator, first_year, last_year, source and lines.
+needs at least title, subtitle, indicator, first_year, last_year, source and lines. The chapter start
+times go to out/<slug>/chapters.txt, which upload_youtube.py puts in place of "{chapters}".
 
 Timing: voice lines play one after another with GAP seconds between them. A line with a "year"
 starts when the race reaches that year; the race speed between those anchors is linear. The first
@@ -187,6 +188,15 @@ def main():
         video = f"out/{cfg['slug']}/{cfg['slug']}.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing,
                         "-c", "copy", video], check=True)
+        # chapter start times for the YouTube description ("{chapters}" in it is replaced on upload)
+        t, rows = 0.0, []
+        for r in races:
+            rows.append(f"{int(t // 60)}:{int(t % 60):02d} {r['title'].partition(',')[0]}")
+            out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                  f"out/{r['slug']}/{r['slug']}.mp4"], capture_output=True, text=True, check=True)
+            t += float(out.stdout)
+        with open(f"out/{cfg['slug']}/chapters.txt", "w") as f:
+            f.write("\n".join(rows) + "\n")
         print(f"wrote {video} ({len(races)} chapters)")
 
 

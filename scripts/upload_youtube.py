@@ -7,7 +7,8 @@ Standard library only. Reads credentials from environment variables (GitHub secr
 Usage:
   python scripts/upload_youtube.py videos/001-biggest-economies.json out/001-biggest-economies/001-biggest-economies.mp4
 
-Title, description and tags come from the config's "youtube" block. If the config has "publish_at"
+Title, description and tags come from the config's "youtube" block. "{chapters}" in the description
+is replaced with the chapter start times render_race.py wrote to chapters.txt next to the video. If the config has "publish_at"
 (ISO time in UTC, for example 2026-12-25T15:00:00Z) and it is still at least 15 minutes away, the
 video is uploaded private with that publishAt, so YouTube itself makes it public at that minute. A
 publish_at that has passed (a late run) uploads it public at once. Without publish_at it stays
@@ -339,6 +340,12 @@ def main():
         return 0
 
     title, description = read_metadata(cfg)
+    if "{chapters}" in description:
+        listing = os.path.join(os.path.dirname(video), "chapters.txt")
+        if not os.path.exists(listing):
+            fail(f"description asks for {{chapters}} but {listing} is missing (render the video first)")
+        with open(listing, encoding="utf-8") as f:
+            description = description.replace("{chapters}", f.read().strip())
     privacy, publish_at = schedule(cfg)
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
     if publish_at:

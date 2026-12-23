@@ -58,6 +58,7 @@ Look at the facts output for artifacts before writing. Leave a period or a count
 
 - `title`: the video title, plus ` #shorts` for a Short. Under 100 characters.
 - `description`: one or two sentences on what the video shows; a blank line; `Data: World Bank, <indicator name> (<code>).` plus caveats and any country list; then the schedule line is added by the writer: `New Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.`
+- Long videos: under `Chapters:` put the single line `{chapters}`. The upload replaces it with real start times from the render (`out/<slug>/chapters.txt`); never type times or placeholders.
 - `tags`: 6 to 10, specific to the video.
 
 ## Before committing

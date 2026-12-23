@@ -8,6 +8,7 @@ Exits 1 when any config fails.
 """
 import glob
 import json
+import re
 import sys
 
 import matplotlib.pyplot as plt
@@ -45,6 +46,10 @@ def check(path, slots):
     yt = top.get("youtube") or {}
     if not yt.get("title") or len(yt["title"]) > 100:
         errors.append("youtube.title missing or over 100 characters")
+    if re.search(r"\bTS\d+\b", yt.get("description", "")):
+        errors.append("description has TS placeholders: use {chapters} for chapter times")
+    if top.get("segments") and not re.search(r"\{chapters\}|\n0:00 ", yt.get("description", "")):
+        errors.append("long video description needs {chapters} (or real times starting at 0:00)")
     if "—" in json.dumps(top, ensure_ascii=False):
         errors.append("contains an em dash")
     if top.get("publish_at"):

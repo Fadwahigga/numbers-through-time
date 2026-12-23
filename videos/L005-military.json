@@ -12,24 +12,71 @@
       "unit": "usd",
       "first_year": 1995,
       "last_year": 2025,
-      "exclude": ["MMR"],
+      "exclude": [
+        "MMR"
+      ],
       "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar left out (official exchange rate)",
       "lines": [
-        {"year": 1995, "text": "This is the story of the biggest military budgets, told in five races: the world, Asia, Africa, Europe and Latin America. In 1995, the United States spent about three hundred billion dollars, about six times Japan in second place."},
-        {"year": 1996, "text": "Russia was only tenth that year, at about thirteen billion dollars, and China was eleventh."},
-        {"year": 1998, "text": "In 1998, Russia's ruble crisis cut its budget in dollars by more than half, and it fell out of the top twelve."},
-        {"year": 2001, "text": "During the wars in Afghanistan and Iraq, US spending roughly doubled, from about three hundred and thirty billion dollars in 2001 to about six hundred and sixty billion in 2008."},
-        {"year": 2006, "text": "China passed Japan and France in 2006, and it has been second every year since 2008."},
-        {"year": 2007, "text": "Russia came back fast, passing Japan and Germany in 2007 and Britain in 2011."},
-        {"year": 2010, "text": "India passed Saudi Arabia and Germany in 2010."},
-        {"year": 2013, "text": "Saudi Arabia climbed as well, passing Britain and Japan in 2013, and reaching third place in 2015 at about eighty seven billion dollars."},
-        {"year": 2016, "text": "When oil prices fell, its budget dropped by more than a quarter in 2016."},
-        {"year": 2019, "text": "In 2019, India passed Saudi Arabia for third place."},
-        {"year": 2022, "text": "After Russia invaded Ukraine in 2022, Ukraine entered the top twelve, and by 2023 it spent more than France or Japan."},
-        {"year": 2024, "text": "In 2024, Germany and Britain both passed India and Saudi Arabia, and US spending passed one trillion dollars for the first time in this data."},
-        {"year": 2025, "text": "In 2025, Germany spends about one hundred and fourteen billion dollars, fourth in the world, double its budget of 2022."},
-        {"year": null, "text": "The United States spends about nine hundred and fifty billion, almost three times China, and China's budget has grown in every year of this race."},
-        {"year": null, "text": "China is now Asia's leader by far. Here is how it got there."}
+        {
+          "year": 1995,
+          "text": "This is the story of the biggest military budgets, told in five races: the world, Asia, Africa, Europe and Latin America. In 1995, the United States spent about three hundred billion dollars, about six times Japan in second place."
+        },
+        {
+          "year": 1996,
+          "text": "Russia was only tenth that year, at about thirteen billion dollars, and China was eleventh."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Russia's ruble crisis cut its budget in dollars by more than half, and it fell out of the top twelve."
+        },
+        {
+          "year": 2001,
+          "text": "During the wars in Afghanistan and Iraq, US spending roughly doubled, from about three hundred and thirty billion dollars in 2001 to about six hundred and sixty billion in 2008."
+        },
+        {
+          "year": 2006,
+          "text": "China passed Japan and France in 2006, and it has been second every year since 2008."
+        },
+        {
+          "year": 2007,
+          "text": "Russia came back fast, passing Japan and Germany in 2007 and Britain in 2011."
+        },
+        {
+          "year": 2010,
+          "text": "India passed Saudi Arabia and Germany in 2010."
+        },
+        {
+          "year": 2013,
+          "text": "Saudi Arabia climbed as well, passing Britain and Japan in 2013, and reaching third place in 2015 at about eighty seven billion dollars."
+        },
+        {
+          "year": 2016,
+          "text": "When oil prices fell, its budget dropped by more than a quarter in 2016."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, India passed Saudi Arabia for third place."
+        },
+        {
+          "year": 2022,
+          "text": "After Russia invaded Ukraine in 2022, Ukraine entered the top twelve, and by 2023 it spent more than France or Japan."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Germany and Britain both passed India and Saudi Arabia, and US spending passed one trillion dollars for the first time in this data."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany spends about one hundred and fourteen billion dollars, fourth in the world, double its budget of 2022."
+        },
+        {
+          "year": null,
+          "text": "The United States spends about nine hundred and fifty billion, almost three times China, and China's budget has grown in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "China is now Asia's leader by far. Here is how it got there."
+        }
       ]
     },
     {
@@ -39,23 +86,87 @@
       "unit": "usd",
       "first_year": 1995,
       "last_year": 2025,
-      "countries": ["CHN", "JPN", "IND", "KOR", "IDN", "THA", "MYS", "SGP", "PHL", "VNM", "BGD", "PAK", "HKG", "LKA", "MMR", "KAZ", "UZB", "NPL", "KHM", "MNG", "PRK", "LAO"],
-      "exclude": ["MMR"],
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "MMR"
+      ],
       "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Myanmar left out (official exchange rate). Middle East shown separately",
       "lines": [
-        {"year": 1995, "text": "In Asia, Japan led in 1995, spending about fifty billion dollars, more than South Korea, China and India together."},
-        {"year": 1997, "text": "The Asian financial crisis began in 1997. In 1998, South Korea's budget fell by almost a third in dollars, and Indonesia's by more than two thirds."},
-        {"year": 1998, "text": "That year, India passed South Korea for third place."},
-        {"year": 2001, "text": "Japan's budget barely moved for the next decade, staying around forty billion dollars."},
-        {"year": 2006, "text": "In 2006, China passed Japan for first place in Asia."},
-        {"year": 2010, "text": "By 2010, China spent more than one hundred billion dollars, almost twice as much as Japan."},
-        {"year": 2014, "text": "In 2014, India passed Japan for second place, and has held it every year since."},
-        {"year": 2015, "text": "Pakistan's budget about quadrupled from 2001 to 2018, to about eleven and a half billion dollars."},
-        {"year": 2018, "text": "Bangladesh's grew even faster, more than five times over from 2005 to 2019."},
-        {"year": 2020, "text": "Singapore, a city state, has outspent much larger Indonesia in every year of this race."},
-        {"year": 2022, "text": "In 2022, as the yen weakened, Japan's budget in dollars fell by a fifth, and South Korea passed it for one year."},
-        {"year": 2025, "text": "In 2025, Japan's budget reaches about sixty two billion dollars, its highest in this race."},
-        {"year": null, "text": "But China, at about three hundred and thirty six billion, spends more than the next eleven Asian countries combined."}
+        {
+          "year": 1995,
+          "text": "In Asia, Japan led in 1995, spending about fifty billion dollars, more than South Korea, China and India together."
+        },
+        {
+          "year": 1997,
+          "text": "The Asian financial crisis began in 1997. In 1998, South Korea's budget fell by almost a third in dollars, and Indonesia's by more than two thirds."
+        },
+        {
+          "year": 1998,
+          "text": "That year, India passed South Korea for third place."
+        },
+        {
+          "year": 2001,
+          "text": "Japan's budget barely moved for the next decade, staying around forty billion dollars."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, China passed Japan for first place in Asia."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, China spent more than one hundred billion dollars, almost twice as much as Japan."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, India passed Japan for second place, and has held it every year since."
+        },
+        {
+          "year": 2015,
+          "text": "Pakistan's budget about quadrupled from 2001 to 2018, to about eleven and a half billion dollars."
+        },
+        {
+          "year": 2018,
+          "text": "Bangladesh's grew even faster, more than five times over from 2005 to 2019."
+        },
+        {
+          "year": 2020,
+          "text": "Singapore, a city state, has outspent much larger Indonesia in every year of this race."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, as the yen weakened, Japan's budget in dollars fell by a fifth, and South Korea passed it for one year."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan's budget reaches about sixty two billion dollars, its highest in this race."
+        },
+        {
+          "year": null,
+          "text": "But China, at about three hundred and thirty six billion, spends more than the next eleven Asian countries combined."
+        }
       ]
     },
     {
@@ -65,24 +176,123 @@
       "unit": "usd",
       "first_year": 1995,
       "last_year": 2025,
-      "countries": ["AGO", "BDI", "BEN", "BFA", "BWA", "CAF", "CIV", "CMR", "COD", "COG", "COM", "CPV", "DZA", "EGY", "ERI", "ETH", "GAB", "GHA", "GIN", "GMB", "GNB", "GNQ", "KEN", "LBR", "LBY", "LSO", "MAR", "MDG", "MLI", "MOZ", "MRT", "MUS", "MWI", "NAM", "NER", "NGA", "RWA", "SDN", "SEN", "SLE", "SOM", "SSD", "STP", "SWZ", "SYC", "TCD", "TGO", "TUN", "TZA", "UGA", "ZAF", "ZMB", "ZWE"],
-      "exclude": ["SDN", "SSD"],
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "SDN",
+        "SSD"
+      ],
       "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Sudan and South Sudan left out (exchange rate, split in 2011)",
       "lines": [
-        {"year": 1995, "text": "In Africa, South Africa had the biggest military budget in 1995, about three billion dollars, ahead of Egypt and Morocco."},
-        {"year": 1997, "text": "South Africa's budget shrank in the late 1990s, and in 1998 Egypt took first place."},
-        {"year": 1998, "text": "During the war between Ethiopia and Eritrea, Ethiopia's budget more than tripled from 1997 to 1999."},
-        {"year": 1999, "text": "Angola, in the last years of its civil war, spent about one billion dollars in 1999, sixth in Africa."},
-        {"year": 2003, "text": "South Africa was first again from 2003 to 2006."},
-        {"year": 2007, "text": "Then, in 2007, Algeria took first place, and it has held it every year since."},
-        {"year": 2011, "text": "Algeria's budget jumped by about half in 2011, and passed ten billion dollars in 2013."},
-        {"year": 2013, "text": "With high oil prices, Angola rose to second place in 2013 and 2014, at almost seven billion dollars."},
-        {"year": 2015, "text": "When oil prices fell, Angola's budget dropped by almost half in 2015, and by 2020 it was below one billion dollars."},
-        {"year": 2017, "text": "After Egypt let its pound float in late 2016, its budget in dollars fell by more than a third in 2017."},
-        {"year": 2020, "text": "Mali joined the top twelve in 2020, and Burkina Faso in 2024."},
-        {"year": 2023, "text": "In 2023, Algeria's budget doubled, to about eighteen billion dollars."},
-        {"year": 2024, "text": "In 2024, as the naira lost value, Nigeria's budget in dollars fell by almost two thirds."},
-        {"year": 2025, "text": "In 2025, Algeria spends about twenty five billion dollars, four times Morocco in second place, and more than the next eleven countries combined."}
+        {
+          "year": 1995,
+          "text": "In Africa, South Africa had the biggest military budget in 1995, about three billion dollars, ahead of Egypt and Morocco."
+        },
+        {
+          "year": 1997,
+          "text": "South Africa's budget shrank in the late 1990s, and in 1998 Egypt took first place."
+        },
+        {
+          "year": 1998,
+          "text": "During the war between Ethiopia and Eritrea, Ethiopia's budget more than tripled from 1997 to 1999."
+        },
+        {
+          "year": 1999,
+          "text": "Angola, in the last years of its civil war, spent about one billion dollars in 1999, sixth in Africa."
+        },
+        {
+          "year": 2003,
+          "text": "South Africa was first again from 2003 to 2006."
+        },
+        {
+          "year": 2007,
+          "text": "Then, in 2007, Algeria took first place, and it has held it every year since."
+        },
+        {
+          "year": 2011,
+          "text": "Algeria's budget jumped by about half in 2011, and passed ten billion dollars in 2013."
+        },
+        {
+          "year": 2013,
+          "text": "With high oil prices, Angola rose to second place in 2013 and 2014, at almost seven billion dollars."
+        },
+        {
+          "year": 2015,
+          "text": "When oil prices fell, Angola's budget dropped by almost half in 2015, and by 2020 it was below one billion dollars."
+        },
+        {
+          "year": 2017,
+          "text": "After Egypt let its pound float in late 2016, its budget in dollars fell by more than a third in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "Mali joined the top twelve in 2020, and Burkina Faso in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Algeria's budget doubled, to about eighteen billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, as the naira lost value, Nigeria's budget in dollars fell by almost two thirds."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Algeria spends about twenty five billion dollars, four times Morocco in second place, and more than the next eleven countries combined."
+        }
       ]
     },
     {
@@ -92,22 +302,95 @@
       "unit": "usd",
       "first_year": 1995,
       "last_year": 2025,
-      "countries": ["DEU", "GBR", "FRA", "ITA", "ESP", "NLD", "CHE", "POL", "SWE", "BEL", "IRL", "AUT", "NOR", "DNK", "FIN", "PRT", "GRC", "CZE", "ROU", "HUN", "UKR", "RUS", "SVK", "BGR", "HRV", "SRB", "LUX", "SVN", "LTU", "LVA", "EST", "BLR", "ISL"],
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
       "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation",
       "lines": [
-        {"year": 1995, "text": "In Europe, France led in 1995 at about forty billion dollars, just ahead of Germany and Britain."},
-        {"year": 1997, "text": "Britain took first place in 1997, and held it for fourteen years."},
-        {"year": 1998, "text": "In the 1998 ruble crisis, Russia's budget in dollars fell by more than half, to about eight billion."},
-        {"year": 2000, "text": "Germany cut back too: by 2000 it spent about twenty six billion dollars, a third less than in 1995."},
-        {"year": 2002, "text": "Britain's budget rose from about forty billion dollars in 2001 to about seventy three billion in 2007."},
-        {"year": 2006, "text": "Russia climbed past Italy in 2006 and Germany in 2007, and was second by 2010."},
-        {"year": 2011, "text": "In 2011, Russia passed Britain for first place in Europe, and it has led every year since."},
-        {"year": 2014, "text": "When the ruble fell in 2014 and 2015, Russia's budget in dollars dropped by about a quarter from 2013 to 2015."},
-        {"year": 2019, "text": "Ukraine entered the top twelve in 2019, spending about six billion dollars."},
-        {"year": 2022, "text": "After the full scale invasion in 2022, Ukraine's budget grew about six times in one year, to about forty two billion dollars."},
-        {"year": 2023, "text": "In 2023, Ukraine passed France, and Poland's budget rose by almost three quarters."},
-        {"year": 2024, "text": "Germany, which passed France in 2022, doubled its budget by 2025 and passed Britain for second place."},
-        {"year": 2025, "text": "In 2025, Russia spends about one hundred and ninety billion dollars, and Poland about forty seven billion, three times its budget of 2022."}
+        {
+          "year": 1995,
+          "text": "In Europe, France led in 1995 at about forty billion dollars, just ahead of Germany and Britain."
+        },
+        {
+          "year": 1997,
+          "text": "Britain took first place in 1997, and held it for fourteen years."
+        },
+        {
+          "year": 1998,
+          "text": "In the 1998 ruble crisis, Russia's budget in dollars fell by more than half, to about eight billion."
+        },
+        {
+          "year": 2000,
+          "text": "Germany cut back too: by 2000 it spent about twenty six billion dollars, a third less than in 1995."
+        },
+        {
+          "year": 2002,
+          "text": "Britain's budget rose from about forty billion dollars in 2001 to about seventy three billion in 2007."
+        },
+        {
+          "year": 2006,
+          "text": "Russia climbed past Italy in 2006 and Germany in 2007, and was second by 2010."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Russia passed Britain for first place in Europe, and it has led every year since."
+        },
+        {
+          "year": 2014,
+          "text": "When the ruble fell in 2014 and 2015, Russia's budget in dollars dropped by about a quarter from 2013 to 2015."
+        },
+        {
+          "year": 2019,
+          "text": "Ukraine entered the top twelve in 2019, spending about six billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "After the full scale invasion in 2022, Ukraine's budget grew about six times in one year, to about forty two billion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Ukraine passed France, and Poland's budget rose by almost three quarters."
+        },
+        {
+          "year": 2024,
+          "text": "Germany, which passed France in 2022, doubled its budget by 2025 and passed Britain for second place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia spends about one hundred and ninety billion dollars, and Poland about forty seven billion, three times its budget of 2022."
+        }
       ]
     },
     {
@@ -118,27 +401,66 @@
       "first_year": 1995,
       "last_year": 2025,
       "region": "Latin America & Caribbean",
-      "exclude": ["VEN", "CUB"],
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
       "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. Venezuela and Cuba left out (exchange rates)",
       "lines": [
-        {"year": 1995, "text": "Last, Latin America. In 1995, Brazil spent about fourteen billion dollars, almost four times Argentina in second place."},
-        {"year": 1999, "text": "When Brazil's currency fell in 1999, its budget in dollars dropped by almost a third."},
-        {"year": 2001, "text": "Colombia took second place in 2001, and held it for twenty one years."},
-        {"year": 2002, "text": "In 2002, Argentina's peso collapsed, and its budget in dollars fell by about two thirds."},
-        {"year": 2005, "text": "Brazil's budget then grew fast, from about eight billion dollars in 2003 to about thirty seven billion in 2011."},
-        {"year": 2008, "text": "Colombia's more than doubled from 2005 to 2013, to about twelve and a half billion."},
-        {"year": 2015, "text": "When Brazil's real fell in 2015, its budget in dollars dropped by a quarter in one year."},
-        {"year": 2020, "text": "Mexico's spending kept rising, and in 2022 it passed Colombia for second place."},
-        {"year": 2024, "text": "In 2024, Mexico's budget rose by about three quarters, to about twenty one billion dollars, nearly level with Brazil."},
-        {"year": 2025, "text": "In 2025, it fell back, and Colombia was second again. Brazil leads, at about twenty four billion dollars."},
-        {"year": null, "text": "Across five races, only two leaders held on from 1995 to 2025: the United States in the world and Brazil in Latin America. Asia, Africa and Europe all changed hands."},
-        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+        {
+          "year": 1995,
+          "text": "Last, Latin America. In 1995, Brazil spent about fourteen billion dollars, almost four times Argentina in second place."
+        },
+        {
+          "year": 1999,
+          "text": "When Brazil's currency fell in 1999, its budget in dollars dropped by almost a third."
+        },
+        {
+          "year": 2001,
+          "text": "Colombia took second place in 2001, and held it for twenty one years."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Argentina's peso collapsed, and its budget in dollars fell by about two thirds."
+        },
+        {
+          "year": 2005,
+          "text": "Brazil's budget then grew fast, from about eight billion dollars in 2003 to about thirty seven billion in 2011."
+        },
+        {
+          "year": 2008,
+          "text": "Colombia's more than doubled from 2005 to 2013, to about twelve and a half billion."
+        },
+        {
+          "year": 2015,
+          "text": "When Brazil's real fell in 2015, its budget in dollars dropped by a quarter in one year."
+        },
+        {
+          "year": 2020,
+          "text": "Mexico's spending kept rising, and in 2022 it passed Colombia for second place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mexico's budget rose by about three quarters, to about twenty one billion dollars, nearly level with Brazil."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it fell back, and Colombia was second again. Brazil leads, at about twenty four billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Across five races, only two leaders held on from 1995 to 2025: the United States in the world and Brazil in Latin America. Asia, Africa and Europe all changed hands."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
       ]
     }
   ],
   "youtube": {
     "title": "The Biggest Military Budgets in the World, Asia, Africa, Europe and Latin America, 1995 to 2025",
-    "description": "Who spends the most on the military? Five bar chart races of military spending: the world, Asia, Africa, Europe and Latin America, with China's steady rise, Russia's comeback, Algeria's lead in Africa and Europe's jump after 2022.\n\nChapters:\n1. The World's Biggest Military Budgets, 1995 to 2025\n2. Asia's Biggest Military Budgets, 1995 to 2025\n3. Africa's Biggest Military Budgets, 1995 to 2025\n4. Europe's Biggest Military Budgets, 1995 to 2025\n5. Latin America's Biggest Military Budgets, 1995 to 2025\n\nData: World Bank, Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. Myanmar (official exchange rate), Sudan and South Sudan (exchange rate, split in 2011), Venezuela and Cuba (exchange rates) are left out. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "description": "Who spends the most on the military? Five bar chart races of military spending: the world, Asia, Africa, Europe and Latin America, with China's steady rise, Russia's comeback, Algeria's lead in Africa and Europe's jump after 2022.\n\nChapters:\n{chapters}\n\nData: World Bank, Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. Myanmar (official exchange rate), Sudan and South Sudan (exchange rate, split in 2011), Venezuela and Cuba (exchange rates) are left out. The Middle East is not part of the Asia chapter.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
     "tags": [
       "military spending",
       "biggest military budgets",
