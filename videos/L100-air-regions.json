@@ -1,0 +1,388 @@
+{
+  "slug": "L100-air-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-18T14:00:00Z",
+  "youtube": {
+    "title": "Most Air Passengers by Country: the Gulf, Southeast Asia, South Asia and Asia",
+    "description": "Whose airlines carry the most passengers? Four bar chart races: the Gulf from 2009 to 2023, where Qatar's and the UAE's airlines carry about ten passengers for every resident, Southeast Asia from 1972 to 2003, when four countries took turns at the top, South Asia from 1980 to 2009, and Asia from 1974 to 1995, when Japan led and China climbed.\n\nChapters:\n{chapters}\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR), counted by the country where each airline is registered, wherever it flies; used in all four chapters. Passengers per person are computed with the World Bank population series (SP.POP.TOTL). Gulf (2009 to 2023): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain; starts in 2009, as the UAE, Oman and Bahrain have no data for 2005 to 2008 and earlier years give identical counts for several of these countries. Southeast Asia (1972 to 2003): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos and Brunei (no data for Timor-Leste); ends in 2003, before Indonesia's count doubles in 2004; Cambodia 1976 and 1977 left out (the 1975 figure repeated); no data for Vietnam from 1976 to 1979, Cambodia from 1978 to 2001, or Brunei before 1984. South Asia (1980 to 2009): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; ends in 2009, before many counts jump in 2010; no data for Afghanistan from 2001 to 2009 or Bhutan before 1988. Asia (1974 to 1995): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); starts in 1974, when China's figures begin; Kazakhstan and Uzbekistan from 1993 (their 1992 figures include a Soviet share); no Hong Kong data before 1997.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air passengers by country",
+      "airline passengers history",
+      "Gulf airlines passengers",
+      "Qatar UAE airlines",
+      "Southeast Asia airlines",
+      "Asian financial crisis aviation",
+      "India air travel growth",
+      "China Japan air passengers",
+      "South Asia air travel",
+      "bar chart race"
+    ]
+  },
+  "segments": [
+    {
+      "title": "Most Air Passengers in the Gulf, 2009 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 2009,
+      "last_year": 2023,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Starts 2009: no UAE, Oman or Bahrain data for 2005 to 2008",
+      "lines": [
+        {
+          "year": 2009,
+          "text": "This is the story of the most air passengers in four parts of Asia: the Gulf, Southeast Asia, South Asia, and Asia as a whole. First, the Gulf, counted by the country where each airline is registered."
+        },
+        {
+          "year": 2010,
+          "text": "In 2009, Qatar's airlines carried about six passengers for every person living in Qatar. Saudi Arabia's carried fewer than one per person."
+        },
+        {
+          "year": 2011,
+          "text": "Saudi Arabia's count grew by about half from 2009 to 2012, to about twenty seven million."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Bahrain's count fell by about a fifth."
+        },
+        {
+          "year": 2015,
+          "text": "Oman's count more than doubled from 2014 to 2018, to about ten million."
+        },
+        {
+          "year": 2017,
+          "text": "Qatar's count fell in 2017 and 2018, while Saudi Arabia's, Kuwait's and Oman's kept growing."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, the UAE's airlines carried about ten passengers for every person living there, and Qatar's almost twelve."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the counts of the UAE, Kuwait, Oman and Bahrain each fell by more than seventy percent."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Oman's count fell again, to about two million, and Kuwait passed it for fourth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the UAE's count more than doubled, to about sixty eight million."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Saudi Arabia's count jumped by about two thirds, from about twenty nine million to about forty eight million."
+        },
+        {
+          "year": null,
+          "text": "Qatar's airlines carried about thirty eight million passengers, about twelve for every person in Qatar, the most per person here."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia's carried fewer than one and a half per person, and Kuwait's about two."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Southeast Asia, 1972 to 2003",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1972,
+      "last_year": 2003,
+      "top_n": 10,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "drop": [
+        [
+          "KHM",
+          1976
+        ],
+        [
+          "KHM",
+          1977
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Ends 2003. Cambodia 1976 and 1977 left out (repeated figure)",
+      "lines": [
+        {
+          "year": 1972,
+          "text": "Next, Southeast Asia, from 1972, the year Malaysia and Singapore split their shared airline. The Philippines' airlines led, with about two point one million passengers."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Malaysia's count almost doubled, to about one point nine million, and it passed Indonesia for second."
+        },
+        {
+          "year": 1975,
+          "text": "Vietnam's figures stop after 1975, the year its war ended, and come back in 1980 at only about six thousand passengers."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, Indonesia took first place, and it held it for fourteen years."
+        },
+        {
+          "year": 1979,
+          "text": "In 1980, the Philippines' count fell, and Singapore passed it, as Malaysia had in 1979."
+        },
+        {
+          "year": 1984,
+          "text": "Brunei's figures begin in 1984, at about one hundred and eighty thousand passengers, already in seventh place."
+        },
+        {
+          "year": 1986,
+          "text": "Thailand's count doubled from 1985 to 1990, to about eight million, and in 1988 it passed Singapore and the Philippines."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Malaysia passed Indonesia for first place, with about ten million passengers."
+        },
+        {
+          "year": 1991,
+          "text": "Thailand and Singapore swapped third place in 1991 and again in 1992, less than one hundred thousand passengers apart."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Indonesia took first place back, with about sixteen million passengers."
+        },
+        {
+          "year": 1997,
+          "text": "Then came the Asian financial crisis. In 1997, Indonesia fell from first to fourth in a single year, as Malaysia, Thailand and Singapore all passed it."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Thailand led for the first time, with about fifteen million passengers, while Malaysia's count fell by about an eighth."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, the Philippines' count fell by about a quarter, to about five million."
+        },
+        {
+          "year": 2000,
+          "text": "From 1999 to 2002, Thailand, Singapore and Malaysia were all within about two million passengers of each other."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, during the SARS outbreak, Singapore's count fell by almost a fifth, and Malaysia took first place, about eighty thousand passengers ahead of Thailand."
+        },
+        {
+          "year": null,
+          "text": "Indonesia, first in sixteen of these thirty two years, ends this race fourth."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in South Asia, 1980 to 2009",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1980,
+      "last_year": 2009,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Ends 2009, before counts jump. No Afghanistan data after 2000",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "Now South Asia, from 1980. India's airlines carried about six and a half million passengers, more than twice as many as Pakistan's."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Sri Lanka's count grew by about seventy percent, to about four hundred thousand, and it passed Nepal for fourth."
+        },
+        {
+          "year": 1984,
+          "text": "India's count passed ten million in 1984."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, Nepal's count jumped to almost one million, and it passed Sri Lanka, but only for one year."
+        },
+        {
+          "year": 1989,
+          "text": "In 1990, India's count fell by about fifteen percent, to about eleven million, and it stayed below its 1988 level until 1995."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, it fell again, to about nine and a half million, its lowest since 1983."
+        },
+        {
+          "year": 1994,
+          "text": "The Maldives' count grew more than five times from 1994 to 1996, to about two hundred thousand."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Afghanistan's count fell by almost two thirds, and the Maldives passed it."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Sri Lanka passed Bangladesh for third place."
+        },
+        {
+          "year": 2000,
+          "text": "Afghanistan's figures stop after 2000, so its bar leaves the chart."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, the Maldives' count fell by more than four fifths."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Pakistan's count fell by almost a third, to about four million, and Nepal's by almost half."
+        },
+        {
+          "year": 2004,
+          "text": "Then India's count took off. It more than doubled from 2004 to 2007, from about twenty four million passengers to about fifty two million."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Bangladesh's count fell by more than a quarter."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, India's airlines carry about fifty four million passengers, about ten times Pakistan's, and more than eight times their 1980 count."
+        },
+        {
+          "year": null,
+          "text": "Pakistan's count barely moved from 1991 to 2009, staying between about four and six million."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Asia, 1974 to 1995",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1974,
+      "last_year": 1995,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "drop": [
+        [
+          "KAZ",
+          1992
+        ],
+        [
+          "UZB",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Middle East not included. Kazakhstan and Uzbekistan from 1993",
+      "lines": [
+        {
+          "year": 1974,
+          "text": "Last, Asia as a whole, not counting the Middle East, from 1974, when China's figures begin. Japan's airlines carried about twenty seven million passengers, more than all the others here combined."
+        },
+        {
+          "year": 1975,
+          "text": "China's airlines carried about seven hundred thousand passengers in 1974, tenth here, fewer than one for every thousand people in China."
+        },
+        {
+          "year": 1977,
+          "text": "Japan's count grew by about two thirds from 1975 to 1979, to about forty five million."
+        },
+        {
+          "year": 1978,
+          "text": "South Korea climbed from seventh in 1977 to fourth in 1979."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Malaysia and Singapore both passed South Korea."
+        },
+        {
+          "year": 1981,
+          "text": "China moved up fast in the early 1980s. In 1981 it passed Pakistan, and in 1982 the Philippines."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985 alone, China's count grew by almost half, to about seven million, and it jumped from sixth to third."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, China's count fell by about a third, and it dropped from second to fourth, behind South Korea and India."
+        },
+        {
+          "year": 1990,
+          "text": "China took second place back in 1990. India, second every year from 1974 to 1987, had slipped to seventh by 1993."
+        },
+        {
+          "year": 1991,
+          "text": "South Korea's count doubled from 1988 to 1992, to about twenty million."
+        },
+        {
+          "year": 1993,
+          "text": "Kazakhstan's and Uzbekistan's figures begin in 1993, and Uzbekistan enters the top twelve."
+        },
+        {
+          "year": 1994,
+          "text": "In 1995, China's count grew by about a quarter, to about forty eight million, about sixty seven times its 1974 count."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan's airlines carried about ninety two million passengers, almost twice as many as China's."
+        },
+        {
+          "year": null,
+          "text": "Across these four races, the lead changed hands most in Southeast Asia, among four countries, while Japan here, and India in South Asia, led every single year."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ]
+}

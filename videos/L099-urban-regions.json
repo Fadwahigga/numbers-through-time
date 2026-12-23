@@ -1,0 +1,344 @@
+{
+  "slug": "L099-urban-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-11T14:00:00Z",
+  "youtube": {
+    "title": "Biggest Urban Populations Since 1990: the Gulf, Southeast Asia, South Asia and Asia",
+    "description": "How many people moved into cities across Asia since 1990? Four bar chart races of urban population from 1990 to 2025: Saudi Arabia and the UAE in the Gulf, Indonesia, the Philippines and Thailand in Southeast Asia, India, Pakistan and Bangladesh in South Asia, and China and India across Asia.\n\nChapters:\n{chapters}\n\nData: World Bank, Urban population (SP.URB.TOTL), from UN estimates, used in all four chapters. Each country uses its own definition of urban, so levels are not strictly comparable between countries, and a change in definition can make a count jump. Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. South Asia: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Asia: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Urban shares are from the World Bank series SP.URB.TOTL.IN.ZS and SP.POP.TOTL.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population by country",
+      "biggest cities population",
+      "urbanization in Asia",
+      "Gulf urban population",
+      "Saudi Arabia cities",
+      "Southeast Asia urbanization",
+      "Indonesia urban population",
+      "South Asia urbanization",
+      "China India urban population",
+      "bar chart race"
+    ]
+  },
+  "segments": [
+    {
+      "title": "The Most City Dwellers in the Gulf, 1990 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the story of how cities grew in four parts of Asia since 1990: the Gulf, Southeast Asia, South Asia, and Asia as a whole. First, the Gulf. In 1990, Saudi Arabia had about eight million city dwellers."
+        },
+        {
+          "year": 1991,
+          "text": "After the Iraqi invasion, Kuwait's city population fell from about two point two million in 1989 to about one point three million in 1991, and the UAE passed it for second."
+        },
+        {
+          "year": 1993,
+          "text": "In the early 1990s, Saudi Arabia's cities added about four hundred and sixty thousand people a year, more than all of Qatar's city dwellers in 1993."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, the UAE's cities held about two point eight million people, almost twice as many as in 1990."
+        },
+        {
+          "year": 2005,
+          "text": "From 2005 to 2010, the UAE added almost two million more, almost as many as Kuwait's whole city population in 2005."
+        },
+        {
+          "year": 2008,
+          "text": "Bahrain passed one million city dwellers in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "By 2010, Qatar had about one point seven million, more than four times its 1990 number."
+        },
+        {
+          "year": 2011,
+          "text": "Oman's grew by more than half from 2010 to 2015, to more than three point two million."
+        },
+        {
+          "year": 2016,
+          "text": "Saudi Arabia passed twenty five million city dwellers in 2016."
+        },
+        {
+          "year": 2021,
+          "text": "By this data, in 2021, the counts for Saudi Arabia, Kuwait, Oman and Qatar all dipped."
+        },
+        {
+          "year": 2022,
+          "text": "Then growth returned. From 2021 to 2025, Saudi Arabia's cities added almost five and a half million people."
+        },
+        {
+          "year": 2024,
+          "text": "In 2025, Qatar's count fell by about two hundred and seventy thousand, to about two point nine million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia has about thirty one million city dwellers, almost four times its 1990 number, and the UAE almost ten million, more than six and a half times."
+        },
+        {
+          "year": null,
+          "text": "Together, the six countries' cities grew from about thirteen million people in 1990 to about fifty five million."
+        },
+        {
+          "year": null,
+          "text": "And by each country's own definition, almost everyone in Kuwait, Bahrain and Qatar now lives in a city."
+        }
+      ]
+    },
+    {
+      "title": "The Most City Dwellers in Southeast Asia, 1990 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, Southeast Asia. In 1990, Indonesia had about fifty six million city dwellers, more than twice as many as the Philippines."
+        },
+        {
+          "year": 1991,
+          "text": "Thailand was fourth, with about ten million, and fewer than one in five Thais lived in a city."
+        },
+        {
+          "year": 1994,
+          "text": "In 1995, Malaysia moved up to fifth, and Myanmar slipped to sixth."
+        },
+        {
+          "year": 1999,
+          "text": "By 2000, Thailand's city population had almost doubled since 1990, to about twenty million, and it was third."
+        },
+        {
+          "year": 2000,
+          "text": "In the 1990s, Indonesia's cities grew by about thirty five million people, more than the Philippines' whole city population in 2000."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Myanmar, level with Thailand in 1990, had fewer than half as many city dwellers."
+        },
+        {
+          "year": 2011,
+          "text": "From 2010 to 2020, the Philippines' cities added about seventeen million people, about as many as Malaysia's added in thirty years."
+        },
+        {
+          "year": 2013,
+          "text": "Cambodia's city population more than doubled in nine years, from about three million in 2010 to six and a half million in 2019."
+        },
+        {
+          "year": 2017,
+          "text": "In 2018, Thailand's count jumped by almost four million, by its own definition of urban."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, Singapore's population, all of it counted as urban, fell from about five point seven million to about five point five."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about one hundred and seventy million city dwellers, three times as many as in 1990."
+        },
+        {
+          "year": null,
+          "text": "Its cities gained about one hundred and fourteen million people since 1990, more than the cities of the Philippines and Thailand hold together."
+        },
+        {
+          "year": null,
+          "text": "In 1990, fewer than three in ten people in Southeast Asia lived in cities. By 2025, more than half did."
+        },
+        {
+          "year": null,
+          "text": "In Cambodia, the share rose from about one in six to about two in five. In Myanmar, it barely moved, from about a quarter to about three in ten."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest Urban Populations, 1990 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Now South Asia. In 1990, India had about two hundred and twenty one million city dwellers, more than six times as many as Pakistan."
+        },
+        {
+          "year": 1991,
+          "text": "Nepal was fourth, with about four million, ahead of Sri Lanka at about three."
+        },
+        {
+          "year": 1994,
+          "text": "Afghanistan's city population grew by about four fifths in the 1990s, and it passed Sri Lanka in 1994."
+        },
+        {
+          "year": 1999,
+          "text": "India's cities added about seven million people a year in the 1990s."
+        },
+        {
+          "year": 2002,
+          "text": "In the 2000s, Nepal's grew the fastest here. It more than doubled, to about seventeen million."
+        },
+        {
+          "year": 2008,
+          "text": "By 2010, India's cities held about three hundred and eighty four million people, and they were adding about ten million a year."
+        },
+        {
+          "year": 2010,
+          "text": "Bangladesh's city population almost doubled from 1990 to 2010, to about forty two million."
+        },
+        {
+          "year": 2015,
+          "text": "Afghanistan passed eight million city dwellers in 2015, about four times its 1990 number."
+        },
+        {
+          "year": 2020,
+          "text": "From 2020 to 2025, Pakistan's cities added almost thirteen million people."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India's cities and towns hold about five hundred and twenty two million people. Since 1990, they gained about three hundred million, more than all of Southeast Asia's city dwellers in 2000."
+        },
+        {
+          "year": null,
+          "text": "Even so, only about a third of Indians live in cities, by India's own definition. In Pakistan, it is about two in five."
+        },
+        {
+          "year": null,
+          "text": "Sri Lanka grew the least: its city population, about four and a half million, is only about one and a half times its 1990 number."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Urban Populations, 1990 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1990,
+      "last_year": 2025,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Middle East not included. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, Asia as a whole, not counting the Middle East. In 1990, China had about three hundred million city dwellers, India about two hundred and twenty million, and Japan about ninety five million."
+        },
+        {
+          "year": 1991,
+          "text": "In China and India, only about a quarter of people lived in cities. In Japan, it was more than three quarters."
+        },
+        {
+          "year": 1993,
+          "text": "In 1994, Bangladesh passed the Philippines for seventh place."
+        },
+        {
+          "year": 1997,
+          "text": "In the 1990s, China's cities grew by about one hundred and sixty million people, more than all of Indonesia's and Pakistan's city dwellers combined in 2000."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Malaysia passed North Korea for eleventh place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Bangladesh passed South Korea for sixth, by about twenty three thousand people."
+        },
+        {
+          "year": 2010,
+          "text": "In the 2010s, China's cities grew by about two hundred and thirty eight million people, more than lived in the cities of Indonesia and the Philippines together in 2020."
+        },
+        {
+          "year": 2018,
+          "text": "Japan's and South Korea's city populations have barely changed since 2010. Japan's is slightly lower, and South Korea's is up by about three percent."
+        },
+        {
+          "year": 2022,
+          "text": "Since 2022, India's cities have added more people each year than China's, about nine million a year, against fewer than seven million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's cities hold about nine hundred and thirty million people, about three times its 1990 number, and India's about five hundred and twenty million."
+        },
+        {
+          "year": null,
+          "text": "Across this chart, cities gained about one point four billion people since 1990."
+        },
+        {
+          "year": null,
+          "text": "In all four races, the leader in 1990 still leads in 2025, and in each one, its lead in people has grown."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ]
+}

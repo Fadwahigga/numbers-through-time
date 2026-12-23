@@ -1,0 +1,368 @@
+{
+  "slug": "L098-manufacturing-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-04T14:00:00Z",
+  "youtube": {
+    "title": "Biggest Manufacturers in the Gulf, Southeast Asia, South Asia and Asia, 1960 to 2025",
+    "description": "Which countries have the biggest factories in Asia? Four bar chart races of manufacturing value added: Saudi Arabia's lead in the Gulf since 2010, Indonesia and Thailand trading first place in Southeast Asia from 1983 to 2009, India's lead in South Asia from 1960 to 1990, and China, Japan and South Korea across Asia since 2010.\n\nChapters:\n{chapters}\n\nData: World Bank, Manufacturing, value added (current US$) (NV.IND.MANF.CD), used in all four chapters. In US dollars of each year, not adjusted for inflation, so currency changes move the bars. Gulf (2010 to 2025): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia (1983 to 2009): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; starts when Indonesia's figures begin; no data for the Philippines before 2000, Vietnam before 2005 or Myanmar before 2010. South Asia (1960 to 1990): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, within today's borders; no data for Afghanistan or the Maldives in these years. Asia (2010 to 2024): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); ends in 2024, as Japan has no 2025 figure. Bangladesh's figures are revised upward from 2016.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest manufacturers by country",
+      "manufacturing value added",
+      "Asia manufacturing",
+      "Saudi Arabia manufacturing",
+      "Gulf industry",
+      "Indonesia Thailand manufacturing",
+      "Asian financial crisis",
+      "India manufacturing history",
+      "China Japan South Korea manufacturing",
+      "bar chart race"
+    ]
+  },
+  "segments": [
+    {
+      "title": "The Gulf's Biggest Manufacturers, 2010 to 2025",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2010,
+      "last_year": 2025,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "This is the story of the biggest manufacturers in four parts of Asia: the Gulf, Southeast Asia, South Asia, and Asia as a whole. First, the Gulf. In 2010, Saudi Arabia's factories added about fifty seven billion dollars."
+        },
+        {
+          "year": 2011,
+          "text": "That was a little more than the other five countries combined. In 2011, Saudi Arabia's figure grew by about eighteen percent, to about sixty eight billion."
+        },
+        {
+          "year": 2012,
+          "text": "Oman's figure peaked at about eight point seven billion dollars in 2012, and it did not pass that level again until 2022."
+        },
+        {
+          "year": 2013,
+          "text": "Qatar's figure grew by about four fifths from 2010 to 2013, to about twenty billion dollars, almost two thirds of the UAE's."
+        },
+        {
+          "year": 2014,
+          "text": "From 2014 to 2016, Qatar's figure fell from about twenty one billion dollars to about thirteen."
+        },
+        {
+          "year": 2015,
+          "text": "Kuwait's and Oman's fell too, while Saudi Arabia's kept growing, by about seven billion dollars from 2014 to 2016."
+        },
+        {
+          "year": 2017,
+          "text": "By 2017, Saudi Arabia's factories added more than one and a third times as much as the other five combined."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, during the pandemic, the UAE's figure fell by about sixteen percent, and Saudi Arabia's by about ten."
+        },
+        {
+          "year": 2021,
+          "text": "Then Saudi Arabia's figure grew by about thirty five percent in 2021, and by about thirty five percent again in 2022, to about one hundred and eighty seven billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Qatar's figure was back up to about twenty three billion dollars, its highest in this race."
+        },
+        {
+          "year": 2023,
+          "text": "The UAE's figure rose every year from 2021 to 2025, to about fifty seven billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "Kuwait's, about sixteen billion dollars in 2021, slipped to about twelve billion by 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia's factories add about two hundred and three billion dollars, almost twice the other five combined."
+        },
+        {
+          "year": null,
+          "text": "That is about three and a half times its 2010 figure. Together, the six add about three hundred and nine billion dollars, almost three times their 2010 total."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Top Manufacturers, 1983 to 2009",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1983,
+      "last_year": 2009,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Philippines from 2000, Vietnam from 2005 (no earlier data)",
+      "lines": [
+        {
+          "year": 1983,
+          "text": "Next, Southeast Asia, from 1983, when Indonesia's figures begin. Its factories added about eleven billion dollars that year, ahead of Thailand at about nine."
+        },
+        {
+          "year": 1984,
+          "text": "The Philippines' figures begin only in 2000, and Vietnam's in 2005, so for now, the race is mostly between four countries."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986 and 1987, Indonesia's figure fell in dollars, while Thailand's grew by more than forty percent."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, Thailand passed Indonesia for first place."
+        },
+        {
+          "year": 1990,
+          "text": "Thailand's factories kept growing fast. In 1991, they added about twenty eight billion dollars, almost three times as much as in 1986."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Indonesia took first place back, and by 1996 its figure had reached about fifty eight billion dollars."
+        },
+        {
+          "year": 1996,
+          "text": "Malaysia passed twenty eight billion dollars in 1996, almost five times its 1983 figure."
+        },
+        {
+          "year": 1997,
+          "text": "Then came the Asian financial crisis. In 1998, Indonesia's figure fell by almost sixty percent in dollars, to about twenty four billion."
+        },
+        {
+          "year": 1998,
+          "text": "Thailand's fell by more than a fifth, so in 1998 it led again, for one year."
+        },
+        {
+          "year": 2000,
+          "text": "The Philippines' figures begin in 2000, at about twenty one billion dollars, in fifth place."
+        },
+        {
+          "year": 2002,
+          "text": "Indonesia then pulled away. By 2002, its figure was back above its 1996 peak."
+        },
+        {
+          "year": 2005,
+          "text": "Vietnam's figures begin in 2005, at about eleven billion dollars, sixth of these."
+        },
+        {
+          "year": 2006,
+          "text": "Indonesia passed one hundred billion dollars in 2006, about one and a half times Thailand's figure."
+        },
+        {
+          "year": 2008,
+          "text": "In 2009, during the global downturn, Malaysia's figure fell by about fifteen percent, and Thailand's by about seven, while Indonesia's held steady."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Indonesia's factories add about one hundred and forty two billion dollars, thirteen times its 1983 figure."
+        },
+        {
+          "year": null,
+          "text": "Thailand, first in six of these years, is second, at about eighty three billion."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest Manufacturers, 1960 to 1990",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 1990,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now South Asia, from 1960. India's factories added about five and a half billion dollars that year, more than six times Pakistan, Bangladesh and Sri Lanka combined."
+        },
+        {
+          "year": 1961,
+          "text": "Bangladesh was then part of Pakistan. The World Bank shows each country within today's borders."
+        },
+        {
+          "year": 1964,
+          "text": "By 1965, India's figure had grown to about nine billion dollars."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, the rupee was devalued, and India's figure fell by about a quarter in dollars."
+        },
+        {
+          "year": 1969,
+          "text": "It took India until 1970 to pass its 1965 level again."
+        },
+        {
+          "year": 1971,
+          "text": "Bangladesh became independent in 1971. In 1972, its figure fell by almost half."
+        },
+        {
+          "year": 1972,
+          "text": "That year, Sri Lanka passed it for third place, but only for one year."
+        },
+        {
+          "year": 1973,
+          "text": "Pakistan's figure fell in 1972 and 1973, by about two fifths in all, in dollars, after its rupee was devalued in 1972."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Bangladesh came within about two hundred million dollars of Pakistan for second place."
+        },
+        {
+          "year": 1977,
+          "text": "In 1978, Sri Lanka's figure fell by more than forty percent in dollars, after its rupee was devalued."
+        },
+        {
+          "year": 1979,
+          "text": "India passed thirty billion dollars in 1980, more than three times its 1970 figure."
+        },
+        {
+          "year": 1980,
+          "text": "Bhutan's figures begin in 1980, at about four million dollars, the smallest bar here."
+        },
+        {
+          "year": 1984,
+          "text": "Pakistan's figure grew almost three times from 1975 to 1985, to about four and a half billion dollars."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, India's factories add about fifty three billion dollars, almost ten times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Pakistan is second, at about six billion, and Sri Lanka, third in 1960, is fourth, at about one billion."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Manufacturers, 2010 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2010,
+      "last_year": 2024,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Middle East not included. Ends 2024 (no Japan data for 2025)",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Last, Asia as a whole, not counting the Middle East, from 2010. China led with about one point nine trillion dollars, and Japan was second, at about one point two trillion."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, China's figure grew by about a quarter, about half a trillion dollars in one year."
+        },
+        {
+          "year": 2012,
+          "text": "Japan's figure peaked in this race in 2012, at about one point two five trillion dollars."
+        },
+        {
+          "year": 2013,
+          "text": "From 2011 to 2013, Kazakhstan held twelfth place, until Bangladesh took it back in 2014."
+        },
+        {
+          "year": 2014,
+          "text": "By 2015, Japan's figure in dollars was about nine hundred and ten billion, more than a quarter below its 2012 peak."
+        },
+        {
+          "year": 2016,
+          "text": "Bangladesh's figure, revised upward from 2016, took it from twelfth place in 2015 to eighth in 2020."
+        },
+        {
+          "year": 2017,
+          "text": "In 2018, South Korea's figure passed half a trillion dollars."
+        },
+        {
+          "year": 2018,
+          "text": "From 2018 to 2023, Vietnam, Bangladesh, Malaysia and Singapore passed one another twelve times."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, China's figure barely changed, while India's and South Korea's fell slightly in dollars."
+        },
+        {
+          "year": 2022,
+          "text": "By 2024, South Korea's figure was almost two thirds of Japan's, up from about a quarter in 2010."
+        },
+        {
+          "year": 2023,
+          "text": "Indonesia passed a quarter of a trillion dollars in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China's factories add about four point seven trillion dollars, almost two and a half times its 2010 figure."
+        },
+        {
+          "year": null,
+          "text": "India, fourth, has grown about three quarters since 2010, to about four hundred and ninety five billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Across all four races, the country that led at the start also led at the end, and only Thailand ever took first place away."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ]
+}

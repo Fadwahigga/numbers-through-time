@@ -1,0 +1,408 @@
+{
+  "slug": "L097-internet-regions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-28T14:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First? Internet Use in the Gulf, Southeast Asia, South Asia and Asia",
+    "description": "Which countries got online first? Four bar chart races of the share of people using the internet: the Gulf's race to one hundred percent, Brunei overtaking Singapore in Southeast Asia, Bhutan and the Maldives in South Asia, and South Korea's lead in Asia's first internet years.\n\nChapters:\n{chapters}\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS), from the International Telecommunication Union, used in all four chapters. Gulf (2005 to 2024): Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Southeast Asia (2010 to 2023): Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste; ends in 2023 because the Philippines' 2024 figure falls by ten points, out of line with its trend; Cambodia shown from 2019, as its earlier figures jump up and down; no data for Myanmar after 2020 or Timor-Leste after 2021. South Asia (2010 to 2024): India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives; Pakistan shown to 2020, as it has no data for 2021 to 2023 and its 2024 figure, three times its 2020 one, does not look comparable. Asia (1995 to 2010): China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, North Korea and Laos (Middle East not included); Mongolia left out (gaps). Numbers of people online are computed from this share and the World Bank population series (SP.POP.TOTL). Some countries change survey methods, so single years can jump.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users by country",
+      "who got online first",
+      "internet penetration",
+      "Gulf internet use",
+      "Saudi Arabia internet",
+      "Southeast Asia internet",
+      "Brunei Singapore Malaysia internet",
+      "South Asia internet",
+      "Bhutan Maldives internet",
+      "South Korea internet history",
+      "bar chart race"
+    ]
+  },
+  "segments": [
+    {
+      "title": "Who Got Online First in the Gulf, 2005 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2005,
+      "last_year": 2024,
+      "top_n": 6,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "This is the story of who got online first in four parts of Asia: the Gulf, Southeast Asia, South Asia, and Asia as a whole. First, the Gulf. In 2005, the UAE led, with about four in ten people online."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, the UAE passed half, the first country in the Gulf to get there. Oman was last, at about eight percent."
+        },
+        {
+          "year": 2007,
+          "text": "Oman's share doubled in 2007, to about seventeen percent, but it was still last."
+        },
+        {
+          "year": 2009,
+          "text": "Between 2010 and 2017, four different countries led: Qatar, the UAE, Bahrain and Kuwait."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Qatar's share jumped from about fifty three percent to sixty nine, and it led for the first time."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Oman's share rose by about twelve points, to almost half."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Qatar's share rose by sixteen points, to about eighty five percent, and in 2014 it led again, at about ninety one."
+        },
+        {
+          "year": 2016,
+          "text": "Saudi Arabia, the most populous country here, was fifth or sixth every year from 2005 to 2016."
+        },
+        {
+          "year": 2017,
+          "text": "Then, in 2017, Saudi Arabia climbed above ninety percent, within one point of the UAE."
+        },
+        {
+          "year": 2018,
+          "text": "By 2018, Qatar, Kuwait, Bahrain and the UAE were all above ninety eight percent."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the UAE reached one hundred percent in this data, the first country here at the top of the scale."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Saudi Arabia and Bahrain reached one hundred percent too. Saudi Arabia, sixth in 2016, now shares first place."
+        },
+        {
+          "year": 2022,
+          "text": "Qatar, first as late as 2018, slipped to about ninety eight percent in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, four of the six are at or near one hundred percent, and Oman, the lowest, is at about ninety five."
+        },
+        {
+          "year": null,
+          "text": "The gap between first and last shrank from about thirty three points in 2005 to about five in 2024."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Southeast Asia, 2010 to 2023",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2010,
+      "last_year": 2023,
+      "top_n": 11,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "drop": [
+        [
+          "KHM",
+          2010
+        ],
+        [
+          "KHM",
+          2011
+        ],
+        [
+          "KHM",
+          2012
+        ],
+        [
+          "KHM",
+          2013
+        ],
+        [
+          "KHM",
+          2014
+        ],
+        [
+          "KHM",
+          2015
+        ],
+        [
+          "KHM",
+          2016
+        ],
+        [
+          "KHM",
+          2017
+        ],
+        [
+          "KHM",
+          2018
+        ]
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Cambodia from 2019 (erratic before). Ends 2023 (Philippines outlier in 2024)",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Next, Southeast Asia, from 2010. Singapore led, with about seven in ten people online. In Myanmar, it was about one person in four hundred."
+        },
+        {
+          "year": 2011,
+          "text": "Indonesia, by far the most populous country here, was seventh in 2011, with about one person in eight online."
+        },
+        {
+          "year": 2013,
+          "text": "In 2014, Myanmar's share quadrupled, to about seven percent, and it kept climbing every year to 2020."
+        },
+        {
+          "year": 2014,
+          "text": "That same year, Timor-Leste briefly passed Indonesia and Laos, at about eighteen percent."
+        },
+        {
+          "year": 2015,
+          "text": "Singapore led every year from 2010 to 2015. Then Brunei, with fewer than half a million people, took first place, and it has kept it ever since."
+        },
+        {
+          "year": 2016,
+          "text": "Thailand's climb began in 2016. Its share rose by about eight points that year, to almost half."
+        },
+        {
+          "year": 2018,
+          "text": "From 2018 to 2021, Thailand added almost thirty more points, reaching about eighty five percent."
+        },
+        {
+          "year": 2019,
+          "text": "Cambodia joins the race in 2019, at about half. Its earlier figures jump up and down, so they are left out."
+        },
+        {
+          "year": 2020,
+          "text": "Myanmar's figures end in 2020, at about forty five percent, and Timor-Leste's in 2021, so both bars leave the chart."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, the share in the Philippines jumped by thirteen points, to about sixty seven percent, passing Laos and Cambodia."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Malaysia passed Singapore for second place, at about ninety seven percent."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Brunei leads at about ninety nine percent, with Malaysia close behind, and Singapore is third."
+        },
+        {
+          "year": null,
+          "text": "Vietnam, fourth in 2010, is fifth, at about seventy eight percent, level with the Philippines."
+        },
+        {
+          "year": null,
+          "text": "And Indonesia, at about seven in ten, has about one hundred and ninety five million people online, more than any other country in Southeast Asia."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in South Asia, 2010 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2010,
+      "last_year": 2024,
+      "top_n": 8,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "drop": [
+        [
+          "PAK",
+          2024
+        ]
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Pakistan to 2020 (no data for 2021 to 2023; 2024 figure not comparable)",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Now South Asia, from 2010. The Maldives led, with about one person in four online. In India, it was about one in thirteen."
+        },
+        {
+          "year": 2011,
+          "text": "Pakistan, third in 2010 at about eight percent, grew by only about one point a year over the next decade."
+        },
+        {
+          "year": 2014,
+          "text": "In 2015, Sri Lanka's share jumped by about five points, and it passed India."
+        },
+        {
+          "year": 2015,
+          "text": "That year, the Maldives became the first country here with more than half its people online. Bhutan followed in 2017."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Nepal edged past Sri Lanka for third, by less than one point."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, India passed Nepal, Sri Lanka and Bangladesh in a single year, and it has been third ever since."
+        },
+        {
+          "year": 2020,
+          "text": "Pakistan's figures stop after 2020, at about nineteen percent, so its bar leaves the chart."
+        },
+        {
+          "year": 2021,
+          "text": "The Maldives led for eleven years in a row in this race, until Bhutan passed it in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "India crossed the halfway mark in 2022. Sri Lanka crossed it in 2023, then slipped just below in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "Bangladesh crossed it in 2024, with a jump of about nine points in one year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Bhutan leads at about ninety one percent. Nepal is still below half, at about forty six, and Afghanistan is at about sixteen."
+        },
+        {
+          "year": null,
+          "text": "In 2010, about ninety three million people in India were online. By 2024, Bangladesh alone had about as many."
+        },
+        {
+          "year": null,
+          "text": "And India had about nine hundred and forty million, ten times its 2010 number."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Asia, 1995 to 2010",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2010,
+      "top_n": 12,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "MNG"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Middle East not included. Mongolia left out (gaps)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Last, Asia as a whole, not counting the Middle East, from 1995 to 2010, the years the internet first spread. In 1995, Japan had fewer than two people in a hundred online, and South Korea fewer than one."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Japan's share almost tripled, to more than four percent."
+        },
+        {
+          "year": 1998,
+          "text": "In 1999, South Korea's share more than tripled, to about twenty four percent, and it passed Japan and Hong Kong."
+        },
+        {
+          "year": 2000,
+          "text": "A year later, South Korea took first place, with about forty five percent online. In China, it was under two percent."
+        },
+        {
+          "year": 2001,
+          "text": "Between 1999 and 2004, Hong Kong and Japan traded places five times."
+        },
+        {
+          "year": 2002,
+          "text": "Pakistan climbed fast in the early 2000s, from tenth place in 2001 to eighth in 2003, ahead of the Philippines."
+        },
+        {
+          "year": 2003,
+          "text": "By 2003, China had about eighty million people online, more than Japan, even though only about six in a hundred Chinese were online."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Japan passed Singapore and Hong Kong, and it stayed second for the rest of this race."
+        },
+        {
+          "year": 2005,
+          "text": "Uzbekistan entered the top twelve in 2005, and almost doubled its share in 2006."
+        },
+        {
+          "year": 2006,
+          "text": "Just below Japan, Hong Kong and Singapore swapped third place three times between 2006 and 2009."
+        },
+        {
+          "year": 2007,
+          "text": "China's share more than doubled in two years, from about ten percent in 2006 to about twenty three in 2008."
+        },
+        {
+          "year": 2008,
+          "text": "Kazakhstan's share almost tripled in 2008 alone, to about eleven percent."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, South Korea leads, at about eighty four percent, ahead of Japan and Hong Kong."
+        },
+        {
+          "year": null,
+          "text": "China, twelfth here in 1995, is sixth, with about a third of its people online, about four hundred and sixty million people."
+        },
+        {
+          "year": null,
+          "text": "In all four races, the leader at the start had been caught or passed by the end."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ]
+}
