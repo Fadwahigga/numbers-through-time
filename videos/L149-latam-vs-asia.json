@@ -1,0 +1,616 @@
+{
+  "slug": "L149-latam-vs-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-10-27T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America vs Asia: Biggest Economies, 1991 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1991,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "MMR",
+          2003
+        ],
+        [
+          "MMR",
+          2004
+        ],
+        [
+          "MMR",
+          2005
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1991 (Argentina's exchange rates before). Cuba left out (official rate)",
+      "lines": [
+        {
+          "year": 1991,
+          "text": "This is Latin America against Asia in one race: their economies, their people, how long they live and their wealth per person."
+        },
+        {
+          "year": null,
+          "text": "First, the economies. In 1991, Japan's was about three point seven trillion dollars, almost ten times China's."
+        },
+        {
+          "year": null,
+          "text": "Brazil, third, Mexico, fifth, Argentina, seventh, and Venezuela, eleventh, were the four Latin American economies in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "All the Latin American economies on this chart added up to about one point two trillion dollars, about a third of Japan's alone."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Mexico passed China and South Korea for second place, at about five hundred and thirty billion dollars."
+        },
+        {
+          "year": 1995,
+          "text": "After the peso crisis, Mexico's economy fell by about three tenths in dollars in 1995, and Brazil passed China for second place. China took it back the next year."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, South Korea's economy fell by about a third in dollars from 1997 to 1998, and Indonesia's by more than half."
+        },
+        {
+          "year": null,
+          "text": "That year, the Latin American economies here reached about a third of the Asian total, their highest share in this race."
+        },
+        {
+          "year": 1999,
+          "text": "Then Brazil's currency fell. In 1999, its economy shrank by about thirty percent in dollars, and Mexico passed it."
+        },
+        {
+          "year": 2002,
+          "text": "After Argentina's crisis, its economy fell by almost two thirds in dollars in 2002, and it dropped out of the top twelve for a year."
+        },
+        {
+          "year": 2005,
+          "text": "Brazil passed India in 2005, and South Korea and Mexico in 2006."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China passed Japan for first place. From 2007 to 2012, five of the top twelve were Latin American."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Brazil's economy reached about two point six trillion dollars, third behind China and Japan."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, India passed Brazil, whose economy fell by more than a quarter in dollars. Since then, only Brazil, Mexico and Argentina have been in the top twelve."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, South Korea passed Brazil, and Bangladesh joined the top twelve."
+        },
+        {
+          "year": 2022,
+          "text": "Brazil passed South Korea again in 2022, and Vietnam joined the top twelve."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's economy is about nineteen and a half trillion dollars. Brazil is fourth, at about two point three trillion, and Mexico sixth, at about one point eight trillion."
+        },
+        {
+          "year": null,
+          "text": "The Latin American economies here add up to about seven point two trillion dollars, about a fifth of the Asian total, close to their share in 1991."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Asia: Most Populated, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL), from UN estimates. Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, China had about six hundred and seventy million and India about four hundred and forty million. Brazil, fifth, was Latin America's most populous country, at about seventy two million."
+        },
+        {
+          "year": null,
+          "text": "Brazil and Mexico were the only Latin American countries in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "All of Latin America and the Caribbean together had about two hundred and twenty million people, about a third of China's population."
+        },
+        {
+          "year": 1963,
+          "text": "In 1963, Indonesia passed Japan for third place."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978, Brazil passed Japan for fourth place."
+        },
+        {
+          "year": 1987,
+          "text": "Pakistan passed Bangladesh in 1987, and Japan in 1993."
+        },
+        {
+          "year": 1997,
+          "text": "Bangladesh passed Japan in 1997, and the Philippines passed Vietnam in 1998."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Pakistan passed Brazil for fourth place."
+        },
+        {
+          "year": 2010,
+          "text": "Japan's population peaked in 2010, at about one hundred and twenty eight million. It has shrunk to about one hundred and twenty three million since."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Myanmar passed South Korea for twelfth place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Mexico passed Japan for seventh place."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, by the World Bank's count, India passed China for first place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people and China about one point four one. Brazil is fifth, at about two hundred and thirteen million, and Mexico seventh."
+        },
+        {
+          "year": null,
+          "text": "Brazil and Mexico have been the only Latin American countries in the top twelve in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Latin America's population has about tripled, to about six hundred and seventy million. The Asian countries here have grown about two and three quarter times, to about four point three billion."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Asia: Longest Lives, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "min_population": 500000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries and territories over 500,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, how long people live, in countries and territories with more than half a million people. In 1960, Puerto Rico led at about sixty eight and a half years, ahead of Japan and Uruguay."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were Latin American. Japan, Hong Kong, Singapore and Sri Lanka were the only Asian ones."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Latin Americans could expect to live about fifty five years, and people in the Asian countries here about forty three."
+        },
+        {
+          "year": 1963,
+          "text": "Japan passed Puerto Rico for first place in 1963, and Hong Kong passed it in 1969."
+        },
+        {
+          "year": 1974,
+          "text": "For most of the 1970s and 1980s, nine of the top twelve were Latin American."
+        },
+        {
+          "year": 1976,
+          "text": "Costa Rica passed Cuba and Singapore in 1976, and Puerto Rico in 1981."
+        },
+        {
+          "year": 1985,
+          "text": "Singapore passed Cuba and Puerto Rico in 1985."
+        },
+        {
+          "year": 1989,
+          "text": "South Korea joined the top twelve in 1989, at about seventy one years. In 1960, its life expectancy had been about fifty four."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, the gap between the two averages had shrunk to about three years: sixty seven and a half in Latin America, and about sixty four in Asia."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Hong Kong passed Japan for first place. The two have traded the lead several times since."
+        },
+        {
+          "year": 2007,
+          "text": "China joined the top twelve in 2007, at about seventy five years. In 1960, during a famine, its life expectancy had been about thirty three."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, from 2019 to 2021, the Latin American average fell by about three and a half years, and the Asian average passed it."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Latin America's average moved back ahead, and Peru joined the top twelve."
+        },
+        {
+          "year": 2023,
+          "text": "Hong Kong took first place back from Japan in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Hong Kong leads at about eighty five years. Seven of the top twelve are Latin American, led by Puerto Rico, fifth, and Chile, sixth."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Asian average has risen by about thirty two years, to about seventy four and a half. The Latin American one has risen by about twenty one, to almost seventy six."
+        },
+        {
+          "year": null,
+          "text": "Latin American countries still hold most of the top twelve places, but the Asian average is now only a little over a year behind."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Asia: Richest Per Person, 1991 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1991,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "min_population": 1000000,
+      "exclude": [
+        "CUB"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Over 1 million people. From 1991, as above. Cuba left out",
+      "lines": [
+        {
+          "year": 1991,
+          "text": "Last, wealth per person, for countries and territories with more than a million people. In 1991, Japan led at about thirty thousand dollars a person, about twice Hong Kong and Singapore."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were Latin American, led by Puerto Rico, fourth, at about nine thousand dollars. South Korea was fifth."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, South Korea passed Puerto Rico, and Brazil joined the top twelve."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, South Korea's figure fell by about a third in dollars in 1998, and Puerto Rico passed it back."
+        },
+        {
+          "year": 2001,
+          "text": "Mexico passed Argentina in 2001. In 2002, Argentina's figure fell by almost two thirds in dollars, and it dropped out of the top twelve."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Singapore passed Japan for first place. Japan took it back in 2008, and Singapore has led every year since 2010."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Venezuela passed Chile and Mexico, and eight of the top twelve were Latin American."
+        },
+        {
+          "year": 2011,
+          "text": "Kazakhstan joined the top twelve in 2011, and Venezuela dropped out of it in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "Panama passed Brazil and Argentina in 2014."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, China joined the top twelve, at about ten and a half thousand dollars a person, more than thirty times its 1991 figure."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Puerto Rico passed South Korea, and in 2023, as the yen stayed weak, it passed Japan."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore leads at about ninety nine thousand dollars a person. Puerto Rico is third, at about forty one thousand, ahead of South Korea and Japan."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve are Latin American, the same as in 1991."
+        },
+        {
+          "year": null,
+          "text": "Asia leads by far in economies and people. Latin America still holds most of the top places for long lives and for wealth per person, though not the very top."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America vs Asia: Economies, People, Lives and Wealth, 1960 to 2025",
+    "description": "Latin American and Asian countries in the same race: who has the biggest economies since 1991, the most people since 1960, the longest lives since 1960 and the most wealth per person since 1991, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) life expectancy at birth (SP.DYN.LE00.IN) and GDP per person in current US dollars (NY.GDP.PCAP.CD). Latin America means all countries and territories of the World Bank's Latin America and Caribbean region. Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). GDP is not adjusted for inflation, so currency changes move the bars; it starts in 1991 because Argentina's earlier figures swing with its exchange rates, and Cuba is left out because its figures use the official exchange rate. Argentina's 2022 and 2023 figures also use an official rate far from the market rate. The life expectancy chapter includes countries and territories with more than 500,000 people; regional averages are weighted by population. GDP per person includes countries and territories with more than 1 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America vs Asia",
+      "Latin America economy",
+      "biggest economies",
+      "most populated countries",
+      "life expectancy by country",
+      "Brazil economy",
+      "Mexico vs China",
+      "richest countries per person",
+      "China vs India population",
+      "bar chart race",
+      "GDP by country"
+    ]
+  }
+}

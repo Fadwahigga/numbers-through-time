@@ -1,0 +1,526 @@
+{
+  "slug": "L147-europe-vs-mideast",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-10-13T14:00:00Z",
+  "segments": [
+    {
+      "title": "Europe vs Middle East: Biggest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "IRN",
+        "IRQ",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SYR",
+        "TUR",
+        "UKR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1995: earlier Iran and Iraq figures use official exchange rates",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Europe against the Middle East in one race: their economies, their people, their wealth per person and their science. First, the economies. In 1995, Germany led at about two point six trillion dollars."
+        },
+        {
+          "year": null,
+          "text": "Turkey, twelfth, at about two hundred and thirty five billion dollars, was the only Middle Eastern economy in the top twelve. The other eleven were European."
+        },
+        {
+          "year": null,
+          "text": "All fifteen Middle Eastern economies on this chart added up to about eight hundred billion dollars, less than Italy's alone."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, the United Kingdom passed France for second place."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, as Russia's economy fell in dollars, Turkey passed it, and Sweden too."
+        },
+        {
+          "year": 2001,
+          "text": "Then Turkey's own economy shrank by more than a quarter in dollars in 2001, and Russia, Sweden and Belgium passed it."
+        },
+        {
+          "year": 2004,
+          "text": "Turkey recovered fast. In 2004, it passed Switzerland, Sweden and Belgium, and in 2005 Saudi Arabia joined the top twelve."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Russia passed Spain for fifth place, and Saudi Arabia passed Belgium."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Iran joined too. For the first time in this race, three of the top twelve were Middle Eastern: Turkey, Saudi Arabia and Iran."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the Middle Eastern economies on this chart added up to about four trillion dollars, more than Germany's for the first time."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Iran's economy fell by more than a fifth in dollars, and it left the top twelve."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Switzerland passed Saudi Arabia in 2015. Saudi Arabia took the place back in 2017."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, the Turkish lira lost much of its value. Saudi Arabia and the Netherlands passed Turkey, which fell to ninth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia passed the Netherlands for seventh place, at about one point two trillion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Turkey passed Saudi Arabia again. From 2022 to 2025, its economy grew by about three quarters in dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany leads at about five point one trillion dollars. Turkey is seventh, at about one point six trillion, and Saudi Arabia ninth."
+        },
+        {
+          "year": null,
+          "text": "The Middle Eastern economies on this chart now add up to about five point eight trillion dollars, about a fifth of the European ones. In 1995, it was about a thirteenth."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Middle East: Most Populated, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "IRN",
+        "IRQ",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SYR",
+        "TUR",
+        "UKR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL), from UN estimates. Today's borders for all years. Ends 2024: 2025 estimates for Ukraine and Qatar unreliable",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Russia had about one hundred and twenty million, ahead of Germany, at about seventy three million, and the United Kingdom."
+        },
+        {
+          "year": null,
+          "text": "Turkey, ninth, Egypt, tenth, and Iran, eleventh, were the only Middle Eastern countries in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "All fifteen Middle Eastern countries together had about one hundred million people, about a sixth of the European total."
+        },
+        {
+          "year": 1965,
+          "text": "Turkey passed Spain in 1965, and Egypt did in 1969."
+        },
+        {
+          "year": 1969,
+          "text": "Also in 1969, the Middle Eastern countries on this chart together passed Russia."
+        },
+        {
+          "year": 1976,
+          "text": "Iran passed Poland in 1976 and Spain in 1978."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Egypt and Iran both passed France and the United Kingdom, for third and fourth place."
+        },
+        {
+          "year": 1991,
+          "text": "From 1991 to 1994, Turkey passed Italy, the United Kingdom and France."
+        },
+        {
+          "year": 1992,
+          "text": "Russia's population peaked in 1992, at about one hundred and forty eight and a half million."
+        },
+        {
+          "year": 1998,
+          "text": "Iraq joined the top twelve in 1998, the fourth Middle Eastern country there."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Egypt passed Germany for second place, at about eighty three million people."
+        },
+        {
+          "year": 2014,
+          "text": "Iran passed Germany in 2014, and Turkey did in 2020. Germany, second in 1960, fell to fifth."
+        },
+        {
+          "year": 2021,
+          "text": "Yemen joined the top twelve in 2021. In 1960, it had about five and a half million people."
+        },
+        {
+          "year": 2022,
+          "text": "Ukraine's population fell from about forty four million in 2021 to about thirty eight million in 2023. Iraq and Yemen passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia leads at about one hundred and forty four million. Egypt is second, at about one hundred and seventeen million, then Iran and Turkey."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve are now Middle Eastern. Since 1960, the Middle Eastern countries here have grown almost five times, to about four hundred and ninety million."
+        },
+        {
+          "year": null,
+          "text": "The European ones grew by less than a quarter, to about seven hundred and thirty million."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Middle East: Richest Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "IRN",
+        "IRQ",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SYR",
+        "TUR",
+        "UKR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. All countries, however small. Starts 1970: no earlier Gulf data",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Next, wealth per person, for every country however small. In 1970, Sweden led at about four thousand seven hundred dollars a person."
+        },
+        {
+          "year": null,
+          "text": "Kuwait, fourth, and Qatar, twelfth, were the only Middle Eastern countries in the top twelve. The other ten were European."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, the UAE jumped to first place, at about nine thousand seven hundred dollars a person."
+        },
+        {
+          "year": 1974,
+          "text": "After oil prices rose sharply in 1973 and 1974, the first four places in 1974 were all Middle Eastern: the UAE, Qatar, Kuwait and Saudi Arabia."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, the UAE reached about forty three thousand dollars a person, more than twice Switzerland, the richest European country that year."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983 and 1984, five of the top twelve were Middle Eastern, the most in this race."
+        },
+        {
+          "year": 1986,
+          "text": "Oil prices fell sharply in 1986. That year, Switzerland took first place, and by 1987 the UAE was the only Middle Eastern country left in the top twelve."
+        },
+        {
+          "year": 1993,
+          "text": "Luxembourg took first place in 1993, at about forty thousand dollars a person. It has led every year since."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998 and 1999, no Middle Eastern country was in the top twelve at all."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the UAE and Qatar came back, sixth and eighth."
+        },
+        {
+          "year": 2008,
+          "text": "Qatar climbed to third place in 2008, at about eighty thousand dollars a person, behind Luxembourg and Norway."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Qatar passed one hundred thousand dollars a person."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell, Qatar's figure dropped by about a third from 2012 to 2015."
+        },
+        {
+          "year": 2022,
+          "text": "Israel joined the top twelve in 2022, at about fifty five thousand dollars a person."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Luxembourg leads at about one hundred and forty seven thousand dollars a person, and Ireland is second. Qatar is seventh and Israel twelfth."
+        },
+        {
+          "year": null,
+          "text": "Ten of the top twelve are European. In 1980, four of the top five places were Middle Eastern; in 2025, none are."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Middle East: Most Science Papers, 1996 to 2023",
+      "subtitle": "Scientific and technical journal articles",
+      "indicator": "IP.JRN.ARTC.SC",
+      "unit": "count",
+      "first_year": 1996,
+      "last_year": 2023,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "IRN",
+        "IRQ",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JOR",
+        "KWT",
+        "LBN",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SYR",
+        "TUR",
+        "UKR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (IP.JRN.ARTC.SC). Papers with authors from several countries are shared between them",
+      "lines": [
+        {
+          "year": 1996,
+          "text": "Last, science: scientific and technical papers published each year. In 1996, the United Kingdom led with about seventy two thousand, ahead of Germany and France."
+        },
+        {
+          "year": null,
+          "text": "Israel, twelfth, at about eight thousand four hundred, was the only Middle Eastern country in the top twelve. Iran published about six hundred and fifty papers that year."
+        },
+        {
+          "year": null,
+          "text": "All fifteen Middle Eastern countries together published about twenty thousand, about a twentieth of the European total."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Turkey joined the top twelve, and Israel dropped out. Turkey's output had more than doubled since 1996, to about eleven thousand papers."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Germany passed the United Kingdom for first place, and Iran joined the top twelve."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Iran passed the Netherlands and Turkey for seventh place, at about thirty thousand papers."
+        },
+        {
+          "year": 2016,
+          "text": "Russia passed Spain in 2016, and in 2018 it passed Italy and France for third place."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, the Middle Eastern countries on this chart published about a fifth as many papers as the European ones."
+        },
+        {
+          "year": 2022,
+          "text": "Saudi Arabia joined the top twelve in 2022. Its output had grown about fourteen times since 1996."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Egypt joined too. Germany leads at about one hundred and nine thousand papers. Iran is seventh, at about fifty five thousand, more than eighty times its 1996 count."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are now Middle Eastern: Iran, Turkey, Saudi Arabia and Egypt. Together, the Middle Eastern countries here publish about a quarter as many papers as the European ones."
+        },
+        {
+          "year": null,
+          "text": "European countries hold most of the top places in all four races. But the gap has narrowed in three of them."
+        },
+        {
+          "year": null,
+          "text": "Measured against Europe, the Middle East's economies went from a thirteenth to a fifth, its people from a sixth to two thirds, and its science papers from a twentieth to a quarter."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Europe vs Middle East: Economies, People, Wealth and Science, 1960 to 2025",
+    "description": "European and Middle Eastern countries in the same race: who has the biggest economies since 1995, the most people since 1960, the most wealth per person since 1970, and the most science papers since 1996, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) GDP per person in current US dollars (NY.GDP.PCAP.CD) and scientific and technical journal articles (IP.JRN.ARTC.SC). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Europe means 33 countries, including Russia and Ukraine. GDP is not adjusted for inflation, so currency changes move the bars; the economies chapter starts in 1995 because earlier figures for Iran and Iraq use official exchange rates. There is no Soviet Union series, so Russia's GDP starts in 1988. The population chapter ends in 2024 because the 2025 estimates for Ukraine and Qatar are not reliable. GDP per person includes all countries however small, and Gulf data starts in 1970. Regional totals add up the countries on each chart that have data that year (no recent GDP figures for Syria or Yemen). Papers with authors from several countries are shared between those countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe vs Middle East",
+      "Middle East economy",
+      "biggest economies",
+      "most populated countries",
+      "richest countries per person",
+      "Turkey economy",
+      "Saudi Arabia economy",
+      "Qatar GDP per capita",
+      "Iran science papers",
+      "bar chart race",
+      "GDP by country"
+    ]
+  }
+}

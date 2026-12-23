@@ -1,0 +1,602 @@
+{
+  "slug": "L150-latam-vs-asia-emissions-trade-cities-factories",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-11-03T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America vs Asia: Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "CO2 emissions per year, tonnes",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Kazakhstan and Uzbekistan before 1992: today's territory",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Latin America against Asia one more time: carbon dioxide, exports, cities and factories."
+        },
+        {
+          "year": null,
+          "text": "First, emissions. In 1970, China emitted about nine hundred million tonnes of CO2, and Japan about eight hundred and fifty million."
+        },
+        {
+          "year": null,
+          "text": "Mexico, fifth, Brazil, sixth, Argentina, seventh, and Venezuela, tenth, were the Latin American countries in the top twelve. Together, Latin America emitted about a fifth as much as the Asian countries here."
+        },
+        {
+          "year": null,
+          "text": "Kazakhstan, fourth, and Uzbekistan were then part of the Soviet Union; they are counted here within today's borders."
+        },
+        {
+          "year": 1975,
+          "text": "South Korea passed Argentina and North Korea in 1975."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Mexico passed Kazakhstan for fourth place, the highest any Latin American country reached in this race."
+        },
+        {
+          "year": 1988,
+          "text": "South Korea passed Brazil in 1988, and Mexico in 1992."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Latin America's emissions had fallen to less than a fifth of the Asian total."
+        },
+        {
+          "year": 1993,
+          "text": "Brazil passed Kazakhstan in 1993, as emissions in the former Soviet republics fell."
+        },
+        {
+          "year": 2003,
+          "text": "Indonesia and Brazil traded places several times from 2003. Indonesia has stayed ahead since 2016."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, India passed Japan for second place."
+        },
+        {
+          "year": 2010,
+          "text": "From 2002 to 2013, China's emissions grew about two and a half times, to almost eleven billion tonnes."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Brazil passed Mexico and Indonesia for fifth place, its highest in this race."
+        },
+        {
+          "year": 2015,
+          "text": "Vietnam joined the top twelve in 2015. Since 2016, Brazil and Mexico have been the only Latin American countries left in it."
+        },
+        {
+          "year": 2020,
+          "text": "Brazil passed Mexico in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Indonesia passed South Korea for fourth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China emits about thirteen billion tonnes, about four times India. Brazil, sixth, and Mexico, seventh, emit just under half a billion tonnes each."
+        },
+        {
+          "year": null,
+          "text": "All of Latin America now emits about one point eight billion tonnes, about a twelfth of the Asian total of almost twenty one billion."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Asia: Biggest Exporters, 1991 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1991,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "exclude": [
+        "CUB",
+        "VEN"
+      ],
+      "drop": [
+        [
+          "KAZ",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 1991. Venezuela (no data to 2011) and Cuba left out. Kazakhstan from 1993",
+      "lines": [
+        {
+          "year": 1991,
+          "text": "Next, exports of goods and services. In 1991, Japan led at about three hundred and fifty billion dollars, more than three times Hong Kong."
+        },
+        {
+          "year": null,
+          "text": "Mexico, sixth, Brazil, tenth, and Puerto Rico, twelfth, were the only Latin American exporters in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "All the Latin American exporters here together sold about one hundred and seventy billion dollars abroad, less than half of Japan's exports alone."
+        },
+        {
+          "year": 1994,
+          "text": "The North American free trade agreement began in 1994. From 1993 to 2001, Mexico's exports almost tripled."
+        },
+        {
+          "year": 1995,
+          "text": "Argentina joined the top twelve in 1995, and Puerto Rico dropped out."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, China passed Hong Kong for second place."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Mexico passed Singapore for fifth place. Singapore took the place back in 2003."
+        },
+        {
+          "year": 2004,
+          "text": "South Korea passed Hong Kong in 2004, for third place."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, China passed Japan for first place."
+        },
+        {
+          "year": 2006,
+          "text": "Chile joined the top twelve in 2006, the third Latin American exporter there, with Mexico and Brazil."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, India passed Mexico, and Vietnam joined the top twelve."
+        },
+        {
+          "year": 2011,
+          "text": "Since 2011, Mexico and Brazil have been the only Latin American exporters in the top twelve."
+        },
+        {
+          "year": 2019,
+          "text": "Vietnam passed Brazil in 2019. In 1991, its exports had been about three billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "India passed Hong Kong in 2022, and South Korea in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China exports about three point eight trillion dollars, and Singapore is second, at about one trillion. Mexico is seventh, at about six hundred and eighty billion, and Brazil ninth."
+        },
+        {
+          "year": null,
+          "text": "Together, the Latin American exporters here sell about one point eight trillion dollars abroad, less than half of China's exports alone."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Asia: Urban Populations, 1960 to 2025",
+      "subtitle": "People living in urban areas",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban in its own way",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people living in cities. In 1960, China had about one hundred and thirty million city dwellers, India about seventy eight million and Japan about fifty nine million."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were Latin American: Brazil, fourth, then Mexico, Argentina, Colombia and Chile."
+        },
+        {
+          "year": null,
+          "text": "About half of all Latin Americans lived in cities, against about a fifth of the people in the Asian countries here."
+        },
+        {
+          "year": 1969,
+          "text": "Indonesia passed Argentina in 1969, and Pakistan did in 1981."
+        },
+        {
+          "year": 1973,
+          "text": "Venezuela joined the top twelve in 1973, and Bangladesh in 1979."
+        },
+        {
+          "year": 1977,
+          "text": "In the late 1970s, Latin America's cities held almost two fifths as many people as the Asian ones here, the highest share in this race."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, Brazil passed Japan for third place. Its cities had grown from about thirty two million people in 1960 to about ninety four million."
+        },
+        {
+          "year": 1986,
+          "text": "Brazil's urban population passed one hundred million in 1986."
+        },
+        {
+          "year": 1993,
+          "text": "Indonesia passed Mexico in 1993."
+        },
+        {
+          "year": 2000,
+          "text": "China's cities grew fastest. From 1990 to 2010, they more than doubled, from about three hundred million people to about six hundred and sixty million."
+        },
+        {
+          "year": 2007,
+          "text": "By 2007, Indonesia's cities held about one hundred and thirteen million people, more than Japan's, for fourth place."
+        },
+        {
+          "year": 2009,
+          "text": "The Philippines passed Bangladesh and South Korea in 2009."
+        },
+        {
+          "year": 2021,
+          "text": "Thailand passed Argentina in 2021, and South Korea in 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China's cities hold about nine hundred and thirty million people, and India's about five hundred and twenty million. Brazil is third, at about one hundred and eighty eight million."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are Latin American: Brazil, Mexico, Argentina and Colombia. About four in five Latin Americans now live in cities, against about half of the people in the Asian countries here."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Asia: Biggest Manufacturers, 2004 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2004,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BGD",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HKG",
+        "HND",
+        "HTI",
+        "IDN",
+        "IND",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KNA",
+        "KOR",
+        "LAO",
+        "LCA",
+        "LKA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NIC",
+        "NPL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRK",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TTO",
+        "URY",
+        "UZB",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "exclude": [
+        "CUB"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts 2004: no China data before. Cuba left out (official rate)",
+      "lines": [
+        {
+          "year": 2004,
+          "text": "Last, manufacturing: the value that factories add, in US dollars of each year. In 2004, Japan led at about one trillion dollars, ahead of China at about six hundred and twenty five billion."
+        },
+        {
+          "year": null,
+          "text": "Mexico, fourth, Brazil, sixth, Puerto Rico, tenth, and Argentina, twelfth, were the Latin American countries in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Latin America's factories together added less than a fifth as much as the Asian countries here."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, China passed Japan for first place, and India passed Mexico."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Brazil passed Mexico and India for fourth place, at about two hundred and forty billion dollars."
+        },
+        {
+          "year": 2011,
+          "text": "Brazil passed India again in 2011, but India moved ahead for good in 2012. Puerto Rico dropped out of the top twelve in 2011."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Brazil's figure fell by about a quarter in dollars, and Mexico passed it."
+        },
+        {
+          "year": 2018,
+          "text": "Indonesia passed Brazil in 2018, and Vietnam joined the top twelve."
+        },
+        {
+          "year": 2019,
+          "text": "Bangladesh joined in 2019, and Vietnam passed Malaysia and Singapore."
+        },
+        {
+          "year": 2022,
+          "text": "Brazil passed Indonesia again in 2022. In 2024, Indonesia passed it back, by less than a billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China's factories add about four point seven trillion dollars, about six times Japan's. Mexico is fifth, at about three hundred and seventy billion."
+        },
+        {
+          "year": null,
+          "text": "Latin America's total is now less than a seventh of the Asian one."
+        },
+        {
+          "year": null,
+          "text": "In all four races, Asia has pulled further ahead. Latin America's share has shrunk in emissions, exports, cities and factories alike."
+        },
+        {
+          "year": null,
+          "text": "This was the last story in this series. Thank you for following it, all the way from the first video to this one."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America vs Asia: CO2, Exports, Cities and Manufacturing, 1960 to 2025",
+    "description": "Latin American and Asian countries in the same race: the biggest CO2 emitters since 1970, the biggest exporters since 1991, the biggest city populations since 1960 and the biggest manufacturers since 2004, and how the balance between the two regions shifted. The last long video of the series.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), urban population from UN estimates (SP.URB.TOTL) and manufacturing value added in current US dollars (NV.IND.MANF.CD). Latin America means all countries and territories of the World Bank's Latin America and Caribbean region. Asia here means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Emissions for Kazakhstan and Uzbekistan before 1992 cover their present territory. Exports start in 1991 because Argentina's earlier figures swing with its exchange rates; Venezuela (no data from 1991 to 2011) and Cuba (official exchange rate) are left out. Each country defines urban in its own way. Manufacturing starts in 2004, the first year with data for China; Cuba is left out, and Venezuela has no data after 2011. Argentina's 2022 and 2023 figures use an official rate far from the market rate. Money is not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America vs Asia",
+      "CO2 emissions by country",
+      "biggest exporters",
+      "urban population by country",
+      "biggest manufacturers",
+      "China manufacturing",
+      "Mexico exports",
+      "Brazil vs Indonesia",
+      "bar chart race",
+      "Latin America economy"
+    ]
+  }
+}
