@@ -1,0 +1,77 @@
+{
+  "slug": "311-tourspend-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Top Spenders Abroad, 2002 to 2018",
+  "subtitle": "What a country's travellers spend abroad",
+  "indicator": "ST.INT.XPND.CD",
+  "unit": "usd",
+  "first_year": 2002,
+  "last_year": 2018,
+  "top_n": 5,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (ST.INT.XPND.CD). Not adjusted for inflation. Starts 2002: no Indonesia data before; ends 2018: no Singapore data after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, Singapore's travellers spent the most abroad in Southeast Asia, about eight billion dollars. Indonesia was second, at about five."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Indonesia jumped from fourth to second, then fell back to third a year later."
+    },
+    {
+      "year": 2009,
+      "text": "Malaysia took second place in 2009, and held it until 2014."
+    },
+    {
+      "year": 2012,
+      "text": "Then the Philippines climbed from fifth to second, passing Thailand in 2013, Indonesia in 2014 and Malaysia in 2015."
+    },
+    {
+      "year": 2016,
+      "text": "Thailand climbed at the end, from fifth in 2015 to second in 2017."
+    },
+    {
+      "year": 2018,
+      "text": "In 2018, Singapore's travellers spent about twenty five billion dollars, more than three times their 2002 figure."
+    },
+    {
+      "year": null,
+      "text": "That is about four thousand five hundred dollars per resident, against about fifty in Indonesia."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-12T13:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Top Spenders Abroad, 2002 to 2018 #shorts",
+    "description": "Which Southeast Asian countries' travellers spend the most abroad? From 2002 to 2018: Singapore first every year, and a changing race for second between Indonesia, Malaysia, the Philippines and Thailand.\n\nData: World Bank, International tourism, expenditures (current US$) (ST.INT.XPND.CD): what residents spend on trips abroad, including international transport. Not adjusted for inflation; changes in exchange rates move these figures. Starts in 2002, the first year with Indonesia figures, and ends in 2018, the last year with Singapore figures. The top five are shown; Vietnam's figures start in 2005, and Myanmar, Laos and Brunei have gaps. Per-resident figure uses total population (SP.POP.TOTL). Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "tourism spending",
+      "travel abroad",
+      "outbound tourism",
+      "Southeast Asia",
+      "ASEAN",
+      "Singapore",
+      "Malaysia",
+      "Philippines",
+      "Thailand",
+      "bar chart race"
+    ]
+  }
+}

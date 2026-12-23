@@ -3694,14 +3694,14 @@
    "publish_at": "2027-03-12T09:00:00Z"
   },
   {
-   "slug": "311-hightech-southasia",
+   "slug": "311-tourspend-seasia",
    "format": "short",
-   "topic": "The Biggest High-Tech Exporters in South Asia",
-   "indicator": "TX.VAL.TECH.CD",
+   "topic": "The Biggest Tourist Spenders Abroad in Southeast Asia",
+   "indicator": "ST.INT.XPND.CD",
    "unit": "usd",
-   "first_year": 2009,
-   "last_year": 2023,
-   "scope": "southasia",
+   "first_year": 1995,
+   "last_year": 2019,
+   "scope": "seasia",
    "publish_at": "2027-03-12T13:00:00Z"
   },
   {
