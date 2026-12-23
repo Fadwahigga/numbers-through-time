@@ -1,0 +1,83 @@
+{
+  "slug": "217-consumers-asia",
+  "format": "short",
+  "title": "The Biggest Consumer Markets in Asia, 1981 to 2024",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 1981,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. Starts 1981: no earlier Philippines or Bangladesh data. No data for Myanmar or North Korea",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, Japanese households spent about six hundred and thirty billion dollars, more than the other fourteen countries here combined."
+    },
+    {
+      "year": 1990,
+      "text": "From 1991 to 1994, second place changed hands three times, between India, China and South Korea."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, China passed Japan, as Japan's figure fell by about a sixth in dollars with a weaker yen."
+    },
+    {
+      "year": 2019,
+      "text": "Further down, Bangladesh, Pakistan, the Philippines and Thailand have swapped places almost every year since 2019."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Chinese households spend about seven and a half trillion dollars, more than three times Japan's. India is close behind Japan, in third."
+    },
+    {
+      "year": null,
+      "text": "In dollars, China's figure is more than seventy times what it was in 1981."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-16T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Consumer Markets in Asia, 1981 to 2024 #shorts",
+    "description": "Asia's biggest consumer markets from 1981 to 2024: Japan far ahead in the 1980s, China first from 2013, and India closing in on Japan.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. Starts in 1981, the first year with data for the Philippines and Bangladesh. No data for Myanmar or North Korea. Middle East not included. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "Asia",
+      "consumer market",
+      "China",
+      "Japan",
+      "India",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "243-consumers-latam",
+  "format": "short",
+  "title": "Top Consumer Markets in Latin America, 1991 to 2024",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 1991,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. From 1991: earlier Argentina figures use official rates. Venezuela and Cuba left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Mexico had Latin America's biggest consumer market. Its households spent about two hundred and twenty billion dollars, just ahead of Brazil."
+    },
+    {
+      "year": 1994,
+      "text": "In 1995, the peso crisis cut Mexico's figure by a third in dollars, and Brazil took first place."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, Brazil's currency fell, and Mexico led again, for eight years."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Argentina's figure fell by about two thirds in dollars."
+    },
+    {
+      "year": 2006,
+      "text": "Brazil moved back ahead in 2007, and it has stayed first ever since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil's households spent about one point four trillion dollars, and Mexico's about one point three trillion."
+    },
+    {
+      "year": null,
+      "text": "Together, the two make up about three fifths of household spending across the countries here."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-23T13:00:00Z",
+  "youtube": {
+    "title": "Top Consumer Markets in Latin America, 1991 to 2024 #shorts",
+    "description": "Latin America's biggest consumer markets from 1991 to 2024: Mexico and Brazil trade first place through currency crises, and Brazil leads from 2007.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. Starts in 1991: earlier Argentina figures use official exchange rates. Venezuela (no usable data after 1990) and Cuba (official exchange rate) left out. Countries: all World Bank Latin America and Caribbean countries with data, except Venezuela and Cuba.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "Latin America",
+      "consumer market",
+      "Brazil",
+      "Mexico",
+      "Argentina",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

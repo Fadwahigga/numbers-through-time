@@ -1,0 +1,64 @@
+{
+  "slug": "212-industry-world",
+  "format": "short",
+  "title": "The Biggest Industrial Economies, 1997 to 2022",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1997,
+  "last_year": 2022,
+  "top_n": 10,
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. Starts 1997, the first year with US data; ends 2022, the last year with Canada data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1997,
+      "text": "In 1997, the United States had the world's biggest industry: factories, mines, building and energy worth about two trillion dollars a year."
+    },
+    {
+      "year": 1999,
+      "text": "China passed Germany in 2000, and Japan in 2007."
+    },
+    {
+      "year": 2009,
+      "text": "In 2011, China passed the United States, one year after it did so in manufacturing alone."
+    },
+    {
+      "year": 2013,
+      "text": "Oil and gas count as industry. When oil fell in 2015, Russia's figure dropped by almost thirty percent in dollars."
+    },
+    {
+      "year": 2020,
+      "text": "When prices rose again, Saudi Arabia's figure more than doubled by 2022, and it entered the top ten in seventh."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, China's industry was worth about six point nine trillion dollars, almost one and a half times the United States."
+    },
+    {
+      "year": null,
+      "text": "In dollars, that is more than fifteen times China's figure in 1997."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-15T17:00:00Z",
+  "youtube": {
+    "title": "The Biggest Industrial Economies, 1997 to 2022 #shorts",
+    "description": "The world's biggest industrial economies from 1997 to 2022, counting factories, mining, construction and energy: China passes Japan in 2007 and the United States in 2011, and oil prices move Russia and Saudi Arabia.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, oil and gas, construction, and electricity, gas and water. Not adjusted for inflation. Starts in 1997, the first year with data for the United States and Canada; ends in 2022, the last year with data for Canada.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "industrial output",
+      "biggest industrial economies",
+      "industry value added",
+      "China vs USA",
+      "oil and gas",
+      "Saudi Arabia",
+      "world economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

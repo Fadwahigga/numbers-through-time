@@ -1,0 +1,64 @@
+{
+  "slug": "204-consumers-world",
+  "format": "short",
+  "title": "The Biggest Consumer Markets, 1970 to 2024",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. No data for the Soviet Union; Russia appears from 1988",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, households in the United States spent about six hundred and fifty billion dollars, more than the next nine countries combined."
+    },
+    {
+      "year": 1975,
+      "text": "In 1977, Japan passed Germany for second place, and it kept that place for thirty six years."
+    },
+    {
+      "year": 2006,
+      "text": "Then China climbed one place a year, from seventh in 2006 to third in 2010."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, it passed Japan for second, three years after it did so in GDP."
+    },
+    {
+      "year": 2021,
+      "text": "As the yen weakened, Japan slipped in dollars: Germany passed it in 2023, and the United Kingdom in 2024."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, American households spent almost twenty trillion dollars, more than two and a half times China's."
+    },
+    {
+      "year": null,
+      "text": "That is more than the next seven countries combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-13T17:00:00Z",
+  "youtube": {
+    "title": "The Biggest Consumer Markets, 1970 to 2024 #shorts",
+    "description": "The countries whose households spend the most, from 1970 to 2024: the United States far ahead, Japan second for thirty six years, and China's climb to second in 2013.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. The World Bank has no series for the Soviet Union; Russia appears from 1988.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "biggest consumer markets",
+      "consumer market",
+      "United States",
+      "China",
+      "Japan",
+      "world economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

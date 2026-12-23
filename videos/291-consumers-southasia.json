@@ -1,0 +1,72 @@
+{
+  "slug": "291-consumers-southasia",
+  "format": "short",
+  "title": "Top Consumer Markets in South Asia, 1981 to 2024",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 1981,
+  "last_year": 2024,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "AFG"
+  ],
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. From 1981: no earlier Bangladesh data. No Sri Lanka data 2010 to 2014. Afghanistan not shown",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1981,
+      "text": "In 1981, Indian households spent about one hundred and fifty billion dollars, more than six times Pakistan's, in second place."
+    },
+    {
+      "year": 2009,
+      "text": "Sri Lanka has no figures for 2010 to 2014, so its bar is missing in those years."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Bangladesh passed Pakistan for second place."
+    },
+    {
+      "year": 2020,
+      "text": "Since then, the two have swapped places three more times."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Pakistan and Bangladesh are level, at about three hundred and sixteen billion dollars each. India is at about two point one trillion."
+    },
+    {
+      "year": null,
+      "text": "Indian households spend almost seven times as much as Pakistan's, about the same gap as in 1981."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-07T13:00:00Z",
+  "youtube": {
+    "title": "Top Consumer Markets in South Asia, 1981 to 2024 #shorts",
+    "description": "South Asia's biggest consumer markets from 1981 to 2024: India far ahead, and Bangladesh and Pakistan swapping second place four times since 2020.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. Starts in 1981, the first year with data for Bangladesh. No data for Sri Lanka from 2010 to 2014. Afghanistan not shown (no data for most years). Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "South Asia",
+      "consumer market",
+      "India",
+      "Bangladesh",
+      "Pakistan",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

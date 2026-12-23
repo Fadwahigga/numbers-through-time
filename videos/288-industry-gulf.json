@@ -1,0 +1,68 @@
+{
+  "slug": "288-industry-gulf",
+  "format": "short",
+  "title": "The Gulf's Biggest Industrial Economies, 2010 to 2024",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2010,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. Starts 2010: no earlier Kuwait data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2010,
+      "text": "In 2010, Saudi Arabia had the biggest industry in the Gulf, counting oil and gas, about three hundred billion dollars, twice the UAE."
+    },
+    {
+      "year": 2011,
+      "text": "The order has not changed since. Every country here has kept its place for fifteen years."
+    },
+    {
+      "year": 2014,
+      "text": "What changes is size. When oil prices fell, Kuwait's figure dropped by more than forty percent in 2015, in dollars."
+    },
+    {
+      "year": 2020,
+      "text": "From 2020 to 2022, as oil and gas prices rose, Qatar's figure doubled, and Kuwait's more than doubled."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia is at about five hundred and seventy billion dollars, more than twice the UAE."
+    },
+    {
+      "year": null,
+      "text": "That is more than the other five countries combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-06T17:00:00Z",
+  "youtube": {
+    "title": "The Gulf's Biggest Industrial Economies, 2010 to 2024 #shorts",
+    "description": "The Gulf's biggest industrial economies from 2010 to 2024, counting oil and gas, factories, construction and energy: the order never changes, but oil prices swing every bar.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes oil and gas, mining, manufacturing, construction, and electricity, gas and water. Not adjusted for inflation. Starts in 2010, the first year with data for Kuwait. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "Gulf",
+      "GCC",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "Kuwait",
+      "oil and gas",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

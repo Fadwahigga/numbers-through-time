@@ -1,0 +1,65 @@
+{
+  "slug": "251-industry-latam",
+  "format": "short",
+  "title": "Top Industrial Economies in Latin America, 1995 to 2024",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. From 1995: series breaks before. Venezuela and Cuba left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Brazil had Latin America's biggest industry, worth about one hundred and eighty billion dollars. Mexico was second."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, Brazil's currency fell, its figure dropped by about a third in dollars, and Mexico took first place."
+    },
+    {
+      "year": 2007,
+      "text": "Brazil led again from 2009 to 2014. Since 2015, Mexico has been first every year."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Chile passed Colombia for fourth place. Peru passed Colombia in 2021, and again in 2023."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Mexico's industry is worth about five hundred and seventy billion dollars, about a quarter more than Brazil's."
+    },
+    {
+      "year": null,
+      "text": "And Chile, Peru and Colombia are now within two billion dollars of each other."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-25T13:00:00Z",
+  "youtube": {
+    "title": "Top Industrial Economies in Latin America, 1995 to 2024 #shorts",
+    "description": "Latin America's biggest industrial economies from 1995 to 2024, counting factories, mining, construction and energy: Brazil and Mexico trade the lead, and Chile and Peru pass Colombia.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, oil and gas, construction, and electricity, gas and water. Not adjusted for inflation. Starts in 1995: earlier Brazil and Mexico figures have series breaks. Venezuela (no usable data after 1990) and Cuba (official exchange rate) left out. Countries: all World Bank Latin America and Caribbean countries with data, except Venezuela and Cuba.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "industrial output",
+      "Latin America",
+      "Mexico",
+      "Brazil",
+      "Chile",
+      "Peru",
+      "industry value added",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

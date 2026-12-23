@@ -1,0 +1,125 @@
+{
+  "slug": "264-industry-africa",
+  "format": "short",
+  "title": "Africa's Biggest Industrial Economies, 2002 to 2024",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2002,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "drop": [
+    [
+      "ZWE",
+      2017
+    ]
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. Starts 2002: no earlier Libya or Angola data. Zimbabwe 2017 left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, South Africa had Africa's biggest industry, about thirty seven billion dollars a year, ahead of Egypt, Algeria and Nigeria."
+    },
+    {
+      "year": 2007,
+      "text": "Oil prices rose, and in 2008, Algeria took first place for one year."
+    },
+    {
+      "year": 2010,
+      "text": "Nigeria led from 2011 to 2014. Then, as oil prices fell, its figure dropped by almost half in dollars in two years."
+    },
+    {
+      "year": 2014,
+      "text": "Since then, first place has changed hands four more times, between Egypt, South Africa and Nigeria."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Nigeria's figure fell by half in dollars as the naira lost value, and Algeria passed it."
+    },
+    {
+      "year": 2024,
+      "text": "Egypt leads, at about one hundred and twenty seven billion dollars, ahead of South Africa and Algeria."
+    },
+    {
+      "year": null,
+      "text": "Ethiopia's industry is now about thirty eight times its 2002 size, in dollars."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-28T17:00:00Z",
+  "youtube": {
+    "title": "Africa's Biggest Industrial Economies, 2002 to 2024 #shorts",
+    "description": "Africa's biggest industrial economies from 2002 to 2024, counting factories, mining, oil, construction and energy: first place changes hands seven times between four countries.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, oil and gas, construction, and electricity, gas and water. Not adjusted for inflation. Starts in 2002, the first year with data for Libya and Angola. Zimbabwe's 2017 figure left out. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, Fed. Rep., South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "industrial output",
+      "Africa",
+      "Egypt",
+      "Nigeria",
+      "South Africa",
+      "Algeria",
+      "oil",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

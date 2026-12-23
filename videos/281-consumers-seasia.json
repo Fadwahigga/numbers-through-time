@@ -1,0 +1,76 @@
+{
+  "slug": "281-consumers-seasia",
+  "format": "short",
+  "title": "Top Consumer Markets in Southeast Asia, 1995 to 2024",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 8,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. Starts 1995: no earlier Vietnam data. No Myanmar data; Laos ends 2016",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Indonesia was Southeast Asia's biggest consumer market. Its households spent about one hundred and twenty five billion dollars."
+    },
+    {
+      "year": null,
+      "text": "Thailand was second, and the Philippines third."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, in the Asian financial crisis, Malaysia's figure fell by a third in dollars, and Singapore passed it for two years."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Vietnam passed Singapore for fifth place."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, the Philippines passed Thailand for second, and it has stayed there."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Indonesia leads at about seven hundred and seventy billion dollars, more than twice the Philippines, and Vietnam is about one billion behind Malaysia."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Vietnam's household spending is almost seventeen times its 1995 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-04T21:00:00Z",
+  "youtube": {
+    "title": "Top Consumer Markets in Southeast Asia, 1995 to 2024 #shorts",
+    "description": "Southeast Asia's biggest consumer markets from 1995 to 2024: Indonesia first throughout, the Philippines passing Thailand, and Vietnam closing in on Malaysia.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. Starts in 1995, the first year with data for Vietnam. No data for Myanmar; Laos data ends in 2016. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "Southeast Asia",
+      "ASEAN",
+      "Indonesia",
+      "Philippines",
+      "Vietnam",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

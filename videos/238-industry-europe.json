@@ -1,0 +1,95 @@
+{
+  "slug": "238-industry-europe",
+  "format": "short",
+  "title": "Europe's Biggest Industrial Economies, 1995 to 2024",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. Starts 1995: no earlier Spain or Poland data. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Germany had Europe's biggest industry, about seven hundred and sixty billion dollars a year, more than twice France, in second."
+    },
+    {
+      "year": 2005,
+      "text": "Oil and gas count as industry, and as their prices rose, Russia climbed. In 2011, it passed France and Britain for second place."
+    },
+    {
+      "year": 2014,
+      "text": "When oil prices fell, Russia's figure dropped by almost thirty percent in dollars in 2015, and it slipped to fourth."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, as gas prices soared, Norway's figure rose by more than half, then fell back the next year."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Germany leads at about one point two trillion dollars. Russia is second, at about six hundred and ninety billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Ireland's industry is about ten times its 1995 size."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-22T09:00:00Z",
+  "youtube": {
+    "title": "Europe's Biggest Industrial Economies, 1995 to 2024 #shorts",
+    "description": "Europe's biggest industrial economies from 1995 to 2024, counting factories, mining, construction and energy: Germany first throughout, and oil and gas prices moving Russia and Norway.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, oil and gas, construction, and electricity, gas and water. Not adjusted for inflation. Starts in 1995, the first year with data for Spain and Poland. Turkey not included. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "industrial output",
+      "Europe",
+      "Germany",
+      "Russia",
+      "Norway",
+      "oil and gas",
+      "industry value added",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

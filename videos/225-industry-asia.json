@@ -1,0 +1,88 @@
+{
+  "slug": "225-industry-asia",
+  "format": "short",
+  "title": "Asia's Biggest Industrial Economies, 1994 to 2024",
+  "subtitle": "Industry: factories, mining, building and energy",
+  "indicator": "NV.IND.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1994,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NV.IND.TOTL.CD). Not adjusted for inflation. Starts 1994: no Japan data before; ends 2024: no Japan data for 2025",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1994,
+      "text": "In 1994, Japan had Asia's biggest industry, about one point eight trillion dollars a year, more than twice the other eighteen countries here combined."
+    },
+    {
+      "year": 2005,
+      "text": "In 2007, China passed Japan for first place."
+    },
+    {
+      "year": 2007,
+      "text": "A year later, India passed South Korea for third, and it has kept that place since."
+    },
+    {
+      "year": 2012,
+      "text": "Vietnam joined the top ten in 2013, and in 2024 it passed Thailand for sixth."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, as the yen weakened, Japan's figure fell by almost a fifth in dollars."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China's industry is worth about six point eight trillion dollars, about one and a half times the other twenty countries here combined."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Vietnam's industry is about thirty eight times its 1994 size."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-18T21:00:00Z",
+  "youtube": {
+    "title": "Asia's Biggest Industrial Economies, 1994 to 2024 #shorts",
+    "description": "Asia's biggest industrial economies from 1994 to 2024, counting factories, mining, construction and energy: China passes Japan in 2007, India takes third, and Vietnam climbs to sixth.\n\nData: World Bank, Industry (including construction), value added, current US$ (NV.IND.TOTL.CD). Industry includes manufacturing, mining, construction, and electricity, gas and water. Not adjusted for inflation. Starts in 1994, the first year with data for Japan; ends in 2024, the last year with data for Japan. Middle East not included. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "industry",
+      "industrial output",
+      "Asia",
+      "China",
+      "Japan",
+      "India",
+      "Vietnam",
+      "industry value added",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

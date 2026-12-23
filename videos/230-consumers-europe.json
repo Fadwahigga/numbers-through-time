@@ -1,0 +1,98 @@
+{
+  "slug": "230-consumers-europe",
+  "format": "short",
+  "title": "The Biggest Consumer Markets in Europe, 1970 to 2024",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. Turkey not included. Russia appears from 1988, Poland from 1995",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, German households spent about one hundred and twenty billion dollars, the most in Europe, ahead of Britain and France."
+    },
+    {
+      "year": 2005,
+      "text": "In 2007, British households outspent German ones, in dollars, and Britain took first place for one year."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, Russia passed Spain for fifth. They swapped twice more, in 2016 and 2017."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, as the euro weakened, Britain was first again, for one more year."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Poland passed Switzerland, and in 2024 it is almost level with the Netherlands."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Germany leads at about two point six trillion dollars, about three hundred billion ahead of Britain."
+    },
+    {
+      "year": null,
+      "text": "In dollars, German households now spend more than twenty times what they did in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-20T09:00:00Z",
+  "youtube": {
+    "title": "The Biggest Consumer Markets in Europe, 1970 to 2024 #shorts",
+    "description": "Europe's biggest consumer markets from 1970 to 2024: Germany first in all but two years, Britain on top in 2007 and 2015, and Russia and Poland climbing.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. Turkey not included. The World Bank has no series for the Soviet Union; Russia appears from 1988 and Poland from 1995. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "Europe",
+      "consumer market",
+      "Germany",
+      "United Kingdom",
+      "Poland",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}
