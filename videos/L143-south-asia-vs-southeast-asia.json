@@ -1,0 +1,325 @@
+{
+  "slug": "L143-south-asia-vs-southeast-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-09-15T14:00:00Z",
+  "segments": [
+    {
+      "title": "South vs Southeast Asia: Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990 (Vietnam). Pakistan (2000) and Bangladesh (2016) jump with new series",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is South Asia against Southeast Asia in one race: their economies, their people and how long they live. First, the economies. In 1990, India led at about three hundred and twenty billion dollars."
+        },
+        {
+          "year": null,
+          "text": "That was three times Indonesia's, but seven of the top twelve were Southeast Asian, and five South Asian."
+        },
+        {
+          "year": null,
+          "text": "Together, the South Asian economies came to about four hundred billion dollars, and the Southeast Asian ones to about three hundred and forty billion."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, the year India devalued the rupee, its economy fell by about a sixth in dollars, and Southeast Asia's economies together moved ahead of South Asia's."
+        },
+        {
+          "year": 1992,
+          "text": "Singapore, a single city, passed Pakistan in 1992 and the Philippines in 1994."
+        },
+        {
+          "year": 1993,
+          "text": "Malaysia passed the Philippines in 1993, and by 1996 it was fourth, behind only India, Indonesia and Thailand."
+        },
+        {
+          "year": 1996,
+          "text": "By 1996, the Southeast Asian economies added up to about seven hundred and fifty billion dollars, about two fifths more than the South Asian ones."
+        },
+        {
+          "year": 1997,
+          "text": "Then came the Asian financial crisis. From 1996 to 1998, Indonesia's economy fell by almost three fifths in dollars, and in 1998 Thailand passed it for second place."
+        },
+        {
+          "year": 1998,
+          "text": "That year, the South Asian economies together moved back ahead. Indonesia took second place back in 1999."
+        },
+        {
+          "year": 2000,
+          "text": "Pakistan's figure jumps in 2000, when a new, larger series begins. It passed the Philippines, Malaysia and Singapore in one year, for fourth place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Vietnam passed Bangladesh. That year, and again from 2011 to 2013, the Southeast Asian economies together were ahead once more."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, Indonesia's economy had reached about three quarters of a trillion dollars, almost eight times its 1998 low."
+        },
+        {
+          "year": 2016,
+          "text": "Bangladesh's figure jumps in 2016 with a newer, larger series. In 2020, it passed the Philippines, Singapore and Malaysia, for fourth place."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Bangladesh and Vietnam both passed Pakistan. In 2000, Bangladesh's economy had been about half the size of Pakistan's."
+        },
+        {
+          "year": 2021,
+          "text": "Singapore climbed back in 2021, passing Bangladesh and the Philippines, and in 2022 it passed Thailand for third."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Vietnam passed the Philippines and Bangladesh, for fifth place. In 1990, its economy had been about six and a half billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India's economy is about three point nine trillion dollars, more than nine tenths of all eleven Southeast Asian economies together."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are Southeast Asian. But the South Asian economies add up to about four point nine trillion dollars, and the Southeast Asian ones to about four point three trillion."
+        }
+      ]
+    },
+    {
+      "title": "South vs Southeast Asia: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, India had about four hundred and thirty six million, about five times Indonesia, Southeast Asia's most populous country, at about eighty eight million."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh, then part of Pakistan, was third, with about six million more people than today's Pakistan."
+        },
+        {
+          "year": null,
+          "text": "Six of the top twelve were South Asian and six Southeast Asian, a split that has held every year since. South Asia had about five hundred and sixty million people, Southeast Asia about two hundred and fifteen million."
+        },
+        {
+          "year": 1980,
+          "text": "During the war in Afghanistan, its population fell by about a fifth from 1979 to 1983, as millions fled abroad. Malaysia passed it in 1981."
+        },
+        {
+          "year": 1985,
+          "text": "Bangladesh passed one hundred million people in 1985, and Pakistan did in 1986."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Pakistan passed Bangladesh for third place. Today it has about eighty million more people."
+        },
+        {
+          "year": 1996,
+          "text": "Indonesia passed two hundred million in 1996."
+        },
+        {
+          "year": 1997,
+          "text": "Afghanistan grew fast again in the 1990s. It passed Sri Lanka in 1997, Nepal in 2009 and Malaysia in 2011."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, India passed one billion people, and the Philippines passed Vietnam."
+        },
+        {
+          "year": 2000,
+          "text": "Thailand's growth slowed. From 2000 to 2025, it added about nine million people, while the Philippines added about thirty seven million."
+        },
+        {
+          "year": 2012,
+          "text": "The Philippines passed one hundred million in 2012, and Vietnam did in 2023."
+        },
+        {
+          "year": 2020,
+          "text": "Thailand's population has barely changed since 2020, at about seventy two million, and Sri Lanka's has shrunk since 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, more than twice all eleven Southeast Asian countries together, at about seven hundred million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the South Asian countries have grown about three and a half times, to about two billion, and the Southeast Asian ones about three and a quarter times."
+        },
+        {
+          "year": null,
+          "text": "South Asia's share of the two regions' people has risen from about seventy two percent to about seventy four."
+        },
+        {
+          "year": null,
+          "text": "Of the top twelve, Pakistan grew the most, about five and a half times, from about forty six million to about two hundred and fifty five million."
+        }
+      ]
+    },
+    {
+      "title": "South vs Southeast Asia: Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). All countries, including small ones",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, how long people live. In 1960, Singapore led at about sixty five and a half years, ahead of Sri Lanka, at about sixty and a half."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were Southeast Asian. Weighted by population, Southeast Asia averaged about fifty and a half years, and South Asia about forty five."
+        },
+        {
+          "year": 1975,
+          "text": "In 1975, the year the Vietnam War ended, Vietnam's figure rose by about seven years, and it passed the Philippines, Thailand and Indonesia."
+        },
+        {
+          "year": 1977,
+          "text": "The Maldives passed India in 1977. In 1960, its figure had been about thirty eight years, one of the lowest here."
+        },
+        {
+          "year": 1989,
+          "text": "From 1989 to 1995, Sri Lanka, Vietnam and Thailand traded places, all around seventy years."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Nepal joined the top twelve, and India passed Pakistan. That made five South Asian countries in the top twelve."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Bhutan and Nepal both passed India."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, the year of the Indian Ocean tsunami, Sri Lanka's figure fell by more than four years. It recovered the next year."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, the Maldives reached second place, behind only Singapore, and it has stayed there since."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, the gap between the two averages had shrunk to about three years: about sixty seven in South Asia and seventy in Southeast Asia."
+        },
+        {
+          "year": 2012,
+          "text": "Bangladesh passed Indonesia in 2012 and the Philippines in 2013. In 1960, it had been about three years behind Indonesia."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, from 2019 to 2021, the South Asian average fell by almost three years, and the Southeast Asian one by almost two."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Sri Lanka passed Thailand for third place, and India passed Indonesia."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Singapore leads at about eighty three years, as it has every year since 1960. The Maldives is second, at about eighty one."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve are South Asian. The gap between the two averages has shrunk from about five and a half years to about a third of a year: about seventy two in both regions."
+        },
+        {
+          "year": null,
+          "text": "Across the three races, India gives South Asia the bigger totals, while Southeast Asia holds more of the top places: eight of twelve in economies, seven in long lives, and an even six and six in people."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia vs Southeast Asia: Economies, Population and Life Expectancy, 1960 to 2025",
+    "description": "South Asian and Southeast Asian countries in the same race: the biggest economies since 1990, the most people since 1960 and the longest lives since 1960, and when the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and life expectancy at birth (SP.DYN.LE00.IN). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 1990 because earlier Vietnam figures are not comparable, Pakistan's figures jump in 2000 and Bangladesh's in 2016 with new, larger series, and Afghanistan has GDP data only for 2000 to 2024. Population uses today's borders for all years. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia vs Southeast Asia",
+      "India vs Indonesia",
+      "South Asia economy",
+      "Southeast Asia economy",
+      "ASEAN vs South Asia",
+      "biggest economies in Asia",
+      "most populated countries",
+      "life expectancy by country",
+      "bar chart race",
+      "GDP 1990 to 2025"
+    ]
+  }
+}

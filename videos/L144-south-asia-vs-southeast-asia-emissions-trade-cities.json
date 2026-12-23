@@ -1,0 +1,390 @@
+{
+  "slug": "L144-south-asia-vs-southeast-asia-emissions-trade-cities",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-09-22T14:00:00Z",
+  "segments": [
+    {
+      "title": "South vs Southeast Asia: CO2 Emissions, 1975 to 2024",
+      "subtitle": "CO2 emissions per year, excluding land use",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1975,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Starts in 1975: earlier Malaysia data looks inconsistent",
+      "lines": [
+        {
+          "year": 1975,
+          "text": "This is South Asia against Southeast Asia in one race: their emissions, exports, harvests and cities. First, carbon dioxide. In 1975, India emitted about two hundred and fifty million tonnes, five times Indonesia."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were Southeast Asian. Together, South Asia emitted about two hundred and eighty five million tonnes, and Southeast Asia about one hundred and sixty five million."
+        },
+        {
+          "year": 1978,
+          "text": "Malaysia passed Pakistan in 1978, and Thailand passed the Philippines in 1980."
+        },
+        {
+          "year": 1986,
+          "text": "Thailand's emissions rose more than three and a half times from 1985 to 1996, to about one hundred and eighty five million tonnes."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Southeast Asia's emissions had reached about four hundred and twenty five million tonnes, about three fifths of South Asia's."
+        },
+        {
+          "year": 1991,
+          "text": "From 1991 to 1996, Malaysia and Pakistan traded fifth place five times."
+        },
+        {
+          "year": 1997,
+          "text": "Vietnam passed Singapore in 1997. In 1998, during the Asian financial crisis, Thailand's emissions fell by about a tenth."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, India passed one billion tonnes a year."
+        },
+        {
+          "year": 2002,
+          "text": "Vietnam passed the Philippines in 2002, and Bangladesh passed Singapore in 2006."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Vietnam passed Pakistan. The two traded places until 2013, when Vietnam moved ahead for good."
+        },
+        {
+          "year": 2015,
+          "text": "Laos joined the top twelve in 2015. Its emissions went from about four million tonnes in 2014 to about sixteen million in 2016."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Vietnam passed Thailand and Malaysia for third place. From 2015 to 2019, its emissions grew by about two thirds."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, India's emissions fell by about seven and a half percent. They have set a new high every year since."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Malaysia passed Thailand, and Pakistan's emissions fell by about a tenth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India emitted about three point one five billion tonnes, almost one and a half times all of Southeast Asia together. Indonesia has been second every year."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are still Southeast Asian. Since 1975, Southeast Asia's emissions have grown about thirteen times, and South Asia's about twelve."
+        }
+      ]
+    },
+    {
+      "title": "South vs Southeast Asia: Exports, 1990 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "exclude": [
+        "LAO",
+        "LKA"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No data for Myanmar; Laos and Sri Lanka left out (gaps)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, exports of goods and services. In 1990, Singapore led at about sixty four billion dollars, almost three times India's."
+        },
+        {
+          "year": null,
+          "text": "Seven of the twelve countries on the chart were Southeast Asian. Together, they sold about five and a half times as much as the South Asian ones."
+        },
+        {
+          "year": 1995,
+          "text": "By 1995, Singapore's exports had reached about one hundred and sixty billion dollars, almost three times all the South Asian countries together."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, during the Asian financial crisis, the Southeast Asian countries' exports fell by about an eighth in dollars."
+        },
+        {
+          "year": 1999,
+          "text": "India passed Indonesia in 1999. Indonesia moved back ahead in 2000, and India passed it for good in 2002."
+        },
+        {
+          "year": 2004,
+          "text": "India passed Thailand in 2004 and Malaysia in 2006, for second place behind Singapore."
+        },
+        {
+          "year": 2008,
+          "text": "Vietnam passed the Philippines in 2008. In 1990, it had sold only about two point three billion dollars abroad."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, the Southeast Asian countries' exports fell by about fifteen percent in dollars, and the South Asian ones by about a twentieth."
+        },
+        {
+          "year": 2010,
+          "text": "Thailand passed Malaysia in 2010."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Bangladesh passed Pakistan. In 2001, Pakistan had sold about two fifths more than Bangladesh."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam passed Indonesia in 2016, Malaysia in 2017 and Thailand in 2020, for third place."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, as trade recovered from the pandemic, exports grew by about a third in South Asia and by almost a quarter in Southeast Asia."
+        },
+        {
+          "year": 2022,
+          "text": "Indonesia passed Malaysia in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Singapore sold about one trillion dollars of goods and services abroad, and India about eight hundred and thirty billion."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are Southeast Asian, and together they sell almost three times as much as the South Asian countries. In 1990, it was five and a half times."
+        },
+        {
+          "year": null,
+          "text": "Vietnam's exports grew about one hundred and eighty five times since 1990, the fastest growth here."
+        }
+      ]
+    },
+    {
+      "title": "South vs Southeast Asia: Grain Harvests, 1961 to 2024",
+      "subtitle": "Cereal production, tonnes per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. Rice, wheat, maize and other cereals. No data for Singapore",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Next, grain: rice, wheat, maize and other cereals. In 1961, India harvested about eighty seven million tonnes, about six times Bangladesh, in second place."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were Southeast Asian. Together, South Asia harvested about one hundred and seventeen million tonnes, and Southeast Asia about fifty one million."
+        },
+        {
+          "year": 1962,
+          "text": "Bangladesh and Indonesia passed each other seven times from 1962 to 1968."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965, a drought cut India's harvest by about a seventh."
+        },
+        {
+          "year": 1967,
+          "text": "Then new high-yield seeds spread. From 1966 to 1970, India's harvest grew by about two fifths, and in 1968 Pakistan's jumped by about a third, passing Vietnam."
+        },
+        {
+          "year": 1973,
+          "text": "Sri Lanka joined the top twelve in 1973. That made six South Asian countries in the top twelve, as there are again today."
+        },
+        {
+          "year": 1978,
+          "text": "Thailand and Bangladesh passed each other eight times from 1978 to 1999."
+        },
+        {
+          "year": 1988,
+          "text": "Vietnam's harvest almost doubled from 1987 to 1997. It passed Pakistan, Thailand and, in 1997, Bangladesh."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Bangladesh's harvest jumped by more than a quarter, and it passed Vietnam and Thailand for third place."
+        },
+        {
+          "year": 2012,
+          "text": "Southeast Asia's harvest peaked in 2012, at about two hundred and forty five million tonnes. It has slipped a little since, while South Asia's has grown by about a third."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Pakistan passed Vietnam for fourth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India harvested about three hundred and ninety million tonnes, about two thirds more than all of Southeast Asia together."
+        },
+        {
+          "year": null,
+          "text": "Indonesia is second, and Bangladesh, with far less land, is only about two million tonnes behind it."
+        }
+      ]
+    },
+    {
+      "title": "South vs Southeast Asia: Urban Population, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "BGD",
+        "BRN",
+        "BTN",
+        "IDN",
+        "IND",
+        "KHM",
+        "LAO",
+        "LKA",
+        "MDV",
+        "MMR",
+        "MYS",
+        "NPL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TLS",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL). Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, people living in cities and towns. In 1960, India had about seventy eight million, six times Indonesia."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were Southeast Asian. Together, South Asia's cities and towns held about ninety four million people, and Southeast Asia's about thirty eight million."
+        },
+        {
+          "year": 1968,
+          "text": "Bangladesh passed Thailand in 1968, Myanmar in 1975 and Vietnam in 1978."
+        },
+        {
+          "year": 1973,
+          "text": "Cambodia's urban population fell from about two point two million in 1973 to about three hundred thousand in 1975, when its cities were emptied by force."
+        },
+        {
+          "year": 1983,
+          "text": "Nepal passed Singapore in 1983 and Sri Lanka in 1986."
+        },
+        {
+          "year": 1990,
+          "text": "Thailand passed Myanmar in 1990, and Vietnam in 1998."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Bangladesh passed the Philippines for fourth place."
+        },
+        {
+          "year": 2003,
+          "text": "Afghanistan passed Singapore in 2003."
+        },
+        {
+          "year": 2009,
+          "text": "The Philippines passed Bangladesh again in 2009. From 2005 to 2015, its urban population grew by about half."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India's cities and towns hold about five hundred and twenty million people, more than all of Southeast Asia's together, at about three hundred and eighty million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Southeast Asia's urban population has grown about ten times, and South Asia's about seven and a half."
+        },
+        {
+          "year": null,
+          "text": "Across the three races, India alone outweighs all of Southeast Asia in emissions, grain and city dwellers, while the Southeast Asian countries sell almost three times as much abroad."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia vs Southeast Asia: CO2 Emissions, Exports, Grain and Cities, 1960 to 2025",
+    "description": "South Asian and Southeast Asian countries in the same race: the biggest carbon dioxide emitters since 1975, the biggest exporters since 1990, the biggest grain harvests since 1961 and the biggest urban populations since 1960, and how the two regions compare.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD), cereal production (AG.PRD.CREL.MT, from FAO; no data for Singapore) and urban population (SP.URB.TOTL). South Asia here means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Emissions start in 1975 because Malaysia's earlier figures look inconsistent. Exports are not adjusted for inflation; there is no export data for Myanmar, Laos (data ends in 2016) and Sri Lanka (no data for 2010 to 2014) are left out, and Cambodia, the Maldives, Timor-Leste and Afghanistan appear when their data begins. Each country uses its own definition of urban.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia vs Southeast Asia",
+      "CO2 emissions by country",
+      "India CO2 emissions",
+      "biggest exporters in Asia",
+      "Vietnam exports",
+      "Singapore exports",
+      "urban population",
+      "rice production by country",
+      "ASEAN vs South Asia",
+      "bar chart race",
+      "emissions 1975 to 2024"
+    ]
+  }
+}

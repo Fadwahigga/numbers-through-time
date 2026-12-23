@@ -1,0 +1,588 @@
+{
+  "slug": "L145-africa-vs-middle-east",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-09-29T14:00:00Z",
+  "segments": [
+    {
+      "title": "Africa vs Middle East: Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Nigeria revised up from 2019",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Africa against the Middle East in one race: their economies, their people, their science and how long they live. First, the economies. In 2000, Turkey led at about two hundred and seventy five billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia was second, and South Africa third, the biggest African economy. Six of the top twelve were African and six Middle Eastern, with Egypt counted here as African."
+        },
+        {
+          "year": null,
+          "text": "Together, the African economies came to about six hundred and eighty billion dollars, and the fourteen Middle Eastern ones to about one trillion."
+        },
+        {
+          "year": 2002,
+          "text": "Nigeria passed Egypt in 2002, Israel in 2005 and the UAE in 2006."
+        },
+        {
+          "year": 2004,
+          "text": "Algeria passed Egypt in 2004, and Egypt passed it back in 2009."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Nigeria passed South Africa for fourth place. That year, only four of the top twelve were African."
+        },
+        {
+          "year": 2011,
+          "text": "By 2011, the Middle Eastern economies together came to about three and a half trillion dollars, about one and a half times the African ones."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Nigeria passed Iran for third place, the highest any African economy reaches in this race."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Nigeria's economy shrank by about a third in dollars by 2017, and Saudi Arabia's by about an eighth in two years."
+        },
+        {
+          "year": 2017,
+          "text": "Egypt floated its currency in late 2016. In 2017, its economy fell by about a quarter in dollars."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, as the Turkish lira fell, Saudi Arabia passed Turkey for first place."
+        },
+        {
+          "year": 2019,
+          "text": "Nigeria's figure jumps in 2019, the year its revised official statistics begin, and it passed the UAE."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Egypt and Israel passed the UAE and South Africa. The African economies reached about eighty five percent of the Middle Eastern ones, the closest in this race."
+        },
+        {
+          "year": 2023,
+          "text": "Then the naira lost much of its value. In dollars, Nigeria's economy fell by about a quarter in 2023 and almost halved in 2024, and five countries passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Turkey took first place back, at about one point four trillion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Turkey's economy is about one point six trillion dollars, and Saudi Arabia's about one point three. Israel and the UAE each have bigger economies than any African country."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve are Middle Eastern. Together, they add up to about five point four trillion dollars, about two thirds more than the African economies, at about three point two trillion."
+        }
+      ]
+    },
+    {
+      "title": "Africa vs Middle East: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "QAT",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Qatar's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Nigeria had about forty five million, more than any other country here. Turkey was second, at about twenty eight million."
+        },
+        {
+          "year": null,
+          "text": "Ten of the top twelve were African. Only Turkey and Iran made it from the Middle East."
+        },
+        {
+          "year": null,
+          "text": "All the African countries together had about two hundred and eighty million people, almost four times the Middle East's seventy five million."
+        },
+        {
+          "year": 1972,
+          "text": "Tanzania passed Algeria in 1972 and Morocco in 1983."
+        },
+        {
+          "year": 1980,
+          "text": "Iran's population grew by almost half in the 1980s, from about forty million to about fifty eight million."
+        },
+        {
+          "year": 1985,
+          "text": "Egypt passed Turkey for second place in 1985, and Iran passed Turkey in 1987."
+        },
+        {
+          "year": 1996,
+          "text": "DR Congo passed South Africa in 1996."
+        },
+        {
+          "year": 1999,
+          "text": "Ethiopia passed Turkey in 1999, Iran in 2000 and Egypt in 2009, for second place."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, DR Congo passed Turkey, and Iraq joined the top twelve, the third Middle Eastern country there. It dropped out again in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "That year, DR Congo passed Iran too."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Tanzania passed South Africa, and Uganda passed Algeria."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria has about two hundred and thirty eight million people, more than Iran and Turkey together."
+        },
+        {
+          "year": null,
+          "text": "The African countries have about one point five five billion people, about four times the Middle East's three hundred and eighty million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Africa's population here has grown about five and a half times, and the Middle East's about five times."
+        }
+      ]
+    },
+    {
+      "title": "Africa vs Middle East: Science Papers, 1996 to 2023",
+      "subtitle": "Scientific and technical journal articles",
+      "indicator": "IP.JRN.ARTC.SC",
+      "unit": "count",
+      "first_year": 1996,
+      "last_year": 2023,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (IP.JRN.ARTC.SC). Papers with authors from several countries are shared between them",
+      "lines": [
+        {
+          "year": 1996,
+          "text": "Next, science: articles in scientific and technical journals. In 1996, Israel led with almost eight and a half thousand, ahead of Turkey and South Africa."
+        },
+        {
+          "year": null,
+          "text": "Six of the top twelve were African and six Middle Eastern. The Middle Eastern countries published about seventeen and a half thousand articles, and the African ones about ten and a half thousand."
+        },
+        {
+          "year": 2002,
+          "text": "Turkey passed Israel in 2002. From 1996 to 2004, its output more than tripled."
+        },
+        {
+          "year": 2003,
+          "text": "Iran grew even faster. It passed Egypt in 2003, South Africa in 2004 and Israel in 2007."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Iran passed Turkey for first place, at about thirty thousand articles. In 1996, it had published about six hundred and fifty."
+        },
+        {
+          "year": null,
+          "text": "That year, the Middle East published about two and a half times as many articles as Africa, the widest gap in this race."
+        },
+        {
+          "year": 2016,
+          "text": "From 2016, Africa caught up a little. South Africa passed Israel in 2017, and Egypt did in 2018."
+        },
+        {
+          "year": 2018,
+          "text": "Iraq joined the top twelve in 2018. By 2023, it had passed Nigeria, South Africa and Israel."
+        },
+        {
+          "year": 2020,
+          "text": "Saudi Arabia passed South Africa and Israel in 2020, and Egypt in 2022, for third place."
+        },
+        {
+          "year": 2021,
+          "text": "Ethiopia joined in 2021. In 1996, it had published fewer than two hundred articles."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Iran published about fifty five thousand articles and Turkey about fifty thousand. Together, they published more than all the African countries combined."
+        },
+        {
+          "year": null,
+          "text": "Six of the top twelve are African. The Middle East published about one hundred and eighty thousand articles, almost twice Africa's ninety four thousand."
+        }
+      ]
+    },
+    {
+      "title": "Africa vs Middle East: Life Expectancy, 1966 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1966,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). All countries, including small ones. Starts in 1966: Israel has gaps before",
+      "lines": [
+        {
+          "year": 1966,
+          "text": "Last, how long people live. In 1966, Israel led at about seventy two years, ahead of Lebanon and Kuwait, both near sixty five."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were Middle Eastern. Mauritius, Seychelles and Zimbabwe were the only African countries."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Middle East averaged about fifty two years, and Africa about forty four."
+        },
+        {
+          "year": 1974,
+          "text": "Civil war began in Lebanon in 1975. Its figure fell to about thirty six years in 1976, and it stayed out of the top twelve until 1991."
+        },
+        {
+          "year": 1976,
+          "text": "Tunisia joined the top twelve in 1976. In 1966, its figure had been about forty nine years."
+        },
+        {
+          "year": 1988,
+          "text": "Kuwait led in 1988, for one year. In 1989, Israel took first place back."
+        },
+        {
+          "year": 1990,
+          "text": "In the 1990s, as AIDS spread in southern Africa, the African average rose by less than two years from 1990 to 2000. The Middle Eastern one rose by almost five."
+        },
+        {
+          "year": 2000,
+          "text": "Around 2000, the gap between the two averages was at its widest, almost sixteen years."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003, only one or two African countries were in the top twelve, most often Tunisia or Algeria."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, the UAE passed Israel for first place. Its figure had risen by more than nine years from 1995 to 2005."
+        },
+        {
+          "year": 2013,
+          "text": "Israel and the UAE traded first place until 2016, and Qatar led in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, from 2019 to 2021, the Middle Eastern average fell by almost two years, and the African one by more than half a year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, by the World Bank's figures, Kuwait leads at about eighty four and a half years, ahead of Israel and the UAE, both about eighty three."
+        },
+        {
+          "year": null,
+          "text": "Tunisia, twelfth, is the only African country in the top twelve. The Middle Eastern average is about seventy six and a half years, the African one about sixty four and a half."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Africa has about four times the people, while the Middle East has about two thirds more economic output, almost twice the science papers and eleven of the twelve longest lives."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Africa vs Middle East: Economies, Population, Science and Life Expectancy, 1960 to 2025",
+    "description": "African and Middle Eastern countries in the same race: the biggest economies since 2000, the most people since 1960, the most science papers since 1996 and the longest lives since 1966, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), scientific and technical journal articles (IP.JRN.ARTC.SC; papers with authors from several countries are shared between them) and life expectancy at birth (SP.DYN.LE00.IN). Africa here means all 53 African countries in the data, north and south of the Sahara, including Egypt. The Middle East means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. GDP is not adjusted for inflation, so currency changes move the bars; it starts in 2000 because earlier figures for several countries swing with official exchange rates, Nigeria's figures were revised up from 2019, and there is no recent GDP data for Syria, Yemen, Eritrea and South Sudan. Population uses today's borders; Qatar's 2025 figure is left out. Life expectancy starts in 1966 because Israel's earlier series has gaps. Regional averages of life expectancy are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa vs Middle East",
+      "Africa vs Middle East economy",
+      "Nigeria vs Saudi Arabia",
+      "Turkey economy",
+      "biggest economies in Africa",
+      "Middle East economies",
+      "Africa population growth",
+      "Iran science papers",
+      "life expectancy by country",
+      "bar chart race",
+      "GDP 2000 to 2025"
+    ]
+  }
+}

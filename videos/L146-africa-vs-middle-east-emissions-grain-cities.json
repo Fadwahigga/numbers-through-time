@@ -1,0 +1,618 @@
+{
+  "slug": "L146-africa-vs-middle-east-emissions-grain-cities",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-10-06T14:00:00Z",
+  "segments": [
+    {
+      "title": "Africa vs Middle East: CO2 Emissions, 1970 to 2024",
+      "subtitle": "CO2 emissions per year, excluding land use",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "OMN",
+          1970
+        ],
+        [
+          "OMN",
+          1971
+        ],
+        [
+          "OMN",
+          1972
+        ],
+        [
+          "OMN",
+          1973
+        ],
+        [
+          "OMN",
+          1974
+        ],
+        [
+          "OMN",
+          1975
+        ],
+        [
+          "OMN",
+          1976
+        ],
+        [
+          "OMN",
+          1977
+        ],
+        [
+          "OMN",
+          1978
+        ],
+        [
+          "OMN",
+          1979
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Oman from 1980: its 1970s figures look inconsistent",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Africa against the Middle East in one race: their emissions, harvests, phones and cities. First, carbon dioxide. In 1970, South Africa led at about one hundred and eighty five million tonnes, more than twice Iran."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were African and seven Middle Eastern, with Egypt counted here as African."
+        },
+        {
+          "year": null,
+          "text": "Together, the African countries emitted about three hundred and seventy million tonnes, a little more than the Middle East's three hundred and ten million."
+        },
+        {
+          "year": 1971,
+          "text": "Emissions grew fast in the oil producers. From 1970 to 1973, Saudi Arabia's and Nigeria's both more than doubled, and Nigeria passed Turkey in 1973."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, the Middle East's emissions passed Africa's, and they have stayed ahead every year since."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, the year of the Iranian revolution, Saudi Arabia passed Iran for second place. Iran took it back in 1984."
+        },
+        {
+          "year": 1980,
+          "text": "War between Iran and Iraq began in 1980. From 1979 to 1981, Iraq's emissions fell by almost two fifths."
+        },
+        {
+          "year": 1986,
+          "text": "Egypt and Algeria passed Nigeria in 1986."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, during the Gulf War, Iraq's emissions fell by more than a fifth. They recovered the next year."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Iran passed South Africa for first place, and it has led every year since."
+        },
+        {
+          "year": 2005,
+          "text": "From 2005 on, only four of the top twelve were African: South Africa, Egypt, Algeria and Nigeria."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Saudi Arabia passed South Africa for second place, and Qatar passed Israel."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Turkey passed South Africa too. South Africa's emissions peaked in 2008, and they are now about a tenth lower."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Qatar, with about three million people, passed Nigeria, with more than two hundred million."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Iran emitted about eight hundred and thirty million tonnes, more than ten times its 1970 figure."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are Middle Eastern. Together, the Middle East emits about two point nine billion tonnes, almost twice Africa's one point five billion."
+        }
+      ]
+    },
+    {
+      "title": "Africa vs Middle East: Grain Harvests, 1961 to 2024",
+      "subtitle": "Cereal production, tonnes per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. Rice, wheat, maize and other cereals",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Next, grain: rice, wheat, maize and other cereals. In 1961, Turkey harvested about thirteen million tonnes, more than any other country here. Nigeria was second, at about eight million."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were African. Together, the African countries harvested about forty six million tonnes, more than twice the Middle East's twenty two million."
+        },
+        {
+          "year": 1967,
+          "text": "South Africa's harvest swings from year to year. It almost doubled in 1967."
+        },
+        {
+          "year": 1983,
+          "text": "It fell by almost half in the drought of 1983, and by more than half in 1992."
+        },
+        {
+          "year": 1987,
+          "text": "Saudi Arabia's harvest grew fast in the 1980s. It joined the top twelve in 1987, and by 1993 it was about five million tonnes, more than fifteen times its 1981 level."
+        },
+        {
+          "year": 1989,
+          "text": "Nigeria's harvest doubled from 1983 to 1989, and in 1991 it was second, behind Turkey."
+        },
+        {
+          "year": 1995,
+          "text": "Saudi Arabia's harvest fell by almost half in 1995. Egypt's almost doubled from 1987 to 1997."
+        },
+        {
+          "year": 2006,
+          "text": "Ethiopia's harvest rose almost five times from 1995 to 2020. It passed South Africa in 2006 and Iran in 2008."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Iran's harvest halved in a drought, and Nigeria took first place from Turkey, for one year."
+        },
+        {
+          "year": 2013,
+          "text": "Ethiopia passed Nigeria in 2013, and again in 2017 after Nigeria moved back ahead."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Ethiopia passed Turkey for first place. Turkey took it back in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Turkey harvested about thirty nine million tonnes, and Ethiopia about thirty two million."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve are African. Together, the African countries harvested about two hundred and twenty three million tonnes, almost three times the Middle East's seventy seven million."
+        },
+        {
+          "year": null,
+          "text": "Since 1961, Africa's harvest has grown almost five times, and the Middle East's about three and a half times."
+        }
+      ]
+    },
+    {
+      "title": "Africa vs Middle East: Mobile Phones, 1995 to 2017",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1995,
+      "last_year": 2017,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2017: no 2018 figure for Ethiopia",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Next, mobile phones. In 1995, South Africa led with about five hundred and thirty five thousand subscriptions, just ahead of Israel and Turkey."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were Middle Eastern. Together, the Middle East had about one point four million subscriptions, about twice Africa's six hundred and fifty thousand."
+        },
+        {
+          "year": 1996,
+          "text": "Israel led in 1996 and South Africa in 1997. From 1998, Turkey led for eleven years."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Morocco's subscriptions grew about six times, and it passed Saudi Arabia, Egypt and Iran."
+        },
+        {
+          "year": 2002,
+          "text": "Nigeria joined the top twelve in 2002. It had about two hundred and seventy thousand subscriptions in 2001, and almost nineteen million in 2005, when it passed Saudi Arabia and Morocco."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003, more of the top twelve were African than Middle Eastern, and in 2004 Africa's subscriptions passed the Middle East's."
+        },
+        {
+          "year": 2008,
+          "text": "Nigeria passed South Africa in 2008, and Turkey in 2009 for first place."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Egypt passed Turkey for second place."
+        },
+        {
+          "year": 2012,
+          "text": "South Africa passed Turkey in 2012. Turkey's subscriptions grew by less than a fifth from 2008 to 2017, while Africa's more than doubled."
+        },
+        {
+          "year": 2015,
+          "text": "From 2010 to 2015, Ethiopia's subscriptions grew about six times, and it passed Tanzania, DR Congo and Kenya."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Nigeria had about one hundred and forty five million subscriptions, and Egypt about one hundred and three million."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve are African, and Africa has almost three times as many subscriptions as the Middle East. In 1995, it had about half as many."
+        }
+      ]
+    },
+    {
+      "title": "Africa vs Middle East: Urban Population, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "ARE",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHR",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KEN",
+        "KWT",
+        "LBN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "OMN",
+        "QAT",
+        "RWA",
+        "SAU",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "SYR",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TUR",
+        "TZA",
+        "UGA",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "QAT",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL). Each country's own definition of urban; Turkey's changed around 2012. Qatar 2025 left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, people living in cities and towns. In 1960, Egypt led with about ten million, ahead of South Africa at almost eight million."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were African and five Middle Eastern. Africa's cities and towns held about fifty two million people, and the Middle East's about twenty three million."
+        },
+        {
+          "year": 1962,
+          "text": "Nigeria passed Turkey in 1962 and South Africa in 1968."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Nigeria passed Egypt and Iran for first place. Iran led from 1982 to 1985, and Nigeria has led every year since 1986."
+        },
+        {
+          "year": 1984,
+          "text": "Turkey passed Egypt in 1984."
+        },
+        {
+          "year": 1994,
+          "text": "DR Congo passed Morocco in 1994 and Iraq in 1995. From 1995, eight of the top twelve were African."
+        },
+        {
+          "year": 2003,
+          "text": "DR Congo passed Algeria in 2003, and Saudi Arabia passed Morocco in 2006."
+        },
+        {
+          "year": 2013,
+          "text": "Turkey's figure jumps from 2012 to 2015, after a change in how it counts urban areas, and in 2013 it passed Iran for second place."
+        },
+        {
+          "year": 2017,
+          "text": "DR Congo passed South Africa in 2017, and Ethiopia passed Saudi Arabia in 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria's cities and towns hold about one hundred and fifty million people, about twice Turkey's. DR Congo has just passed Egypt."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are African. Africa's urban population is about seven hundred and twenty million, about two and a half times the Middle East's two hundred and ninety million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Africa's urban population has grown almost fourteen times, and the Middle East's about twelve and a half."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Africa harvests about three times as much grain, had almost three times the phone subscriptions and has more city dwellers, while the Middle East emits almost twice as much carbon dioxide."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Africa vs Middle East: CO2 Emissions, Grain, Mobile Phones and Cities, 1960 to 2025",
+    "description": "African and Middle Eastern countries in the same race: the biggest carbon dioxide emitters since 1970, the biggest grain harvests since 1961, the most mobile phone subscriptions from 1995 to 2017 and the biggest urban populations since 1960, and how the two regions compare.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), cereal production (AG.PRD.CREL.MT, from FAO), mobile phone subscriptions (IT.CEL.SETS) and urban population (SP.URB.TOTL). Africa here means all 53 African countries in the data, north and south of the Sahara, including Egypt. The Middle East means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Oman's emissions start in 1980 because its 1970s figures look inconsistent. There is no grain data for Bahrain, Equatorial Guinea and Seychelles. Mobile subscriptions count SIM cards, not people, and end in 2017 because there is no 2018 figure for Ethiopia. Each country uses its own definition of urban, and Turkey's changed around 2012; Qatar's 2025 urban figure is left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa vs Middle East",
+      "CO2 emissions by country",
+      "Iran CO2 emissions",
+      "South Africa emissions",
+      "grain production by country",
+      "Ethiopia agriculture",
+      "mobile phone subscriptions",
+      "urban population",
+      "Nigeria cities",
+      "bar chart race",
+      "emissions 1970 to 2024"
+    ]
+  }
+}
