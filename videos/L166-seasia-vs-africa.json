@@ -1,0 +1,577 @@
+{
+  "slug": "L166-seasia-vs-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-26T14:00:00Z",
+  "segments": [
+    {
+      "title": "Southeast Asia vs Africa: Purchasing Power, 1990 to 2025",
+      "subtitle": "GDP at purchasing power (international dollars)",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BRN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IDN",
+        "KEN",
+        "KHM",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "PHL",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TLS",
+        "TUN",
+        "TZA",
+        "UGA",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Zimbabwe's 2017 figure left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Southeast Asia against Africa in one race: their economies, their people, their older people and their emissions. First, economies, adjusted for what money buys in each country."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Indonesia led at about five hundred and sixty billion international dollars, about twice Nigeria, the biggest African economy."
+        },
+        {
+          "year": null,
+          "text": "Six of the top twelve were Southeast Asian and six African. Africa's economies together came to about one point six trillion, and Southeast Asia's eleven to about one point three."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Thailand passed Nigeria for second place. A year later, Southeast Asia's economies together moved ahead of Africa's."
+        },
+        {
+          "year": 1998,
+          "text": "Then came the Asian financial crisis. In 1998, Indonesia's figure fell by about an eighth, and Africa's economies together moved back in front."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Nigeria passed Thailand and took second place back."
+        },
+        {
+          "year": 2009,
+          "text": "From 1998 to 2010, Africa stayed ahead, but never by more than about three and a half percent. The two regions were almost level."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Southeast Asia moved ahead for good. That year, during its civil war, Libya's figure halved, and Angola, an oil exporter, took its place in the top twelve."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Myanmar joined the top twelve, and for the first time, seven of the twelve were Southeast Asian."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Vietnam passed Malaysia, the Philippines and South Africa in one year, for fifth place."
+        },
+        {
+          "year": 2019,
+          "text": "Egypt passed Thailand in 2019 and Nigeria in 2020, for second place. It has held second ever since."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Myanmar's figure fell by about a tenth and it left the top twelve. The split has been six and six again since."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia leads at about five trillion international dollars, about nine times its 1990 figure and more than twice Egypt's. It has led every year."
+        },
+        {
+          "year": null,
+          "text": "Ethiopia's figure grew about twenty five times since 1990, and Vietnam's about twenty three, more than any other country in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia's eleven economies now add up to about thirteen point three trillion, and the fifty one African economies with data to about eleven point eight trillion."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Africa: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BRN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IDN",
+        "KEN",
+        "KHM",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "PHL",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TLS",
+        "TUN",
+        "TZA",
+        "UGA",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Indonesia had about eighty eight million, almost twice as many as Nigeria, Africa's most populous country, at about forty five million."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were Southeast Asian and seven African, a split that has not changed in a single year since."
+        },
+        {
+          "year": null,
+          "text": "Africa's fifty three countries together had about two hundred and eighty million people, about a third more than Southeast Asia's eleven, at about two hundred and fifteen million."
+        },
+        {
+          "year": 1965,
+          "text": "Ethiopia passed Myanmar in 1965, and in 1972 Tanzania joined the top twelve, pushing out Algeria."
+        },
+        {
+          "year": 1985,
+          "text": "Egypt passed Thailand in 1985. South Africa passed Myanmar in 1989, and DR Congo did in 1994."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Ethiopia passed Thailand. A year later, the Philippines passed Vietnam for third place."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Africa had more than one and a half times as many people as Southeast Asia."
+        },
+        {
+          "year": 2008,
+          "text": "Ethiopia passed Vietnam in 2008 and Egypt in 2009. In 2017, it passed the Philippines for third place."
+        },
+        {
+          "year": 2011,
+          "text": "DR Congo passed Thailand in 2011, and Vietnam in 2021."
+        },
+        {
+          "year": 2019,
+          "text": "Thailand has stayed at about seventy two million people since 2019. Tanzania passed South Africa in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Kenya passed Myanmar in 2022, and in 2024, Egypt passed the Philippines."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about two hundred and eighty six million people. Nigeria, with about two hundred and thirty eight million, now has about five sixths as many. In 1960, it had about half."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Southeast Asia has grown about three and a quarter times, to about seven hundred million. Africa has grown about five and a half times, to about one and a half billion."
+        },
+        {
+          "year": null,
+          "text": "Africa now has about two and a fifth times as many people as Southeast Asia, but, as the first race showed, a smaller total economy."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Africa: Aged 65 and Over, 1990 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BRN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IDN",
+        "KEN",
+        "KHM",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "PHL",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TLS",
+        "TUN",
+        "TZA",
+        "UGA",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 250000,
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Countries with more than 250,000 people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Now, the oldest populations: the share of people aged sixty five and over, in countries with more than a quarter of a million people. In 1990, Gabon led at almost six percent, just ahead of Singapore."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were African and four Southeast Asian, all between about four and six percent."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about four percent of Southeast Asians were sixty five or older, and about three percent of Africans."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Singapore passed Gabon for first place, as Gabon's share kept falling, and Thailand joined the top twelve."
+        },
+        {
+          "year": 1995,
+          "text": "Mauritius led from 1995 to 1998. Then Singapore took first place back, and in 2001, Thailand passed it."
+        },
+        {
+          "year": 2001,
+          "text": "Thailand has led every year since 2001."
+        },
+        {
+          "year": 2008,
+          "text": "Malaysia joined the top twelve in 2008, making the split six and six. Timor-Leste joined in 2013, giving Southeast Asia seven places, until it slipped back out in 2018."
+        },
+        {
+          "year": 2015,
+          "text": "Thailand's share passed ten percent in 2015. In the ten years since, it has risen by more than half again."
+        },
+        {
+          "year": 2022,
+          "text": "Brunei joined the top twelve in 2022, and since then, seven of the twelve have been Southeast Asian."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Thailand leads at about sixteen percent. Seven of the top twelve are Southeast Asian and five African. In 1990, it was four and eight."
+        },
+        {
+          "year": null,
+          "text": "Mauritius, an island of about one point two million people, is third, at about fourteen percent, almost level with Singapore."
+        },
+        {
+          "year": null,
+          "text": "The other African countries in the top twelve are Tunisia, Morocco, Cabo Verde and South Africa."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Southeast Asia's share has about doubled since 1990, to about eight and a half percent. Africa's has stayed under four percent in every year."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Africa: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BRN",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "IDN",
+        "KEN",
+        "KHM",
+        "LAO",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MMR",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NAM",
+        "NER",
+        "NGA",
+        "PHL",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "THA",
+        "TLS",
+        "TUN",
+        "TZA",
+        "UGA",
+        "VNM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 250000,
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Over 250,000 people. From 1990 (Brunei passes 250,000)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, not counting land use, in countries with more than a quarter of a million people. In 1990, Brunei led at about seventeen tonnes, ahead of Singapore at about ten."
+        },
+        {
+          "year": null,
+          "text": "South Africa, third at under eight tonnes, was Africa's highest. Eight of the top twelve were African and four Southeast Asian."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Africans emitted about one point one tonnes each, and Southeast Asians just under one."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Southeast Asia's average passed Africa's, and it has stayed ahead every year since."
+        },
+        {
+          "year": 1994,
+          "text": "Equatorial Guinea's figure jumped about fifteen fold in 1994, putting it in the top twelve. By 2004, it had reached about seven tonnes and briefly passed Malaysia."
+        },
+        {
+          "year": 1997,
+          "text": "Malaysia passed five tonnes per person in 1997."
+        },
+        {
+          "year": 2006,
+          "text": "Brunei's figure peaked in 2006, at about twenty four tonnes."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, during Libya's civil war, Libya's figure fell by almost a third, and Singapore, South Africa and Malaysia passed it."
+        },
+        {
+          "year": 2014,
+          "text": "Libya was second again in 2012 and 2013. Since 2014, Singapore has been second, behind Brunei."
+        },
+        {
+          "year": 2015,
+          "text": "Laos's figure more than quadrupled from 2014 to 2017, and it joined the top twelve."
+        },
+        {
+          "year": 2018,
+          "text": "Vietnam joined in 2018, and the split reached six and six."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Malaysia passed South Africa, whose figure had fallen from about nine and a half tonnes in 2008 to about seven and a half."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Indonesia joined the top twelve, making seven of the twelve Southeast Asian."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brunei leads at about twenty tonnes, as it has in every year of this race. Vietnam, sixth, now emits more than thirteen times as much per person as in 1990."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Southeast Asians now emit about three tonnes each, three times as much as Africans, who are still at about one."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Southeast Asia's eleven countries now hold half or more of the top places in economies, older people and emissions. Africa's fifty three hold seven of twelve in people, and their lead keeps growing."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Southeast Asia vs Africa: Economies, Population, Ageing and CO2, 1960 to 2025",
+    "description": "Southeast Asian and African countries in the same race: the biggest economies at purchasing power since 1990, the most people since 1960, the oldest populations since 1990 and the most CO2 per person since 1990, and when the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), population aged 65 and over as a share of the total (SP.POP.65UP.TO.ZS) and CO2 emissions per person excluding land use (EN.GHG.CO2.PC.CE.AR5). Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, and Zimbabwe's 2017 figure is left out; regional GDP totals count the countries with data each year (51 African countries in 2025). The ageing and CO2 chapters show countries with more than 250,000 people, and regional averages there are weighted by population. CO2 starts in 1990, the first year Brunei had more than 250,000 people; Equatorial Guinea's figure jumps about fifteen fold in 1994. Population uses today's borders for all years.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Southeast Asia vs Africa",
+      "Indonesia vs Nigeria",
+      "ASEAN vs Africa",
+      "GDP PPP by country",
+      "Africa population growth",
+      "ageing population",
+      "CO2 emissions per person",
+      "Thailand ageing",
+      "bar chart race",
+      "Southeast Asia economy"
+    ]
+  }
+}

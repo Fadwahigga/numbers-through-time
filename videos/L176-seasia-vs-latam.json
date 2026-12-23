@@ -1,0 +1,517 @@
+{
+  "slug": "L176-seasia-vs-latam",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-30T14:00:00Z",
+  "segments": [
+    {
+      "title": "Southeast Asia vs Latin America: Purchasing Power, 1990 to 2025",
+      "subtitle": "GDP at purchasing power (international dollars)",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BRN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IDN",
+        "JAM",
+        "KHM",
+        "KNA",
+        "LAO",
+        "LCA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MYS",
+        "NIC",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TLS",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Venezuela (no data after 2011) left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Southeast Asia against Latin America in one race: their economies, their people, their children and their emissions. First, economies, adjusted for what money buys."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Brazil led at about one trillion international dollars. Mexico was second, and Indonesia, the biggest Southeast Asian economy, third, at about five hundred and sixty billion."
+        },
+        {
+          "year": null,
+          "text": "Six of the top twelve were Southeast Asian and six Latin American, a split that has held every year since. But Latin America's economies together were about twice as big as Southeast Asia's."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Indonesia passed Mexico for second place."
+        },
+        {
+          "year": 1998,
+          "text": "The Asian financial crisis hit in 1997. In 1998, Indonesia's figure dropped by about an eighth, Mexico took second place back, and Argentina passed Thailand."
+        },
+        {
+          "year": 2000,
+          "text": "Thailand moved ahead of Argentina again in 1999, and in 2000, the Philippines passed Colombia."
+        },
+        {
+          "year": 2005,
+          "text": "Indonesia and Mexico swapped second place three times from 2005 to 2007. Since 2007, Indonesia has stayed ahead."
+        },
+        {
+          "year": 2012,
+          "text": "Vietnam passed Colombia in 2012, and in 2017 it passed Malaysia and the Philippines in one year."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Vietnam passed Argentina for fifth place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia passed Brazil by about one percent, to lead this race for the first time, at about five trillion international dollars."
+        },
+        {
+          "year": null,
+          "text": "Argentina, Malaysia and the Philippines are almost level, all at about one and a half trillion."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, Indonesia's figure has grown about nine times, and Brazil's about five times. Vietnam's grew about twenty three times, the most of the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia's eleven economies now add up to about thirteen point three trillion, almost nine tenths of Latin America's, at about fourteen point nine."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Latin America: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BRN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IDN",
+        "JAM",
+        "KHM",
+        "KNA",
+        "LAO",
+        "LCA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MYS",
+        "NIC",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TLS",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Indonesia had about eighty eight million, and Brazil about seventy two million."
+        },
+        {
+          "year": null,
+          "text": "The two regions were almost level: Southeast Asia had about two hundred and fifteen million people, and Latin America about two hundred and twenty million. Five of the top twelve were Southeast Asian and seven Latin American."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965, Malaysia pushed Chile out of the top twelve, and the split became six and six, where it has stayed."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Southeast Asia's population moved ahead of Latin America's, and Colombia passed Argentina."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the Philippines passed Vietnam for fourth place."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Indonesia had about two hundred and sixteen million people, about forty two million more than Brazil."
+        },
+        {
+          "year": 2012,
+          "text": "Malaysia passed Venezuela and Peru in 2012."
+        },
+        {
+          "year": 2016,
+          "text": "Peru passed Venezuela back in 2016. After that, many people left Venezuela, and by 2021 it had about two and a half million fewer people."
+        },
+        {
+          "year": 2019,
+          "text": "Thailand has stopped growing: it has had about seventy two million people every year since 2019."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about two hundred and eighty six million people, and Brazil about two hundred and thirteen million. Indonesia has been first in every year."
+        },
+        {
+          "year": null,
+          "text": "The Philippines, fourth, has grown about four times since 1960. It is now about fifteen million behind Mexico. In 1960, it was about nine million behind."
+        },
+        {
+          "year": null,
+          "text": "Malaysia grew the most of the top twelve, about four and a half times."
+        },
+        {
+          "year": null,
+          "text": "Southeast Asia now has about seven hundred million people, about five percent more than Latin America, at about six hundred and sixty seven million."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Latin America: Under 15, 1960 to 2025",
+      "subtitle": "Share of people under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BRN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IDN",
+        "JAM",
+        "KHM",
+        "KNA",
+        "LAO",
+        "LCA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MYS",
+        "NIC",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TLS",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "min_population": 250000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS). Countries with more than 250,000 people. Belize left out (passes 250,000 in 2002)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now, the youngest populations: the share of people under fifteen, in countries with more than a quarter of a million people. In 1960, the Dominican Republic led at almost half, with the Philippines second."
+        },
+        {
+          "year": null,
+          "text": "Eleven of the top twelve were Latin American, and the Philippines was the only Southeast Asian country."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty three percent of Latin Americans were under fifteen, and about forty two percent of Southeast Asians."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965, Southeast Asia's average passed Latin America's."
+        },
+        {
+          "year": 1969,
+          "text": "Suriname, on South America's north coast, led from 1969 to 1971, and the Philippines took first place in 1972."
+        },
+        {
+          "year": 1972,
+          "text": "Cambodia joined the top twelve in 1972, Laos in 1977 and Timor-Leste in 1987."
+        },
+        {
+          "year": 1980,
+          "text": "Nicaragua led through the 1980s, and Honduras from 1990."
+        },
+        {
+          "year": 1985,
+          "text": "In the late 1980s, Laos was fourth, behind three Central American countries: Nicaragua, Honduras and Guatemala."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Cambodia took first place, at about forty six percent. It led until 1998."
+        },
+        {
+          "year": 1998,
+          "text": "That year, Latin America's average moved back ahead, and in 1999, Guatemala took first place."
+        },
+        {
+          "year": 2006,
+          "text": "Timor-Leste took first place in 2006, at about forty two percent, and it has led ever since. A year later, Southeast Asia's average moved ahead again, and it has stayed ahead."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Timor-Leste leads at about thirty three percent, ahead of Guatemala and Haiti, both near thirty one."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are Southeast Asian: Timor-Leste, Laos, Cambodia and the Philippines. Guyana, eighth, is at about twenty nine percent, down from forty seven in 1960."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the averages are now about twenty three and a half percent in Southeast Asia and twenty two in Latin America, down from more than forty in both."
+        }
+      ],
+      "exclude": [
+        "BLZ"
+      ]
+    },
+    {
+      "title": "Southeast Asia vs Latin America: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARG",
+        "ATG",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BRN",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IDN",
+        "JAM",
+        "KHM",
+        "KNA",
+        "LAO",
+        "LCA",
+        "MAF",
+        "MEX",
+        "MMR",
+        "MYS",
+        "NIC",
+        "PAN",
+        "PER",
+        "PHL",
+        "PRI",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "THA",
+        "TLS",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "min_population": 250000,
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Excluding land use. Over 250,000 people. From 1990 (Brunei passes 250,000)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, not counting land use, in countries with more than a quarter of a million people. In 1990, Brunei led at about seventeen tonnes, ahead of Singapore and Trinidad and Tobago, both at about ten."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were Latin American, and three Southeast Asian: Brunei, Singapore and Malaysia."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Latin Americans emitted about two point two tonnes each, more than twice as much as Southeast Asians, at just under one."
+        },
+        {
+          "year": 1994,
+          "text": "Singapore's figure peaked in 1994, at about twelve tonnes per person, higher than it has been since."
+        },
+        {
+          "year": 1996,
+          "text": "Thailand joined the top twelve in 1996, and in 1997, Trinidad and Tobago passed Singapore for second place."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Trinidad and Tobago passed Brunei for first place. From 2000 to 2010, its figure more than doubled, to about thirty one tonnes per person."
+        },
+        {
+          "year": 2014,
+          "text": "Suriname climbed to sixth in 2014, and Guyana joined the top twelve in 2016. Guyana has been sixth since 2023."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Latin America's average fell by more than a tenth, and Southeast Asia's passed it for the first time. That year, Brunei took first place back, and Vietnam joined the top twelve."
+        },
+        {
+          "year": 2021,
+          "text": "Latin America moved back ahead in 2021, but since 2022, Southeast Asia's average has been the higher one."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brunei leads at about twenty tonnes, just ahead of Trinidad and Tobago. Singapore and Malaysia are third and fourth."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve are Southeast Asian: Brunei, Singapore, Malaysia, Vietnam and Thailand."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, Southeast Asians now emit about three tonnes each, and Latin Americans about two point seven."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Southeast Asia has moved ahead in people, in the share of children and in emissions per person."
+        },
+        {
+          "year": null,
+          "text": "In economies, Indonesia has just passed Brazil, and Latin America's lead in the total has shrunk to about twelve percent."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Southeast Asia vs Latin America: Economies, Population, Youngest Countries and CO2, 1960 to 2025",
+    "description": "Southeast Asian and Latin American countries in the same race: the biggest economies at purchasing power since 1990, the most people since 1960, the youngest populations since 1960 and the most CO2 per person since 1990, and how the two regions drew level.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), population aged 0 to 14 as a share of the total (SP.POP.0014.TO.ZS) and CO2 emissions per person excluding land use (EN.GHG.CO2.PC.CE.AR5). Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Latin America means the World Bank's Latin America and Caribbean region. GDP is not adjusted for inflation; Venezuela is left out of it (no data after 2011), Cuba has no figures, and regional totals count the countries with data each year. The under 15 and CO2 chapters show countries with more than 250,000 people, and regional averages there are weighted by population. Belize is left out of the under 15 chapter because it passes 250,000 people only in 2002, and CO2 starts in 1990, the first year Brunei had more than 250,000 people. Population uses today's borders for all years.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Southeast Asia vs Latin America",
+      "Indonesia vs Brazil",
+      "ASEAN vs Latin America",
+      "GDP PPP by country",
+      "most populated countries",
+      "youngest countries",
+      "CO2 emissions per person",
+      "Trinidad and Tobago",
+      "bar chart race",
+      "Southeast Asia economy"
+    ]
+  }
+}
