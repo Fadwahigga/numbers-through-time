@@ -1,0 +1,90 @@
+{
+  "slug": "023-internet-seasia",
+  "format": "short",
+  "title": "Who Got Online First in Southeast Asia, 1995 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "min_population": 1000000,
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries over 1 million people. No data for Myanmar after 2020 or Timor-Leste after 2021. Three one-year outliers left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, the internet had barely reached Southeast Asia. Singapore led, with about three people in a hundred online."
+    },
+    {
+      "year": 1998,
+      "text": "Singapore pulled ahead fast. By 2000, more than a third of its people were online, with Malaysia next."
+    },
+    {
+      "year": 2002,
+      "text": "Vietnam climbed quickly. It passed Indonesia in 2003, the Philippines in 2004, and Thailand in 2006."
+    },
+    {
+      "year": 2015,
+      "text": "Indonesia went from about one in five people online in 2015 to about seventy three percent in 2024."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Malaysia passed Singapore for first place."
+    },
+    {
+      "year": 2024,
+      "text": "By 2024, about ninety eight percent of people in Malaysia were online, and Thailand had passed ninety."
+    },
+    {
+      "year": null,
+      "text": "Of the countries with data for 2024, Laos was lowest, and even there about two in three people were online."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-04T15:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in Southeast Asia, 1995 to 2024 #shorts",
+    "description": "Which Southeast Asian countries got online first? The share of people using the internet from 1995 to 2024, and when Malaysia passed Singapore.\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS). Countries with more than 1 million people: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Timor-Leste. Brunei is left out (under 1 million people). No data for Myanmar after 2020 or Timor-Leste after 2021.\n\nThree one-year outliers are left out: Cambodia 2014 and 2018, and the Philippines 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users",
+      "Southeast Asia",
+      "Malaysia internet",
+      "Singapore internet",
+      "Vietnam",
+      "Indonesia",
+      "ASEAN",
+      "bar chart race"
+    ]
+  },
+  "drop": [
+    [
+      "PHL",
+      2024
+    ],
+    [
+      "KHM",
+      2014
+    ],
+    [
+      "KHM",
+      2018
+    ]
+  ]
+}
