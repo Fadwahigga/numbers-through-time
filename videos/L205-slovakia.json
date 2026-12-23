@@ -1,0 +1,123 @@
+{
+  "slug": "L205-slovakia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-12-09T14:00:00Z",
+  "segments": [
+    {
+      "title": "Slovakia and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["AGO", "BGR", "DOM", "ECU", "ETH", "GTM", "KEN", "KWT", "MAR", "PRI", "SVK", "UZB"],
+      "drop": [["UZB", 2000], ["UZB", 2001], ["UZB", 2002], ["UZB", 2003], ["UZB", 2004], ["UZB", 2005], ["UZB", 2006], ["UZB", 2007], ["UZB", 2008], ["UZB", 2009]],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Uzbekistan from 2010 (series break)",
+      "lines": [
+        {"year": 2000, "text": "This video follows Slovakia through four races: the size of its economy, income per person, population and life expectancy. Each race pits it against the eleven countries nearest to it on that measure today."},
+        {"year": null, "text": "In 2000, Slovakia's economy was about twenty point six billion dollars, fifth of the eleven here with figures. Puerto Rico led, with about three times as much."},
+        {"year": null, "text": "Slovakia became a country of its own in 1993. This race starts in 2000, as earlier dollar figures here swing with new currencies and very high inflation. Uzbekistan joins in 2010, where its series jumps by about two thirds."},
+        {"year": 2001, "text": "In 2001, Ecuador passed it, and Slovakia was sixth."},
+        {"year": 2003, "text": "In 2003, its economy grew by more than a third in dollars, and it passed Ecuador and the Dominican Republic, for fourth. In 2004, it grew by more than a quarter."},
+        {"year": 2006, "text": "Angola passed it in 2006. In 2007, Slovakia grew by about a third in dollars and moved back ahead, and in 2008 it passed Puerto Rico, at about ninety seven billion dollars."},
+        {"year": 2009, "text": "On the first day of 2009, Slovakia adopted the euro. That year, its economy shrank by almost eight percent in dollars, but it held fourth place."},
+        {"year": 2010, "text": "In 2010, Angola moved ahead again, and Slovakia was fifth every year until 2013."},
+        {"year": 2014, "text": "Ecuador passed it in 2014. In 2015, as the euro fell against the dollar, the Slovak economy shrank by about an eighth in dollars, and Uzbekistan passed it too."},
+        {"year": 2015, "text": "Slovakia was seventh, its lowest place in this race."},
+        {"year": 2016, "text": "It climbed back, past Angola in 2016, Uzbekistan in 2017 and Puerto Rico in 2018, for fourth."},
+        {"year": 2020, "text": "In 2020, the pandemic year, its figure edged up by about two percent in dollars, while Ecuador's fell by more than a tenth. Slovakia passed it, for third, its best place in this race."},
+        {"year": 2022, "text": "In 2022, as the euro fell again, it shrank by about four percent in dollars. Angola, Ethiopia and Ecuador passed it in a single year, and Slovakia dropped to sixth."},
+        {"year": 2023, "text": "In 2023, it grew by about fifteen percent in dollars and passed Ecuador and Angola, back to fourth."},
+        {"year": 2025, "text": "In 2025, Uzbekistan passed it, but Slovakia passed Ethiopia and stayed fourth, at about one hundred and fifty five billion dollars, less than three billion behind Kuwait."},
+        {"year": null, "text": "Morocco leads, at about one hundred and eighty four billion. Since 2000, Slovakia's economy has grown about seven and a half times in dollars. Ethiopia grew more than fifteen times, and Angola about thirteen."},
+        {"year": null, "text": "Puerto Rico, first in 2000, only doubled, and is now eighth. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Slovakia's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": ["BHR", "GRC", "HRV", "HUN", "KWT", "LTU", "LVA", "POL", "PRT", "SAU", "SVK", "URY"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, the first year with all twelve",
+      "lines": [
+        {"year": 1995, "text": "In 1995, Slovakia's income per person was about three thousand seven hundred and ninety dollars, ninth of these twelve. Kuwait led, at about sixteen thousand two hundred, more than four times as much."},
+        {"year": null, "text": "Its rivals in this race are Poland, Hungary, Croatia, Latvia, Lithuania, Greece and Portugal, three Gulf states and Uruguay. It starts in 1995, the first year with figures for Latvia and Lithuania."},
+        {"year": 1996, "text": "In 1996, Poland passed Slovakia, which was tenth every year until 2001."},
+        {"year": 1999, "text": "In 1999 and 2000, its figure fell in dollars, and in 2000 it was only about forty dollars above its 1995 level."},
+        {"year": 2002, "text": "Then it climbed. In 2002, it passed Uruguay, and in 2003, when its figure rose by more than a third in dollars, it passed Poland, for eighth."},
+        {"year": 2007, "text": "In 2007, it rose by about a third again, and Slovakia passed Hungary and Croatia, for sixth."},
+        {"year": 2008, "text": "By 2008, its figure was about eighteen thousand dollars, about four and three quarter times its 1995 level."},
+        {"year": 2009, "text": "In 2009, it fell by almost eight percent in dollars, but Slovakia stayed sixth every year until 2012."},
+        {"year": 2013, "text": "From 2013 to 2018, Slovakia and Uruguay swapped places four times. In 2013, Uruguay moved ahead by about twenty dollars."},
+        {"year": 2015, "text": "In 2015, Slovakia's figure fell by about an eighth in dollars, to about sixteen thousand four hundred, and it was seventh."},
+        {"year": 2019, "text": "Lithuania passed it in 2019. In 2020, Slovakia passed Greece, second in 1995, and it was sixth again."},
+        {"year": 2023, "text": "In 2023, its figure rose by about fifteen percent in dollars, to about twenty four thousand six hundred. That year, Saudi Arabia took first place from Kuwait, after twenty eight years."},
+        {"year": 2025, "text": "In 2025, Poland moved ahead by about fifty dollars. Slovakia's income per person is about twenty eight thousand five hundred dollars, seventh of twelve."},
+        {"year": null, "text": "Saudi Arabia leads, at about thirty four thousand four hundred. Since 1995, Slovakia's figure has grown about seven and a half times in dollars, fourth most here, after Lithuania, Latvia and Poland."},
+        {"year": null, "text": "Kuwait, more than four times Slovakia's figure in 1995, is now only about thirteen percent ahead. Next, people."}
+      ]
+    },
+    {
+      "title": "Slovakia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["CAF", "CRI", "FIN", "IRL", "LBN", "LBR", "MRT", "NOR", "NZL", "OMN", "PSE", "SVK"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. West Bank and Gaza from 1990",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Slovakia, then part of Czechoslovakia, had about four point one million people, second of the eleven countries here with figures, behind Finland. This chart uses today's borders for every year."},
+        {"year": null, "text": "Its rivals here are the eleven countries nearest to it in population today: Finland, Norway, Ireland, New Zealand, Costa Rica, Lebanon, Oman, three in Africa, and the West Bank and Gaza, which joins in 1990."},
+        {"year": 1962, "text": "Through the 1960s, Slovakia grew by about one percent a year, faster than Finland."},
+        {"year": 1975, "text": "In 1975, it passed Finland, by about twenty eight thousand people, and took first place. In 1981, it passed five million."},
+        {"year": 1991, "text": "In the early 1990s, its growth slowed almost to a stop. In 1993, when Slovakia became independent, it had about five point three million people."},
+        {"year": 2000, "text": "From 2000 to 2004, its population shrank slightly every year, and in 2010 it had only about thirty thousand more people than in 1995."},
+        {"year": 2012, "text": "Slovakia led for thirty seven years, until Finland moved back ahead in 2012. In 2013, as refugees arrived from Syria, Lebanon passed both, by the World Bank's count."},
+        {"year": 2020, "text": "Slovakia's population peaked in 2020, at about five point four six million. It has shrunk every year since."},
+        {"year": 2022, "text": "Norway passed it in 2022, and Liberia in 2023."},
+        {"year": 2025, "text": "In 2025, the Central African Republic, Oman and Ireland all passed it in a single year, and Slovakia fell from fifth to eighth."},
+        {"year": null, "text": "It now has about five point four one million people, less than one thousand ahead of the West Bank and Gaza. Lebanon leads, with about five point eight five million."},
+        {"year": null, "text": "Since 1960, Slovakia's population has grown by about a third, more than only Finland's. Oman's grew more than ten times. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Slovakia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["ARM", "BIH", "CHN", "COL", "CUB", "JOR", "LBN", "PER", "POL", "SVK", "URY", "XKX"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Slovakia could expect about seventy point three years, the highest of these twelve. Uruguay and Poland followed, at about sixty seven point seven."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Poland, Bosnia and Kosovo to Cuba, Peru, Jordan and China."},
+        {"year": 1961, "text": "Then progress stopped. In 1991, the Slovak figure was about seventy point nine years, only about six tenths of a year above 1960."},
+        {"year": 1970, "text": "Poland passed it in 1970, and the two traded first place until Cuba took the lead in 1976."},
+        {"year": 1980, "text": "Uruguay moved ahead in 1980, and in 1989 Slovakia was fifth, the first time it was outside the top four."},
+        {"year": 1992, "text": "From 1992, it began to rise. That year alone, it gained almost a year, and Slovakia was third."},
+        {"year": 1998, "text": "But others rose faster. By 1998, it was sixth, and in 2007 Kosovo passed it, leaving Slovakia eighth, its lowest place in this race."},
+        {"year": 2009, "text": "From 2009 to 2018, it was sixth or seventh every year, and it swapped places with China four times between 2011 and 2015."},
+        {"year": 2019, "text": "In 2019, it passed Uruguay, Cuba and Bosnia in a single year, for fourth, at about seventy seven point seven years."},
+        {"year": 2020, "text": "In 2020 and 2021, during the pandemic, its figure fell by about three years, to about seventy four point six."},
+        {"year": 2022, "text": "In 2022, it regained more than two years, but was seventh. In 2023, it gained more than another year and passed five countries, for third."},
+        {"year": 2024, "text": "In 2024, a baby born in Slovakia can expect about seventy eight point four years, second of twelve, about four hundredths of a year behind Poland."},
+        {"year": null, "text": "All twelve are now within about half a year. Slovakia has gained about eight years since 1960, the least here. China has gained more than forty four."},
+        {"year": null, "text": "Across the four races, Slovakia climbed from fifth to fourth in the economy and from ninth to seventh in income per person."},
+        {"year": null, "text": "It slipped from second to eighth in people, as its population began to shrink, and from first to second in life expectancy, where its rivals caught up."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Slovakia vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Slovakia in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Slovakia runs against the eleven countries closest to it on that measure today. How it climbed in the money races after independence and the euro, while its population began to shrink.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Slovakia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2000 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 2000, as earlier dollar figures for several countries swing with new currencies and very high inflation; Uzbekistan is shown from 2010, where its series jumps by about two thirds. Income per person starts in 1995, the first year with figures for all twelve. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so Slovakia is shown on its own before 1993; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": ["Slovakia", "Slovak economy", "Slovakia GDP", "Slovakia GDP per capita", "Slovakia population", "Slovakia life expectancy", "Central Europe", "eurozone", "data visualization", "bar chart race"]
+  }
+}
