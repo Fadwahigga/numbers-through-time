@@ -1,0 +1,121 @@
+{
+  "slug": "064-gdppc-africa",
+  "format": "short",
+  "title": "The Richest Countries Per Person in Africa, 1960 to 2025",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries with more than 5 million people. Guinea left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among African countries with more than five million people, South Africa had the highest income per person, about five hundred and thirty dollars."
+    },
+    {
+      "year": 1983,
+      "text": "In 1984, Algeria moved ahead, and it stayed first for four years."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Libya passed five million people and joined in first place, at about six thousand dollars per person."
+    },
+    {
+      "year": 2010,
+      "text": "Libya and South Africa then traded the lead, and in 2012 Libya reached about fifteen thousand dollars per person."
+    },
+    {
+      "year": 2020,
+      "text": "From 2021, South Africa led every year except 2024."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, South Africa is first, at about six thousand nine hundred dollars per person, ahead of Algeria and Libya."
+    },
+    {
+      "year": null,
+      "text": "In dollars, that is thirteen times what South Africa had in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-24T21:00:00Z",
+  "youtube": {
+    "title": "The Richest Countries Per Person in Africa, 1960 to 2025 #shorts",
+    "description": "The richest countries per person in Africa from 1960 to 2025, by GDP per person, among countries with more than 5 million people.\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Not adjusted for inflation. Countries appear once they pass 5 million people (Libya in 1997). Guinea is left out: its official exchange rate before 1986 makes its 1980s figures unrealistically high.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita",
+      "richest countries in Africa",
+      "Africa economy",
+      "South Africa",
+      "Libya",
+      "Algeria",
+      "income per person",
+      "bar chart race"
+    ]
+  },
+  "exclude": [
+    "GIN"
+  ]
+}

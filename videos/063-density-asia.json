@@ -1,0 +1,91 @@
+{
+  "slug": "063-density-asia",
+  "format": "short",
+  "title": "The Most Crowded Countries in Asia, 1961 to 2024",
+  "subtitle": "People per square kilometer of land",
+  "indicator": "EN.POP.DNST",
+  "unit": "density",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EN.POP.DNST). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, among Asian countries with more than five million people, Bangladesh was the most crowded, with about four hundred and ten people per square kilometer."
+    },
+    {
+      "year": 1963,
+      "text": "South Korea and Japan came next, with more than two hundred and fifty."
+    },
+    {
+      "year": 1979,
+      "text": "In 1980, Hong Kong passed five million people and went straight to first place, with more than five thousand per square kilometer."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, India became more crowded than Japan."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Singapore passed five million people too, and took the top spot from Hong Kong."
+    },
+    {
+      "year": 2013,
+      "text": "Japan's population was now shrinking, and the Philippines and Sri Lanka moved past it."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Singapore has about eight thousand three hundred people per square kilometer, and Hong Kong about seven thousand."
+    },
+    {
+      "year": null,
+      "text": "Bangladesh is third, with about one thousand three hundred, more than three times as many as in 1961."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-24T15:00:00Z",
+  "youtube": {
+    "title": "The Most Crowded Countries in Asia, 1961 to 2024 #shorts",
+    "description": "The most densely populated countries in Asia from 1961 to 2024, among countries with more than 5 million people.\n\nData: World Bank, population density, people per sq. km of land area (EN.POP.DNST). Countries appear once they pass 5 million people (Hong Kong in 1980, Singapore in 2010). Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population density",
+      "most crowded countries",
+      "Asia",
+      "Singapore",
+      "Hong Kong",
+      "Bangladesh",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

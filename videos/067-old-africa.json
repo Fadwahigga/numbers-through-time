@@ -1,0 +1,118 @@
+{
+  "slug": "067-old-africa",
+  "format": "short",
+  "title": "The Oldest Populations in Africa, 1960 to 2025",
+  "subtitle": "Share of people aged 65 and older",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among African countries with more than five million people, Cameroon had the oldest population. About four percent of its people were sixty five or older."
+    },
+    {
+      "year": 1966,
+      "text": "Egypt and South Africa were close behind. For almost forty years, no country on this list passed five percent."
+    },
+    {
+      "year": 1990,
+      "text": "In 1991, Tunisia moved into first place."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, it became the first to pass five percent."
+    },
+    {
+      "year": 2008,
+      "text": "Morocco passed five percent in 2009, and two years later it passed South Africa for second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, almost one in ten Tunisians is sixty five or older, the highest share on the list."
+    },
+    {
+      "year": null,
+      "text": "In Japan, it is about three in ten."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-26T15:00:00Z",
+  "youtube": {
+    "title": "The Oldest Populations in Africa, 1960 to 2025 #shorts",
+    "description": "The oldest populations in Africa from 1960 to 2025: the share of people aged 65 and older, among countries with more than 5 million people.\n\nData: World Bank, population ages 65 and above, percent of total population (SP.POP.65UP.TO.ZS). Countries appear once they pass 5 million people. Japan's figure in the closing line is from the same series.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "population 65 and older",
+      "Africa demographics",
+      "young population",
+      "Tunisia",
+      "Morocco",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

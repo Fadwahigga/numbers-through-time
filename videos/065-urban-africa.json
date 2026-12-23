@@ -1,0 +1,117 @@
+{
+  "slug": "065-urban-africa",
+  "format": "short",
+  "title": "The Biggest Urban Populations in Africa, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Egypt had the most people living in cities and towns in Africa, about ten million. South Africa and Nigeria came next."
+    },
+    {
+      "year": 1967,
+      "text": "In 1968, Nigeria passed South Africa for second place."
+    },
+    {
+      "year": 1978,
+      "text": "In 1979, it passed Egypt too, with about nineteen million, and it has led ever since."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, DR Congo passed South Africa, and Ethiopia passed Morocco."
+    },
+    {
+      "year": 2024,
+      "text": "In 2025, DR Congo also passed Egypt, for second place."
+    },
+    {
+      "year": 2025,
+      "text": "Today, about one hundred and fifty million people live in Nigeria's cities and towns, almost three times as many as in DR Congo."
+    },
+    {
+      "year": null,
+      "text": "That is more than twenty three times Nigeria's urban population in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-25T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Urban Populations in Africa, 1960 to 2025 #shorts",
+    "description": "The biggest urban populations in Africa from 1960 to 2025: Egypt's early lead, Nigeria's rise to first, and DR Congo moving up to second.\n\nData: World Bank, urban population (SP.URB.TOTL). Each country uses its own definition of urban.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "Africa cities",
+      "urbanization",
+      "Nigeria cities",
+      "Egypt",
+      "DR Congo",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

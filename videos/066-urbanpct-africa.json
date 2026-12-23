@@ -1,0 +1,122 @@
+{
+  "slug": "066-urbanpct-africa",
+  "format": "short",
+  "title": "The Most Urbanized Countries in Africa, 1960 to 2025",
+  "subtitle": "Share of people living in cities and towns",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL.IN.ZS). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among African countries with more than five million people, South Africa was the most urban, with about forty seven percent of people in cities and towns."
+    },
+    {
+      "year": 1972,
+      "text": "In 1973, Tunisia moved into first place, at about forty eight percent."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Libya passed five million people and joined in first place, at about eighty six percent."
+    },
+    {
+      "year": 2008,
+      "text": "Algeria kept climbing, and in 2009 it passed Tunisia for second place."
+    },
+    {
+      "year": 2014,
+      "text": "Angola rose even faster, from about ten percent in 1960 to more than seventy percent today."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Nigeria passed Morocco. Almost two in three Nigerians now live in cities and towns."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Libya is first at about eighty eight percent, ahead of Algeria and Angola."
+    },
+    {
+      "year": null,
+      "text": "Egypt, second in 1960, has stayed near forty three percent for fifty years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-25T21:00:00Z",
+  "youtube": {
+    "title": "The Most Urbanized Countries in Africa, 1960 to 2025 #shorts",
+    "description": "The most urbanized countries in Africa from 1960 to 2025: the share of people living in cities and towns, among countries with more than 5 million people.\n\nData: World Bank, urban population as a share of total population (SP.URB.TOTL.IN.ZS). Each country uses its own definition of urban. Countries appear once they pass 5 million people (Libya in 1997).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urbanization",
+      "urban population",
+      "Africa cities",
+      "Libya",
+      "Algeria",
+      "Angola",
+      "Nigeria",
+      "bar chart race"
+    ]
+  }
+}

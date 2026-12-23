@@ -1,0 +1,117 @@
+{
+  "slug": "072-manuf-africa",
+  "format": "short",
+  "title": "The Biggest Manufacturers in Africa, 2001 to 2024",
+  "subtitle": "Manufacturing value added, US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (NV.IND.MANF.CD). From 2001: earlier exchange rates distort Nigeria and Algeria",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, South Africa had the biggest manufacturing sector in Africa, worth about twenty six billion dollars a year."
+    },
+    {
+      "year": 2003,
+      "text": "Nigeria grew fastest. By 2014, its manufacturing reached about fifty five billion dollars, and it took first place."
+    },
+    {
+      "year": 2014,
+      "text": "Then the lead changed hands four times in six years, between Nigeria, Egypt and South Africa."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Egypt took first place, and it has kept it."
+    },
+    {
+      "year": 2022,
+      "text": "In dollars, Nigeria's figure then fell by almost two thirds in two years, as its currency lost value."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Egypt is first, with about fifty four billion dollars, just ahead of South Africa, with about fifty."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Egypt's manufacturing is more than three times its size in 2001."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-28T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Manufacturers in Africa, 2001 to 2024 #shorts",
+    "description": "The biggest manufacturing sectors in Africa from 2001 to 2024: South Africa's lead, Nigeria's rise and fall in dollars, and Egypt moving to first.\n\nData: World Bank, manufacturing value added in current US dollars (NV.IND.MANF.CD). Not adjusted for inflation. The video starts in 2001 because official exchange rates make Nigeria's figures for 1995 to 1998 and Algeria's for 1999 and 2000 unrealistically high, and ends in 2024 because 2025 is missing several countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "manufacturing",
+      "Africa industry",
+      "biggest manufacturers in Africa",
+      "Egypt economy",
+      "South Africa industry",
+      "Nigeria",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

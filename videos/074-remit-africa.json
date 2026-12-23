@@ -1,0 +1,117 @@
+{
+  "slug": "074-remit-africa",
+  "format": "short",
+  "title": "The Most Money Sent Home in Africa, 1990 to 2023",
+  "subtitle": "Money sent home by workers abroad, US dollars",
+  "indicator": "BX.TRF.PWKR.CD.DT",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Ends in 2023: 2024 is missing several countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Egypt received the most money sent home by workers abroad in Africa, about four point three billion dollars."
+    },
+    {
+      "year": 1992,
+      "text": "Morocco was second, with about two billion, and in the early 2000s the two traded first place."
+    },
+    {
+      "year": 2004,
+      "text": "Then, in 2005, Nigeria's recorded figure jumped from about two billion dollars to almost fifteen billion, and it took first place."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Egypt took the lead back, with about twenty five billion dollars."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Egypt's figure fell by almost a third, and Nigeria moved ahead by a tiny margin."
+    },
+    {
+      "year": 2023,
+      "text": "Nigeria and Egypt each received about nineteen and a half billion dollars, with Morocco third, at almost twelve."
+    },
+    {
+      "year": null,
+      "text": "Morocco's remittances are almost six times what they were in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-29T21:00:00Z",
+  "youtube": {
+    "title": "The Most Money Sent Home in Africa, 1990 to 2023 #shorts",
+    "description": "Which African countries receive the most money sent home by workers abroad? Personal remittances from 1990 to 2023: Egypt, Morocco and Nigeria at the top.\n\nData: World Bank, personal remittances received, in current US dollars (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Nigeria's recorded figure jumps from 2004 to 2005. The video ends in 2023 because 2024 is missing several countries, including Senegal.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "remittances",
+      "money sent home",
+      "migrant workers",
+      "Africa economy",
+      "Egypt remittances",
+      "Nigeria remittances",
+      "Morocco",
+      "bar chart race"
+    ]
+  }
+}

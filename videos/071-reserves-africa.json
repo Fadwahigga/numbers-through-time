@@ -1,0 +1,121 @@
+{
+  "slug": "071-reserves-africa",
+  "format": "short",
+  "title": "The Biggest Reserves in Africa, 1970 to 2024",
+  "subtitle": "Foreign currency and gold reserves, US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Ends in 2024: 2025 is missing most countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Libya held the biggest reserves in Africa, about one point six billion dollars in foreign currency and gold."
+    },
+    {
+      "year": 1972,
+      "text": "Then the lead changed hands. South Africa took it in 1973, Nigeria in 1974, and Libya again from 1977."
+    },
+    {
+      "year": 1991,
+      "text": "In 1992, Egypt moved into first place, with almost twelve billion dollars."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, Algeria moved ahead, and by 2013 its reserves had soared to about two hundred billion dollars."
+    },
+    {
+      "year": 2014,
+      "text": "Then they fell by almost two thirds in six years."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Libya took first place again."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Libya holds about ninety three billion dollars, ahead of Algeria, with about eighty three billion, and South Africa."
+    },
+    {
+      "year": null,
+      "text": "Algeria's reserves are still more than two hundred times what they were in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-28T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Reserves in Africa, 1970 to 2024 #shorts",
+    "description": "The biggest foreign reserves in Africa from 1970 to 2024: Libya, Egypt and Algeria taking turns at the top.\n\nData: World Bank, total reserves including gold, in current US dollars (FI.RES.TOTL.CD). Not adjusted for inflation. The video ends in 2024 because 2025 is missing most countries.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign reserves",
+      "central bank reserves",
+      "Africa economy",
+      "Libya",
+      "Algeria",
+      "South Africa",
+      "gold reserves",
+      "bar chart race"
+    ]
+  }
+}
