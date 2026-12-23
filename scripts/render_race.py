@@ -204,7 +204,7 @@ def main():
         with open(listing, "w") as f:
             f.writelines(f"file '../{r['slug']}/{r['slug']}.mp4'\n" for r in races)
         video = f"out/{cfg['slug']}/{cfg['slug']}.mp4"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing,
+        subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing,
                         "-c", "copy", video], check=True)
         # chapter start times for the YouTube description ("{chapters}" in it is replaced on upload)
         t, rows = 0.0, []
@@ -225,7 +225,7 @@ def music(slug, voice, rate):
         print("no music/ tracks: rendering with the voice only")
         return np.zeros_like(voice)
     track = tracks[zlib.crc32(slug.encode()) % len(tracks)]
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", track, "-ac", "1", "-ar", str(rate), "-f", "f32le", "-"],
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", track, "-ac", "1", "-ar", str(rate), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     bed = np.resize(np.frombuffer(raw, dtype=np.float32), len(voice))  # loops a short track
     rms = lambda x: np.sqrt(np.mean(x ** 2))
