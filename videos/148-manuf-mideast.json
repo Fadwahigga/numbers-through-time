@@ -1,0 +1,80 @@
+{
+  "slug": "148-manuf-mideast",
+  "format": "short",
+  "title": "Top Manufacturers in the Middle East, 1995 to 2024",
+  "subtitle": "Manufacturing value added, US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. No data for Syria or Yemen",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Turkey was the biggest manufacturer in the Middle East, about sixty billion dollars, more than Israel, Iran and Saudi Arabia together."
+    },
+    {
+      "year": 2003,
+      "text": "From 2003 to 2008, Turkey's figure more than doubled, to about one hundred and twenty seven billion."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Iran reached about one hundred and five billion dollars, then lost a quarter of that in dollars the next year."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Saudi Arabia passed Iran for second place."
+    },
+    {
+      "year": 2020,
+      "text": "From 2020 to 2022, Saudi Arabia's figure grew by more than eighty percent, closing in on Turkey."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Turkey is first at about two hundred and thirty billion dollars, ahead of Saudi Arabia."
+    },
+    {
+      "year": null,
+      "text": "Turkey has been first in every year since 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-07T21:00:00Z",
+  "youtube": {
+    "title": "Top Manufacturers in the Middle East, 1995 to 2024 #shorts",
+    "description": "Which Middle Eastern countries make the most? Manufacturing output in US dollars from 1995 to 2024: Turkey's lead and Saudi Arabia's climb to second.\n\nData: World Bank, Manufacturing, value added, current US$ (NV.IND.MANF.CD). Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1995, the first year with figures for Israel and Kuwait. No figures for Syria or Yemen. Countries: Turkey, Saudi Arabia, Iran, Israel, UAE, Egypt, Qatar, Kuwait, Iraq, Oman, Bahrain, Jordan and Lebanon, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "manufacturing",
+      "industry",
+      "Turkey economy",
+      "Saudi Arabia economy",
+      "Iran economy",
+      "factory output",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

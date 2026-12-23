@@ -1,0 +1,84 @@
+{
+  "slug": "147-reserves-mideast",
+  "format": "short",
+  "title": "The Biggest Reserves in the Middle East, 2005 to 2024",
+  "subtitle": "Foreign reserves incl. gold, US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2005,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Not adjusted for inflation. Iran and Syria left out: no recent data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2005,
+      "text": "In 2005, Saudi Arabia had the biggest reserves in the Middle East, about one hundred and fifty seven billion dollars."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007, the United Arab Emirates jumped to second with seventy seven billion, then fell back the next year."
+    },
+    {
+      "year": 2009,
+      "text": "Saudi reserves kept climbing, to about seven hundred and forty four billion dollars in 2014."
+    },
+    {
+      "year": 2014,
+      "text": "After oil prices fell in 2014, they shrank by more than a third by 2020."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Israel passed Turkey for second place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, the Emirates passed Israel for second. Saudi Arabia is still first, at about four hundred and sixty four billion."
+    },
+    {
+      "year": null,
+      "text": "The Emirates now hold more than eleven times what they had in 2005."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-07T15:00:00Z",
+  "exclude": [
+    "IRN",
+    "SYR"
+  ],
+  "youtube": {
+    "title": "The Biggest Reserves in the Middle East, 2005 to 2024 #shorts",
+    "description": "Which Middle Eastern countries hold the biggest foreign reserves? From 2005 to 2024: Saudi Arabia's lead, Israel's climb, and the UAE taking second place.\n\nData: World Bank, Total reserves including gold, current US$ (FI.RES.TOTL.CD). Not adjusted for inflation. Starts in 2005 because Saudi Arabia's figures before then are counted on a narrower basis. Iran (no figures after 1982) and Syria (none after 2010) are left out. Countries: Saudi Arabia, UAE, Israel, Turkey, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "foreign reserves",
+      "central bank reserves",
+      "Saudi Arabia reserves",
+      "UAE economy",
+      "Israel economy",
+      "Gulf economies",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "154-co2-mideast",
+  "format": "short",
+  "title": "Top CO2 Emitters in the Middle East, 1970 to 2024",
+  "subtitle": "Carbon dioxide emissions, per year",
+  "indicator": "EN.GHG.CO2.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Iran was the biggest carbon dioxide emitter in the Middle East, about eighty million tons a year."
+    },
+    {
+      "year": 1978,
+      "text": "In 1979, Saudi Arabia took first place, with about one hundred and fifty seven million tons."
+    },
+    {
+      "year": 1983,
+      "text": "Iran took it back in 1984, and has been first ever since."
+    },
+    {
+      "year": 1986,
+      "text": "From 1984 to 2000, Iran's emissions more than doubled."
+    },
+    {
+      "year": 2001,
+      "text": "Turkey has been third in every year since 1970."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Iraq passed the United Arab Emirates for fifth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Iran emits about eight hundred and twenty nine million tons, and Saudi Arabia about six hundred and fifty three million."
+    },
+    {
+      "year": null,
+      "text": "Iran's emissions are more than ten times what they were in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-10T21:00:00Z",
+  "youtube": {
+    "title": "Top CO2 Emitters in the Middle East, 1970 to 2024 #shorts",
+    "description": "Which Middle Eastern countries emit the most carbon dioxide? Yearly CO2 emissions from 1970 to 2024: Iran and Saudi Arabia at the top, and Turkey always third.\n\nData: World Bank, Carbon dioxide (CO2) emissions, excluding LULUCF, Mt CO2e (EN.GHG.CO2.MT.CE.AR5). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "CO2 emissions",
+      "carbon dioxide",
+      "climate",
+      "Iran emissions",
+      "Saudi Arabia emissions",
+      "Turkey emissions",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

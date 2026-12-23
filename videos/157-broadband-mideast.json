@@ -1,0 +1,80 @@
+{
+  "slug": "157-broadband-mideast",
+  "format": "short",
+  "title": "The Most Broadband in the Middle East, 2015 to 2024",
+  "subtitle": "Fixed broadband subscriptions",
+  "indicator": "IT.NET.BBND",
+  "unit": "count",
+  "first_year": 2015,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND). Years outside 2015 to 2024 miss Saudi Arabia or Iran. Iraq from 2017",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2015,
+      "text": "In 2015, Turkey had the most fixed broadband connections in the Middle East, about nine and a half million, ahead of Iran and Saudi Arabia."
+    },
+    {
+      "year": 2016,
+      "text": "Iraq's count starts in 2017, at about four point three million."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Egypt passed Saudi Arabia for third place."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Egypt passed Iran for second."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Saudi Arabia jumped past both, into second place, with about thirteen and a half million."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Turkey is first with about twenty and a half million, Saudi Arabia has about fifteen million, and Egypt about thirteen and a half million."
+    },
+    {
+      "year": null,
+      "text": "Turkey's count has more than doubled since 2015."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-12T15:00:00Z",
+  "youtube": {
+    "title": "The Most Broadband in the Middle East, 2015 to 2024 #shorts",
+    "description": "Which Middle Eastern countries have the most fixed broadband connections? From 2015 to 2024: Turkey's lead, and Egypt and Saudi Arabia's race for second.\n\nData: World Bank, Fixed broadband subscriptions (IT.NET.BBND). Home and business lines, not mobile data. Starts in 2015 because Saudi Arabia has no figures for 2013 and 2014; ends in 2024 because 2025 has no figure for Iran. Iraq is shown from 2017, after a gap in its data. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "broadband",
+      "fixed broadband",
+      "internet connections",
+      "Turkey internet",
+      "Saudi Arabia internet",
+      "Egypt internet",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

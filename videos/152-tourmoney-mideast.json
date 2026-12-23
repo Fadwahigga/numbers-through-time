@@ -1,0 +1,87 @@
+{
+  "slug": "152-tourmoney-mideast",
+  "format": "short",
+  "title": "Top Tourism Earners in the Middle East, 2011 to 2018",
+  "subtitle": "International tourism receipts, US dollars",
+  "indicator": "ST.INT.RCPT.CD",
+  "unit": "usd",
+  "first_year": 2011,
+  "last_year": 2018,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (ST.INT.RCPT.CD). Not adjusted for inflation. Starts 2011: no Qatar data before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2011,
+      "text": "In 2011, Turkey earned the most from tourism in the Middle East, about thirty billion dollars."
+    },
+    {
+      "year": 2012,
+      "text": "In 2012, the United Arab Emirates moved up to second place."
+    },
+    {
+      "year": 2013,
+      "text": "Qatar's earnings more than doubled from 2011 to 2014, to about ten and a half billion dollars."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, the Emirates passed Turkey for first place. Turkey took it back the next year."
+    },
+    {
+      "year": 2016,
+      "text": "In 2016, Egypt's earnings fell to less than half the year before."
+    },
+    {
+      "year": 2017,
+      "text": "By 2018, Egypt was back to about twelve point seven billion."
+    },
+    {
+      "year": 2018,
+      "text": "In 2018, Turkey is first at about thirty seven billion dollars, just ahead of the Emirates, at about thirty five."
+    },
+    {
+      "year": null,
+      "text": "The Emirates' earnings almost quadrupled from 2011 to 2018."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-09T21:00:00Z",
+  "exclude": [
+    "SYR"
+  ],
+  "youtube": {
+    "title": "Top Tourism Earners in the Middle East, 2011 to 2018 #shorts",
+    "description": "Which Middle Eastern countries earn the most from tourism? International tourism receipts from 2011 to 2018: Turkey and the UAE's race for first, and Egypt's fall and recovery.\n\nData: World Bank, International tourism, receipts, current US$ (ST.INT.RCPT.CD). Not adjusted for inflation. Starts in 2011, the first year with figures for Qatar; ends in 2018, the last year with figures for Iran. Syria is left out (no figures after 2011). Countries: Turkey, UAE, Saudi Arabia, Qatar, Egypt, Lebanon, Israel, Jordan, Iran, Bahrain, Iraq, Oman, Kuwait and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "tourism",
+      "tourism revenue",
+      "Turkey tourism",
+      "Dubai tourism",
+      "UAE tourism",
+      "Egypt tourism",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

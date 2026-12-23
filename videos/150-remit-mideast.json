@@ -1,0 +1,105 @@
+{
+  "slug": "150-remit-mideast",
+  "format": "short",
+  "title": "Most Money Sent Home in the Middle East, 2005 to 2025",
+  "subtitle": "Remittances received, US dollars",
+  "indicator": "BX.TRF.PWKR.CD.DT",
+  "unit": "usd",
+  "first_year": 2005,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Countries with gaps left out (see description)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2005,
+      "text": "In 2005, Egypt received the most money sent home by workers abroad in the Middle East, about five billion dollars."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, Lebanon took first place, with about seven and a half billion."
+    },
+    {
+      "year": 2009,
+      "text": "Egypt took it back the next year. By 2012, it was receiving about nineteen billion."
+    },
+    {
+      "year": 2011,
+      "text": "Qatar's count starts in 2011, at about five hundred and seventy million dollars."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Egypt's figure fell by almost a third."
+    },
+    {
+      "year": 2024,
+      "text": "Then it climbed back, to about forty one and a half billion dollars in 2025, its highest yet."
+    },
+    {
+      "year": 2025,
+      "text": "Egypt now receives more than six times as much as Lebanon, in second place."
+    },
+    {
+      "year": null,
+      "text": "That is more than eight times what Egypt received in 2005."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-08T21:00:00Z",
+  "exclude": [
+    "SYR",
+    "YEM",
+    "OMN",
+    "IRN",
+    "KWT"
+  ],
+  "drop": [
+    [
+      "IRQ",
+      2005
+    ],
+    [
+      "IRQ",
+      2006
+    ],
+    [
+      "IRQ",
+      2007
+    ]
+  ],
+  "youtube": {
+    "title": "Most Money Sent Home in the Middle East, 2005 to 2025 #shorts",
+    "description": "Which Middle Eastern countries receive the most money from workers abroad? Personal remittances from 2005 to 2025: Egypt's lead, Lebanon's one year at the top, and Egypt's record in 2025.\n\nData: World Bank, Personal remittances, received, current US$ (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Starts in 2005, as earlier figures break between definitions. Countries: Egypt, Lebanon, Jordan, Turkey, Israel, Iraq (from 2008), Qatar (from 2011) and Saudi Arabia. Left out because their series stop or have gaps: Yemen (no data after 2016), Syria (none after 2010), Iran (none after 2004), Oman (the same figure every year) and Kuwait (one outlier year). No figures for the UAE or Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "remittances",
+      "money sent home",
+      "Egypt remittances",
+      "Lebanon economy",
+      "Jordan economy",
+      "migrant workers",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

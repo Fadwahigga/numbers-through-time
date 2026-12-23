@@ -1,0 +1,78 @@
+{
+  "slug": "151-gdppc-southasia",
+  "format": "short",
+  "title": "The Richest Per Person in South Asia, 2000 to 2024",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 6,
+  "min_population": 1000000,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Over 1 million people. Not adjusted for inflation. Starts 2000: Pakistan's series breaks",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, Sri Lanka had the highest income per person in South Asia, about eight hundred and sixty dollars."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007, India passed Pakistan for second. After a year back in third, it moved ahead again in 2009."
+    },
+    {
+      "year": 2009,
+      "text": "Sri Lanka kept pulling away. Its figure more than tripled between 2004 and 2013."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, Bangladesh passed Pakistan."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Bangladesh passed India for second place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, during its economic crisis, Sri Lanka's figure fell by about a sixth."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Sri Lanka is first at about four thousand five hundred dollars. Bangladesh and India are almost tied."
+    },
+    {
+      "year": null,
+      "text": "Bangladesh's figure is more than six times what it was in 2000."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-09T15:00:00Z",
+  "youtube": {
+    "title": "The Richest Per Person in South Asia, 2000 to 2024 #shorts",
+    "description": "Which South Asian countries have the highest income per person? GDP per person in US dollars from 2000 to 2024: Sri Lanka's lead, and Bangladesh catching India.\n\nData: World Bank, GDP per capita, current US$ (NY.GDP.PCAP.CD). Not adjusted for inflation. Countries with more than 1 million people: India, Pakistan, Bangladesh, Sri Lanka, Nepal and Afghanistan. The Maldives and Bhutan are smaller and not shown. Starts in 2000 because Pakistan's series jumps that year when its figures change basis.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia",
+      "GDP per capita",
+      "income per person",
+      "Sri Lanka economy",
+      "Bangladesh economy",
+      "India economy",
+      "Pakistan economy",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

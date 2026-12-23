@@ -1,0 +1,80 @@
+{
+  "slug": "149-agri-mideast",
+  "format": "short",
+  "title": "Top Farm Economies in the Middle East, 1995 to 2018",
+  "subtitle": "Farming, forestry and fishing, US dollars",
+  "indicator": "NV.AGR.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2018,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NV.AGR.TOTL.CD). Not adjusted for inflation. Ends 2018: later years miss Yemen",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Turkey had the biggest farm economy in the Middle East, about twenty seven billion dollars, more than twice Iran's."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Egypt passed Iran for second place. Iran took it back in 2004."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, Turkey's figure fell under eighteen billion dollars. By 2008, it had more than tripled."
+    },
+    {
+      "year": 2011,
+      "text": "Syria's figure fell by more than half, from about fourteen billion dollars in 2011 to about five billion in 2013."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, after Egypt floated its pound, its figure fell by about thirty percent in dollars."
+    },
+    {
+      "year": 2018,
+      "text": "In 2018, Turkey is first at about forty seven billion dollars, ahead of Iran and Egypt."
+    },
+    {
+      "year": null,
+      "text": "Turkey has been first in every year of this race."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-08T15:00:00Z",
+  "youtube": {
+    "title": "Top Farm Economies in the Middle East, 1995 to 2018 #shorts",
+    "description": "Which Middle Eastern countries have the biggest farm economies? Agriculture, forestry and fishing output in US dollars from 1995 to 2018: Turkey's lead and the race between Iran and Egypt.\n\nData: World Bank, Agriculture, forestry, and fishing, value added, current US$ (NV.AGR.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1995, the first year with figures for Israel and Kuwait; ends in 2018, the last year with figures for Yemen. Countries: Turkey, Iran, Egypt, Saudi Arabia, Syria, Iraq, Yemen, Israel, UAE, Lebanon, Jordan, Oman, Kuwait, Qatar and Bahrain, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "agriculture",
+      "farming",
+      "Turkey agriculture",
+      "Iran economy",
+      "Egypt economy",
+      "food production",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

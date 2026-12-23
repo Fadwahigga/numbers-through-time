@@ -1,0 +1,80 @@
+{
+  "slug": "155-mobile-mideast",
+  "format": "short",
+  "title": "Most Mobile Phones in the Middle East, 1995 to 2023",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1995,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS). Ends in 2023: later years are missing countries",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Israel had the most mobile phone subscriptions in the Middle East, about four hundred and forty five thousand."
+    },
+    {
+      "year": 1997,
+      "text": "In 1998, Turkey took first place. Two years later, it had more than four times as many, about sixteen million."
+    },
+    {
+      "year": 2005,
+      "text": "From 2005 to 2010, Egypt's count grew more than five times, to about seventy one million."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Egypt passed Turkey for first place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Iran took first place, with about one hundred and eighteen million."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Iran has about one hundred and fifty one million subscriptions, and Egypt about one hundred and six million."
+    },
+    {
+      "year": null,
+      "text": "Iran's count is more than seventeen times what it was in 2005."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-11T15:00:00Z",
+  "youtube": {
+    "title": "Most Mobile Phones in the Middle East, 1995 to 2023 #shorts",
+    "description": "Which Middle Eastern countries have the most mobile phone subscriptions? From 1995 to 2023: Israel's early lead, then Turkey, Egypt and Iran taking turns at the top.\n\nData: World Bank, Mobile cellular subscriptions (IT.CEL.SETS). Counts subscriptions, not people; one person can have several. Ends in 2023 because later years are missing Yemen and Iran. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "mobile phones",
+      "cell phones",
+      "telecom",
+      "Iran mobile",
+      "Egypt mobile",
+      "Turkey mobile",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

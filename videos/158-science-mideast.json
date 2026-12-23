@@ -1,0 +1,88 @@
+{
+  "slug": "158-science-mideast",
+  "format": "short",
+  "title": "Most Science Papers in the Middle East, 1996 to 2023",
+  "subtitle": "Scientific and technical journal articles",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, Israel published the most science and engineering papers in the Middle East, about eight thousand four hundred. Iran published about six hundred and fifty."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Turkey took first place."
+    },
+    {
+      "year": 2006,
+      "text": "Iran was rising fast, and passed Israel in 2007."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, Iran passed Turkey for first place, with about thirty thousand papers, more than forty times its 1996 count."
+    },
+    {
+      "year": 2015,
+      "text": "Saudi Arabia's count grew about eleven times from 2008 to 2023."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Saudi Arabia passed Israel, and in 2022 it passed Egypt for third."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Iraq passed Israel too."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Iran published about fifty five thousand papers, and Turkey about fifty thousand."
+    },
+    {
+      "year": null,
+      "text": "Israel, first in 1996, is now sixth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-12T21:00:00Z",
+  "youtube": {
+    "title": "Most Science Papers in the Middle East, 1996 to 2023 #shorts",
+    "description": "Which Middle Eastern countries publish the most science? Scientific and technical journal articles from 1996 to 2023: Israel's early lead, Turkey, and Iran's rise to first.\n\nData: World Bank, Scientific and technical journal articles (IP.JRN.ARTC.SC). Papers with authors from several countries are shared between them. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "science",
+      "research papers",
+      "scientific publications",
+      "Iran science",
+      "Turkey science",
+      "Saudi Arabia research",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

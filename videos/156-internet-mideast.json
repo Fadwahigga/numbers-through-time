@@ -1,0 +1,84 @@
+{
+  "slug": "156-internet-mideast",
+  "format": "short",
+  "title": "Who Got Online First in the Middle East, 1995 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (IT.NET.USER.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Israel led the Middle East online, but fewer than one in a hundred people there used the internet."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, the United Arab Emirates took first place, with about fifteen percent of people online."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, more than half the people in the Emirates were online."
+    },
+    {
+      "year": 2009,
+      "text": "Then Qatar, the Emirates and Bahrain traded first place, year after year."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Saudi Arabia jumped from about seventy five to ninety four percent."
+    },
+    {
+      "year": 2020,
+      "text": "By 2021, Saudi Arabia, Bahrain and the Emirates all reported one hundred percent."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Turkey is at about eighty seven percent, and Iran at about eighty five."
+    },
+    {
+      "year": null,
+      "text": "Israel, first in 1995, is now eighth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-11T21:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in the Middle East, 1995 to 2024 #shorts",
+    "description": "Which Middle Eastern countries got online first? The share of people using the internet from 1995 to 2024: Israel's early lead, the Gulf's race to the top, and Saudi Arabia reaching one hundred percent.\n\nData: World Bank, Individuals using the Internet, % of population (IT.NET.USER.ZS), from ITU estimates. Ends in 2024 because 2025 is missing most countries. Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East",
+      "internet users",
+      "internet access",
+      "Gulf countries",
+      "UAE internet",
+      "Saudi Arabia internet",
+      "Israel internet",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}
