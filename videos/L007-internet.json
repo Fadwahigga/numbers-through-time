@@ -17,7 +17,11 @@
       "lines": [
         {
           "year": 1995,
-          "text": "This is the story of who got online first, told in five races: the world, Asia, Africa, Europe and Latin America. In 1995, among countries with more than twenty million people, the United States led, but fewer than one in ten Americans used the internet."
+          "text": "This is the story of who got online first, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "In 1995, among countries with more than twenty million people, the United States led, but fewer than one in ten Americans used the internet."
         },
         {
           "year": 1996,

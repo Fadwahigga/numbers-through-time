@@ -20,7 +20,8 @@ times go to out/<slug>/chapters.txt, which upload_youtube.py puts in place of "{
 
 Timing: voice lines play one after another with GAP seconds between them. A line with a "year"
 starts when the race reaches that year; the race speed between those anchors is linear. The first
-line's year is held until that line ends, so the opening sentence describes what is on screen.
+line's year is held until it and any undated lines right after it end, so the opening describes
+what is on screen.
 """
 import json
 import os
@@ -40,10 +41,12 @@ LAYOUTS = {
     # axes box, bar label size, title/years/subtitle/source (x, y, size), year label, caption (y, width, size)
     "short": dict(size=(1080, 1920), axes=[0.07, 0.345, 0.86, 0.385], label=30, value=28,
                   title=(0.07, 0.95, 56, 24), years=(0.07, 0.848, 40), subtitle=(0.07, 0.812, 26),
-                  source=(0.07, 0.785, 17, 78), year=(0.93, 0.35, 150), caption=(0.5, 0.325, 36, 34)),
-    "long": dict(size=(1920, 1080), axes=[0.05, 0.15, 0.74, 0.59], label=21, value=20,
+                  source=(0.07, 0.785, 17, 78), year=(0.93, 0.35, 150), caption=(0.5, 0.325, 36, 34),
+                  caption_va="top", caption_lines=5),
+    "long": dict(size=(1920, 1080), axes=[0.05, 0.17, 0.74, 0.57], label=21, value=20,
                  title=(0.05, 0.94, 40, 60), years=(0.05, 0.878, 28), subtitle=(0.05, 0.838, 20),
-                 source=(0.05, 0.806, 13, 150), year=(0.95, 0.17, 120), caption=(0.5, 0.115, 28, 70)),
+                 source=(0.05, 0.806, 13, 150), year=(0.95, 0.17, 120), caption=(0.5, 0.02, 26, 78),
+                 caption_va="bottom", caption_lines=3),
 }
 LEAD, GAP, TAIL = 0.8, 0.35, 1.8
 SMOOTH = 0.3  # how fast bars move to a new rank each frame
@@ -144,12 +147,15 @@ def timeline(cfg, durations):
     """Start time of each line, and (time, year) anchors for the race."""
     starts, t = [], LEAD
     anchors = []
+    opening = True  # the first line and any undated lines right after it describe the starting year
     for i, (line, d) in enumerate(zip(cfg["lines"], durations)):
         starts.append(t)
+        if line["year"] is not None and i > 0:
+            opening = False
         if line["year"] is not None:
             anchors.append((t, line["year"]))
-            if i == 0:  # hold the starting year while the first line describes it
-                anchors.append((t + d, line["year"]))
+        if opening:  # hold the starting year until the opening lines end
+            anchors.append((t + d, cfg["lines"][0]["year"]))
         t += d + GAP
     return starts, anchors, t - GAP + TAIL
 
@@ -283,8 +289,9 @@ def render(cfg):
         cy, cs, cw = L["caption"][1], L["caption"][2], L["caption"][3]
         for i, s in enumerate(starts):
             if s <= t < s + durations[i] + GAP:
+                # long videos anchor the caption's bottom edge so a longer line grows upward, never off screen
                 fig.text(L["caption"][0], cy, wrap(cfg["lines"][i]["text"], cw), fontsize=cs, weight="semibold",
-                         color=TEXT, ha="center", va="top", linespacing=1.35)
+                         color=TEXT, ha="center", va=L["caption_va"], linespacing=1.35)
 
         fig.canvas.draw()
         ff.stdin.write(fig.canvas.buffer_rgba().tobytes())

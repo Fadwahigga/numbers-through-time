@@ -16,7 +16,11 @@
       "lines": [
         {
           "year": 2004,
-          "text": "This is the story of the biggest manufacturers, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar is the value a country's factories add in a year, in US dollars. In 2004, the United States led, at about one point six trillion dollars, ahead of Japan at about one trillion."
+          "text": "This is the story of the biggest manufacturers, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "Each bar is the value a country's factories add in a year, in US dollars. In 2004, the United States led, at about one point six trillion dollars, ahead of Japan at about one trillion."
         },
         {
           "year": 2005,

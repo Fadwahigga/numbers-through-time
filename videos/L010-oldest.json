@@ -17,7 +17,11 @@
       "lines": [
         {
           "year": 1960,
-          "text": "This is the story of the oldest populations, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar is the share of people aged sixty five or older. In 1960, among countries with more than twenty million people, the United Kingdom led, at almost twelve percent."
+          "text": "This is the story of the oldest populations, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "Each bar is the share of people aged sixty five or older. In 1960, among countries with more than twenty million people, the United Kingdom led, at almost twelve percent."
         },
         {
           "year": 1961,

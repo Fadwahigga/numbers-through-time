@@ -15,7 +15,11 @@
   "lines": [
     {
       "year": 2000,
-      "text": "In 2000, among Latin American countries with more than five million people, Chile was the most online, with about seventeen percent of people using the internet."
+      "text": "In 2000, among Latin American countries with more than five million people."
+    },
+    {
+      "year": null,
+      "text": "Chile was the most online, with about seventeen percent of people using the internet."
     },
     {
       "year": 2001,

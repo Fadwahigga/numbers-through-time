@@ -15,7 +15,11 @@
   "lines": [
     {
       "year": 1960,
-      "text": "In 1960, among Latin American countries with more than five million people, Argentina was the most urban, with more than seven in ten people living in cities and towns."
+      "text": "In 1960, among Latin American countries with more than five million people."
+    },
+    {
+      "year": null,
+      "text": "Argentina was the most urban, with more than seven in ten people living in cities and towns."
     },
     {
       "year": 1962,

@@ -1,0 +1,500 @@
+{
+  "slug": "L002-world-population",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the story of the most populated countries since 1960: first the whole world, then Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": 1961,
+          "text": "In 1960, China and India together held more than a third of the world's people."
+        },
+        {
+          "year": 1962,
+          "text": "Russia was fourth, and Germany, Britain, Italy and France were all in the top twelve."
+        },
+        {
+          "year": 1963,
+          "text": "The United States was third, and it has stayed third every year since."
+        },
+        {
+          "year": 1969,
+          "text": "In 1970, Nigeria passed Britain."
+        },
+        {
+          "year": 1975,
+          "text": "Indonesia passed Russia in 1976, and Brazil passed Japan in 1978."
+        },
+        {
+          "year": 1981,
+          "text": "By 1982, Nigeria had passed Germany too."
+        },
+        {
+          "year": 1990,
+          "text": "Russia's population peaked in 1992, at about a hundred and forty eight and a half million. It has been lower ever since."
+        },
+        {
+          "year": 1993,
+          "text": "Pakistan passed Japan in 1993, and Bangladesh passed Japan in 1997."
+        },
+        {
+          "year": 2000,
+          "text": "Nigeria passed Japan in 2001, and Russia in 2005."
+        },
+        {
+          "year": 2008,
+          "text": "Japan's population peaked in 2010, at about a hundred and twenty eight million. It is now about a hundred and twenty three million."
+        },
+        {
+          "year": 2016,
+          "text": "Ethiopia entered the top twelve in 2017, and by 2024 it had passed Japan and Mexico."
+        },
+        {
+          "year": 2019,
+          "text": "Nigeria passed Brazil in 2019. Its population has grown more than five times since 1960."
+        },
+        {
+          "year": 2020,
+          "text": "Then, by the World Bank's count, India passed China in 2021. The United Nations puts that moment in 2023."
+        },
+        {
+          "year": 2022,
+          "text": "China's population peaked in 2021, at about one point four one billion, and has fallen slowly since."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, and the whole world about eight point two billion."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries in Asia, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now Asia. In 1960, China and India were far ahead, and Japan was third, with about ninety three million people."
+        },
+        {
+          "year": 1962,
+          "text": "Indonesia passed Japan in 1963, and it has been third in Asia ever since."
+        },
+        {
+          "year": 1970,
+          "text": "Lower down, Pakistan and Bangladesh grew fast."
+        },
+        {
+          "year": 1986,
+          "text": "Pakistan passed Bangladesh in 1987, and both passed Japan in the 1990s."
+        },
+        {
+          "year": 1993,
+          "text": "Uzbekistan joined the top twelve in 1994, with about twenty two million people. It now has about thirty seven million."
+        },
+        {
+          "year": 1997,
+          "text": "The Philippines passed Vietnam in 1998."
+        },
+        {
+          "year": 1999,
+          "text": "Vietnam had about thirty three million people in 1960. It now has more than a hundred million."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Japan had dropped to sixth place in Asia."
+        },
+        {
+          "year": 2008,
+          "text": "Japan's population peaked in 2010. The Philippines, with fewer than thirty million in 1960, is now six and a half million behind."
+        },
+        {
+          "year": 2014,
+          "text": "Myanmar passed South Korea in 2015."
+        },
+        {
+          "year": 2018,
+          "text": "South Korea's population has stayed close to fifty two million since 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, India passed China, the first change at the top of this chart."
+        },
+        {
+          "year": 2023,
+          "text": "Pakistan has grown more than five and a half times since 1960, faster than any other country on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China and India together hold about two thirds of all the people on this chart."
+        },
+        {
+          "year": null,
+          "text": "Indonesia is third with about two hundred and eighty six million, and Pakistan fourth with about two hundred and fifty five million."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries in Africa, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Africa, Nigeria was already first in 1960, with about forty five million people, ahead of Egypt and Ethiopia."
+        },
+        {
+          "year": 1962,
+          "text": "That year, Nigeria had about as many people as Pakistan. It has led Africa every year since."
+        },
+        {
+          "year": 1975,
+          "text": "Nigeria grew from about fifty six million people in 1970 to about ninety seven million in 1990."
+        },
+        {
+          "year": 1993,
+          "text": "In 1994, the countries on this chart passed the European countries in the next chapter, in total population."
+        },
+        {
+          "year": 1995,
+          "text": "DR Congo passed South Africa in 1996."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Ethiopia had about sixty seven million people. By 2025, it had twice as many."
+        },
+        {
+          "year": 2008,
+          "text": "In 2009, Ethiopia passed Egypt for second place."
+        },
+        {
+          "year": 2010,
+          "text": "Uganda passed Morocco in 2011, and Sudan passed Algeria in 2015."
+        },
+        {
+          "year": 2013,
+          "text": "Ethiopia passed a hundred million people in 2014, and Egypt in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Angola entered the top twelve in 2017, and passed Morocco in 2025."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Tanzania passed South Africa."
+        },
+        {
+          "year": 2023,
+          "text": "Since 1960, Ivory Coast has grown almost nine times, and Kenya and DR Congo more than seven times."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria has about two hundred and thirty eight million people, more than Egypt and South Africa together."
+        },
+        {
+          "year": null,
+          "text": "And DR Congo, at about a hundred and thirteen million, is now only about five million behind Egypt."
+        },
+        {
+          "year": null,
+          "text": "Together, the countries on this chart have grown from about two hundred and eighty million people to more than one and a half billion."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries in Europe, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Europe, Russia led in 1960, with about a hundred and twenty million people, ahead of Germany and Britain."
+        },
+        {
+          "year": 1962,
+          "text": "Russia has stayed first every year since, and Germany second."
+        },
+        {
+          "year": 1966,
+          "text": "Spain and Poland started close, both near thirty million. Spain stayed just ahead, and today the gap is about thirteen million."
+        },
+        {
+          "year": 1978,
+          "text": "Italy passed Britain in 1979. Then France passed both in 1985."
+        },
+        {
+          "year": 1988,
+          "text": "Germany grew slowly. It had about seventy eight million people in 1970, and still about seventy nine million in 1990."
+        },
+        {
+          "year": 1990,
+          "text": "Ukraine's population peaked in 1993, at about fifty two million, and Romania's in 1990."
+        },
+        {
+          "year": 1998,
+          "text": "Poland's population peaked in 1998, at about thirty eight point seven million, and it is about thirty six million today."
+        },
+        {
+          "year": 2000,
+          "text": "In the 2000s, Spain grew by about six million people, and in 2010 it passed Ukraine."
+        },
+        {
+          "year": 2013,
+          "text": "Italy's population peaked in 2014, at about sixty million."
+        },
+        {
+          "year": 2016,
+          "text": "Britain grew by about twelve million people between 1990 and 2025."
+        },
+        {
+          "year": 2021,
+          "text": "After 2021, Ukraine's population fell sharply during the war, from about forty four million to about thirty eight million in 2023."
+        },
+        {
+          "year": 2023,
+          "text": "In 2024, Britain passed France for third place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany has about eighty three and a half million people, its highest ever."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the countries on this chart have grown by less than a quarter, while Africa's have grown more than five times."
+        }
+      ]
+    },
+    {
+      "title": "The Most Populated Countries in Latin America, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Finally, Latin America. In 1960, Brazil had about seventy two million people, about twice as many as Mexico."
+        },
+        {
+          "year": 1962,
+          "text": "Brazil has been first every year since, and Mexico second."
+        },
+        {
+          "year": 1975,
+          "text": "Mexico grew fast, from about thirty seven million people in 1960 to about eighty three million in 1990."
+        },
+        {
+          "year": 1980,
+          "text": "Argentina grew more slowly, from about twenty million people in 1960 to about forty six million today."
+        },
+        {
+          "year": 1991,
+          "text": "In 1992, Colombia passed Argentina for third place."
+        },
+        {
+          "year": 1997,
+          "text": "In 1998, Guatemala passed Cuba."
+        },
+        {
+          "year": 2005,
+          "text": "In 1960, Mexico had about half as many people as Brazil. Today it has about three fifths as many."
+        },
+        {
+          "year": 2011,
+          "text": "In 2012, Venezuela passed Peru."
+        },
+        {
+          "year": 2015,
+          "text": "But Venezuela's population peaked in 2016, as many people left, and Peru took fifth place back."
+        },
+        {
+          "year": 2019,
+          "text": "Cuba's population has been shrinking since 2012, and in 2020 Haiti passed it."
+        },
+        {
+          "year": 2020,
+          "text": "Colombia passed fifty million people in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Guatemala passed Ecuador in 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil has about two hundred and thirteen million people, and Mexico about a hundred and thirty two million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the population on this chart has tripled, to about six hundred and seventy million."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Europe and Latin America together had almost three times as many people as Africa. Today, Africa has more than both combined."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-01-02T14:00:00Z",
+  "youtube": {
+    "title": "Most Populated Countries 1960 to 2025: World, Asia, Africa, Europe and Latin America",
+    "description": "How the most populated countries changed from 1960 to 2025: India passing China, Nigeria's rise, Japan and Russia falling back, and how Africa's population passed Europe's.\n\nChapters:\n0:00 The Most Populated Countries\n1:54 The Most Populated Countries in Asia\n3:34 The Most Populated Countries in Africa\n5:19 The Most Populated Countries in Europe\n7:03 The Most Populated Countries in Latin America\n\nData: World Bank, Population, total (SP.POP.TOTL), used for all five chapters. India passes China in 2021 by the World Bank's count; the United Nations puts it in 2023. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "most populated countries",
+      "world population",
+      "population by country",
+      "India vs China population",
+      "Nigeria population",
+      "Asia population",
+      "Africa population",
+      "Europe population",
+      "Latin America population",
+      "bar chart race",
+      "population 1960 to 2025"
+    ]
+  }
+}

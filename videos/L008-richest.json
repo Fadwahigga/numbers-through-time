@@ -17,7 +17,11 @@
       "lines": [
         {
           "year": 1970,
-          "text": "This is the story of the richest countries per person, told in five races: the world, Asia, Africa, Europe and Latin America. In 1970, among countries with more than twenty million people, the United States led, at about five thousand two hundred dollars a person, ahead of Canada and France."
+          "text": "This is the story of the richest countries per person, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "In 1970, among countries with more than twenty million people, the United States led, at about five thousand two hundred dollars a person, ahead of Canada and France."
         },
         {
           "year": 1976,

@@ -48,7 +48,11 @@
   "lines": [
     {
       "year": 1995,
-      "text": "In 1995, Germany was Europe's biggest manufacturer. Its factories added about five hundred and twenty billion dollars of value, more than twice as much as France."
+      "text": "In 1995, Germany was Europe's biggest manufacturer."
+    },
+    {
+      "year": null,
+      "text": "Its factories added about five hundred and twenty billion dollars of value, more than twice as much as France."
     },
     {
       "year": 1997,

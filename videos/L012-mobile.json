@@ -16,7 +16,11 @@
       "lines": [
         {
           "year": 1990,
-          "text": "This is the story of mobile phones, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar counts subscriptions, not people. In 1990, the United States had about five point three million, more than the next eleven countries together."
+          "text": "This is the story of mobile phones, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar counts subscriptions, not people."
+        },
+        {
+          "year": null,
+          "text": "In 1990, the United States had about five point three million, more than the next eleven countries together."
         },
         {
           "year": 1991,

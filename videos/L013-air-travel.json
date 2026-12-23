@@ -22,7 +22,11 @@
       "lines": [
         {
           "year": 1970,
-          "text": "This is the story of air travel, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar counts the passengers carried by a country's own airlines. In 1970, American airlines carried about one hundred and sixty three million, more than half of all passengers in this data."
+          "text": "This is the story of air travel, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar counts the passengers carried by a country's own airlines."
+        },
+        {
+          "year": null,
+          "text": "In 1970, American airlines carried about one hundred and sixty three million, more than half of all passengers in this data."
         },
         {
           "year": 1971,

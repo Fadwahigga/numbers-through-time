@@ -38,7 +38,11 @@
   "lines": [
     {
       "year": 1961,
-      "text": "In 1961, among Asian countries with more than five million people, Bangladesh was the most crowded, with about four hundred and ten people per square kilometer."
+      "text": "In 1961, among Asian countries with more than five million people."
+    },
+    {
+      "year": null,
+      "text": "Bangladesh was the most crowded, with about four hundred and ten people per square kilometer."
     },
     {
       "year": 1963,

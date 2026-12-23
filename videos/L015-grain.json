@@ -16,7 +16,11 @@
       "lines": [
         {
           "year": 1961,
-          "text": "This is the story of grain, wheat, rice, maize and other cereals, told in five races: the world, Asia, Africa, Europe and Latin America. In 1961, the United States harvested about one hundred and sixty four million tons, ahead of China and India."
+          "text": "This is the story of grain, wheat, rice, maize and other cereals, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "In 1961, the United States harvested about one hundred and sixty four million tons, ahead of China and India."
         },
         {
           "year": 1962,

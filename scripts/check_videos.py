@@ -72,6 +72,11 @@ def check_race(c):
     except SystemExit as e:
         errors.append(str(e))
     plt.close(fig)
+    width, most = L["caption"][3], L["caption_lines"]
+    for line in c["lines"]:
+        rows = R.wrap(line["text"], width).count("\n") + 1
+        if rows > most:
+            errors.append(f"caption wraps to {rows} rows (most {most}): split or shorten \"{line['text'][:40]}...\"")
     years = [line["year"] for line in c["lines"] if line["year"] is not None]
     if not years or years[0] != c["first_year"]:
         errors.append("the first voice line must be anchored to first_year")

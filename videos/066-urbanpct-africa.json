@@ -69,7 +69,11 @@
   "lines": [
     {
       "year": 1960,
-      "text": "In 1960, among African countries with more than five million people, South Africa was the most urban, with about forty seven percent of people in cities and towns."
+      "text": "In 1960, among African countries with more than five million people."
+    },
+    {
+      "year": null,
+      "text": "South Africa was the most urban, with about forty seven percent of people in cities and towns."
     },
     {
       "year": 1972,

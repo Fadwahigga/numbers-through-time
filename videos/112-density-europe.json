@@ -49,7 +49,11 @@
   "lines": [
     {
       "year": 2000,
-      "text": "In 2000, among European countries with more than five million people, the Netherlands was the most crowded, with about four hundred and seventy people per square kilometer."
+      "text": "In 2000, among European countries with more than five million people."
+    },
+    {
+      "year": null,
+      "text": "The Netherlands was the most crowded, with about four hundred and seventy people per square kilometer."
     },
     {
       "year": 2003,

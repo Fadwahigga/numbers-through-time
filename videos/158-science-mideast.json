@@ -30,7 +30,11 @@
   "lines": [
     {
       "year": 1996,
-      "text": "In 1996, Israel published the most science and engineering papers in the Middle East, about eight thousand four hundred. Iran published about six hundred and fifty."
+      "text": "In 1996, Israel published the most science and engineering papers in the Middle East, about eight thousand four hundred."
+    },
+    {
+      "year": null,
+      "text": "Iran published about six hundred and fifty."
     },
     {
       "year": 2001,

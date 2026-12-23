@@ -16,7 +16,11 @@
       "lines": [
         {
           "year": 1960,
-          "text": "This is the story of the biggest urban populations, the people living in cities and towns, told in five races: the world, Asia, Africa, Europe and Latin America. In 1960, China had the most, about one hundred and thirty two million, just ahead of the United States."
+          "text": "This is the story of the biggest urban populations, the people living in cities and towns, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "In 1960, China had the most, about one hundred and thirty two million, just ahead of the United States."
         },
         {
           "year": 1961,

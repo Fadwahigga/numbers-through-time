@@ -21,7 +21,11 @@
   "lines": [
     {
       "year": 1960,
-      "text": "In 1960, Saudi Arabia had the most people living in cities in the Gulf, about seven hundred and seventy thousand. Kuwait was second, with about two hundred and thirty five thousand."
+      "text": "In 1960, Saudi Arabia had the most people living in cities in the Gulf, about seven hundred and seventy thousand."
+    },
+    {
+      "year": null,
+      "text": "Kuwait was second, with about two hundred and thirty five thousand."
     },
     {
       "year": 1961,

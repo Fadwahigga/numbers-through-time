@@ -69,7 +69,11 @@
   "lines": [
     {
       "year": 1961,
-      "text": "In 1961, among African countries with more than two and a half million people, Rwanda was the most crowded, with about one hundred and twenty six people per square kilometer."
+      "text": "In 1961, among African countries with more than two and a half million people."
+    },
+    {
+      "year": null,
+      "text": "Rwanda was the most crowded, with about one hundred and twenty six people per square kilometer."
     },
     {
       "year": 1962,

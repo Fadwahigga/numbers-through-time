@@ -16,7 +16,11 @@
       "lines": [
         {
           "year": 1970,
-          "text": "This is the story of the biggest carbon dioxide emitters, told in five races: the world, Asia, Africa, Europe and Latin America. In 1970, the United States emitted about four point six billion tonnes, three and a half times Russia in second place."
+          "text": "This is the story of the biggest carbon dioxide emitters, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "In 1970, the United States emitted about four point six billion tonnes, three and a half times Russia in second place."
         },
         {
           "year": 1971,

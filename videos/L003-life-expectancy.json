@@ -1,0 +1,508 @@
+{
+  "slug": "L003-life-expectancy",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Longest Lives in the World, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "min_population": 20000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 20 million people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the story of where people live longest, from 1960 to 2024: first the whole world, then Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": 1961,
+          "text": "This chart shows countries with more than twenty million people. In 1960, Britain led, with a life expectancy of about seventy one years."
+        },
+        {
+          "year": 1962,
+          "text": "At the bottom, in 1960, was China, at about thirty three years, during the famine that followed the Great Leap Forward."
+        },
+        {
+          "year": 1965,
+          "text": "By 1965, China's figure had risen to about fifty three."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, Canada passed twenty million people, and joined the chart in first place."
+        },
+        {
+          "year": 1971,
+          "text": "Then Japan took over. It reached first place in 1972, and has held it every year since."
+        },
+        {
+          "year": 1977,
+          "text": "In 1977, Japan became the first country on this chart to pass seventy five years."
+        },
+        {
+          "year": 1985,
+          "text": "South Korea joined the top twelve in 1987. In 1960, it had been at about fifty four years."
+        },
+        {
+          "year": 1991,
+          "text": "After the Soviet Union broke up, life expectancy in Russia fell, from about sixty nine in 1990 to about sixty four and a half in 1994."
+        },
+        {
+          "year": 2004,
+          "text": "In 2005, Australia passed twenty million people, and joined in second place."
+        },
+        {
+          "year": 2006,
+          "text": "Saudi Arabia joined the top twelve in 2007, and China in 2012."
+        },
+        {
+          "year": 2016,
+          "text": "By 2017, South Korea had climbed to fourth, and in 2020 it was second."
+        },
+        {
+          "year": 2019,
+          "text": "The United States, third in 1960, slipped down over the decades, and in 2020 it fell out of the top twelve."
+        },
+        {
+          "year": 2020,
+          "text": "During the Covid pandemic, its life expectancy fell from about seventy eight point eight in 2019 to about seventy six point three in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "It recovered to about seventy nine by 2024, back in eleventh place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Japan, Italy and Spain are all at about eighty four years."
+        },
+        {
+          "year": null,
+          "text": "At the bottom of this chart is Nigeria, at about fifty five."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Asia, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "min_population": 5000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now Asia, among countries with more than five million people. In 1960, Japan led, at about sixty eight years."
+        },
+        {
+          "year": 1961,
+          "text": "Sri Lanka was second, at about sixty one."
+        },
+        {
+          "year": 1962,
+          "text": "China joined the top twelve in 1962, as it recovered from the famine."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Hong Kong passed five million people, and joined in second place."
+        },
+        {
+          "year": 1989,
+          "text": "South Korea climbed to third by 1990."
+        },
+        {
+          "year": 1995,
+          "text": "In North Korea, life expectancy fell from about seventy and a half in 1994 to about sixty one in 2000, during a famine."
+        },
+        {
+          "year": 2000,
+          "text": "In 2001, Hong Kong passed Japan for the first time. The two swapped first place several times after that."
+        },
+        {
+          "year": 2007,
+          "text": "In Myanmar, the figure dropped sharply in 2008, the year Cyclone Nargis struck."
+        },
+        {
+          "year": 2009,
+          "text": "From 2010, Hong Kong led for twelve years in a row."
+        },
+        {
+          "year": 2010,
+          "text": "Singapore passed five million people in 2010, and joined in third place."
+        },
+        {
+          "year": 2017,
+          "text": "Bangladesh joined the top twelve in 2018. In 1960, its life expectancy was about forty four. Now it is about seventy five."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Hong Kong's figure fell by almost two years during a large Covid wave, and Japan led for one year."
+        },
+        {
+          "year": 2023,
+          "text": "China has gained about forty five years since 1960, more than any other country in this video."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Hong Kong leads at about eighty five and a half, ahead of Japan and South Korea."
+        },
+        {
+          "year": null,
+          "text": "India, at about seventy two, has gained more than twenty six years since 1960."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Africa, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 5000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Africa, among countries with more than five million people, South Africa led in 1960, at about fifty three years."
+        },
+        {
+          "year": 1962,
+          "text": "That was about nineteen years more than China in the same year."
+        },
+        {
+          "year": 1969,
+          "text": "In 1969, Zimbabwe and Tunisia passed five million people. Zimbabwe joined in first place."
+        },
+        {
+          "year": 1974,
+          "text": "From 1974, Tunisia led, for almost forty years."
+        },
+        {
+          "year": 1980,
+          "text": "Tunisia gained almost twenty years of life expectancy between 1960 and 1980."
+        },
+        {
+          "year": 1990,
+          "text": "Then, in southern and eastern Africa, the AIDS epidemic reversed decades of progress."
+        },
+        {
+          "year": 1994,
+          "text": "Zimbabwe fell from about fifty nine in 1980 to about forty five in 2003, and South Africa fell to about fifty four."
+        },
+        {
+          "year": 1997,
+          "text": "Libya passed five million people in 1997, and joined in second place."
+        },
+        {
+          "year": 2004,
+          "text": "As treatment spread in the 2000s, life expectancy recovered. By 2015, South Africa was back above sixty four."
+        },
+        {
+          "year": 2006,
+          "text": "Rwanda joined the top twelve in 2006. By 2024, it had reached about sixty eight."
+        },
+        {
+          "year": 2012,
+          "text": "Algeria took first place in 2012."
+        },
+        {
+          "year": 2016,
+          "text": "Algeria has gained about thirty six years since 1960, the most on this chart."
+        },
+        {
+          "year": 2020,
+          "text": "Since 2020, Tunisia and Algeria have swapped first place, with Morocco third."
+        },
+        {
+          "year": 2022,
+          "text": "Ethiopia, at about sixty seven and a half, has gained about twenty eight years since 1960."
+        },
+        {
+          "year": 2023,
+          "text": "Mauritania passed five million people in 2023, and joined in seventh place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Tunisia leads at about seventy six point seven, with Algeria just behind."
+        },
+        {
+          "year": null,
+          "text": "That is still about seven years less than Japan."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Europe, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "min_population": 5000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Europe, among countries with more than five million people, the Netherlands led in 1960, at about seventy three years."
+        },
+        {
+          "year": 1962,
+          "text": "Sweden took over in 1962, and led most years through the 1960s and 1970s."
+        },
+        {
+          "year": 1973,
+          "text": "Denmark passed five million people in 1973, and joined in fourth place."
+        },
+        {
+          "year": 1985,
+          "text": "From 1985, Sweden and Switzerland traded first place for fifteen years."
+        },
+        {
+          "year": 1991,
+          "text": "In the early 1990s, life expectancy in Ukraine dropped from about seventy to about sixty seven and a half."
+        },
+        {
+          "year": 2000,
+          "text": "Italy led in 2000. Since 2001, Switzerland has led most years."
+        },
+        {
+          "year": 2011,
+          "text": "Norway passed five million people in 2012, and joined in sixth place."
+        },
+        {
+          "year": 2013,
+          "text": "Spain led in 2013 and 2014."
+        },
+        {
+          "year": 2016,
+          "text": "Poland rose from about sixty eight years in 1960 to about seventy eight in 2024."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Covid cut life expectancy across Europe, and Norway led for a year. Spain fell by more than a year and a half."
+        },
+        {
+          "year": 2020,
+          "text": "Ireland passed five million people in 2020, and joined in third place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Switzerland leads at about eighty four point four, ahead of Sweden and Italy."
+        },
+        {
+          "year": null,
+          "text": "Russia, at the bottom of this chart at about seventy three, is still about eleven years behind."
+        },
+        {
+          "year": null,
+          "text": "Portugal has gained about eighteen years since 1960, more than any other country here."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Latin America, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "min_population": 5000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Finally, Latin America. In 1960, only eight countries here had more than five million people, and Argentina led, at about sixty four."
+        },
+        {
+          "year": 1964,
+          "text": "Cuba took first place in 1964, and held it until 1990."
+        },
+        {
+          "year": 1974,
+          "text": "Bolivia and Haiti passed five million people in 1974, and joined near the bottom."
+        },
+        {
+          "year": 1991,
+          "text": "Chile took first place in 1991, and led for almost thirty years."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, the earthquake in Haiti cut its figure to about forty six for that year."
+        },
+        {
+          "year": 2015,
+          "text": "Peru has gained more than twenty seven years since 1960, and is now fourth."
+        },
+        {
+          "year": 2019,
+          "text": "Then came Covid. Between 2019 and 2021, Mexico and Peru each lost almost five years of life expectancy."
+        },
+        {
+          "year": 2020,
+          "text": "Costa Rica passed five million people in 2020, and joined in first place."
+        },
+        {
+          "year": 2021,
+          "text": "Bolivia fell to about sixty one and a half in 2021, then recovered the next year."
+        },
+        {
+          "year": 2022,
+          "text": "Chile and Costa Rica have swapped first place since."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Chile leads at about eighty one and a half, just ahead of Costa Rica, with Cuba third."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Chile has gained about twenty four years, and Bolivia more than twenty five."
+        },
+        {
+          "year": null,
+          "text": "In 1960, the five leaders in this video ranged from about fifty three to seventy three years. Now, from about seventy seven to eighty five."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-01-09T14:00:00Z",
+  "youtube": {
+    "title": "Where People Live Longest, 1960 to 2024: World, Asia, Africa, Europe and Latin America",
+    "description": "Where people live longest, from 1960 to 2024: Japan's long lead, Hong Kong and South Korea's climb, the AIDS years in southern Africa, the fall in Russia and Ukraine in the 1990s, and the Covid dip.\n\nChapters:\n0:00 The Longest Lives in the World\n2:09 The Longest Lives in Asia\n3:50 The Longest Lives in Africa\n5:39 The Longest Lives in Europe\n7:14 The Longest Lives in Latin America\n\nData: World Bank, Life expectancy at birth, total (SP.DYN.LE00.IN), used for all five chapters. The world chapter shows countries with more than 20 million people; the regional chapters show countries with more than 5 million, so a country joins the chart in the year it passes that size. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "life expectancy by country",
+      "longest life expectancy",
+      "Japan life expectancy",
+      "Hong Kong life expectancy",
+      "Africa life expectancy",
+      "Europe life expectancy",
+      "Latin America life expectancy",
+      "bar chart race",
+      "life expectancy 1960 to 2024"
+    ]
+  }
+}

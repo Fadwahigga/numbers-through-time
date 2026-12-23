@@ -69,7 +69,11 @@
   "lines": [
     {
       "year": 1960,
-      "text": "In 1960, among African countries with more than five million people, Cameroon had the oldest population. About four percent of its people were sixty five or older."
+      "text": "In 1960, among African countries with more than five million people, Cameroon had the oldest population."
+    },
+    {
+      "year": null,
+      "text": "About four percent of its people were sixty five or older."
     },
     {
       "year": 1966,
