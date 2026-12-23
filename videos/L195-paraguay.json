@@ -1,0 +1,415 @@
+{
+  "slug": "L195-paraguay",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-04T14:00:00Z",
+  "segments": [
+    {
+      "title": "Paraguay and Its Closest Economies, 2002 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2002,
+      "last_year": 2025,
+      "countries": [
+        "BHR",
+        "CYP",
+        "EST",
+        "GIN",
+        "KHM",
+        "LBY",
+        "LVA",
+        "NPL",
+        "PRY",
+        "SEN",
+        "TKM",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2002
+        ],
+        [
+          "ZWE",
+          2003
+        ],
+        [
+          "ZWE",
+          2004
+        ],
+        [
+          "ZWE",
+          2005
+        ],
+        [
+          "ZWE",
+          2006
+        ],
+        [
+          "ZWE",
+          2007
+        ],
+        [
+          "ZWE",
+          2008
+        ],
+        [
+          "ZWE",
+          2017
+        ],
+        [
+          "NPL",
+          2002
+        ],
+        [
+          "NPL",
+          2003
+        ],
+        [
+          "NPL",
+          2004
+        ],
+        [
+          "NPL",
+          2005
+        ],
+        [
+          "NPL",
+          2006
+        ],
+        [
+          "NPL",
+          2007
+        ],
+        [
+          "NPL",
+          2008
+        ],
+        [
+          "NPL",
+          2009
+        ],
+        [
+          "NPL",
+          2010
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2002 (Libya's rate). Zimbabwe from 2009, no 2017. Nepal from 2011",
+      "lines": [
+        {
+          "year": 2002,
+          "text": "This is Paraguay in four races: the size of the economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to Paraguay on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2002, Paraguay's economy was about seven point two billion dollars, sixth of the ten countries here with comparable figures. Libya led, with almost three times as much."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 2002, when Libya moved to a single, much lower exchange rate. Zimbabwe joins in 2009, after it stopped using its own currency, and Nepal in 2011, where its series jumps by a third."
+        },
+        {
+          "year": 2003,
+          "text": "Senegal passed Paraguay in 2003, leaving it seventh."
+        },
+        {
+          "year": 2004,
+          "text": "Then it took off. From 2003 to 2008, Paraguay's economy more than tripled in dollars."
+        },
+        {
+          "year": 2006,
+          "text": "It passed Senegal back in 2006 and Estonia in 2008, for fifth, at about twenty five billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it shrank by about a tenth. In 2010, it grew by more than a fifth in dollars, and passed Bahrain, Cyprus and Latvia in a single year, for second."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Libya's economy fell by more than a third in dollars, and Paraguay came within about fifteen billion dollars of first place."
+        },
+        {
+          "year": 2012,
+          "text": "Libya bounced back in 2012, and Turkmenistan passed Paraguay, which was third for three years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Paraguay's economy shrank by about a tenth in dollars, but it passed Turkmenistan, back to second, and stayed there for four years."
+        },
+        {
+          "year": 2019,
+          "text": "Bahrain passed it in 2019, and Paraguay was third for five years. Cambodia moved ahead in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Paraguay's economy grew by about a tenth in dollars, to about forty nine point three billion. It passed Bahrain and Libya, but Turkmenistan and Latvia moved ahead, and it stayed fourth."
+        },
+        {
+          "year": null,
+          "text": "Latvia is only about fifty million dollars ahead. Cambodia leads, at about fifty one point three billion, and the top six are within about two and a half billion of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 2002, Paraguay's economy has grown almost seven times in dollars. Cambodia and Turkmenistan grew more than eleven times, and Guinea almost ten."
+        },
+        {
+          "year": null,
+          "text": "Libya, first in 2002 with almost three times Paraguay's economy, is now ninth. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Paraguay's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AZE",
+        "BWA",
+        "ECU",
+        "GNQ",
+        "GTM",
+        "JAM",
+        "LBN",
+        "MNG",
+        "PRY",
+        "TKM",
+        "XKX",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000 (exchange rates). Kosovo from 2008",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Paraguay's income per person was about one thousand seven hundred and forty dollars, fifth of the eleven countries with figures. Lebanon led, at about four thousand."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Jamaica and Kosovo to Mongolia and Turkmenistan. This race starts in 2000, as several earlier dollar figures here swing with new currencies."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Equatorial Guinea and Ecuador passed Paraguay. In 2002, its figure fell by about a sixth in dollars, and Guatemala passed it too."
+        },
+        {
+          "year": 2003,
+          "text": "Paraguay was eighth every year from 2002 to 2007."
+        },
+        {
+          "year": 2006,
+          "text": "From 2005 to 2008, its figure more than doubled, to about four thousand three hundred and eighty dollars, and in 2008 it passed Ecuador, for seventh."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, it passed Jamaica, for sixth, and its figure reached about five thousand eight hundred dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Paraguay's figure fell by more than a tenth, but Turkmenistan and Azerbaijan fell further. In 2016, it passed South Africa, for fifth, its place in 2000."
+        },
+        {
+          "year": 2017,
+          "text": "It slipped to sixth in 2017 and seventh in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Lebanon's figure more than halved, and Paraguay moved back to fifth, even though its own figure fell by about eight percent."
+        },
+        {
+          "year": 2022,
+          "text": "Azerbaijan and Jamaica passed it in 2022, and Kosovo and Mongolia in 2024, leaving Paraguay ninth, its lowest place on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its figure rose by almost a tenth, to about seven thousand and thirty dollars, and Paraguay passed South Africa and Equatorial Guinea, for seventh."
+        },
+        {
+          "year": null,
+          "text": "Jamaica leads, at about eight thousand dollars. Paraguay is less than one thousand behind it, and about eighty ahead of South Africa."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Paraguay's figure has grown about four times in dollars. Lebanon, first in 2000, is now last, and Azerbaijan, ninth then, is now fourth, after growing more than eleven times. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Paraguay's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "COG",
+        "HKG",
+        "KGZ",
+        "LAO",
+        "LBY",
+        "NIC",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SRB",
+        "TKM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Paraguay had about one point nine million people, seventh of these twelve. Bulgaria led, with about seven point nine million."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Laos and Turkmenistan to Singapore and El Salvador."
+        },
+        {
+          "year": 1969,
+          "text": "Nicaragua passed it in 1969 and Libya in 1977, and Paraguay was ninth for eighteen years in a row, until 1994."
+        },
+        {
+          "year": 1986,
+          "text": "Its growth was fastest in the 1980s, peaking at almost three percent in 1986."
+        },
+        {
+          "year": 1995,
+          "text": "Paraguay passed Kyrgyzstan in 1995 and Nicaragua in 1998, for seventh, and passed five million people in 1999."
+        },
+        {
+          "year": 2011,
+          "text": "Nicaragua moved back ahead in 2011, and Paraguay passed it again in 2014, the year it passed six million."
+        },
+        {
+          "year": 2016,
+          "text": "It passed El Salvador in 2016. Kyrgyzstan passed Paraguay in 2018, but Paraguay passed Bulgaria in 2020 and Serbia in 2022, for sixth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Paraguay has about seven million people, sixth of twelve, about three point seven times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Nicaragua, seventh, is less than six thousand people behind."
+        },
+        {
+          "year": null,
+          "text": "Its growth has slowed to about one point two percent a year."
+        },
+        {
+          "year": null,
+          "text": "Laos, sixth in 1960, has led since 2021, with about seven point nine million. Bulgaria, first for fifty three years, is now tenth."
+        },
+        {
+          "year": null,
+          "text": "Singapore, with fewer people than Paraguay in 1960, grew just as fast, about three point seven times, and is now last. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Paraguay's Life Expectancy, 1960 to 2023",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2023,
+      "countries": [
+        "AZE",
+        "BLR",
+        "DOM",
+        "GEO",
+        "KAZ",
+        "MUS",
+        "PRK",
+        "PRY",
+        "RUS",
+        "TTO",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). To 2023 (Ukraine's 2024 figure is not reliable)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Paraguay could expect about sixty years, sixth of these twelve. Ukraine led, at about sixty nine and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: six former Soviet countries, Vietnam, North Korea, Mauritius, the Dominican Republic, and Trinidad and Tobago."
+        },
+        {
+          "year": 1963,
+          "text": "Through the 1960s and early 1970s, its figure rose by only about a fifth of a year each year, and Paraguay slipped from sixth to ninth by 1976."
+        },
+        {
+          "year": 1987,
+          "text": "The Dominican Republic passed it in 1987, and Paraguay was tenth for five years."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, as Russia's figure fell, Paraguay passed Trinidad and Tobago, Georgia and Russia in a single year, for seventh."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, it passed Belarus, and North Korea, where famine struck in the mid 1990s, for fifth."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Paraguay passed Georgia and the Dominican Republic, for third, and stayed third for eleven years, until 2014."
+        },
+        {
+          "year": 2015,
+          "text": "Then its figure stalled. From 2014 to 2019, it rose by only about a quarter of a year, and Paraguay slipped to sixth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, Paraguay's figure fell by more than four and a half years, to about sixty eight, and it dropped to last."
+        },
+        {
+          "year": 2022,
+          "text": "It was still last in 2022, though its figure rose by more than four years."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it rose by another year and a half, and Paraguay passed six countries in a single year, for sixth, at about seventy three point eight years."
+        },
+        {
+          "year": null,
+          "text": "Vietnam leads, at about seventy four point six, and all twelve are within about one and a third years of each other."
+        },
+        {
+          "year": null,
+          "text": "Paraguay has gained about thirteen and a half years since 1960. Ukraine, first then, gained only about four, and is now tenth."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Paraguay rose from sixth to fourth in the economy, slipped from fifth to seventh in income per person, rose from seventh to sixth in people, and is sixth in life expectancy, as it was in 1960."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Paraguay vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Paraguay in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Paraguay runs against the eleven countries closest to it on that measure today. How its economy more than tripled in five years, how close the races are today, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Paraguay with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2002 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 2002, when Libya unified its exchange rate; Zimbabwe starts in 2009 (its 2017 figure is left out) and Nepal in 2011, where its series breaks. Kosovo's figures begin in 2008. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023, as Ukraine's 2024 figure is not reliable.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Paraguay",
+      "Paraguay economy",
+      "Paraguay GDP",
+      "Paraguay GDP per capita",
+      "Paraguay population",
+      "Paraguay life expectancy",
+      "South America economy",
+      "Latin America",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

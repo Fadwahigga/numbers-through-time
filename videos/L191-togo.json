@@ -1,0 +1,687 @@
+{
+  "slug": "L191-togo",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-21T14:00:00Z",
+  "segments": [
+    {
+      "title": "Togo and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "COG",
+        "GNQ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "PSE",
+        "RWA",
+        "SOM",
+        "TGO",
+        "TJK",
+        "XKX"
+      ],
+      "drop": [
+        [
+          "MWI",
+          1980
+        ],
+        [
+          "MWI",
+          1981
+        ],
+        [
+          "MWI",
+          1982
+        ],
+        [
+          "MWI",
+          1983
+        ],
+        [
+          "MWI",
+          1984
+        ],
+        [
+          "MWI",
+          1985
+        ],
+        [
+          "MWI",
+          1986
+        ],
+        [
+          "MWI",
+          1987
+        ],
+        [
+          "MWI",
+          1988
+        ],
+        [
+          "MWI",
+          1989
+        ],
+        [
+          "MWI",
+          1990
+        ],
+        [
+          "MWI",
+          1991
+        ],
+        [
+          "MWI",
+          1992
+        ],
+        [
+          "MWI",
+          1993
+        ],
+        [
+          "MWI",
+          1994
+        ],
+        [
+          "MWI",
+          1995
+        ],
+        [
+          "MWI",
+          1996
+        ],
+        [
+          "MWI",
+          1997
+        ],
+        [
+          "MWI",
+          1998
+        ],
+        [
+          "MWI",
+          1999
+        ],
+        [
+          "MWI",
+          2000
+        ],
+        [
+          "MWI",
+          2001
+        ],
+        [
+          "SOM",
+          1960
+        ],
+        [
+          "SOM",
+          1961
+        ],
+        [
+          "SOM",
+          1962
+        ],
+        [
+          "SOM",
+          1963
+        ],
+        [
+          "SOM",
+          1964
+        ],
+        [
+          "SOM",
+          1965
+        ],
+        [
+          "SOM",
+          1966
+        ],
+        [
+          "SOM",
+          1967
+        ],
+        [
+          "SOM",
+          1968
+        ],
+        [
+          "SOM",
+          1969
+        ],
+        [
+          "SOM",
+          1970
+        ],
+        [
+          "SOM",
+          1971
+        ],
+        [
+          "SOM",
+          1972
+        ],
+        [
+          "SOM",
+          1973
+        ],
+        [
+          "SOM",
+          1974
+        ],
+        [
+          "SOM",
+          1975
+        ],
+        [
+          "SOM",
+          1976
+        ],
+        [
+          "SOM",
+          1977
+        ],
+        [
+          "SOM",
+          1978
+        ],
+        [
+          "SOM",
+          1979
+        ],
+        [
+          "SOM",
+          1980
+        ],
+        [
+          "SOM",
+          1981
+        ],
+        [
+          "SOM",
+          1982
+        ],
+        [
+          "SOM",
+          1983
+        ],
+        [
+          "SOM",
+          1984
+        ],
+        [
+          "SOM",
+          1985
+        ],
+        [
+          "SOM",
+          1986
+        ],
+        [
+          "SOM",
+          1987
+        ],
+        [
+          "SOM",
+          1988
+        ],
+        [
+          "SOM",
+          1989
+        ],
+        [
+          "SOM",
+          1990
+        ],
+        [
+          "SOM",
+          1991
+        ],
+        [
+          "SOM",
+          1992
+        ],
+        [
+          "SOM",
+          1993
+        ],
+        [
+          "SOM",
+          1994
+        ],
+        [
+          "SOM",
+          1995
+        ],
+        [
+          "SOM",
+          1996
+        ],
+        [
+          "SOM",
+          1997
+        ],
+        [
+          "SOM",
+          1998
+        ],
+        [
+          "SOM",
+          1999
+        ],
+        [
+          "SOM",
+          2000
+        ],
+        [
+          "SOM",
+          2001
+        ],
+        [
+          "SOM",
+          2002
+        ],
+        [
+          "SOM",
+          2003
+        ],
+        [
+          "SOM",
+          2004
+        ],
+        [
+          "SOM",
+          2005
+        ],
+        [
+          "SOM",
+          2006
+        ],
+        [
+          "SOM",
+          2007
+        ],
+        [
+          "SOM",
+          2008
+        ],
+        [
+          "TJK",
+          1990
+        ],
+        [
+          "TJK",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Malawi from 2002, Somalia 2009, Tajikistan 1992 (series breaks)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Togo in four races: the size of the economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to Togo on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Togo's economy was about one hundred and seventy million dollars, first of the four countries here with figures, just ahead of Mauritius."
+        },
+        {
+          "year": null,
+          "text": "The others join as their figures begin. Malawi joins only in 2002 and Somalia in 2009, as their earlier dollar figures come from older series that do not compare."
+        },
+        {
+          "year": 1961,
+          "text": "Mauritius moved ahead in 1961. Togo passed it again in 1964, and then led this group for sixteen years in a row, until 1979."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, as world phosphate prices soared, Togo's economy grew by more than a third in dollars. Phosphate was its main export."
+        },
+        {
+          "year": 1977,
+          "text": "In 1977, it passed one billion dollars, still first, with Mauritius second."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Namibia joins, at about two point four billion dollars, and takes first place. Congo passed Togo the same year, and Rwanda in 1981."
+        },
+        {
+          "year": 1981,
+          "text": "From 1981 to 1984, Togo's economy shrank by more than a third in dollars, and in 1983 Mauritania and Mauritius moved ahead, leaving it sixth of seven."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, it grew by almost two fifths in dollars, to about one and a half billion, and Togo was fourth."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Togo's economy shrank by more than a quarter in dollars."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, the CFA franc, Togo's currency, lost half its value against the French franc, and Togo's figure fell by another fifth, to about one point four billion."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, it grew by a third in dollars, and by 1998 Togo was fourth of nine, its best place since 1992."
+        },
+        {
+          "year": 2004,
+          "text": "Then the others pulled ahead. Equatorial Guinea passed Togo in 2004, Mauritania in 2006, Rwanda in 2007 and Tajikistan in 2008, leaving Togo last of eleven."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the euro, which the CFA franc follows, fell against the dollar, Togo's economy shrank by a tenth in dollars. Somalia passed it, and Togo has been last ever since."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Togo's economy is about eleven point nine billion dollars, last of twelve, though it grew by almost three fifths in dollars since 2020."
+        },
+        {
+          "year": null,
+          "text": "Tajikistan now leads, at about seventeen point seven billion, just ahead of Mauritius. All twelve are within less than six billion dollars of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Togo's economy has grown about seventy times in dollars. Mauritius grew more than a hundred times, Congo more than one hundred and twenty, and Rwanda almost one hundred and forty. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Togo's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "MLI",
+        "MMR",
+        "NGA",
+        "NPL",
+        "PAK",
+        "SDN",
+        "TGO",
+        "TJK",
+        "TLS",
+        "TZA",
+        "UGA",
+        "ZMB"
+      ],
+      "drop": [
+        [
+          "MMR",
+          2003
+        ],
+        [
+          "MMR",
+          2004
+        ],
+        [
+          "MMR",
+          2005
+        ],
+        [
+          "SDN",
+          2024
+        ],
+        [
+          "SDN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000 (exchange rates). No Myanmar 2003 to 2005, Sudan after 2023",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Togo's income per person was about four hundred and forty dollars, fourth of these twelve. Pakistan led, at about six hundred and forty."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 2000, as earlier dollar figures for Nigeria, Sudan and Myanmar use official exchange rates. Myanmar's 2003 to 2005 figures and Sudan's after 2023 are left out."
+        },
+        {
+          "year": 2001,
+          "text": "Sudan moved ahead in 2001, and Togo was fifth."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, its figure rose by about a fifth in dollars, as the euro, which the CFA franc follows, gained against the dollar. Togo was fourth again."
+        },
+        {
+          "year": 2005,
+          "text": "Zambia passed it in 2005 and Mali in 2007."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Togo's figure rose by almost a fifth, and it passed Mali back, for fifth, at about seven hundred and seventy dollars."
+        },
+        {
+          "year": 2009,
+          "text": "It did not last. In 2009 and 2010, Uganda, Mali, Myanmar and Timor-Leste moved ahead, and Togo was ninth."
+        },
+        {
+          "year": 2012,
+          "text": "Tajikistan and Tanzania passed it in 2012. In 2015, as its figure fell by more than a tenth in dollars, Togo was last of twelve, at about eight hundred and ten dollars."
+        },
+        {
+          "year": 2016,
+          "text": "It was last for only that one year. Togo moved back to tenth in 2016, ninth in 2018 and seventh in 2020, at about nine hundred and sixty dollars."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it passed one thousand dollars, and stayed eighth for three years."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Togo passed Tanzania, Zambia and Nigeria, whose figure halved as the naira lost value, for sixth, its best place since 2008."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Zambia moved back ahead, and Togo is seventh of eleven, at about one thousand three hundred and eighty dollars."
+        },
+        {
+          "year": null,
+          "text": "Tajikistan leads, about two hundred and fifty dollars ahead of Togo. In 2000, Tajikistan had less than a third of Togo's figure."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Togo's income per person has grown a little more than three times in dollars. Seven of these countries grew faster. Pakistan grew about two and a half times, and Nigeria about two and a quarter. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Togo's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BLR",
+        "CHE",
+        "HKG",
+        "HUN",
+        "ISR",
+        "KGZ",
+        "LAO",
+        "LBY",
+        "SLE",
+        "TGO",
+        "TKM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Togo had about one point seven million people, tenth of these twelve. Hungary led, with about ten million, six times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Israel and Switzerland to Laos and Libya."
+        },
+        {
+          "year": 1962,
+          "text": "Turkmenistan passed Togo in 1962 and Libya in 1974, and Togo was last for twenty two years in a row, from 1974 to 1995."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, its population had more than doubled since 1960, to about three point seven million, but it was still last."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Togo's population fell by about one percent, the only fall on its line."
+        },
+        {
+          "year": 1995,
+          "text": "Then it grew by more than five percent in 1995, its fastest on this chart, and in 1996 Togo passed Turkmenistan and Sierra Leone, for tenth."
+        },
+        {
+          "year": 2002,
+          "text": "It passed Kyrgyzstan in 2002. Sierra Leone moved back ahead in 2003, and Togo passed it again in 2008."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Togo passed Laos and Libya, for seventh, with about six and a half million people."
+        },
+        {
+          "year": 2016,
+          "text": "Sierra Leone moved back ahead in 2016, and in 2018 Togo passed Hong Kong, back to seventh, where it has stayed."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Togo has about eight point six million people, seventh of twelve, about five times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "That is the fastest growth here, just ahead of Libya, also about five times. Israel, now first with about ten point one million, had slightly fewer people than Laos and Kyrgyzstan in 1960."
+        },
+        {
+          "year": null,
+          "text": "Hungary, first here for sixty three years, now has almost half a million fewer people than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Togo is about two hundred and thirty thousand behind Sierra Leone and more than seven hundred thousand ahead of Laos. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Togo's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BDI",
+        "CIV",
+        "CMR",
+        "COD",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "MDG",
+        "MOZ",
+        "SLE",
+        "TGO",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "CMR",
+          1960
+        ],
+        [
+          "CMR",
+          1961
+        ]
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Cameroon from 1962 (its figure jumps by seven years in 1962)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Togo could expect about forty three and a half years, third of the eleven countries here. Zimbabwe led, at about fifty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa. Cameroon joins in 1962, as its figure jumps by more than seven years from 1961 to 1962."
+        },
+        {
+          "year": 1961,
+          "text": "Madagascar moved ahead in 1961 and Cameroon in 1968, and Togo was fifth until 1976."
+        },
+        {
+          "year": 1977,
+          "text": "In 1977, it passed Cameroon and Madagascar, for third, behind Kenya and Zimbabwe. Togo was third every year but one from 1977 to 2003."
+        },
+        {
+          "year": 1988,
+          "text": "Its figure reached about fifty five years in 1988, then fell for seven years in a row, to about fifty three point seven in 1995."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Zimbabwe, first in 1960, was eleventh, about eight and a half years behind Togo, as AIDS spread in southern Africa."
+        },
+        {
+          "year": 2004,
+          "text": "From 2004, Liberia, Equatorial Guinea, Burundi and Cameroon moved ahead, and by 2012 Togo was seventh."
+        },
+        {
+          "year": 2016,
+          "text": "Zimbabwe passed it in 2016 and Mozambique in 2017, and Togo was ninth, at about sixty years."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, Togo's figure still rose by a fifth of a year, while five rivals lost ground, and Togo jumped from ninth to fourth."
+        },
+        {
+          "year": 2022,
+          "text": "When the others bounced back in 2022, four of them moved ahead again, and Togo was eighth, where it still is."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Togo can expect about sixty three years, eighth of twelve. Cameroon leads, at about sixty four."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within about two years of each other, and the top six within about a sixth of a year."
+        },
+        {
+          "year": null,
+          "text": "Togo has gained almost nineteen and a half years since 1960. Only Kenya and Zimbabwe gained less, and Sierra Leone, last here then and now, gained almost twenty nine."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Togo went from first to last in the economy, from fourth to seventh in income per person, from tenth to seventh in people, and from third to eighth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Togo vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Togo in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Togo runs against the eleven countries closest to it on that measure today. How it led its economic rivals for sixteen years, why its economy shrank in 1994, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Togo with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation. In the GDP race, Malawi starts in 2002, Somalia in 2009 and Tajikistan in 1992, as their earlier figures come from series that do not compare. In the per person race, Myanmar's 2003 to 2005 figures and Sudan's after 2023 are left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Cameroon from 1962.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Togo",
+      "Togo economy",
+      "Togo GDP",
+      "Togo GDP per capita",
+      "Togo population",
+      "Togo life expectancy",
+      "CFA franc",
+      "West Africa economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

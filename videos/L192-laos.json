@@ -1,0 +1,437 @@
+{
+  "slug": "L192-laos",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-25T14:00:00Z",
+  "segments": [
+    {
+      "title": "Laos and Its Closest Economies, 1988 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1988,
+      "last_year": 2025,
+      "countries": [
+        "BWA",
+        "COG",
+        "LAO",
+        "MDA",
+        "MDG",
+        "MKD",
+        "MUS",
+        "NER",
+        "PSE",
+        "RWA",
+        "TCD",
+        "TJK"
+      ],
+      "drop": [
+        [
+          "MDA",
+          1990
+        ],
+        [
+          "MDA",
+          1991
+        ],
+        [
+          "MDA",
+          1992
+        ],
+        [
+          "MDA",
+          1993
+        ],
+        [
+          "MDA",
+          1994
+        ],
+        [
+          "MKD",
+          1990
+        ],
+        [
+          "MKD",
+          1991
+        ],
+        [
+          "MKD",
+          1992
+        ],
+        [
+          "MKD",
+          1993
+        ],
+        [
+          "MKD",
+          1994
+        ],
+        [
+          "TJK",
+          1990
+        ],
+        [
+          "TJK",
+          1991
+        ],
+        [
+          "TJK",
+          1992
+        ],
+        [
+          "TJK",
+          1993
+        ],
+        [
+          "TJK",
+          1994
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1988 (Laos). Moldova, North Macedonia, Tajikistan from 1995",
+      "lines": [
+        {
+          "year": 1988,
+          "text": "This is Laos in four races: the size of the economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to Laos on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1988, Laos's economy was about six hundred million dollars, last of the eight countries with figures. Madagascar led, with more than five times as much."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1988, as Laos's earlier dollar figures are not comparable. Moldova, North Macedonia and Tajikistan join in 1995, as their figures from the early 1990s, with new currencies and very high inflation, do not compare."
+        },
+        {
+          "year": 1989,
+          "text": "From 1988 to 1993, Laos stayed last, but its economy more than doubled in dollars."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, it passed Chad and Rwanda, for seventh of nine."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, during the Asian financial crisis, the kip lost much of its value. Laos's economy shrank by about seven percent in dollars that year, and by more than a quarter in 1998, and Laos was last again."
+        },
+        {
+          "year": 2000,
+          "text": "It climbed back to ninth by 2000, and then moved between ninth and eleventh for a decade."
+        },
+        {
+          "year": 2006,
+          "text": "From 2006 to 2011, its economy grew by more than a fifth in dollars in five of six years, and in 2012 it passed ten billion dollars."
+        },
+        {
+          "year": 2012,
+          "text": "That year, Laos passed North Macedonia and Niger, for seventh, and in 2014 Madagascar, for sixth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed four countries in a single year, the West Bank and Gaza, Botswana, Mauritius and Congo, for second, behind only Chad."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Laos passed Chad, and it led this group for six years in a row, until 2021. Its economy peaked in 2020, at about nineteen billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, as the kip lost much of its value again, Laos's economy shrank by almost a fifth in dollars. Five countries passed it in a single year, and it was sixth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Moldova, North Macedonia and Madagascar moved ahead too, and Laos was eighth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Laos's economy grew by more than a tenth in dollars, to about eighteen point three billion, seventh of twelve, still below its 2020 peak."
+        },
+        {
+          "year": null,
+          "text": "Chad leads, at about twenty one and a half billion, about three billion dollars ahead of Laos."
+        },
+        {
+          "year": null,
+          "text": "Since 1988, Laos's economy has grown about thirty times in dollars, more than twice as much as any other here. Chad is next, at about fourteen and a half times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Laos's Income Per Person, 1988 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1988,
+      "last_year": 2025,
+      "countries": [
+        "BEN",
+        "BGD",
+        "CMR",
+        "COG",
+        "GIN",
+        "HTI",
+        "IND",
+        "KEN",
+        "KHM",
+        "LAO",
+        "MRT",
+        "SEN"
+      ],
+      "drop": [
+        [
+          "KHM",
+          1988
+        ],
+        [
+          "KHM",
+          1989
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1988, as above. Cambodia from 1990. Bangladesh's new series from 2016",
+      "lines": [
+        {
+          "year": 1988,
+          "text": "In 1988, Laos's income per person was about one hundred and fifty dollars, last of these eleven. Cameroon led, with almost eight times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Bangladesh and India to Senegal and Haiti. Cambodia joins in 1990, as its earlier figures are not comparable."
+        },
+        {
+          "year": 1991,
+          "text": "Cambodia passed Laos in 1991. In 1993 and 1994, Laos passed five countries, for seventh."
+        },
+        {
+          "year": 1995,
+          "text": "Haiti, Kenya, Bangladesh and Benin moved back ahead from 1995 to 1997, and in 1998, with the fall of the kip, its figure dropped by more than a quarter in dollars, to last."
+        },
+        {
+          "year": 1999,
+          "text": "Laos was last in seven of the eight years from 1998 to 2005."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, its figure rose by about a quarter, and Laos passed Guinea and Bangladesh. In 2008, it passed Cambodia, and in 2010 it passed one thousand dollars."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011 and 2012, Laos passed five more countries, Haiti, Benin, Cameroon, India and Senegal, for third."
+        },
+        {
+          "year": 2014,
+          "text": "It passed Mauritania in 2014, leaving only Congo ahead."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Laos passed Congo, for first, at about two thousand three hundred dollars. Congo moved back ahead for one year, in 2018."
+        },
+        {
+          "year": 2019,
+          "text": "Laos led again from 2019 to 2021. Its figure peaked in 2019, at about two thousand five hundred and ninety dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure fell by about a fifth in dollars, and six countries passed it in a single year. Laos dropped from first to seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Haiti and Mauritania moved ahead, and Laos is ninth of twelve, at about two thousand three hundred and twenty five dollars, about thirty cents behind Mauritania."
+        },
+        {
+          "year": null,
+          "text": "Cambodia now leads, at about two thousand eight hundred and seventy dollars, about five hundred and fifty ahead of Laos."
+        },
+        {
+          "year": null,
+          "text": "Since 1988, Laos's figure has grown almost sixteen times in dollars, the most here. Cameroon, first in 1988, grew less than twice as much, and is now eleventh. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Laos's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUT",
+        "BLR",
+        "CHE",
+        "HKG",
+        "KGZ",
+        "LAO",
+        "LBY",
+        "NIC",
+        "PRY",
+        "SLE",
+        "TGO",
+        "TKM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Laos had about two point one million people, seventh of these twelve. Belarus led, with about eight point two million, almost four times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Austria and Switzerland to Paraguay and Nicaragua."
+        },
+        {
+          "year": 1973,
+          "text": "Laos passed Sierra Leone in 1973, for sixth, and passed three million people in 1975."
+        },
+        {
+          "year": 1976,
+          "text": "From 1976 to 1979, as many people left the country after 1975, its growth slowed to less than two percent a year, and Libya passed it in 1979."
+        },
+        {
+          "year": 1989,
+          "text": "Then growth picked up again. By 1989, Laos's population was growing by almost three percent a year, its fastest on this chart."
+        },
+        {
+          "year": 1992,
+          "text": "Laos passed Kyrgyzstan in 1992 and Libya in 1995, for fifth, its best place on this chart. It passed five million people in 1996."
+        },
+        {
+          "year": 2006,
+          "text": "Libya moved back ahead in 2006. In 2011, Laos passed Libya again, but Togo passed Laos, and in 2012 Sierra Leone did too, leaving Laos seventh."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Laos passed Hong Kong, for sixth. In 1960, Hong Kong had almost half again as many people as Laos."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Austria passed Belarus, ending sixty four years of Belarus in first place. Belarus peaked at about ten point two million people in 1993."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Laos has about seven point nine million people, sixth of twelve, about three point seven times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Its growth has slowed to about one point three percent a year, less than half its 1989 pace."
+        },
+        {
+          "year": null,
+          "text": "Paraguay and Nicaragua, now last, are less than six thousand people apart."
+        },
+        {
+          "year": null,
+          "text": "Laos is about seven hundred thousand behind Togo and about two hundred and fifty thousand ahead of Turkmenistan. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Laos's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BOL",
+        "BWA",
+        "ERI",
+        "GAB",
+        "LAO",
+        "MRT",
+        "PHL",
+        "PSE",
+        "SEN",
+        "TKM",
+        "UGA",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Laos could expect about forty one years, eighth of these eleven. The Philippines led, at about fifty nine."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Turkmenistan and Yemen to Bolivia and Uganda."
+        },
+        {
+          "year": 1961,
+          "text": "Laos was eighth every year from 1960 to 1975, sixteen years in a row, and gained about five years in all."
+        },
+        {
+          "year": 1976,
+          "text": "From 1976 to 1983, it traded places with Yemen, Uganda and Senegal, and settled in ninth."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the West Bank and Gaza joined in first place, and Laos was tenth of twelve, at about fifty four years."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Laos passed Botswana, where life expectancy was falling as AIDS spread, and in 1997 Senegal, for eighth."
+        },
+        {
+          "year": 2004,
+          "text": "Senegal moved back ahead in 2004 and Eritrea in 2006, and Laos was tenth again, at about sixty one years."
+        },
+        {
+          "year": 2010,
+          "text": "Then it climbed steadily. Laos passed Eritrea in 2010, Senegal in 2013, and Mauritania and Gabon in 2014, for sixth."
+        },
+        {
+          "year": 2017,
+          "text": "It passed Yemen in 2017 and Bolivia in 2019, for fourth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, its figure fell by about half a year, but the Philippines fell by more than three, and Laos was third, its best place on this chart."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the Philippines and Botswana moved back ahead, and in 2023 Yemen did too, leaving Laos fifth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the West Bank and Gaza, first since 1990, fell to last, as its figure dropped by more than eleven years. In 2024, it was sixth, just behind Laos."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Laos can expect about sixty nine years, fifth of twelve. Turkmenistan leads, at about seventy point two."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within less than two years of each other."
+        },
+        {
+          "year": null,
+          "text": "Laos has gained about twenty eight years since 1960. Only Yemen, Eritrea and Senegal gained more. The Philippines, first in 1960, gained less than eleven, and is now second."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Laos went from last to first and back to seventh in the economy, from last to first and back to ninth in income per person, from seventh to sixth in people, and from eighth to fifth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Laos vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Laos in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Laos runs against the eleven countries closest to it on that measure today. How it went from last to first in both money races, why it fell back in 2022, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Laos with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1988 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1988 because Laos's earlier dollar figures are not comparable. Moldova, North Macedonia and Tajikistan join the GDP race in 1995 and Cambodia the per person race in 1990, for the same reason. Bangladesh moves to a revised, larger series in 2016. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Laos",
+      "Laos economy",
+      "Laos GDP",
+      "Laos GDP per capita",
+      "Laos population",
+      "Laos life expectancy",
+      "Lao kip",
+      "Southeast Asia economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
