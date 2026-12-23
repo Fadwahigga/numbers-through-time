@@ -1,0 +1,372 @@
+{
+  "slug": "L004-exporters",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-01-16T14:00:00Z",
+  "segments": [
+    {
+      "title": "The World's Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "exclude": [
+        "RUS"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Russia left out here (its early 1990s figures swing with the ruble)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of the world's biggest exporters, told in four races: the world, Asia, Europe and Latin America. In 1970, the United States led, selling about sixty billion dollars of goods and services abroad."
+        },
+        {
+          "year": 1971,
+          "text": "For the first few years, the top twelve were all rich countries of Western Europe, North America, Japan and Australia."
+        },
+        {
+          "year": 1973,
+          "text": "Then oil prices jumped. Saudi Arabia joined the top twelve in 1973, and Iran followed in 1974."
+        },
+        {
+          "year": 1979,
+          "text": "After the second oil shock, Saudi Arabia climbed to sixth place in 1980, selling more than one hundred billion dollars."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Japan passed Germany for second place, and the two swapped it back and forth for the rest of the decade."
+        },
+        {
+          "year": 1983,
+          "text": "As oil prices fell, Saudi exports shrank to less than a third of their 1981 peak, and by 1985 it had left the top twelve."
+        },
+        {
+          "year": 1987,
+          "text": "The Asian trading hubs arrived next: Hong Kong in 1987, Singapore in 1993 and South Korea in 1995."
+        },
+        {
+          "year": 1996,
+          "text": "China entered in 1996. By 2004 it had passed Britain and France, and in 2005 it passed Japan."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, as world trade fell in the financial crisis, China passed Germany for second place."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed the United States, at about two point four trillion dollars a year."
+        },
+        {
+          "year": 2016,
+          "text": "The United States moved back ahead for one year in 2016, but China has led every year since 2017."
+        },
+        {
+          "year": 2020,
+          "text": "Ireland entered the top twelve in 2020, in ninth place, with much of its trade run by large multinational companies based there."
+        },
+        {
+          "year": 2021,
+          "text": "India joined in 2021, the first time it reached the top twelve."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the Netherlands and Singapore both passed Japan."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China sells about three point eight trillion dollars abroad, the United States about three point two, and Germany about two trillion."
+        },
+        {
+          "year": null,
+          "text": "Five of today's top twelve are in Asia. Here is how that race unfolded inside the continent."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Middle East shown separately",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Japan sold about twenty two billion dollars abroad, more than all the other Asian countries in this race combined."
+        },
+        {
+          "year": 1973,
+          "text": "South Korea, ninth at the start, began to climb, passing Indonesia and Malaysia in 1973."
+        },
+        {
+          "year": 1974,
+          "text": "Oil lifted Indonesia, which passed China, India and South Korea in 1974."
+        },
+        {
+          "year": 1980,
+          "text": "Japan kept pulling away. By 1980 it sold about one hundred and forty five billion dollars, more than five times Hong Kong in second place."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, South Korea passed Singapore and became Asia's third biggest exporter."
+        },
+        {
+          "year": 1996,
+          "text": "China passed South Korea in 1996, Singapore in 1997 and Hong Kong in 1998, to become second in Asia."
+        },
+        {
+          "year": 1997,
+          "text": "The Asian financial crisis began in 1997. In 1998, the exports of South Korea and Singapore fell in dollars, while China's edged up."
+        },
+        {
+          "year": 2004,
+          "text": "India rose next, passing Thailand in 2004 and Malaysia in 2006."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, China passed Japan, ending Japan's thirty five years in first place in this race."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, China sold about one point seven trillion dollars, about twice as much as Japan."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam, whose figures begin only in 1986, climbed fast: it passed Indonesia in 2016, Malaysia in 2017 and Thailand in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Singapore passed Japan, and India passed Hong Kong."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, India passed South Korea, but South Korea moved back ahead in 2024 by less than ten billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China sells almost four times as much as Singapore, now second, with Japan third at about nine hundred and twenty billion dollars."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Exporters, 1995 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Starts in 1995: Russia's earlier figures swing with the ruble",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Europe's race starts in 1995, so that Russia can be included. Germany led, selling about five hundred and sixty billion dollars abroad."
+        },
+        {
+          "year": 1997,
+          "text": "Britain and France swapped second place nine times between 1997 and 2014."
+        },
+        {
+          "year": 2000,
+          "text": "Russia rose with oil prices, from about one hundred and fourteen billion dollars in 2000 to more than five hundred billion in 2008."
+        },
+        {
+          "year": 2005,
+          "text": "Germany crossed one trillion dollars in 2005, and for seventeen years it was the only European country above that mark."
+        },
+        {
+          "year": 2009,
+          "text": "The 2009 crisis cut Germany's exports by about a fifth in one year, but they were back above the 2008 level by 2011."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Russia passed Italy for fifth place."
+        },
+        {
+          "year": 2013,
+          "text": "Poland entered the top twelve in 2013, and it would keep climbing."
+        },
+        {
+          "year": 2014,
+          "text": "Then oil prices fell and the ruble lost value, and by 2016 Russia had dropped to tenth."
+        },
+        {
+          "year": 2015,
+          "text": "Ireland, home to many multinational companies, passed Belgium in 2015, Russia in 2016 and Italy in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, energy prices jumped. Russia's exports rose to about six hundred and thirty five billion dollars, and Norway, a big gas seller, entered the top twelve."
+        },
+        {
+          "year": null,
+          "text": "That same year, Britain, France and the Netherlands all passed one trillion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Russia's exports fell by more than a quarter, and Spain, Belgium and Poland passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Germany sells almost two trillion dollars abroad, still far ahead of Britain, at about one point one trillion."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Exporters, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Venezuela (no data 1991 to 2011) and Cuba (official rate) left out",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, Latin America. In 1970, Brazil and Mexico each sold about three billion dollars abroad."
+        },
+        {
+          "year": 1971,
+          "text": "Two countries are left out: Venezuela has no figures from 1991 to 2011, and Cuba's use an official exchange rate."
+        },
+        {
+          "year": 1977,
+          "text": "As its oil output grew, Mexico's exports more than tripled from 1977 to 1982."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Mexico passed Brazil for first place."
+        },
+        {
+          "year": 1986,
+          "text": "When oil prices crashed in 1986, Brazil took first place back, for two years."
+        },
+        {
+          "year": 1988,
+          "text": "Mexico regained it in 1988, and it has led every year since."
+        },
+        {
+          "year": 1990,
+          "text": "Puerto Rico, a US territory that the World Bank counts in this region, was often third."
+        },
+        {
+          "year": 1994,
+          "text": "After the North American free trade deal began in 1994, Mexico's exports more than doubled in five years."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Mexico sold about one hundred and eighty billion dollars, almost three times as much as Brazil."
+        },
+        {
+          "year": 2003,
+          "text": "Then the commodity boom lifted South America. Brazil's exports more than tripled from 2003 to 2011."
+        },
+        {
+          "year": 2004,
+          "text": "Chile, the world's biggest copper producer, and Argentina swapped places nine times between 2004 and 2020."
+        },
+        {
+          "year": 2011,
+          "text": "As commodity prices fell, Brazil's exports dropped by about a quarter from 2011 to 2016."
+        },
+        {
+          "year": 2022,
+          "text": "Mexico crossed six hundred billion dollars in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it sells about six hundred and eighty billion, about as much as Brazil, Chile, Argentina and Peru combined."
+        },
+        {
+          "year": null,
+          "text": "Across all four races, oil prices lifted and dropped the oil sellers again and again, while the factory economies of China, Mexico and Vietnam kept climbing."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Biggest Exporters in the World, Asia, Europe and Latin America, 1970 to 2024",
+    "description": "Who sells the most to the rest of the world? Four bar chart races of exports of goods and services: the world, Asia, Europe and Latin America, with the oil shocks, China's rise past the United States, and Mexico's lead in Latin America.\n\nChapters:\n1. The World's Biggest Exporters, 1970 to 2024\n2. Asia's Biggest Exporters, 1970 to 2024\n3. Europe's Biggest Exporters, 1995 to 2024\n4. Latin America's Biggest Exporters, 1970 to 2024\n\nData: World Bank, Exports of goods and services in current US dollars (NE.EXP.GNFS.CD), used in all four chapters. Not adjusted for inflation. Russia is left out of the world chapter and Europe starts in 1995, because Russia's early 1990s figures swing with the ruble. Venezuela (no data 1991 to 2011) and Cuba (official exchange rate) are left out. Puerto Rico is a US territory counted in the World Bank's Latin America region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest exporters",
+      "exports by country",
+      "China exports",
+      "world trade",
+      "Asia exports",
+      "Africa exports",
+      "Europe exports",
+      "Latin America exports",
+      "Mexico exports",
+      "bar chart race"
+    ]
+  }
+}
