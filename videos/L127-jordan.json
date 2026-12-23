@@ -1,0 +1,381 @@
+{
+  "slug": "L127-jordan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-05-26T14:00:00Z",
+  "segments": [
+    {
+      "title": "Jordan and Its Closest Economies, 2008 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2008,
+      "last_year": 2025,
+      "countries": [
+        "AZE",
+        "BHR",
+        "BOL",
+        "CMR",
+        "JOR",
+        "KHM",
+        "LVA",
+        "PRY",
+        "SDN",
+        "TKM",
+        "TUN",
+        "UGA"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2008, where Jordan's series jumps by half",
+      "lines": [
+        {
+          "year": 2008,
+          "text": "This is Jordan in four races: the size of its economy, income per person, population and life expectancy. In each, Jordan runs against the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 2008, Jordan's economy was about twenty five and a half billion dollars, seventh of these twelve. Sudan led, at about sixty five billion."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2008, because Jordan's dollar figures jump by about half from 2007 to 2008, so earlier years are not comparable."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, six of its rivals shrank in dollars. Jordan grew by about seven percent and passed Latvia and Bahrain, for fifth."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it passed Cameroon, for fourth, at about thirty billion dollars."
+        },
+        {
+          "year": 2011,
+          "text": "Over the next four years, Paraguay and Turkmenistan traded places with it, and Jordan moved between fourth and sixth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015 and 2016, as oil prices fell, Azerbaijan's figure dropped by half in dollars. Jordan kept growing, and in 2016 it was second, just behind Tunisia."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Tunisia, but Bolivia's figure jumped by about a third, and Bolivia took first place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Jordan's figure dipped by about one and a half percent. Bolivia fell further, and Jordan was first, at about forty eight billion dollars."
+        },
+        {
+          "year": 2021,
+          "text": "Azerbaijan moved back ahead in 2021, and in 2022 its figure jumped by more than two fifths."
+        },
+        {
+          "year": 2022,
+          "text": "Jordan stayed second from 2021 to 2024, growing by four to six percent a year."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Bolivia and Uganda passed it. Jordan is fourth, at about sixty one and a half billion dollars, less than four hundred million behind Uganda."
+        },
+        {
+          "year": null,
+          "text": "Azerbaijan leads, at about seventy six billion. Sudan, first in 2008, is now just behind Jordan."
+        },
+        {
+          "year": null,
+          "text": "Since 2008, Jordan's economy has grown about two point four times in dollars, fifth of the twelve. Uganda's grew more than four times."
+        },
+        {
+          "year": null,
+          "text": "Like Bolivia and Cambodia, Jordan shrank in dollars in only one year on this chart, 2020. Sudan shrank in eight."
+        },
+        {
+          "year": null,
+          "text": "Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Jordan's Income Per Person, 2008 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2008,
+      "last_year": 2025,
+      "countries": [
+        "BOL",
+        "DZA",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "JOR",
+        "LBY",
+        "LKA",
+        "NAM",
+        "SLV",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2008, as above",
+      "lines": [
+        {
+          "year": 2008,
+          "text": "In 2008, Jordan's income per person was about three thousand six hundred and seventy dollars, seventh of these twelve. Libya led, at about thirteen thousand nine hundred."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in income per person today, from North Africa and the Middle East to Asia, Latin America, Namibia and Ukraine."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it passed Iraq and Ukraine, for fifth."
+        },
+        {
+          "year": 2011,
+          "text": "Iraq moved back ahead in 2011. From 2011 to 2018, Jordan was fifth or sixth every year."
+        },
+        {
+          "year": 2014,
+          "text": "Its figure dipped from 2014 to 2016, by about eight percent in all."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed Algeria and Iran, for fourth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, it fell by about three percent, less than most of its rivals. It passed Iraq and Namibia, for second, its best place on this chart."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Ukraine, El Salvador and Iran moved ahead, and Jordan was fifth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022 and 2023, four more countries moved past it, while it passed two, and by 2023 Jordan was seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the figures of Iraq and Iran fell, and Jordan passed both. It is fifth, at about five thousand three hundred and fifty dollars."
+        },
+        {
+          "year": null,
+          "text": "Algeria leads, at about six thousand and fifty. Libya, first for sixteen years, is now second."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now between about four thousand eight hundred and six thousand dollars."
+        },
+        {
+          "year": null,
+          "text": "Since 2008, Jordan's figure has grown by almost half in dollars. Vietnam's grew more than four times."
+        },
+        {
+          "year": null,
+          "text": "In these eighteen years, Jordan's figure never rose or fell by more than eight percent in a year, the steadiest path here."
+        },
+        {
+          "year": null,
+          "text": "Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Jordan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BEL",
+        "CUB",
+        "CZE",
+        "DOM",
+        "HND",
+        "HTI",
+        "JOR",
+        "PNG",
+        "PRT",
+        "SSD",
+        "TJK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Jordan had about eight hundred and fifty thousand people, eleventh of these twelve. The Czech Republic led, with about nine point six million, more than eleven times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries nearest to it in population today, on five continents."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, its population grew by between about five and eight percent a year, and it passed one million in 1964."
+        },
+        {
+          "year": 1970,
+          "text": "Growth slowed to about three percent a year in the 1970s, then rose again, to almost five percent a year in the 1980s."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990 and 1991, it grew by about eight percent each year, to almost four million."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Jordan passed Papua New Guinea, for tenth, but Papua New Guinea moved back ahead in 1998."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006 and 2007, its population grew by more than six percent a year."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013 to 2015, as many people arrived from neighbouring Syria, it grew by about a quarter, to about nine and a half million."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, it passed Papua New Guinea and Tajikistan, and in 2015 Honduras, for eighth. In 2016, it passed ten million."
+        },
+        {
+          "year": 2018,
+          "text": "It passed Portugal and South Sudan in 2018, and the Czech Republic in 2019, for fifth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it passed the Dominican Republic and Cuba, for third, its best place on this chart."
+        },
+        {
+          "year": 2023,
+          "text": "South Sudan moved ahead in 2023, and in 2025 Jordan's population dipped slightly."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Jordan has about eleven and a half million people, fourth of twelve, about two hundred people ahead of the Dominican Republic."
+        },
+        {
+          "year": null,
+          "text": "South Sudan leads, with about twelve point two million. Since 1960, Jordan's population has grown about thirteen and a half times, second only to the Emirates."
+        },
+        {
+          "year": null,
+          "text": "The Czech Republic, first in 1960, has grown by about a seventh, and is now tenth."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Jordan's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARM",
+        "BIH",
+        "CHN",
+        "COL",
+        "CUB",
+        "IRN",
+        "JOR",
+        "LBN",
+        "LKA",
+        "PER",
+        "URY",
+        "XKX"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Each year's figure comes from that year's death rates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Jordan could expect about fifty two and a half years, eighth of these twelve. Uruguay led, at about sixty seven and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from China and Iran to Cuba, Peru and Kosovo."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Jordan's figure rose by almost a year each year, to about sixty and a half by 1969."
+        },
+        {
+          "year": 1970,
+          "text": "In 1970, it dipped by about two thirds of a year, then rose by almost two years in 1971."
+        },
+        {
+          "year": 1973,
+          "text": "From 1973 to 1975, it passed Colombia, Armenia and Lebanon, for fifth."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, it passed Sri Lanka, for fourth, its best place on this chart. It was fourth in most years until 1995."
+        },
+        {
+          "year": 1996,
+          "text": "Then its gains slowed to about a fifth of a year each year, and others passed it. By 2005, Jordan was tenth."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Peru passed it, and Jordan was last, in 2013 and 2014, the only years it was last on this chart."
+        },
+        {
+          "year": 2015,
+          "text": "Then it gained faster again, almost half a year each year, and by 2019 it had climbed back to seventh."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure fell by about two and two thirds years. Most of its rivals fell further, and in 2021 Jordan was sixth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by almost three years, to about seventy seven point one."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Jordan can expect about seventy eight years, seventh of twelve. Armenia leads, at about seventy eight point three."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within about two thirds of a year of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Jordan has gained about twenty five years, fifth of these twelve. China, last in 1960 at about thirty three, has gained about forty four and a half."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Jordan led its economic peers in 2020 and had the steadiest income per person of its rivals."
+        },
+        {
+          "year": null,
+          "text": "It rose from eleventh to fourth in people, and ended seventh in a life expectancy race where all twelve are almost level."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Jordan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Jordan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Jordan runs against the eleven countries closest to it on that measure. How its economy kept growing while its rivals swung, how its population grew more than thirteen times, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Jordan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2008 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2008, as Jordan's dollar figures jump by about half from 2007 to 2008, so earlier years are not comparable. Population (SP.POP.TOTL), 1960 to 2025. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, worked out from each year's death rates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Jordan",
+      "Jordan economy",
+      "Jordan GDP",
+      "Jordan GDP per capita",
+      "Jordan population",
+      "Jordan life expectancy",
+      "Jordan history",
+      "Middle East economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

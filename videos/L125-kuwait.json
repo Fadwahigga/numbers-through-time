@@ -1,0 +1,403 @@
+{
+  "slug": "L125-kuwait",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-05-12T14:00:00Z",
+  "segments": [
+    {
+      "title": "Kuwait and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BGR",
+        "DOM",
+        "ECU",
+        "ETH",
+        "GTM",
+        "KEN",
+        "KWT",
+        "MAR",
+        "PRI",
+        "SVK",
+        "UZB"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990, the first year with figures for all twelve",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Kuwait in four races: the size of its economy, income per person, population and life expectancy. In each, Kuwait runs against the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Kuwait's economy was about eighteen billion dollars, fourth of these twelve. Puerto Rico led, at about thirty one billion."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1990, the first year with figures for all twelve. In August that year, Iraq invaded Kuwait."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Kuwait's figure fell by two fifths, to about eleven billion dollars, and it dropped to seventh."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, it rose by four fifths, and Kuwait was third, behind Puerto Rico and Morocco. It was third every year but one until 2004."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003 to 2008, its economy grew by more than an eighth every year in dollars."
+        },
+        {
+          "year": 2005,
+          "text": "It passed Morocco in 2005, and Puerto Rico in 2006, for first place, at about one hundred and two billion dollars."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it reached about one hundred and forty seven billion, almost one and a half times Morocco's, in second."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it fell by more than a quarter in dollars, but Kuwait stayed first."
+        },
+        {
+          "year": 2011,
+          "text": "It recovered fast. By 2013, its figure was about one hundred and seventy four billion, its highest so far."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by almost three tenths, and in 2016 Morocco passed it, by about two billion dollars."
+        },
+        {
+          "year": 2017,
+          "text": "Kuwait was first again from 2017 to 2019. In 2020, its figure fell by about a fifth, and Morocco led again."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021 and 2022, it rose by almost two thirds, to about one hundred and eighty three and a half billion dollars, its highest on this chart."
+        },
+        {
+          "year": 2023,
+          "text": "Then it fell three years in a row. Morocco passed it in 2024, and Uzbekistan in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kuwait's economy is about one hundred and fifty seven billion dollars, third of twelve. Morocco leads, at about one hundred and eighty four billion."
+        },
+        {
+          "year": null,
+          "text": "Kuwait led this race for sixteen years. Since 1990, its economy has grown about eight and a half times in dollars, less than eight of its rivals."
+        },
+        {
+          "year": null,
+          "text": "The Dominican Republic, last in 1990, grew eighteen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Kuwait's Income Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "BHR",
+        "CZE",
+        "EST",
+        "JPN",
+        "KOR",
+        "KWT",
+        "LTU",
+        "POL",
+        "PRT",
+        "SAU",
+        "SVK",
+        "SVN"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Six European countries start from 1990 to 1995",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Kuwait's income per person was about three thousand five hundred and fifty dollars, first of the six countries here with figures. Japan was second, at about two thousand one hundred and fifty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in income per person today: two Gulf neighbours, Japan, South Korea and seven countries in Europe."
+        },
+        {
+          "year": null,
+          "text": "Six of the European countries join from 1990 to 1995, as their figures begin."
+        },
+        {
+          "year": 1973,
+          "text": "In 1974, as oil prices rose sharply, Kuwait's figure more than doubled, to about twelve and a half thousand dollars."
+        },
+        {
+          "year": 1976,
+          "text": "Saudi Arabia passed it in 1976 and led for ten years."
+        },
+        {
+          "year": 1981,
+          "text": "Kuwait's figure fell six years in a row, from about nineteen thousand dollars in 1980 to about nine thousand in 1986, less than half."
+        },
+        {
+          "year": 1985,
+          "text": "Japan passed it in 1985, and led this chart from 1986."
+        },
+        {
+          "year": 1990,
+          "text": "In 1991, the year after Iraq's invasion, Kuwait's figure fell by about a quarter, and it dropped to fifth."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, it jumped by about half, back to second, behind only Japan. It stayed second every year until 2005."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003 to 2005, its figure grew by more than a fifth every year, and in 2006 Kuwait passed Japan, first for the first time since 1975."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it reached about fifty five and a half thousand dollars, its highest on this chart. In 2009, it fell by almost a third, and Japan was first again."
+        },
+        {
+          "year": 2011,
+          "text": "Kuwait led again from 2011 to 2014. In 2015, as oil prices fell, its figure dropped by about a third, and Japan and South Korea passed it."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, it fell by about a fifth, and Slovenia passed it too."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose for a second year, and Kuwait was first again, for a single year, at about forty thousand dollars."
+        },
+        {
+          "year": 2023,
+          "text": "Then it fell three years in a row, while central Europe kept growing. Saudi Arabia, South Korea and Japan passed it in 2023, and Slovenia in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the Czech Republic, Estonia and Lithuania passed it too. Kuwait is eighth, at about thirty two thousand three hundred dollars. Slovenia leads, at about thirty seven thousand seven hundred."
+        },
+        {
+          "year": null,
+          "text": "Only Kuwait and Japan are below their 2008 level in dollars. Kuwait's figure is about two fifths lower. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Kuwait's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "CRI",
+        "FIN",
+        "IRL",
+        "KWT",
+        "MRT",
+        "NOR",
+        "NZL",
+        "OMN",
+        "PAN",
+        "PSE",
+        "SVK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Kuwait had about three hundred and ten thousand people, last of the eleven countries here with figures. Finland led, with about four point four million, fourteen times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries nearest to it in population today, from Finland and Norway to Panama."
+        },
+        {
+          "year": 1961,
+          "text": "From 1961 to 1965, its population grew by more than a tenth every year."
+        },
+        {
+          "year": 1967,
+          "text": "In 1967, it passed Oman, and in 1980 Mauritania."
+        },
+        {
+          "year": 1989,
+          "text": "By 1989, Kuwait had about two point two million people, seven times as many as in 1960."
+        },
+        {
+          "year": 1990,
+          "text": "In August 1990, Iraq invaded Kuwait. That year, its population fell by about a quarter, and in 1991 by a fifth more, to about one point three five million."
+        },
+        {
+          "year": 1991,
+          "text": "That was about its 1978 level. Kuwait was last on this chart every year from 1990 to 2007."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, its population grew by about a fifth, the biggest one year rise on this chart. In 2005, it passed its 1989 level."
+        },
+        {
+          "year": 2006,
+          "text": "From 2006 to 2016, it grew by more than four percent every year, and in 2008 it passed Oman."
+        },
+        {
+          "year": 2012,
+          "text": "Oman, growing even faster, passed it back in 2012."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Kuwait passed Panama, for eleventh."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, its population fell slightly. Then it grew by more than five percent in both 2022 and 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kuwait has almost four point nine million people, eleventh of twelve. Finland leads, with about five point six million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Kuwait's population has grown more than fifteen times, the most of these twelve. Finland's grew by about a quarter."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Finland had fourteen times as many people as Kuwait. Today, it has about sixteen percent more."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Kuwait's Life Expectancy, 1960 to 2023",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2023,
+      "countries": [
+        "ARE",
+        "CHE",
+        "ESP",
+        "HKG",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KOR",
+        "KWT",
+        "NOR",
+        "SGP",
+        "SWE"
+      ],
+      "drop": [
+        [
+          "ISR",
+          1961
+        ],
+        [
+          "ISR",
+          1962
+        ]
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Ends 2023 (see description). No Israel 1961 and 1962",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Kuwait could expect about fifty nine years, ninth of the eleven countries here with figures. Norway led, at about seventy three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure: five in Europe, four in East Asia, Israel and the UAE."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Kuwait gained almost a year every year, to about sixty eight by 1970."
+        },
+        {
+          "year": 1966,
+          "text": "From 1966, when Israel's figures begin, Kuwait was tenth for twenty two years in a row, ahead of only South Korea and the UAE."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, it passed Singapore and Israel, for eighth, its best place on this chart."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the year Iraq invaded Kuwait, its figure fell by almost two years, and Kuwait was tenth again. By 1992, it was back to about seventy six."
+        },
+        {
+          "year": 1993,
+          "text": "Then it stalled. From 1992 to 2000, its figure stayed near seventy six years."
+        },
+        {
+          "year": 2000,
+          "text": "The UAE passed it in 2000 and South Korea in 2001, and Kuwait was last."
+        },
+        {
+          "year": 2002,
+          "text": "It stayed last for twenty one years, from 2001 to 2021. Until 2018, it gained only about a fifth of a year each year."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it rose by almost two years, to about eighty two."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, it fell by more than three years, to about seventy eight point eight, the biggest one year fall on this chart."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by almost two years and passed the UAE, ending twenty one years in last place."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it rose by more than two and a half years more, and passed Norway and Singapore."
+        },
+        {
+          "year": null,
+          "text": "In 2023, a baby born in Kuwait can expect about eighty three point two years, ninth of twelve, less than a hundredth of a year behind Israel. Hong Kong leads, at about eighty five and a quarter."
+        },
+        {
+          "year": null,
+          "text": "The whole chart now spans less than two and a half years. Since 1960, Kuwait has gained about twenty four years, the third biggest gain here, after the UAE and South Korea."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Kuwait led the economy race for sixteen years and income per person for fourteen. Its population grew fastest here, and it spent twenty one years last in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Kuwait vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Kuwait in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Kuwait runs against the eleven countries closest to it on that measure. How oil prices moved it up and down the rankings, what 1990 and 1991 did to its numbers, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Kuwait with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1990 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, in US dollars of each year, not adjusted for inflation; the GDP race starts in 1990, the first year with figures for all twelve, and in the income race the Czech Republic, Slovakia, Poland, Slovenia, Estonia and Lithuania join from 1990 to 1995. Population (SP.POP.TOTL), 1960 to 2025; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023, worked out from each year's death rates; Israel's 1961 and 1962 figures are left out, and the race ends in 2023, as Kuwait's 2024 figure rises by more than a year, to second place, and could not be checked.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Kuwait",
+      "Kuwait economy",
+      "Kuwait GDP",
+      "Kuwait GDP per capita",
+      "Kuwait population",
+      "Kuwait life expectancy",
+      "Kuwait history",
+      "Gulf economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

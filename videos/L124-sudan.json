@@ -1,0 +1,399 @@
+{
+  "slug": "L124-sudan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-05-05T14:00:00Z",
+  "segments": [
+    {
+      "title": "Sudan and Its Closest Economies, 2000 to 2023",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2023,
+      "countries": [
+        "BHR",
+        "BOL",
+        "CMR",
+        "JOR",
+        "KHM",
+        "LVA",
+        "PRY",
+        "SDN",
+        "TKM",
+        "TUN",
+        "UGA",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. 2000 to 2023 (see description). No Zimbabwe 2017",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Sudan in four races: the size of its economy, income per person, population and life expectancy. In each one, Sudan runs against the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Sudan's economy was about twelve point three billion dollars, second of these twelve. Tunisia led, at about twenty one and a half billion."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000. Before that, Sudan's dollar figures swing so sharply from year to year that the rankings mean little."
+        },
+        {
+          "year": 2001,
+          "text": "From 2001 to 2007, Sudan's economy grew by more than fifteen percent every year in dollars."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, it passed Tunisia for first place, at about thirty five billion dollars."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it reached about sixty five billion, almost one and a half times Tunisia's, in second."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its figure fell by about a fifth in dollars, but Sudan stayed first for three more years."
+        },
+        {
+          "year": 2011,
+          "text": "South Sudan became independent in 2011. In 2012, Sudan's figure fell by almost a third in dollars, and Tunisia was first again."
+        },
+        {
+          "year": 2015,
+          "text": "Sudan took first place back in 2015, for a single year, at about fifty two billion dollars."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, its figure fell by more than a sixth, and Tunisia and Jordan moved ahead. In 2017, Bolivia did too, and Sudan was fourth."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, it fell by more than a fifth in dollars, and Sudan dropped from fourth to eleventh in a single year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, it fell again, to about twenty seven billion, and Turkmenistan passed it. Sudan was last, its lowest place on this chart."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it passed Turkmenistan again, for eleventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Sudan's figure jumped by half in dollars, to almost fifty two billion, and it leapt from eleventh to second, behind only Jordan."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the year fighting began in Sudan, its figure fell by almost a quarter, to about forty billion dollars, and it dropped to tenth."
+        },
+        {
+          "year": null,
+          "text": "Jordan leads, at about fifty six billion. The race stops in 2023: Sudan's dollar figures for 2024 and 2025 rise sharply and could not be checked."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Sudan's economy has grown about three and a quarter times in dollars. Of the twelve, only Tunisia, first in 2000, grew less."
+        },
+        {
+          "year": null,
+          "text": "Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Sudan's Income Per Person, 2000 to 2023",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2023,
+      "countries": [
+        "BFA",
+        "GMB",
+        "GNB",
+        "LSO",
+        "MLI",
+        "NGA",
+        "RWA",
+        "SDN",
+        "TCD",
+        "TGO",
+        "TZA",
+        "UGA"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. 2000 to 2023, as above",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Sudan's income per person was about three hundred and sixty dollars, sixth of these twelve. Nigeria led, at about five hundred and fifty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in income per person, all of them in Africa, from Nigeria and Tanzania to Chad and Lesotho."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001 and 2002, Sudan passed Togo, Lesotho, Tanzania and Gambia, for second, behind only Nigeria."
+        },
+        {
+          "year": 2003,
+          "text": "Lesotho moved ahead in 2003 and 2004. From 2005 to 2011, Sudan was second every year."
+        },
+        {
+          "year": 2006,
+          "text": "From 2000 to 2008, its figure grew more than four times in dollars, to about one thousand five hundred and thirty dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it fell by more than a fifth."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, it fell by almost a quarter in dollars, and Chad and Lesotho passed it."
+        },
+        {
+          "year": 2014,
+          "text": "It climbed back, past Lesotho in 2014 and Chad in 2015, for second again."
+        },
+        {
+          "year": 2016,
+          "text": "Then its figure fell five years in a row, to about five hundred and eighty dollars in 2020, less than half of its 2015 level."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018 alone, seven countries passed it, and Sudan dropped from fourth to eleventh. Gambia passed it in 2019, and Sudan was last from 2019 to 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure jumped by almost half in dollars, and Sudan passed eight countries at once, for fourth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it fell by almost a quarter, and the same eight passed it back. Sudan is last, at about eight hundred dollars."
+        },
+        {
+          "year": null,
+          "text": "Nigeria leads, at about two thousand one hundred and forty dollars, as it has every year on this chart."
+        },
+        {
+          "year": null,
+          "text": "Since 2000, Sudan's figure has grown about two point two times in dollars. Only Lesotho and Gambia grew less."
+        },
+        {
+          "year": null,
+          "text": "In twelve of the twenty three years after 2000, Sudan's figure rose or fell by a fifth or more, more often than any other country here."
+        },
+        {
+          "year": null,
+          "text": "Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Sudan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "ARG",
+        "COL",
+        "DZA",
+        "ESP",
+        "IRQ",
+        "ITA",
+        "KEN",
+        "KOR",
+        "MMR",
+        "SDN",
+        "UGA"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Sudan had about eight point four million people, ninth of these twelve. Italy led, with about fifty million, six times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries nearest to it in population today, from four continents."
+        },
+        {
+          "year": 1961,
+          "text": "From 1961 to 1982, Sudan's population grew by more than three percent every year."
+        },
+        {
+          "year": 1967,
+          "text": "In 1967, it passed Afghanistan, for eighth."
+        },
+        {
+          "year": 1982,
+          "text": "By 1982, it had more than doubled since 1960, to about eighteen and a half million."
+        },
+        {
+          "year": 1984,
+          "text": "Then its growth slowed, to about two percent a year from 1985 to 1992, and Kenya passed it in 1988."
+        },
+        {
+          "year": 1989,
+          "text": "Sudan was ninth for twenty seven years in a row, from 1988 to 2014."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, its population passed thirty million."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Algeria, for eighth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed Argentina, and in 2021 Spain, for sixth."
+        },
+        {
+          "year": 2023,
+          "text": "Fighting began in Sudan in 2023. In 2024, its population grew by less than one percent, its slowest growth on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Sudan has about fifty one point seven million people, sixth of twelve, just over twenty thousand behind South Korea."
+        },
+        {
+          "year": null,
+          "text": "Italy leads, with about fifty nine million. Sudan now has more than six times as many people as in 1960. Only Kenya, Uganda and Iraq grew faster here."
+        },
+        {
+          "year": null,
+          "text": "In 1960, South Korea had three times as many people as Sudan. Today, the two are almost level."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Sudan's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "COG",
+        "DJI",
+        "GHA",
+        "GMB",
+        "MMR",
+        "NAM",
+        "PNG",
+        "SDN",
+        "TZA",
+        "ZAF",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Each year's figure comes from that year's death rates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Sudan could expect about forty nine and a half years, third of these twelve. South Africa led, at about fifty two and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. Eight of them are in Africa."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, its figure rose by only about a fifth of a year each year."
+        },
+        {
+          "year": 1964,
+          "text": "Namibia passed it in 1964, Congo in 1966, Papua New Guinea in 1971 and Myanmar in 1978."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, Sudan was sixth, at almost fifty four and a half years."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, its figure fell by almost five years, back to its 1960 level, and Sudan dropped to tenth."
+        },
+        {
+          "year": null,
+          "text": "Each year's figure comes from that year's death rates, so years with many more deaths than usual show up as sharp dips."
+        },
+        {
+          "year": 1986,
+          "text": "By 1986, it was back at about fifty four and a half, and sixth again."
+        },
+        {
+          "year": 1993,
+          "text": "In the 1990s, it gained about a third of a year each year, passing Ghana, Namibia and South Africa. In 2000, Sudan was third."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003 and 2004, its figure fell by about two and a half years, and Sudan dropped to ninth."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, it rose by more than three years, and Sudan was third again."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, it passed Myanmar, for second, its best place on this chart, for a single year. From 2009 to 2022, it was third or fourth every year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure fell by about one and a third years. It won back most of that in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Namibia and Zambia passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Sudan can expect about sixty six and a half years, fifth of twelve, less than a hundredth of a year behind Zambia. Namibia leads, at about sixty seven and a half."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Sudan has gained about seventeen years, less than all but South Africa and Zambia. Afghanistan, last in 1960, has gained about thirty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Sudan led the economy race for eight years and ended it tenth, ended last in income per person, rose from ninth to sixth in people, and slipped from third to fifth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Sudan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Sudan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Sudan runs against the eleven countries closest to it on that measure. How it led its economic peers for eight years, why its dollar figures swing so hard, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Sudan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2023, in US dollars of each year, not adjusted for inflation; they start in 2000, as Sudan's earlier dollar figures swing sharply with its exchange rate, and end in 2023, as Sudan's 2024 and 2025 figures rise by about a fifth a year during the fighting and could not be checked; Zimbabwe's 2017 GDP is left out (exchange rate), and Jordan's series jumps by about half from 2007 to 2008, a break in its figures. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, worked out from each year's death rates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Sudan",
+      "Sudan economy",
+      "Sudan GDP",
+      "Sudan GDP per capita",
+      "Sudan population",
+      "Sudan life expectancy",
+      "Sudan history",
+      "Africa economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

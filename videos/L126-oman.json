@@ -1,0 +1,398 @@
+{
+  "slug": "L126-oman",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-05-19T14:00:00Z",
+  "segments": [
+    {
+      "title": "Oman and Its Closest Economies, 2001 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "CRI",
+        "GHA",
+        "GTM",
+        "HRV",
+        "LKA",
+        "LTU",
+        "OMN",
+        "SRB",
+        "TZA",
+        "VEN"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2001. Venezuela left out (official exchange rates)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "This is Oman in four races: the size of its economy, income per person, population and life expectancy. In each, Oman runs against the countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 2001, Oman's economy was about twenty two billion dollars, second of these eleven, just behind Croatia."
+        },
+        {
+          "year": null,
+          "text": "The race starts in 2001, as Serbia's dollar figures swing sharply before then. Venezuela, one of the closest twelve, is left out, as its figures rest on official exchange rates."
+        },
+        {
+          "year": 2004,
+          "text": "From 2004 to 2008, Oman's economy grew by more than an eighth every year in dollars."
+        },
+        {
+          "year": 2005,
+          "text": "Angola, growing even faster, passed it in 2005, and Oman was third."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Oman's figure jumped by more than two fifths, to about seventy billion dollars, and it passed Croatia, for second."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it fell by about a fifth, and Croatia moved back ahead for a year."
+        },
+        {
+          "year": 2010,
+          "text": "From 2010 to 2014, Oman was second every year, behind Angola, and its economy grew to about ninety three billion dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its figure fell by about fifteen percent, and Sri Lanka passed it. In 2016, Angola's fell by two fifths, and Oman was second again."
+        },
+        {
+          "year": 2017,
+          "text": "Angola moved back ahead in 2017, and Oman passed it again in 2018, at about ninety one and a half billion."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Oman's figure fell by about a seventh, and Guatemala passed it for a year."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by about a quarter, to about one hundred and ten billion dollars, its highest on this chart. It passed Sri Lanka, but Angola moved ahead."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Angola's figure fell, and Oman was first, for the only time in this race."
+        },
+        {
+          "year": 2024,
+          "text": "Guatemala passed it in 2024, and Angola and Ghana in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Oman's economy is about one hundred and ten billion dollars, fourth of eleven, its lowest place in this race. Guatemala leads, at about one hundred and twenty three billion."
+        },
+        {
+          "year": null,
+          "text": "From 2001 to 2024, Oman was in the top three every year. Since 2001, its economy has grown about five times in dollars, less than all but Croatia."
+        },
+        {
+          "year": null,
+          "text": "Angola's grew more than thirteen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Oman's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "CHL",
+        "CRI",
+        "HUN",
+        "OMN",
+        "PAN",
+        "ROU",
+        "RUS",
+        "SRB",
+        "TTO",
+        "TUR",
+        "URY"
+      ],
+      "drop": [
+        [
+          "SRB",
+          2000
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Five countries start from 1968 to 1995. No Serbia 2000",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Oman's income per person was about eighty three dollars, last of the seven countries here with figures. Trinidad and Tobago led, at about six hundred and thirty."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in income per person today: five in Latin America and the Caribbean, four in eastern Europe, Russia and Turkey."
+        },
+        {
+          "year": null,
+          "text": "The others join as their figures begin, from Hungary in 1968 to Serbia in 1995."
+        },
+        {
+          "year": 1966,
+          "text": "Oman began exporting oil in 1967. In 1967 and 1968, its figure grew more than two and a half times, to about three hundred dollars."
+        },
+        {
+          "year": 1973,
+          "text": "In 1974, as oil prices rose sharply, Oman's figure more than tripled, to about two thousand two hundred dollars, and it jumped from seventh to first."
+        },
+        {
+          "year": 1978,
+          "text": "Trinidad and Tobago took first place in 1978 and again in 1982, and both times Oman took it back."
+        },
+        {
+          "year": 1983,
+          "text": "From 1983 to 1997, Oman was first for fifteen years in a row."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, as oil prices fell, its figure dropped by almost a third, but it stayed first."
+        },
+        {
+          "year": 1998,
+          "text": "Uruguay passed it for a single year, in 1998. From 1999 to 2014, Oman was first again, for sixteen years."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its figure jumped by about two fifths, to about twenty six and a half thousand dollars, its highest on this chart."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it fell by more than a fifth, but Oman stayed first."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by almost a fifth, and Trinidad and Tobago passed it. In 2017, Uruguay led."
+        },
+        {
+          "year": 2018,
+          "text": "Oman was first again every year from 2018 to 2022."
+        },
+        {
+          "year": 2023,
+          "text": "Then its figure fell three years in a row, while eastern Europe kept growing. Uruguay and Hungary passed it in 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Romania, Bulgaria and Costa Rica passed it too, Costa Rica by less than a dollar. Oman is sixth, at about twenty thousand dollars. Hungary leads, at about twenty five thousand nine hundred."
+        },
+        {
+          "year": null,
+          "text": "Oman led this race for forty two years. Only Oman and Trinidad and Tobago have a lower figure in dollars than in 2008. Oman's is about a quarter lower."
+        },
+        {
+          "year": null,
+          "text": "Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Oman's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "CRI",
+        "FIN",
+        "IRL",
+        "LBN",
+        "LBR",
+        "MRT",
+        "NOR",
+        "NZL",
+        "OMN",
+        "PSE",
+        "SVK"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). West Bank and Gaza from 1990",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Oman had about five hundred and thirty thousand people, last of the eleven countries here with figures. Finland led, with more than eight times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries nearest to it in population today. The West Bank and Gaza joins in 1990."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Oman's population grew by two to three percent a year. Then growth sped up: from 1978 to 1990, it grew by more than five percent every year."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Oman passed one million people."
+        },
+        {
+          "year": 1993,
+          "text": "By 1993, it had passed two million, but it was still last of these twelve."
+        },
+        {
+          "year": 1995,
+          "text": "Then growth slowed, to between one and two percent a year from 1995 to 2004."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011 and 2012, Oman's population grew by more than a quarter in two years. Its rise of fifteen percent in 2012 is the biggest one year rise on this chart."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Mauritania, and in 2016 the West Bank and Gaza, for tenth."
+        },
+        {
+          "year": 2019,
+          "text": "From 2019 to 2021, its population shrank slightly, and in 2020 Oman was last again."
+        },
+        {
+          "year": 2022,
+          "text": "Then it grew fast again, by four percent or more every year from 2022 to 2025. It passed Mauritania in 2023 and Costa Rica in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it passed Ireland, Slovakia, the West Bank and Gaza, and New Zealand, and jumped from tenth to sixth in a single year."
+        },
+        {
+          "year": null,
+          "text": "Oman now has about five and a half million people, sixth of twelve, about eighteen thousand behind the Central African Republic. Lebanon leads, with about five point eight million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Oman's population has grown more than ten times, the most here. Mauritania, next, grew about six and a half times."
+        },
+        {
+          "year": null,
+          "text": "Finland, first in 1960 with more than eight times Oman's population, now has only about three percent more people."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Oman's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ALB",
+        "BHR",
+        "CHL",
+        "CRI",
+        "CZE",
+        "DEU",
+        "EST",
+        "GBR",
+        "HRV",
+        "OMN",
+        "PAN",
+        "SAU"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Each year's figure comes from that year's death rates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Oman could expect about thirty five and a half years, last of these twelve. The United Kingdom led, at about seventy one, twice as long."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: six in Europe, three in Latin America, and its Gulf neighbours Bahrain and Saudi Arabia."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Oman's figure rose by about a year every year."
+        },
+        {
+          "year": 1970,
+          "text": "It kept up that pace through the 1970s. By 1980, its figure was almost sixty, but Oman was still last."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, after twenty nine years in last place, it passed Saudi Arabia."
+        },
+        {
+          "year": 1991,
+          "text": "It passed Estonia in 1991, and in 1998 Panama and Croatia, for eighth."
+        },
+        {
+          "year": 2001,
+          "text": "Then its gains slowed to about a quarter of a year each year, and Croatia and Panama moved back ahead by 2003."
+        },
+        {
+          "year": 2008,
+          "text": "From 2008, it gained faster again. It passed Panama and Croatia again, and in 2012 Albania and the Czech Republic, for sixth."
+        },
+        {
+          "year": 2013,
+          "text": "Oman was sixth every year from 2012 to 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure fell by about four years, the biggest fall here, and in 2021 Oman was last for the first time since 1988."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022 and 2023, it rose by about two years each year, and Oman passed six countries, back to sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Oman can expect about eighty and a quarter years, sixth of twelve. Bahrain leads, at about eighty one point four."
+        },
+        {
+          "year": null,
+          "text": "The United Kingdom, first in 1960, is now second, just behind Bahrain. The whole chart spans less than two and a half years."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Oman has gained almost forty five years, the biggest gain here, about eleven years more than Saudi Arabia, next."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Oman led income per person for forty two years, and went from last to sixth in both people and life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Among its economic peers, it was in the top three every year from 2001 to 2024."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Oman vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Oman in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Oman runs against the countries closest to it on that measure. How it went from last to first in income per person, and from last to sixth in people and in life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Oman with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2001 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the GDP race starts in 2001, as Serbia's earlier dollar figures swing sharply, and leaves out Venezuela, whose dollar figures rest on official exchange rates, so it has eleven countries; in the income race Hungary, Bulgaria, Romania, Russia and Serbia join from 1968 to 1995, and Serbia's 2000 figure is left out. Population (SP.POP.TOTL), 1960 to 2025; the West Bank and Gaza from 1990. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024, worked out from each year's death rates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Oman",
+      "Oman economy",
+      "Oman GDP",
+      "Oman GDP per capita",
+      "Oman population",
+      "Oman life expectancy",
+      "Oman history",
+      "Gulf economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
