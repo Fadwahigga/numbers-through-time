@@ -1,0 +1,424 @@
+{
+  "slug": "L048-japan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-11-20T14:00:00Z",
+  "segments": [
+    {
+      "title": "Japan and Its Economic Rivals, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BRA",
+        "CAN",
+        "DEU",
+        "ESP",
+        "FRA",
+        "GBR",
+        "IND",
+        "ITA",
+        "JPN",
+        "KOR",
+        "MEX",
+        "RUS"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No data for the Soviet Union; Russia appears from 1988",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Japan in five races: the economy, income per person, population, life expectancy and exports. In each, its rivals are the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Japan's economy was about forty eight billion dollars, fourth of eleven, and under three fifths the size of Germany's, first here."
+        },
+        {
+          "year": null,
+          "text": "There is no Soviet Union series, so Russia appears only from 1988."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Japan closed in. In 1966, it passed France and Britain in a single year, for second place."
+        },
+        {
+          "year": 1968,
+          "text": "In 1968, it passed Germany for first. Germany edged back ahead in 1971, by less than half a billion dollars, and Japan led again from 1972."
+        },
+        {
+          "year": 1986,
+          "text": "In 1986, Japan's economy passed twice the size of Germany's."
+        },
+        {
+          "year": 1993,
+          "text": "From 1993 to 1995, Japan's economy was bigger than the next three on this chart combined."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, it reached about five point six trillion dollars, about thirty five percent of these twelve economies together."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Japan was again bigger than the next three combined, and about two and a half times Germany, its widest lead here."
+        },
+        {
+          "year": 2013,
+          "text": "From 2012 to 2015, as the yen weakened, Japan's economy shrank by more than a quarter in dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, with a weaker yen again, it fell by about fifteen percent in dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Germany passed Japan, ending fifty one years with Japan in first place on this chart."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan's economy is about four point four trillion dollars, second of twelve, and about eighty seven percent of Germany's."
+        },
+        {
+          "year": null,
+          "text": "In dollars, that is about a fifth smaller than in 1995. Every other economy here has almost doubled or more since then."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Japan's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BHR",
+        "CZE",
+        "ESP",
+        "EST",
+        "JPN",
+        "KOR",
+        "KWT",
+        "LTU",
+        "PRI",
+        "PRT",
+        "SAU",
+        "SVN"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Several countries here have no data before 1962, 1970 or the 1990s",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Japan's income per person was about five hundred and twenty dollars, third of the six countries here with data, behind Saudi Arabia and Puerto Rico."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Japan on this measure today. Several appear only later, when their data begins."
+        },
+        {
+          "year": 1962,
+          "text": "Kuwait led from 1962, with about four thousand seven hundred dollars, almost seven times Japan's."
+        },
+        {
+          "year": 1964,
+          "text": "Japan passed Saudi Arabia in 1964, and Puerto Rico in 1967, for second place."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, as oil prices soared, Saudi Arabia passed Japan, and by 1976 it led."
+        },
+        {
+          "year": 1985,
+          "text": "Japan passed Kuwait in 1985, and Saudi Arabia in 1986, for first place. It led every year until 2005."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan's income per person was about forty five thousand dollars, almost three times Kuwait's, in second."
+        },
+        {
+          "year": 2006,
+          "text": "Kuwait took first place in 2006, Japan in 2009, Kuwait in 2011, and Japan again in 2015."
+        },
+        {
+          "year": 2012,
+          "text": "Japan's figure peaked in dollars in 2012, at almost fifty thousand dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, with a weaker yen, it fell by about a seventh in dollars, and Kuwait and Saudi Arabia passed it."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Puerto Rico and South Korea passed Japan. In 1960, Japan's figure had been more than three times South Korea's."
+        },
+        {
+          "year": 2024,
+          "text": "Slovenia and Spain moved ahead in 2024, leaving Japan sixth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan's income per person is about thirty six thousand dollars, fifth of twelve, and about a fifth less than in 1995, in dollars."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now between about thirty thousand five hundred and forty thousand six hundred dollars. Next, population."
+        }
+      ]
+    },
+    {
+      "title": "Japan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COD",
+        "DEU",
+        "EGY",
+        "ETH",
+        "IRN",
+        "JPN",
+        "MEX",
+        "PHL",
+        "RUS",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Japan had about ninety three million people, second here, behind Russia, and more than a quarter more than Germany."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Japan in population today."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Japan added about ten million people."
+        },
+        {
+          "year": 1984,
+          "text": "It passed one hundred and twenty million in 1984."
+        },
+        {
+          "year": 1990,
+          "text": "Japan was second here every year from 1960 to 1996."
+        },
+        {
+          "year": 1997,
+          "text": "Bangladesh passed Japan in 1997, and Russia in 2005, for first place."
+        },
+        {
+          "year": 2010,
+          "text": "Japan's population peaked in 2010, and it has fallen every year since."
+        },
+        {
+          "year": 2020,
+          "text": "Mexico passed Japan in 2020, and Ethiopia in 2022, leaving Japan fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan has about one hundred and twenty three million people, about as many as in 1989, fifth of twelve."
+        },
+        {
+          "year": null,
+          "text": "Japan and Russia are the only countries here with fewer people today than at their peak."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Japan's population has grown by about a third. DR Congo's, last here in 1960, has grown more than seven times."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live, a race Japan has led in most years."
+        }
+      ]
+    },
+    {
+      "title": "Japan's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "AUS",
+        "CHE",
+        "ESP",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KOR",
+        "KWT",
+        "NOR",
+        "SGP",
+        "SWE"
+      ],
+      "drop": [
+        [
+          "ISR",
+          1961
+        ],
+        [
+          "ISR",
+          1962
+        ]
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Israel shown from 1966, its first year of unbroken data",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Japan could expect about sixty seven and a half years, seventh of eleven, almost six years behind Norway, first."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Japan's figure today."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Japan climbed past Italy, Spain and Australia, to fourth by 1968."
+        },
+        {
+          "year": 1977,
+          "text": "Japan passed Switzerland in 1977, and Norway and Sweden in 1978, for first place."
+        },
+        {
+          "year": 1979,
+          "text": "It then led every year until 2010."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, the year of the earthquake and tsunami, Japan's figure fell, and Switzerland led for one year."
+        },
+        {
+          "year": 2012,
+          "text": "Japan led again from 2012 to 2022, forty four years in first place in all."
+        },
+        {
+          "year": 2023,
+          "text": "Switzerland passed Japan in 2023. In 2024, by the World Bank's count, Kuwait took first, and Sweden also moved ahead."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Japan can expect about eighty four years, fourth of twelve, and about sixteen years more than in 1960."
+        },
+        {
+          "year": null,
+          "text": "The twelve are now within about one and a half years of each other, from about eighty three to eighty four and a half."
+        },
+        {
+          "year": null,
+          "text": "South Korea gained almost thirty years since 1960, and the UAE more than thirty two, the most here."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Japan's Exports, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "CAN",
+        "CHE",
+        "FRA",
+        "HKG",
+        "IND",
+        "IRL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "NLD",
+        "SGP"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Several countries here have no data before 1970; UAE from 2001",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Japan sold about twenty two billion dollars of goods and services abroad, second here, just behind France."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to Japan in exports today."
+        },
+        {
+          "year": 1971,
+          "text": "In the 1970s, Japan and France swapped first place four times."
+        },
+        {
+          "year": 1981,
+          "text": "From 1981 to 2008, Japan was first every year."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Japan sold almost one and a half times as much as France, its widest lead here."
+        },
+        {
+          "year": 2000,
+          "text": "Japan's exports passed five hundred billion dollars in 2000."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, they fell by about a quarter in dollars, and France took first. From 2009 to 2021, the two swapped first place seven times."
+        },
+        {
+          "year": 2011,
+          "text": "Japan's exports reached about nine hundred and twenty one billion dollars in 2011. In 2024, they were almost exactly the same."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the Netherlands and Singapore passed Japan, and it fell to fourth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Japan is fourth, at about nine hundred and twenty one billion dollars, about forty two times its 1970 figure in dollars, and about eighty five percent of France's."
+        },
+        {
+          "year": null,
+          "text": "Since 2011, every other country here has grown its exports in dollars. Ireland's more than tripled."
+        },
+        {
+          "year": null,
+          "text": "Japan once led four of these five races. Today it is second in the economy, fourth in life expectancy and exports, and fifth in income per person and in people."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Japan vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Japan since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race Japan is compared with the eleven countries closest to it on that measure today, so every chapter has a different set of rivals.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation, so yen swings show up as rises and falls; there is no Soviet Union series, so Russia appears from 1988; several countries in the income race have data only from 1962, 1970 or the 1990s. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Israel shown from 1966. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE has data from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Japan",
+      "Japan economy",
+      "Japan GDP history",
+      "Japan GDP per capita",
+      "Japan population decline",
+      "Japan life expectancy",
+      "Japan exports",
+      "Japan vs Germany",
+      "bar chart race",
+      "country comparison"
+    ]
+  }
+}

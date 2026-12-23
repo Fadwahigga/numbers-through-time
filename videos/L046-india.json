@@ -1,0 +1,448 @@
+{
+  "slug": "L046-india",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-11-06T14:00:00Z",
+  "segments": [
+    {
+      "title": "India and Its Economic Rivals, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BRA",
+        "CAN",
+        "DEU",
+        "ESP",
+        "FRA",
+        "GBR",
+        "IND",
+        "ITA",
+        "JPN",
+        "KOR",
+        "MEX",
+        "RUS"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No data for the Soviet Union; Russia appears from 1988",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is India in five races: the economy, income per person, population, life expectancy and exports. Each race has its own rivals, the eleven countries closest to India on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1960, India's economy was about thirty seven billion dollars, seventh of eleven, and less than half the size of Germany's, first on this chart."
+        },
+        {
+          "year": null,
+          "text": "There is no Soviet Union series, so Russia appears only from 1988."
+        },
+        {
+          "year": 1961,
+          "text": "India held seventh place in the early 1960s, and in 1963 it passed Canada, for sixth."
+        },
+        {
+          "year": 1966,
+          "text": "In 1966, after the rupee was devalued, India's economy fell by almost a quarter in dollars. It was the only fall here that year."
+        },
+        {
+          "year": 1974,
+          "text": "Brazil passed India in 1974, Spain in 1975, and Mexico in 1980. By then, India was tenth of eleven."
+        },
+        {
+          "year": 1982,
+          "text": "India moved back past Spain and Mexico in 1982, and Brazil in 1983, for seventh place."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, during a balance of payments crisis, India's economy shrank in dollars, and it fell to last of the twelve. It stayed last until 1995."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, India's economy was about six percent the size of Japan's, then first, its smallest share of the leader on this chart."
+        },
+        {
+          "year": 1996,
+          "text": "India passed Russia in 1996, and Brazil in 2002."
+        },
+        {
+          "year": 2006,
+          "text": "But by 2006, India was last once more, at about nine hundred and forty billion dollars."
+        },
+        {
+          "year": 2007,
+          "text": "Then it moved up fast. India passed one trillion dollars in 2007."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, ten of these twelve economies shrank in dollars. India and Japan grew, and India passed Russia again."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, India was the only economy here that grew in dollars. It passed Italy, Brazil and Russia, and jumped from eighth to fifth."
+        },
+        {
+          "year": 2017,
+          "text": "It passed France in 2017, and again in 2019, for fourth place."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, India moved up to third. By 2024, its economy was almost four fifths the size of Germany's, the leader, its closest ever."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India's economy is about three point nine trillion dollars, fourth of twelve, and more than a hundred times its 1960 size in dollars."
+        },
+        {
+          "year": null,
+          "text": "It is about a sixth bigger than France's, and about seven eighths of Japan's. Next, what that means for each person."
+        }
+      ]
+    },
+    {
+      "title": "India's Income Per Person, 1990 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "CIV",
+        "COG",
+        "GIN",
+        "HTI",
+        "IND",
+        "KEN",
+        "KHM",
+        "LAO",
+        "MRT",
+        "PNG",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1990, as earlier Guinea and Laos data use official rates. No Zimbabwe 2017",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, India's income per person was about three hundred and seventy dollars, ninth of twelve, and under a third of Congo's, first here."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to India on this measure today. The race starts in 1990, because some earlier figures here rest on official exchange rates."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, during the crisis, India's figure fell in dollars by about a sixth, to about three hundred and six dollars."
+        },
+        {
+          "year": 1992,
+          "text": "Still, India passed Haiti in 1992 and Kenya in 1993, for seventh place."
+        },
+        {
+          "year": 1996,
+          "text": "Kenya moved back ahead in 1996, and Haiti in 1997."
+        },
+        {
+          "year": 2003,
+          "text": "Then India climbed. It passed Zimbabwe in 2003, and Guinea and Papua New Guinea in 2004, for fifth place."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, India's income per person passed one thousand dollars."
+        },
+        {
+          "year": 2010,
+          "text": "From 2004 to 2016, India was fifth or sixth every year but one."
+        },
+        {
+          "year": 2018,
+          "text": "Then it slipped. Cambodia passed India in 2018, Bangladesh in 2019, and Kenya in 2020, leaving India ninth."
+        },
+        {
+          "year": 2021,
+          "text": "India moved back past Cambodia and Kenya in 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India passed Bangladesh again, by about seventy dollars, but Haiti and Zimbabwe moved ahead. India is seventh, at about two thousand six hundred and seventy dollars."
+        },
+        {
+          "year": null,
+          "text": "That is about seven times its 1990 figure in dollars. Cambodia's grew about fifteen times, the most here."
+        },
+        {
+          "year": null,
+          "text": "The group is now tight: all twelve are between about two thousand three hundred and three thousand one hundred dollars."
+        },
+        {
+          "year": null,
+          "text": "India's economy is one of the biggest, but per person it sits in this group. The difference is people, the next race."
+        }
+      ]
+    },
+    {
+      "title": "India and the Most Populous Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "CHN",
+        "ETH",
+        "IDN",
+        "IND",
+        "JPN",
+        "MEX",
+        "NGA",
+        "PAK",
+        "RUS",
+        "USA"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, India had about four hundred and thirty six million people, second here, and about two thirds as many as China."
+        },
+        {
+          "year": null,
+          "text": "It already had almost two and a half times as many people as the United States, in third place."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, India added about one hundred and ten million people, more than Japan's whole population at the time."
+        },
+        {
+          "year": 1975,
+          "text": "The gap between China and India was widest in 1975, at about three hundred and five million people."
+        },
+        {
+          "year": 1990,
+          "text": "In the 1990s, India grew by about one hundred and ninety three million, its biggest decade here."
+        },
+        {
+          "year": 1998,
+          "text": "India passed one billion people in 1998."
+        },
+        {
+          "year": 1999,
+          "text": "Below India, Pakistan passed Russia in 1999, and Nigeria and Bangladesh passed Russia in 2005."
+        },
+        {
+          "year": 2010,
+          "text": "Then India's growth slowed. It added about one hundred and fifty nine million in the 2010s, and about sixty one million since 2020."
+        },
+        {
+          "year": 2020,
+          "text": "By the World Bank's count, India moved into first place in 2021. United Nations estimates put that in 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, about fifty seven million more than China, and more than four times the United States."
+        },
+        {
+          "year": null,
+          "text": "That is more people than the United States, Indonesia, Pakistan, Nigeria and Brazil combined."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, India has added more than a billion people, more than the United States, Indonesia and Pakistan have today together."
+        },
+        {
+          "year": null,
+          "text": "India's population is about three and a third times its 1960 size. Ethiopia's is more than six times, the fastest growth here."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "India's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "EGY",
+        "GTM",
+        "IND",
+        "IRQ",
+        "JAM",
+        "KGZ",
+        "MNG",
+        "SLV",
+        "SYR",
+        "TJK",
+        "UZB",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in India could expect about forty five and a half years, tenth of twelve, and about eighteen years less than in Jamaica, first."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to India's figure today. In 1960, most of them were far ahead."
+        },
+        {
+          "year": 1961,
+          "text": "In the early 1960s, Mongolia and Egypt moved ahead, and India dropped to last."
+        },
+        {
+          "year": 1964,
+          "text": "Between 1963 and 2021, India was last on this chart in twenty eight different years."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, India's figure was about fifty three and a half, and the gap to first place had narrowed to about fifteen years."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the gap was about thirteen years. By 2000, it was under ten."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, India's figure passed sixty seven, and the gap was under six and a half years."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, India was at about seventy and three quarters, still last here, but only two years behind Venezuela, first."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, India's figure dipped by about half a year, while four countries here fell further, and India jumped to eighth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the Covid pandemic, India's figure fell by almost three years, to about sixty seven, and it was last again."
+        },
+        {
+          "year": 2022,
+          "text": "It recovered to about seventy one point seven in 2022, and moved back to eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in India can expect about seventy two years, ninth here, and just half a year behind Guatemala, first."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within about one year of each other. Jamaica, first in 1960, is now last. It gained under eight years, and India more than twenty six."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "India's Exports, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "CAN",
+        "CHE",
+        "HKG",
+        "IND",
+        "IRL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "MEX",
+        "NLD",
+        "SGP"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Several countries here have no data before 1970; UAE from 2001",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, India sold about two point four billion dollars of goods and services abroad, ninth of eleven, and about a tenth as much as Japan, first."
+        },
+        {
+          "year": 1971,
+          "text": "These are the eleven countries closest to India in exports today. In 1970, most of them sold more."
+        },
+        {
+          "year": 1976,
+          "text": "South Korea passed India in 1976, and Ireland in 1986. From 1986 to 2000, India was last on this chart."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, India's exports were about twenty three billion dollars, about seven percent of Japan's."
+        },
+        {
+          "year": 2001,
+          "text": "From 2001 to 2008, India's exports grew almost fivefold, to about two hundred and ninety billion dollars."
+        },
+        {
+          "year": 2006,
+          "text": "India passed Ireland in 2006, and Mexico in 2009."
+        },
+        {
+          "year": 2017,
+          "text": "It passed Switzerland in 2017, Canada in 2020, and Italy in 2021."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021 alone, India's exports grew by more than a third, about one hundred and seventy eight billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, India passed Hong Kong and Ireland. In 2023, it passed South Korea, for fourth place, its highest on this chart."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Ireland and South Korea moved back ahead. India is sixth, at about eight hundred and thirty billion dollars, more than three hundred and fifty times its 1970 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "That is more than four fifths of the Netherlands, first since 2022, and about nine tenths of Japan."
+        },
+        {
+          "year": null,
+          "text": "Five races, five sets of rivals. India is first in people, fourth in the economy and sixth in exports, but seventh and ninth of twelve in income per person and life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "India vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "India's path since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race India is compared with the eleven countries closest to it on that measure today, so every chapter has a different set of rivals.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 1960 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; the income race starts in 1990 because earlier Guinea and Laos figures rest on official exchange rates, and Zimbabwe's 2017 figure is left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders; India passes China in 2021 by the World Bank's count, in 2023 by United Nations estimates. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation; the UAE has data from 2001.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "India",
+      "India economy",
+      "India GDP history",
+      "India GDP per capita",
+      "India population",
+      "India vs China population",
+      "India life expectancy",
+      "India exports",
+      "bar chart race",
+      "country comparison"
+    ]
+  }
+}

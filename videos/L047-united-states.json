@@ -1,0 +1,446 @@
+{
+  "slug": "L047-united-states",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-11-13T14:00:00Z",
+  "segments": [
+    {
+      "title": "America and the Biggest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BRA",
+        "CAN",
+        "CHN",
+        "DEU",
+        "ESP",
+        "FRA",
+        "GBR",
+        "IND",
+        "ITA",
+        "JPN",
+        "RUS",
+        "USA"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. No data for the Soviet Union; Russia appears from 1988",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the United States in five races: the economy, income per person, population, life expectancy and exports. In each, its rivals are the eleven countries closest to it on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1960, America's economy was about five hundred and forty billion dollars, more than six times Germany's, in second place."
+        },
+        {
+          "year": null,
+          "text": "There is no Soviet Union series, so Russia appears only from 1988."
+        },
+        {
+          "year": 1961,
+          "text": "Through 1969, America's economy was bigger than all the others on this chart combined."
+        },
+        {
+          "year": 1968,
+          "text": "In 1968, Japan took second place from Germany. It stayed second behind America for forty two years."
+        },
+        {
+          "year": 1970,
+          "text": "In 1960, America made up more than half of these economies together. By 1980, its share was about thirty six and a half percent."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, with a strong dollar, its share climbed back to almost forty seven percent."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Japan reached about three quarters of America's size, the closest it ever came."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, America was about twice Japan's size again, and its economy passed ten trillion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "America's economy shrank in dollars in only two years on this chart: 2009 and 2020."
+        },
+        {
+          "year": 2010,
+          "text": "China took second place in 2010. In 2011, America's share of these twelve economies fell to about thirty one percent, its lowest."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, China reached more than three quarters of America's size, the closest any rival has come here."
+        },
+        {
+          "year": 2022,
+          "text": "From 2020 to 2025, America's economy grew by about nine point four trillion dollars, more than the whole economies of Germany and Britain combined."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, America's economy is about thirty point eight trillion dollars, about fifty seven times its 1960 size in dollars. It has been first every year on this chart."
+        },
+        {
+          "year": null,
+          "text": "It is bigger than China, Germany and Japan combined, and its share of these twelve is back up to about thirty seven percent."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person, where America has much closer company."
+        }
+      ]
+    },
+    {
+      "title": "America's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "AUT",
+        "CHE",
+        "DEU",
+        "DNK",
+        "IRL",
+        "NLD",
+        "NOR",
+        "QAT",
+        "SGP",
+        "SWE",
+        "USA"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Qatar from 1970. Ireland's figure includes large profits of foreign firms",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, America's income per person was about three thousand dollars, first here, and about forty percent more than Sweden's, in second."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to America on this measure today. Qatar appears from 1970."
+        },
+        {
+          "year": 1961,
+          "text": "America led every year until 1972."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Switzerland and Sweden passed it. In 1974, as oil prices soared, Qatar took first place."
+        },
+        {
+          "year": 1978,
+          "text": "By 1978, America had slipped to seventh."
+        },
+        {
+          "year": 1981,
+          "text": "Then it climbed. America passed Denmark and the Netherlands in 1981, Sweden in 1982, and Norway in 1983."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, with a strong dollar, America was first again, for a single year."
+        },
+        {
+          "year": 1987,
+          "text": "Switzerland led from 1986, and by 1987 America was fifth."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, America was eighth, at about twenty eight thousand seven hundred dollars, a little more than half of Switzerland's figure."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, it was back to third, at more than nine tenths of Switzerland's figure. Norway took first place in 2003."
+        },
+        {
+          "year": 2008,
+          "text": "Then America slid again: tenth in 2008, and eleventh in 2011, its lowest ever here, at a little under half of Norway's figure."
+        },
+        {
+          "year": 2015,
+          "text": "Measured in dollars, it then climbed back, to fourth place in 2016."
+        },
+        {
+          "year": 2021,
+          "text": "Ireland took first place in 2021. Its figure includes large profits that foreign companies book there."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, America's income per person is about ninety thousand dollars, fifth of twelve, and thirty times its 1960 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "The four countries ahead of it, Ireland, Switzerland, Singapore and Norway, each have fewer than ten million people."
+        },
+        {
+          "year": null,
+          "text": "America is the only country here with more than a hundred million people. Next, population."
+        }
+      ]
+    },
+    {
+      "title": "America and the Most Populous Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "EGY",
+        "ETH",
+        "IDN",
+        "JPN",
+        "MEX",
+        "NGA",
+        "PAK",
+        "PHL",
+        "RUS",
+        "USA"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, America had about one hundred and eighty one million people, first here, and about one and a half times as many as Russia, in second."
+        },
+        {
+          "year": null,
+          "text": "China and India are far bigger, so this race is among the eleven countries closest to America in size."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, America added about twenty four million people, and it passed two hundred million in 1968."
+        },
+        {
+          "year": 1976,
+          "text": "Indonesia passed Russia in 1976, and it has been second here ever since."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, Indonesia had about two thirds as many people as America. Today it has about five sixths."
+        },
+        {
+          "year": 1990,
+          "text": "The 1990s were America's biggest decade here: it added about thirty three million people."
+        },
+        {
+          "year": 2000,
+          "text": "From 2000 to 2010, Pakistan added about forty four million people, Nigeria about forty million, and America about twenty seven million."
+        },
+        {
+          "year": 2007,
+          "text": "America passed three hundred million people in 2007."
+        },
+        {
+          "year": 2010,
+          "text": "In the 2010s, Nigeria alone added about forty seven million people, more than twice America's twenty two million."
+        },
+        {
+          "year": 2020,
+          "text": "Since 2020, Nigeria has added about twenty three and a half million people, and Pakistan about twenty million, twice America's ten million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, America has about three hundred and forty two million people, almost twice its 1960 population, and it has been first every year here."
+        },
+        {
+          "year": null,
+          "text": "But its share of these twelve countries' people fell from about twenty two percent in 1960 to about fifteen percent."
+        },
+        {
+          "year": null,
+          "text": "Only Japan and Russia grew more slowly. Ethiopia's population grew more than six times, and Pakistan's more than five and a half."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "America's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARM",
+        "BIH",
+        "CHN",
+        "CUB",
+        "EST",
+        "HRV",
+        "POL",
+        "SAU",
+        "SVK",
+        "URY",
+        "USA",
+        "XKX"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in America could expect almost seventy years, second here, half a year behind Slovakia."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to America's figure today. In 1960, they were almost thirty seven years apart."
+        },
+        {
+          "year": 1961,
+          "text": "Slovakia led through most of the 1960s. America took first place in 1969."
+        },
+        {
+          "year": 1976,
+          "text": "From 1976, Cuba was second, and in 2003 and 2005 it briefly took first."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992 and 1993, during the war, Bosnia's figure fell by more than twenty years. It recovered by 1996."
+        },
+        {
+          "year": 2003,
+          "text": "Over the whole race, America was first in forty seven of the sixty five years."
+        },
+        {
+          "year": 2014,
+          "text": "America's figure reached about seventy eight point eight in 2014, then slipped, and Saudi Arabia led in 2017 and 2018."
+        },
+        {
+          "year": 2019,
+          "text": "America was first again in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, America's figure fell by almost two years, and it dropped to seventh."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it fell again, to about seventy six point three, but other countries here fell further, and America was fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in America can expect almost seventy nine years, its highest yet, fourth of twelve, behind Estonia, Saudi Arabia and Croatia."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within about one and a quarter years of each other."
+        },
+        {
+          "year": null,
+          "text": "America gained about nine years since 1960, the second smallest gain here, after Slovakia. Saudi Arabia gained almost thirty four, and China almost forty five."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "America's Exports, 1970 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "DEU",
+        "FRA",
+        "GBR",
+        "HKG",
+        "IND",
+        "IRL",
+        "JPN",
+        "KOR",
+        "NLD",
+        "SGP",
+        "USA"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Several countries here have no data before 1970",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, America sold about sixty billion dollars of goods and services abroad, first here, almost twice as much as Germany, in second."
+        },
+        {
+          "year": null,
+          "text": "These are the eleven countries closest to America in exports today. In 1970, America made up about thirty percent of their combined exports."
+        },
+        {
+          "year": 1971,
+          "text": "Through the 1970s and 1980s, America stayed first, with Germany, and for a few years Japan, in second."
+        },
+        {
+          "year": 2000,
+          "text": "America's exports passed one trillion dollars in 2000, then fell for two years."
+        },
+        {
+          "year": 2003,
+          "text": "By 2004, America's share of these countries' exports was under a fifth."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007 and 2008, Germany came closest, at about eighty five percent of America's exports."
+        },
+        {
+          "year": 2009,
+          "text": "China moved into second in 2009, passed America in 2013, and has led every year since 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, America's exports fell by about fifteen percent, to about two point two trillion dollars."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, China sold about thirty eight percent more than America, the widest gap on this chart."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, America's exports passed three trillion dollars for the first time."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, America sells about three point two trillion dollars abroad, second of twelve, and almost fifty four times its 1970 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "That is more than one and a half times Germany's, and about five sixths of China's."
+        },
+        {
+          "year": null,
+          "text": "Five races, five sets of rivals. America is first in the economy and in people, second in exports, fourth in life expectancy and fifth in income per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "USA vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "The United States since 1960 in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race America is compared with the eleven countries closest to it on that measure today, so every chapter has a different set of rivals.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; there is no Soviet Union series, so Russia appears from 1988; Qatar has data from 1970; Ireland's figures include large profits of foreign companies. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "United States",
+      "USA",
+      "US economy",
+      "US GDP history",
+      "US GDP per capita",
+      "US population",
+      "US life expectancy",
+      "US exports",
+      "USA vs China",
+      "bar chart race"
+    ]
+  }
+}
