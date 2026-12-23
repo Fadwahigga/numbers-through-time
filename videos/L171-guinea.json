@@ -1,0 +1,131 @@
+{
+  "slug": "L171-guinea",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-12T14:00:00Z",
+  "segments": [
+    {
+      "title": "Guinea and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": ["BHR", "CYP", "EST", "GEO", "GIN", "HND", "LBN", "LBY", "NPL", "SEN", "SLV", "ZWE"],
+      "drop": [["ZWE", 2017]],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990 (Guinea's exchange rates). No Zimbabwe 2017",
+      "lines": [
+        {"year": 1990, "text": "This is Guinea in four races: the size of the economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to Guinea on that measure today."},
+        {"year": null, "text": "In 1990, Guinea's economy was about three point nine billion dollars, eighth of the eleven with figures. Libya led, with more than seven times as much."},
+        {"year": null, "text": "The race starts in 1990, as Guinea's figures before its 1986 currency reform used an official exchange rate. Estonia joins in 1993."},
+        {"year": 1991, "text": "Through the 1990s, Guinea's economy barely grew in dollars. It was eighth or ninth until 1997, then Estonia passed it in 1998 and Nepal in 2000."},
+        {"year": 2000, "text": "In 2000, it shrank by about thirteen percent in dollars, to about four point four billion, and Guinea was eleventh, ahead of only Georgia."},
+        {"year": 2005, "text": "Georgia passed it in 2005 and Zimbabwe in 2006, and Guinea was last of the twelve."},
+        {"year": 2007, "text": "In 2007, its economy grew by more than half in dollars, and it passed Zimbabwe again. But Zimbabwe moved back ahead in 2010, and Guinea was last for seven years in a row."},
+        {"year": 2016, "text": "In 2016, Guinea's economy was about thirteen and a half billion dollars, still last, and about a quarter of Lebanon's, first."},
+        {"year": 2017, "text": "Then it took off, as its bauxite mining expanded. Guinea's economy grew in dollars every year from 2017 to 2025, and it passed Georgia in 2017."},
+        {"year": 2020, "text": "In 2020, during the pandemic, Guinea's economy grew by about fourteen percent in dollars, while ten of its eleven rivals shrank. It passed Honduras, for tenth."},
+        {"year": 2023, "text": "In 2023, it grew by almost eighteen percent and passed five countries in a single year: Zimbabwe, Cyprus, Senegal, Honduras and El Salvador. Guinea was fifth, at about thirty six billion dollars."},
+        {"year": 2024, "text": "Zimbabwe and Cyprus moved back ahead in 2024, and in 2025 Senegal passed Guinea again, by only about thirty five million dollars."},
+        {"year": 2025, "text": "Guinea's economy is now about forty two and a half billion dollars, eighth of twelve, and more than ten times its 1990 figure. Bahrain leads, at about forty nine billion."},
+        {"year": null, "text": "Only Lebanon's and Nepal's economies grew more since 1990. Since 2010, Guinea's has grown about four and a half times in dollars, the most here."},
+        {"year": null, "text": "Libya, more than seven times Guinea's size in 1990, is now only about five percent bigger. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Guinea's Income Per Person, 1990 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": ["AGO", "BGD", "CIV", "COG", "EGY", "GIN", "HTI", "IND", "KGZ", "KHM", "PNG", "ZWE"],
+      "drop": [["AGO", 1990], ["AGO", 1991], ["AGO", 1992], ["AGO", 1993], ["AGO", 1994], ["AGO", 1995], ["AGO", 1996], ["AGO", 1997], ["AGO", 1998], ["AGO", 1999], ["ZWE", 2017]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1990, as above. Angola from 2000 (exchange rates). No Zimbabwe 2017",
+      "lines": [
+        {"year": 1990, "text": "In 1990, Guinea's income per person was about six hundred dollars, seventh of the eleven with figures. Congo led, with almost twice as much."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Egypt and Papua New Guinea to Haiti and Bangladesh. Angola joins in 2000, as its earlier dollar figures use official exchange rates."},
+        {"year": 1991, "text": "Guinea passed Egypt and Kyrgyzstan in 1991, and Zimbabwe in 1992, for fourth."},
+        {"year": 1994, "text": "In 1994, when Congo's and Ivory Coast's figures fell with the devaluation of the CFA franc, Guinea moved up to third, its best place on this chart, at about six hundred and seventy dollars."},
+        {"year": 1997, "text": "Then its figure fell in dollars five years in a row, from 1997 to 2001, by about a third in all. By 2000, Guinea was eighth."},
+        {"year": 2007, "text": "In 2007, it jumped by more than half in dollars, to about eight hundred and sixty dollars, but Guinea stayed between seventh and ninth."},
+        {"year": 2011, "text": "In 2011, Kyrgyzstan and Zimbabwe passed it, and Guinea was eleventh every year until 2016."},
+        {"year": 2017, "text": "Then its figure rose in dollars every year from 2017 to 2025. Since 2016, it has grown about two and a half times, more than any rival except Kyrgyzstan."},
+        {"year": 2019, "text": "Guinea passed Haiti in 2019 and Angola in 2020, by about five dollars, for ninth."},
+        {"year": 2023, "text": "In 2023, its figure rose by about fifteen percent, and Guinea passed four countries in a single year: Congo, Zimbabwe, Cambodia and India. It was sixth."},
+        {"year": 2025, "text": "In 2025, Kyrgyzstan and Zimbabwe moved ahead. Guinea's income per person is about two thousand eight hundred dollars, eighth of twelve. Angola leads, at about three thousand one hundred."},
+        {"year": null, "text": "All twelve are now within about six hundred dollars of each other, and Guinea is less than three hundred dollars from first."},
+        {"year": null, "text": "Congo, first in 1990 with almost twice Guinea's figure, is now last. Next, people."}
+      ]
+    },
+    {
+      "title": "Guinea's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BDI", "BEN", "BOL", "ECU", "GIN", "GTM", "KHM", "NLD", "RWA", "SSD", "TUN", "ZWE"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Guinea had about three and a half million people, eighth of these twelve. The Netherlands led, with more than three times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries nearest to it in population today, from Guatemala and Ecuador to Burundi and South Sudan."},
+        {"year": 1961, "text": "Through the 1960s, Guinea's population grew by less than two percent a year, slower than eight of its rivals. It was eighth until 1975."},
+        {"year": 1976, "text": "Rwanda passed it in 1976, and Guinea was ninth for eighteen years in a row. In 1980, it passed five million people."},
+        {"year": 1994, "text": "In 1994, Rwanda's population fell by more than a million, and Guinea moved back to eighth."},
+        {"year": 2000, "text": "In 2000, Guinea had about eight point four million people, still eighth, and only about two hundred thousand more than Rwanda."},
+        {"year": 2008, "text": "In 2008, it passed Bolivia, for seventh, and in 2009 Guinea passed ten million people."},
+        {"year": 2013, "text": "In 2013, it passed Tunisia, for sixth, and Guinea has been sixth every year since."},
+        {"year": 2025, "text": "In 2025, Guinea passed fifteen million people, more than four times its 1960 figure. It is sixth of twelve. Guatemala leads, with about eighteen point seven million."},
+        {"year": null, "text": "Its growth is now faster than in the 1960s, at about two and a third percent a year."},
+        {"year": null, "text": "The Netherlands, more than three times Guinea's size in 1960, now has only about a fifth more people."},
+        {"year": null, "text": "Benin, last here in 1960, is now just behind Guinea, less than three hundred thousand people back, and growing slightly faster. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Guinea's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BEN", "BFA", "CIV", "COD", "GIN", "LBR", "MLI", "NER", "SLE", "SOM", "TGO", "ZWE"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Guinea could expect about thirty six and a half years, eighth of these twelve. Zimbabwe led, at about fifty three and a half."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Zimbabwe and Togo to Mali and Somalia."},
+        {"year": 1961, "text": "Through the 1960s, Guinea gained only about a quarter of a year each year. Burkina Faso passed it in 1965, and Sierra Leone in 1973, and Guinea was tenth for seven years."},
+        {"year": 1980, "text": "Then it climbed. Guinea passed Liberia in 1984, and Somalia in 1988, for seventh."},
+        {"year": 1996, "text": "In 1996, as Zimbabwe's figure fell, Guinea passed Zimbabwe, Somalia and DR Congo in a single year, for fourth."},
+        {"year": 1998, "text": "In 1998, it passed Ivory Coast, for third, its best place on this chart, at about fifty one and a half years."},
+        {"year": 2000, "text": "From 1984 to 2000, Guinea gained about seven and a half years, more than any rival except Niger."},
+        {"year": 2001, "text": "Then Liberia's figure rose fast and passed it. From 2001 to 2010, Guinea moved between third and fifth."},
+        {"year": 2011, "text": "In 2011, Burkina Faso and DR Congo passed it, for seventh, and in 2014 Zimbabwe and Ivory Coast, for ninth."},
+        {"year": 2018, "text": "Sierra Leone passed it in 2018, and Guinea was tenth in every year since but one."},
+        {"year": 2024, "text": "In 2024, a baby born in Guinea can expect about sixty and nine tenths years, tenth of twelve, a little more than two years behind Zimbabwe, first."},
+        {"year": null, "text": "From 2000 to 2024, Guinea gained about eight and a half years, less than eight of its rivals."},
+        {"year": null, "text": "Mali, last in 1960 and about six years behind Guinea, is now only about a quarter of a year behind it."},
+        {"year": null, "text": "Across the four races, Guinea's economy grew more than ten times in dollars, its income per person passed two thousand eight hundred dollars, and its population passed fifteen million."},
+        {"year": null, "text": "And a baby born there today can expect about twenty four years more than in 1960."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Guinea vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Guinea in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Guinea runs against the eleven countries closest to it on that measure today. How its economy went from last to fifth in a decade, why its income per person bunched up with its rivals, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Guinea with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1990 because Guinea's earlier figures use an official exchange rate. Angola's figures before 2000 and Zimbabwe's 2017 figures are left out for the same reason. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Guinea",
+      "Guinea economy",
+      "Guinea GDP",
+      "Guinea GDP per capita",
+      "Guinea population",
+      "Guinea life expectancy",
+      "Guinea bauxite",
+      "West Africa economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

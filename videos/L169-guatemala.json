@@ -1,0 +1,130 @@
+{
+  "slug": "L169-guatemala",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-05T14:00:00Z",
+  "segments": [
+    {
+      "title": "Guatemala and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["AGO", "BGR", "DOM", "ECU", "ETH", "GHA", "GTM", "HRV", "KEN", "LKA", "OMN", "PRI"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Ghana's series revised in 2006 and 2013",
+      "lines": [
+        {"year": 2000, "text": "This is Guatemala in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Guatemala on that measure today."},
+        {"year": null, "text": "In 2000, Guatemala's economy was about nineteen billion dollars, fifth of these twelve. Puerto Rico led, with more than three times as much."},
+        {"year": null, "text": "The money races start in 2000, as earlier dollar figures for several of these countries use official exchange rates."},
+        {"year": 2001, "text": "In 2001, Guatemala's economy shrank by about five percent in dollars, and Ecuador passed it, for sixth."},
+        {"year": 2004, "text": "Then faster growers moved past it: Angola and Bulgaria in 2004, and the Dominican Republic in 2005."},
+        {"year": 2008, "text": "Guatemala's economy still doubled from 2000 to 2008, to about thirty eight and a half billion dollars. But Sri Lanka passed it in 2008, and Kenya in 2009, when it shrank by almost four percent."},
+        {"year": 2011, "text": "In 2011, it grew by about fifteen percent and passed Kenya, by about six and a half million dollars. Kenya moved back ahead in 2012."},
+        {"year": 2013, "text": "In 2013, when Ghana's bar jumped with its revised series, Guatemala fell to eleventh, its lowest place in this race."},
+        {"year": 2014, "text": "It climbed back quickly: past Ghana and Bulgaria in 2014, and Croatia and Ethiopia in 2015, for eighth. It led Ethiopia by less than one hundred million dollars."},
+        {"year": 2016, "text": "Ethiopia moved back ahead in 2016 and Angola in 2017, and Guatemala was ninth for three years."},
+        {"year": 2020, "text": "In 2020, during the pandemic, Guatemala's economy still grew slightly in dollars, and it passed Oman and Angola, for seventh. Oman moved back ahead in 2021."},
+        {"year": 2024, "text": "In 2024, Guatemala passed Oman and Angola again, while Bulgaria passed it. It was seventh, at about one hundred and thirteen billion dollars."},
+        {"year": 2025, "text": "In 2025, Guatemala's economy is about one hundred and twenty three billion dollars, still seventh of twelve, and about twelve and a half billion behind Kenya, first."},
+        {"year": null, "text": "It shrank in dollars in only two of the last twenty five years, 2001 and 2009. Its worst fall, about five percent, was smaller than that of any rival except Puerto Rico."},
+        {"year": null, "text": "The gap to Puerto Rico, about forty two billion dollars in 2000, is now about six billion. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Guatemala's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["AZE", "DZA", "ECU", "GNQ", "GTM", "LBN", "LBY", "MNG", "PRY", "TKM", "UKR", "ZAF"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000, as above",
+      "lines": [
+        {"year": 2000, "text": "In 2000, Guatemala's income per person was about one thousand six hundred and fifty dollars, sixth of these twelve. Libya led, with more than four times as much."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Azerbaijan and Ecuador to Algeria and Ukraine."},
+        {"year": 2001, "text": "In 2001, Guatemala's figure fell by about seven percent in dollars, and Equatorial Guinea and Ecuador passed it, for eighth."},
+        {"year": 2002, "text": "It passed Paraguay in 2002, for seventh, and held that place for four years."},
+        {"year": 2006, "text": "Then three countries passed it in 2006: Azerbaijan, Paraguay and Ukraine. Turkmenistan followed in 2008, and Mongolia in 2010."},
+        {"year": 2011, "text": "From 2011 to 2013, Guatemala was last of the twelve. Yet its own figure kept rising: from 2000 to 2013, it about doubled, to about three thousand four hundred and fifty dollars."},
+        {"year": 2014, "text": "Then several rivals fell. Guatemala passed Ukraine in 2014, Mongolia in 2015 and Azerbaijan in 2016, for ninth."},
+        {"year": 2019, "text": "It passed Algeria in 2019. In 2020, during the pandemic, its figure fell by less than one percent, and Guatemala passed Azerbaijan and Lebanon, back to sixth, its place in 2000."},
+        {"year": 2021, "text": "Azerbaijan moved back ahead in 2021. In 2022, Guatemala's figure passed five thousand dollars, and in 2023 Mongolia passed it, for eighth."},
+        {"year": 2025, "text": "In 2025, Guatemala passed Libya. Its income per person is about six thousand six hundred dollars, seventh of twelve, only about seventeen dollars behind Equatorial Guinea."},
+        {"year": null, "text": "Azerbaijan leads, at about seven thousand four hundred, and all twelve are within about one thousand five hundred and fifty dollars of each other."},
+        {"year": null, "text": "Since 2000, Guatemala's figure has grown about four times in dollars, eighth of twelve. In its worst year, 2001, it fell by about seven percent. Every rival had a worse year than that."},
+        {"year": null, "text": "Libya, with more than four times Guatemala's figure in 2000, is now behind it. Next, people."}
+      ]
+    },
+    {
+      "title": "Guatemala's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["CHL", "ECU", "GTM", "KAZ", "KHM", "LKA", "NLD", "ROU", "SEN", "SOM", "TCD", "ZWE"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Guatemala had about four million people, eighth of these twelve. Romania led, with about eighteen million, four and a half times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries nearest to it in population today, from Sri Lanka and Kazakhstan to Senegal and Cambodia."},
+        {"year": 1961, "text": "In the 1960s, Guatemala's population grew by almost three percent a year, but it stayed eighth every year until 1977."},
+        {"year": 1976, "text": "In 1976, it passed Cambodia, but Zimbabwe moved ahead. Guatemala passed Zimbabwe in 1978, for seventh."},
+        {"year": 1980, "text": "Zimbabwe moved back ahead in 1980, and Guatemala was eighth for sixteen years in a row."},
+        {"year": 1994, "text": "In 1994, it passed ten million people, almost two and a half times its 1960 figure."},
+        {"year": 1996, "text": "Cambodia moved back ahead in 1996, and Guatemala was ninth until 2001."},
+        {"year": 2002, "text": "It passed Zimbabwe again in 2002, and in 2011 Cambodia, for seventh. In 2012, Guatemala passed fifteen million people."},
+        {"year": 2022, "text": "In 2022, it passed Ecuador, for sixth, its best place in this race, but only for one year."},
+        {"year": 2023, "text": "Somalia passed it in 2023, and Senegal in 2024, and Guatemala was eighth again."},
+        {"year": 2025, "text": "In 2025, Guatemala has about eighteen point seven million people, eighth of twelve, the same place as in 1960, and more than four and a half times as many people."},
+        {"year": null, "text": "Only Chad, Somalia and Senegal grew more since 1960. Guatemala's growth has slowed to about one and a half percent a year, about half its pace in the 1960s."},
+        {"year": null, "text": "The Netherlands, almost three times Guatemala's size in 1960, now has about six hundred thousand fewer people. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Guatemala's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["GTM", "HND", "IND", "IRQ", "KGZ", "MNG", "RUS", "SLV", "SYR", "TJK", "UZB", "VEN"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Guatemala could expect about forty five and three quarter years, tenth of these twelve. Russia led, at about sixty seven and a half."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Syria and Iraq to Mongolia, and its neighbours Honduras and El Salvador."},
+        {"year": 1961, "text": "Through the 1960s, Guatemala gained less than three years. India passed it in 1968, and Guatemala was last for three years."},
+        {"year": 1971, "text": "It passed India in 1971, El Salvador in 1973 and Honduras in 1974."},
+        {"year": 1976, "text": "In 1976, the year of a major earthquake, Guatemala's figure fell by more than five years, to about forty seven and a half, and it was last again. It was back to ninth the next year."},
+        {"year": 1982, "text": "In 1982, its figure fell by almost six years, and Guatemala was last again, for one year."},
+        {"year": 1983, "text": "From 1983, it climbed steadily. Guatemala passed Iraq in 1986, Uzbekistan and Iraq again in 1997, and Honduras in 1998, for sixth."},
+        {"year": 2004, "text": "It passed Kyrgyzstan in 2004, for fifth, and Honduras again in 2010, for fourth."},
+        {"year": 2012, "text": "In 2012, it was third, behind Venezuela and El Salvador, at about seventy point seven years."},
+        {"year": 2014, "text": "Then its gains slowed. From 2013 to 2019, Guatemala gained less than one year, and it slipped to sixth."},
+        {"year": 2020, "text": "In 2020 and 2021, during the pandemic, its figure fell by almost four years. In 2022, it rose by more than three, but the others recovered further, and Guatemala was last."},
+        {"year": 2023, "text": "In 2023, its figure rose by almost one and a half years more, and Guatemala jumped from last to third in a single year."},
+        {"year": 2024, "text": "In 2024, a baby born in Guatemala can expect about seventy two and three quarter years, third of twelve, only about seven tenths of a year behind Russia, first."},
+        {"year": null, "text": "Guatemala has gained about twenty seven years since 1960, the second most here, after Mongolia."},
+        {"year": null, "text": "Across the four races, Guatemala ends seventh in the economy and in income per person, eighth in people, and third in life expectancy, its best place in any of them."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Guatemala vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Guatemala in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Guatemala runs against the eleven countries closest to it on that measure today. How it went from last to seventh in income per person, why its economy rarely shrank in dollars, and how its life expectancy jumped from last to third in a single year.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Guatemala with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates distort several countries in dollars. Ghana's series moves to revised, larger figures in 2006 and again in 2013. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Guatemala",
+      "Guatemala economy",
+      "Guatemala GDP",
+      "Guatemala GDP per capita",
+      "Guatemala population",
+      "Guatemala life expectancy",
+      "Central America",
+      "Latin America economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

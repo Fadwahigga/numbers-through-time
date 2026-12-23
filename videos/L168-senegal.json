@@ -1,0 +1,132 @@
+{
+  "slug": "L168-senegal",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-02T14:00:00Z",
+  "segments": [
+    {
+      "title": "Senegal and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": ["BHR", "CYP", "EST", "GEO", "GIN", "HND", "LBN", "LBY", "NPL", "SEN", "SLV", "ZWE"],
+      "drop": [["ZWE", 2017]],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990 (Guinea). No Zimbabwe 2017. Senegal revised from 2014",
+      "lines": [
+        {"year": 1990, "text": "This is Senegal in four races: the size of the economy, income per person, population and life expectancy. In each race, its rivals are the eleven countries closest to Senegal on that measure today."},
+        {"year": null, "text": "In 1990, Senegal's economy was about seven point four billion dollars, fourth of the eleven with figures. Libya led, with almost four times as much."},
+        {"year": null, "text": "This race starts in 1990, as Guinea's earlier dollar figures use official exchange rates. Estonia joins in 1993."},
+        {"year": 1991, "text": "Senegal passed Georgia in 1991 and Zimbabwe in 1992, for second, behind only Libya, at about seven point eight billion dollars. In 1993, Lebanon moved ahead."},
+        {"year": 1994, "text": "In January 1994, the CFA franc, Senegal's currency, was cut to half its value against the French franc. Senegal's economy fell by almost a third in dollars, and four countries passed it."},
+        {"year": 1995, "text": "From 1995 to 2011, Senegal was always sixth, seventh or eighth. In 2000, its economy, at about six billion dollars, was still smaller in dollars than in 1990."},
+        {"year": 2003, "text": "Then it grew fast in dollars, as the euro, to which the CFA franc is tied, rose against the dollar. From 2003 to 2008, Senegal's economy almost doubled, to about sixteen point nine billion."},
+        {"year": 2011, "text": "Nepal passed it in 2011 and Honduras in 2012, and Senegal fell to ninth, its lowest place in this race."},
+        {"year": 2014, "text": "In 2014, Senegal's figures move to a revised, larger series, and its bar grows by about a quarter. It passed Zimbabwe, El Salvador, Nepal and Cyprus in a single year, for fifth."},
+        {"year": 2015, "text": "In 2015, as the euro fell against the dollar, Senegal's economy shrank by about a tenth in dollars, and Nepal and El Salvador moved back ahead."},
+        {"year": 2020, "text": "In 2020, during the pandemic, Senegal's economy grew by about two percent in dollars. Only Guinea's also grew, and Senegal moved up to sixth."},
+        {"year": 2022, "text": "In 2022, it shrank slightly in dollars, and El Salvador, Honduras and Cyprus passed it, for ninth. In 2023, Senegal passed two of them back, but Guinea moved ahead."},
+        {"year": 2025, "text": "In 2025, Senegal's economy grew by about thirteen percent in dollars, and it passed Guinea again, by only about thirty five million dollars."},
+        {"year": null, "text": "Senegal is now seventh, at about forty two and a half billion dollars. Bahrain leads, at about forty nine billion, and all twelve are within about twelve and a quarter billion of each other."},
+        {"year": null, "text": "Since 1990, Senegal's economy has grown almost six times in dollars, less than seven of the ten others with 1990 figures. Lebanon's grew about thirteen times. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Senegal's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BEN", "BGD", "CMR", "COG", "GIN", "HTI", "IND", "KEN", "KHM", "LAO", "MRT", "SEN"],
+      "drop": [["GIN", 1970], ["GIN", 1971], ["GIN", 1972], ["GIN", 1973], ["GIN", 1974], ["GIN", 1975], ["GIN", 1976], ["GIN", 1977], ["GIN", 1978], ["GIN", 1979], ["GIN", 1980], ["GIN", 1981], ["GIN", 1982], ["GIN", 1983], ["GIN", 1984], ["GIN", 1985], ["LAO", 1984], ["LAO", 1985], ["LAO", 1986], ["LAO", 1987], ["KHM", 1975], ["KHM", 1976], ["KHM", 1977], ["KHM", 1978], ["KHM", 1979], ["KHM", 1980], ["KHM", 1981], ["KHM", 1982], ["KHM", 1983], ["KHM", 1984], ["KHM", 1985], ["KHM", 1986], ["KHM", 1987], ["KHM", 1988], ["KHM", 1989]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Guinea from 1986, Laos 1988, Cambodia 1990. Bangladesh revised 2016",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Senegal's income per person was about three hundred dollars, first of the eight with figures, and more than twice Congo's, second."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Mauritania and India to Haiti. Guinea joins in 1986, Laos in 1988 and Cambodia in 1990, as their earlier dollar figures are not comparable."},
+        {"year": 1961, "text": "Senegal stayed first through the 1960s, but its figure barely moved: about three hundred dollars in 1960, and about two hundred and ninety in 1970."},
+        {"year": 1971, "text": "From 1971, Mauritania and Senegal traded first place. Senegal led for the last time in 1978, by about seven dollars over Cameroon. It was first in thirteen of the twenty years from 1960 to 1979."},
+        {"year": 1979, "text": "Cameroon passed it in 1979, and Congo in 1980. By 1981, Senegal was fourth."},
+        {"year": 1986, "text": "In 1986, it passed Mauritania again, for third, and held that place in most years until 1993."},
+        {"year": 1994, "text": "Then came the 1994 devaluation. Senegal's figure fell by a third in dollars, to about five hundred and eighty, and it dropped to fifth. Cameroon and Congo, which also use a CFA franc, fell even further."},
+        {"year": 1995, "text": "From 1995 to 2011, Senegal moved between third and fifth. In 2003 and 2004, it was third again, just ahead of Benin."},
+        {"year": 2010, "text": "India passed it in 2010, Laos and Haiti in 2012, and Benin in 2013, and Senegal was eighth."},
+        {"year": 2014, "text": "In 2014, with its revised series, Senegal's figure jumped by more than a fifth, and it was fourth again, but only for one year."},
+        {"year": 2015, "text": "In 2015, it fell by about thirteen percent in dollars, to seventh. Bangladesh, with its new, larger series, passed it in 2016, and Senegal was eighth for four years."},
+        {"year": 2020, "text": "Guinea passed it in 2020 and Haiti in 2021, and Senegal was tenth, ahead of only Cameroon and Benin."},
+        {"year": 2025, "text": "In 2025, Senegal's income per person is about two thousand two hundred and forty dollars, still tenth of twelve. Cambodia leads, at about two thousand eight hundred and seventy."},
+        {"year": null, "text": "Since 1960, Senegal's figure has grown about seven and a half times in dollars, the least of the eight countries with figures that year. Haiti's grew about thirty eight times."},
+        {"year": null, "text": "Senegal, more than twice Congo's figure in 1960, is now about two hundred and seventy dollars behind it. Next, people."}
+      ]
+    },
+    {
+      "title": "Senegal's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["CHL", "ECU", "GTM", "KAZ", "KHM", "LKA", "NLD", "ROU", "SEN", "SOM", "TCD", "ZWE"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Senegal had about three point three million people, tenth of these twelve. Romania led, with about eighteen million, more than five times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries nearest to it in population today, from Romania and Kazakhstan to Chad and Somalia."},
+        {"year": 1961, "text": "From 1960 to 2022, Senegal was always ninth, tenth or eleventh. In 1974, it passed five million people."},
+        {"year": 1978, "text": "In 1978, as Cambodia's population fell, Senegal passed it, for ninth."},
+        {"year": 1980, "text": "Somalia passed Senegal in 1980, and the two traded places through the 1980s."},
+        {"year": 1993, "text": "In 1993, Cambodia moved back ahead, and Senegal was tenth for twenty one years in a row."},
+        {"year": 2001, "text": "In 2001, Senegal passed ten million people, three times its 1960 figure."},
+        {"year": 2014, "text": "In 2014, Chad passed it, and Senegal was eleventh, its only year that low. It moved back to tenth in 2015, and passed fifteen million people in 2016."},
+        {"year": 2020, "text": "Senegal passed Cambodia again in 2020, but Somalia moved ahead in 2021."},
+        {"year": 2023, "text": "Then it climbed. In 2023, Senegal passed the Netherlands and Ecuador, for eighth, and in 2024 Guatemala, for seventh."},
+        {"year": 2025, "text": "In 2025, Senegal has about eighteen point nine million people, seventh of twelve, and more than five and a half times its 1960 figure."},
+        {"year": null, "text": "Only Chad and Somalia grew more since 1960, almost seven times each. Senegal still grows by about two point three percent a year, the third fastest here."},
+        {"year": null, "text": "Romania, more than five times Senegal's size in 1960, now has only about one hundred and ten thousand more people, and its population is shrinking. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Senegal's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BOL", "BWA", "ERI", "GAB", "LAO", "MRT", "PHL", "PSE", "RWA", "SEN", "UGA", "YEM"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). West Bank and Gaza from 1990",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Senegal could expect almost forty years, ninth of the eleven with figures. The Philippines led, at about fifty nine."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from the Philippines and Botswana to Eritrea and Yemen. The West Bank and Gaza joins in 1990."},
+        {"year": 1961, "text": "Through the 1960s, Senegal's figure barely moved, gaining about one year in ten years. Eritrea passed it in 1967, and Yemen in 1971, and Senegal was last."},
+        {"year": 1972, "text": "Then it sped up. From 1971 to 1989, Senegal gained about fifteen years, almost a year every year."},
+        {"year": 1977, "text": "It passed Rwanda in 1977, Uganda in 1978 and Laos in 1979. In 1988, it passed Bolivia, for sixth, at about fifty five and a half years."},
+        {"year": 1990, "text": "Then its progress stalled. From 1990 to 2000, Senegal gained less than one year, and Laos passed it in 1997. Eritrea moved ahead in 2001, and Senegal was ninth."},
+        {"year": 2003, "text": "Then it climbed again, gaining about ten years from 2000 to 2019. Senegal passed Eritrea in 2003 and Laos in 2004, for seventh."},
+        {"year": 2019, "text": "In 2019, it passed Mauritania, for fifth, at about sixty seven and two thirds years."},
+        {"year": 2020, "text": "In 2020 and 2021, during the pandemic, Senegal's figure fell by about four fifths of a year, while the Philippines' fell by about three years. Senegal held fifth."},
+        {"year": 2022, "text": "In 2022, as the others recovered faster, Senegal fell to eighth. It was fifth again in 2023."},
+        {"year": 2024, "text": "In 2024, a baby born in Senegal can expect almost sixty nine years, sixth of twelve. The Philippines leads, at almost seventy, and all twelve are within less than two years of each other."},
+        {"year": null, "text": "Senegal has gained more than twenty nine years since 1960, the third most here, after Yemen and Eritrea."},
+        {"year": null, "text": "Across the four races, Senegal slipped from fourth to seventh in the economy and from first to tenth in income per person, but rose from tenth to seventh in people and from ninth to sixth in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Senegal vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Senegal in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Senegal runs against the eleven countries closest to it on that measure today. How it went from first to tenth in income per person, what the 1994 devaluation of the CFA franc did in dollars, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Senegal with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1990 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation. Guinea's figures before 1986 (before 1990 in the GDP chapter), Laos's before 1988, Cambodia's before 1990 and Zimbabwe's 2017 GDP are left out, as they use official exchange rates or are not comparable. Senegal's series moves to revised, larger figures from 2014, and Bangladesh's from 2016. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Senegal",
+      "Senegal economy",
+      "Senegal GDP",
+      "Senegal GDP per capita",
+      "Senegal population",
+      "Senegal life expectancy",
+      "CFA franc",
+      "West Africa economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

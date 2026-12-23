@@ -1,0 +1,127 @@
+{
+  "slug": "L167-romania",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-29T14:00:00Z",
+  "segments": [
+    {
+      "title": "Romania and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": ["BGD", "COL", "CZE", "DNK", "EGY", "HKG", "IRN", "MYS", "PAK", "PHL", "ROU", "ZAF"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (official exchange rates before)",
+      "lines": [
+        {"year": 1995, "text": "This is Romania in four races: the size of its economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to Romania on that measure today."},
+        {"year": null, "text": "The money races start in 1995. Romania's figures begin only in 1987, under official exchange rates, and Iran's before 1995 use an official rate far from what its currency was worth."},
+        {"year": null, "text": "In 1995, Romania's economy was about thirty seven billion dollars, last of these twelve, just behind Bangladesh. Denmark led, about five times bigger."},
+        {"year": 1996, "text": "Romania stayed last for nine years, until 2003."},
+        {"year": 1997, "text": "Through the late 1990s, its economy moved up and down, between about thirty five and forty two billion dollars."},
+        {"year": 2004, "text": "From 2003 to 2008, its economy grew more than three and a half times in dollars. It passed Bangladesh in 2004, Egypt in 2005 and the Philippines in 2007."},
+        {"year": 2007, "text": "In 2007, the year Romania joined the European Union, its economy grew by more than forty percent in dollars. In 2008, it passed Pakistan, for eighth."},
+        {"year": 2009, "text": "In 2009, as the leu fell against the dollar, its economy shrank by almost a fifth in dollars, and Romania dropped to eleventh."},
+        {"year": 2015, "text": "Bangladesh passed it again in 2015, and Romania was last for eight years, until 2022."},
+        {"year": 2016, "text": "From 2016 to 2025, Romania's economy grew in dollars every year, almost two and a half times in all."},
+        {"year": 2023, "text": "In 2023, its economy grew by about eighteen percent in dollars, and Romania passed Pakistan and the Czech Republic, for tenth."},
+        {"year": 2025, "text": "In 2025, it passed Hong Kong and Egypt, for eighth, at about four hundred and thirty two billion dollars."},
+        {"year": null, "text": "The Philippines leads, at about four hundred and eighty seven billion, and all twelve are now within about one hundred and twenty billion of each other."},
+        {"year": null, "text": "Since 1995, Romania's economy has grown about eleven and a half times in dollars, second only to Bangladesh, at about twelve."},
+        {"year": null, "text": "Denmark, five times Romania's size in 1995, is now only about nine percent bigger. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Romania's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": ["BGR", "CRI", "GRC", "HRV", "HUN", "LVA", "OMN", "PAN", "ROU", "TTO", "TUR", "URY"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, as above",
+      "lines": [
+        {"year": 1995, "text": "In 1995, Romania's income per person was about one thousand six hundred and fifty dollars, last of these twelve. Greece led, with almost eight times as much."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Greece and Hungary to Uruguay, Panama and Oman."},
+        {"year": 1996, "text": "From 1996 to 2005, Romania and Bulgaria traded the bottom two places."},
+        {"year": 2006, "text": "Then Romania took off. In 2006, it passed Panama and Costa Rica, and in 2007 its figure grew by almost half in dollars, and it passed Uruguay, for eighth."},
+        {"year": 2008, "text": "In 2008, it passed ten thousand dollars."},
+        {"year": 2009, "text": "In 2009 and 2010, its figure fell by about a fifth, and Romania slipped back. From 2012 to 2017, it was eleventh, ahead of only Bulgaria."},
+        {"year": 2018, "text": "In 2018, it passed Turkey, and in 2020 Costa Rica, for ninth."},
+        {"year": 2021, "text": "In 2021, its figure grew by about fifteen percent, to almost fifteen thousand dollars, and in 2023 by eighteen percent."},
+        {"year": 2024, "text": "In 2024, Romania passed Panama and Trinidad and Tobago, for seventh, and in 2025 Oman, for sixth."},
+        {"year": 2025, "text": "Its income per person is now about twenty two thousand seven hundred dollars, almost fourteen times its 1995 figure, the biggest rise here."},
+        {"year": null, "text": "Croatia now leads, at about twenty seven thousand four hundred. Greece, with almost eight times Romania's figure in 1995, is now only about a fifth ahead."},
+        {"year": null, "text": "Next, people."}
+      ]
+    },
+    {
+      "title": "Romania's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["CHL", "ECU", "GTM", "KAZ", "KHM", "LKA", "NLD", "ROU", "SEN", "SOM", "TCD", "ZWE"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Romania had about eighteen point four million people, first of these twelve, about six times as many as Chad or Somalia."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from the Netherlands and Chile to Cambodia and Zimbabwe."},
+        {"year": 1961, "text": "Through the early 1960s, Romania grew by less than one percent a year."},
+        {"year": 1967, "text": "In 1967, its growth jumped to about one and two thirds percent, its fastest on this chart. Then it slowed again."},
+        {"year": 1982, "text": "From 1982 to 1990, its growth was about half a percent a year or less."},
+        {"year": 1990, "text": "Romania's population peaked in 1990, at about twenty three point two million."},
+        {"year": 1991, "text": "Then it began to shrink, as many Romanians moved abroad. It fell every year from 1991 to 2025, except in 2023."},
+        {"year": 2001, "text": "In 2001 and 2002 alone, it fell by more than seven hundred thousand."},
+        {"year": 2008, "text": "Its forty eight years in first place ended in 2008, when Sri Lanka moved ahead."},
+        {"year": 2020, "text": "In 2020, Kazakhstan and Chile passed it, and Romania was fourth."},
+        {"year": 2023, "text": "Chad passed it in 2023, and Somalia in 2025, both with about a sixth of Romania's population in 1960."},
+        {"year": 2025, "text": "In 2025, Romania has about nineteen million people, sixth of twelve, about three percent more than in 1960, the smallest growth here."},
+        {"year": null, "text": "That is about four point two million fewer than in 1990. Chad and Somalia have grown almost seven times. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Romania's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BGR", "BRA", "DZA", "HUN", "LTU", "LVA", "MKD", "MYS", "ROU", "SRB", "THA", "TUN"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Romania could expect almost sixty six years, fifth of these twelve, about four years behind Lithuania and Latvia."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Hungary and Bulgaria to Malaysia, Brazil and Algeria."},
+        {"year": 1961, "text": "Romania's figure rose by about three years by 1966, then fell by more than two by 1969."},
+        {"year": 1975, "text": "By 1975, it had climbed to fourth, at about sixty nine and a half years."},
+        {"year": 1977, "text": "Then it stalled. From 1974 to 1997, Romania's figure stayed between sixty nine and seventy years, and by 1997 it had slipped to tenth."},
+        {"year": 1985, "text": "Others moved past it: Malaysia in 1985, Latvia in 1986 and Hungary in 1987."},
+        {"year": 1998, "text": "From 1998, it rose again, by almost a third of a year each year, to about seventy five and a half by 2019."},
+        {"year": 2011, "text": "In 2011, it gained almost a year and jumped from eleventh to seventh, and in 2013 it was sixth."},
+        {"year": 2020, "text": "During the pandemic, Romania's figure fell by almost three years in 2020 and 2021, to about seventy two point eight, and it was tenth."},
+        {"year": 2022, "text": "It recovered quickly, and in 2023 it reached about seventy six point four, its highest yet, for sixth."},
+        {"year": 2024, "text": "In 2024, a baby born in Romania can expect about seventy six and a half years, eighth of twelve. Lithuania leads, at about seventy seven point two."},
+        {"year": null, "text": "Romania has gained about ten and a half years since 1960, more than five of its European rivals, but less than a third of Algeria's gain of about thirty five and a half."},
+        {"year": null, "text": "Across the four races, Romania rose from last to eighth in the economy and from last to sixth in income per person, while it fell from first to sixth in people and from fifth to eighth in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Romania vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Romania in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Romania runs against the eleven countries closest to it on that measure today. How it rose from last to sixth in income per person, why its population has been shrinking since 1990, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Romania with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because Romania's figures begin only in 1987, under official exchange rates, and Iran's figures before 1995 use an official exchange rate far from the market rate. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Romania",
+      "Romania economy",
+      "Romania GDP",
+      "Romania GDP per capita",
+      "Romania population",
+      "Romania life expectancy",
+      "Eastern Europe",
+      "European Union",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

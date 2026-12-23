@@ -1,0 +1,127 @@
+{
+  "slug": "L164-zambia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-19T14:00:00Z",
+  "segments": [
+    {
+      "title": "Zambia and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["ALB", "ARM", "BEN", "BFA", "BIH", "HTI", "LBN", "MLI", "PNG", "SLV", "TTO", "ZMB"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates; Haiti's series jumps in 2000)",
+      "lines": [
+        {"year": 2000, "text": "This is Zambia in four races: its economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Zambia on that measure today."},
+        {"year": null, "text": "The money races start in 2000, as earlier dollar figures for several of these countries swing with official exchange rates or breaks in their series."},
+        {"year": null, "text": "In 2000, Zambia's economy was about three point six billion dollars, eighth of twelve, less than two million dollars behind Albania. Lebanon led, almost five times bigger."},
+        {"year": 2001, "text": "Zambia was ninth from 2001 to 2003."},
+        {"year": 2004, "text": "Then, in the years copper prices soared, its economy grew more than three and a half times in dollars from 2003 to 2008. In 2005, it passed Albania, Benin and Mali, for fifth."},
+        {"year": 2009, "text": "In 2009, it shrank by about a seventh in dollars, but in 2010 it grew by almost a third, passed El Salvador and Bosnia and Herzegovina, and was third."},
+        {"year": 2015, "text": "Zambia held third for five years. In 2015, as the kwacha lost value, its economy shrank by more than a fifth in dollars, and it fell to fifth."},
+        {"year": 2017, "text": "In 2017, it grew by almost a quarter and moved up to second, behind only Lebanon, its best place on this chart. It held second in 2018."},
+        {"year": 2019, "text": "Then came two bad years. In 2019 and 2020, Zambia's economy shrank by almost a third in dollars, and it fell to eighth."},
+        {"year": 2021, "text": "It bounced back to sixth in 2021, and in 2022, after growing by almost a third, it was third again."},
+        {"year": 2024, "text": "In 2024, Zambia and Papua New Guinea were the only two of the twelve that shrank in dollars. Zambia fell from fourth to tenth in a single year."},
+        {"year": 2025, "text": "In 2025, it grew by almost a quarter and passed five countries, for sixth. Its economy is about thirty one billion dollars."},
+        {"year": null, "text": "Lebanon leads again, at about thirty seven billion, and all twelve are now within about eleven billion of each other."},
+        {"year": null, "text": "Since 2000, Zambia's economy has grown almost nine times in dollars. Armenia, last in 2000, grew more than fifteen times. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Zambia's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["MLI", "MMR", "NGA", "NPL", "PAK", "SDN", "TGO", "TJK", "TLS", "TZA", "UGA", "ZMB"],
+      "drop": [["MMR", 2003], ["MMR", 2004], ["MMR", 2005], ["SDN", 2024], ["SDN", 2025]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000. No Myanmar 2003 to 2005, Sudan 2024 to 2025. Nigeria revised from 2019",
+      "lines": [
+        {"year": 2000, "text": "In 2000, Zambia's income per person was about three hundred and sixty dollars, seventh of these twelve. Pakistan led, at about six hundred and forty."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today: six in Africa, and Pakistan, Nepal, Myanmar, Tajikistan and Timor-Leste."},
+        {"year": 2003, "text": "Zambia climbed one place a year, and in 2006 its figure jumped by almost half, past one thousand dollars, for third."},
+        {"year": 2010, "text": "In 2010, it passed Sudan, for second, behind only Nigeria, and stayed second for five years."},
+        {"year": 2013, "text": "Its figure peaked in 2013, at about one thousand eight hundred and twenty dollars."},
+        {"year": 2015, "text": "In 2015, it fell by about a quarter, and Zambia was fourth. It climbed back to third in 2017."},
+        {"year": 2019, "text": "Then it fell for two years in a row, by more than a third in all, and in 2020 Zambia was ninth, at about nine hundred and fifty dollars, its lowest place on this chart."},
+        {"year": 2022, "text": "In 2022, its figure rose by more than a quarter, and Zambia was fourth again."},
+        {"year": 2024, "text": "In 2024, as the naira lost value, Nigeria's figure halved, ending twenty two years in first place. Zambia's fell by about a tenth, and it was eighth."},
+        {"year": 2025, "text": "In 2025, Zambia's figure rose by about a fifth, and it passed three countries, for fifth, at about one thousand four hundred and thirty dollars."},
+        {"year": null, "text": "That is about four times its 2000 figure, but still about a fifth below its 2013 peak."},
+        {"year": null, "text": "Tajikistan, last in 2000, now leads, at about one thousand six hundred and forty dollars, almost twelve times its 2000 figure. Next, people."}
+      ]
+    },
+    {
+      "title": "Zambia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BFA", "CHL", "GTM", "KAZ", "LKA", "MLI", "MWI", "ROU", "SEN", "SOM", "TCD", "ZMB"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Zambia had about three point two million people, tenth of these twelve. Romania led, with almost six times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Mali and Burkina Faso to Guatemala."},
+        {"year": 1961, "text": "Through the 1960s, Zambia grew by more than three percent a year, faster than any other country here."},
+        {"year": 1975, "text": "It stayed between ninth and eleventh for more than half a century, trading places with Senegal and Somalia."},
+        {"year": 1982, "text": "In 1982, it passed Senegal, for ninth, its best place until 2013."},
+        {"year": 1989, "text": "Its growth slowed to about two and a half percent a year in the 1990s, then sped up again."},
+        {"year": 2000, "text": "In 2000, Zambia passed ten million people. In 2008, it grew by more than three and a half percent, its fastest on this chart."},
+        {"year": 2013, "text": "In 2013, it passed Guatemala, for eighth."},
+        {"year": 2021, "text": "In 2021, it passed Chile and Romania in a single year, for sixth, and in 2022 Kazakhstan, for fifth."},
+        {"year": 2025, "text": "In 2025, Zambia passed Sri Lanka, for fourth. It has about twenty one point nine million people, almost seven times its 1960 figure."},
+        {"year": null, "text": "That is the biggest growth of the twelve, just ahead of Chad and Somalia."},
+        {"year": null, "text": "Malawi, its neighbour, is now only about three hundred thousand people ahead. Romania has only about three percent more people than in 1960, and is tenth. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Zambia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["AFG", "COG", "DJI", "GHA", "GMB", "MMR", "NAM", "PNG", "SDN", "TZA", "ZAF", "ZMB"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Zambia could expect about fifty and a half years, second of these twelve, about two years behind South Africa."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Namibia and Tanzania to Afghanistan."},
+        {"year": 1961, "text": "Through the 1960s and most of the 1970s, Zambia's figure rose slowly, and it stayed between second and fourth."},
+        {"year": 1978, "text": "It peaked in 1978, at about fifty six and a third years."},
+        {"year": 1979, "text": "Then it fell every year for twenty years. In the 1990s, as AIDS spread, the fall continued, and by 1993 Zambia was last."},
+        {"year": 1998, "text": "By 1998, its figure was about forty five and two thirds years, more than ten and a half years below its peak, and almost fifteen years behind Papua New Guinea, first."},
+        {"year": 1999, "text": "In 1999, it began to rise again, by about a year a year through the 2000s. But Zambia stayed last until 2007, fifteen years in a row."},
+        {"year": 2008, "text": "In 2008, it passed Namibia, and in 2010 its figure passed its 1978 peak for the first time."},
+        {"year": 2017, "text": "Namibia passed it again in 2017, and Afghanistan in 2018, and Zambia was last once more."},
+        {"year": 2021, "text": "In 2021, during the pandemic, every country here fell. Zambia lost a year, but South Africa and Namibia lost more than three, and Zambia rose to ninth."},
+        {"year": 2022, "text": "In 2022, its figure jumped by almost three years, and in 2023 Zambia passed four more countries, for fourth."},
+        {"year": 2024, "text": "In 2024, a baby born in Zambia can expect about sixty six and a half years, fourth of twelve, just ahead of Sudan. Namibia leads, at about sixty seven and a half."},
+        {"year": null, "text": "Zambia has gained almost sixteen years since 1960, less than all but South Africa. But since 1998, it has gained almost twenty one."},
+        {"year": null, "text": "Across the four races, Zambia went from eighth to sixth in the economy, seventh to fifth in income per person, tenth to fourth in people, and second to fourth in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Zambia vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Zambia in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Zambia runs against the eleven countries closest to it on that measure today. How the copper years lifted it, why its dollar figures swing so hard, how its life expectancy fell for twenty years and recovered, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Zambia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates and series breaks (Haiti's figure jumps by about three quarters in 2000) distort several countries in dollars. Myanmar's 2003 to 2005 figures are left out (official exchange rates), and Sudan's 2024 and 2025 figures, which rise during the fighting and could not be checked. Nigeria's series is revised up from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Zambia",
+      "Zambia economy",
+      "Zambia GDP",
+      "Zambia GDP per capita",
+      "Zambia population",
+      "Zambia life expectancy",
+      "copper economy",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "L172-benin",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-08-16T14:00:00Z",
+  "segments": [
+    {
+      "title": "Benin and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["ALB", "ARM", "BEN", "BFA", "BIH", "GAB", "HTI", "MLI", "MNG", "PNG", "TTO", "ZMB"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates, Benin's 1999 series break)",
+      "lines": [
+        {"year": 2000, "text": "This is Benin in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Benin on that measure today."},
+        {"year": null, "text": "In 2000, Benin's economy was about four point two billion dollars, fifth of these twelve. Trinidad and Tobago led, with almost twice as much."},
+        {"year": null, "text": "The money races start in 2000. Benin's dollar figures jump by about three quarters in 1999 alone, a break in the series, and several rivals' earlier figures swing with exchange rates."},
+        {"year": 2001, "text": "From 2001 to 2004, as the euro, which the CFA franc follows, rose against the dollar, Benin's economy grew by about seventy percent in dollars."},
+        {"year": 2003, "text": "In 2003, it passed Haiti, for fourth, its best place in this race. Albania passed it in 2004 and Zambia in 2005, and Benin was sixth for four years."},
+        {"year": 2009, "text": "In 2009 and 2010, Benin's economy shrank slightly in dollars, and Mali, Papua New Guinea and Haiti passed it. It was ninth."},
+        {"year": 2012, "text": "It climbed back: past Albania in 2012, and Haiti in 2013, by about forty three million dollars, for seventh."},
+        {"year": 2015, "text": "In 2015, when the euro fell, Benin's economy shrank by about a seventh in dollars, and Haiti moved back ahead."},
+        {"year": 2017, "text": "Benin passed Gabon in 2017 and Haiti again in 2018, for sixth."},
+        {"year": 2020, "text": "In 2020, during the pandemic, Benin's economy grew by almost eight percent in dollars, while nine of its rivals shrank. It passed Zambia, for fifth."},
+        {"year": 2021, "text": "Zambia moved back ahead in 2021, and Gabon in 2022, when Benin's economy dipped in dollars. In 2023, Armenia and Albania passed it, and Benin was eighth."},
+        {"year": 2024, "text": "Then it grew by more than a tenth in dollars in 2024 and again in 2025, and passed Trinidad and Tobago, first here every year from 2000 to 2016."},
+        {"year": 2025, "text": "Benin's economy is now about twenty nine billion dollars, eighth of twelve, and almost seven times its 2000 figure. Bosnia and Herzegovina leads, at about thirty three and a half billion."},
+        {"year": null, "text": "Trinidad and Tobago, almost twice Benin's size in 2000, is now about three billion dollars behind it. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Benin's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["BEN", "BGD", "CMR", "COG", "KEN", "LAO", "MMR", "MRT", "NPL", "PAK", "SEN", "TJK"],
+      "drop": [["MMR", 2000], ["MMR", 2001], ["MMR", 2002], ["MMR", 2003], ["MMR", 2004], ["MMR", 2005], ["MMR", 2006], ["MMR", 2007], ["MMR", 2008], ["MMR", 2009], ["MMR", 2010], ["MMR", 2011]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000, as above. Myanmar from 2012 (official rates)",
+      "lines": [
+        {"year": 2000, "text": "In 2000, Benin's income per person was about five hundred and eighty dollars, sixth of the eleven with figures. Congo led, at about one thousand and twenty."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Bangladesh and Kenya to Pakistan and Tajikistan. Myanmar joins in 2012, when it moved to a market exchange rate."},
+        {"year": 2002, "text": "In 2002, Benin's figure grew by about an eighth in dollars, and it passed Pakistan and Mauritania, for fourth."},
+        {"year": 2003, "text": "From 2002 to 2010, Benin ran directly behind Senegal every year, never more than about one hundred and twenty five dollars back. In 2004, the gap was only eight dollars."},
+        {"year": 2005, "text": "Mauritania moved back ahead in 2005, and Benin was fifth every year until 2010."},
+        {"year": 2011, "text": "Laos passed it in 2011 and Kenya in 2012, and Benin was seventh."},
+        {"year": 2013, "text": "In 2013, Benin passed Senegal and Kenya, for fifth. It was the only year it ran ahead of Senegal on this chart."},
+        {"year": 2014, "text": "In 2014, with Senegal's revised series, Senegal and Kenya moved back ahead."},
+        {"year": 2015, "text": "In 2015, as the euro fell, Benin's figure dropped by about a sixth in dollars. Pakistan and Bangladesh passed it, and Myanmar in 2016, and Benin was tenth."},
+        {"year": 2017, "text": "From 2016 to 2022, it moved between eighth and tenth. In 2021, it passed Myanmar, for eighth."},
+        {"year": 2025, "text": "In 2025, Benin's figure grew by more than a tenth in dollars, to about one thousand nine hundred and sixty dollars, eighth of twelve, only about nineteen dollars behind Cameroon."},
+        {"year": null, "text": "Bangladesh leads, at about two thousand six hundred. Since 2000, Benin's figure has grown almost three and a half times in dollars, less than seven of the ten others with figures that year."},
+        {"year": null, "text": "Tajikistan's grew almost twelve times. Congo, first in 2000, is now about five hundred and fifty dollars ahead of Benin. Next, people."}
+      ]
+    },
+    {
+      "title": "Benin's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BDI", "BEL", "BEN", "BOL", "ECU", "GIN", "KHM", "NLD", "RWA", "SSD", "TUN", "ZWE"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Benin had about two and a half million people, last of these twelve. The Netherlands led, with more than four and a half times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries nearest to it in population today, from Ecuador and the Netherlands to Belgium and South Sudan."},
+        {"year": 1961, "text": "Benin was last every year from 1960 to 1987, twenty eight years in a row."},
+        {"year": 1988, "text": "In 1988, it passed South Sudan, and in 1989 it passed five million people, about twice its 1960 figure."},
+        {"year": 1993, "text": "It passed Burundi in 1993. In 1995, after Rwanda's population fell, Benin was ninth, but only for a year."},
+        {"year": 2011, "text": "In 2011, South Sudan moved back ahead, and Benin passed ten million people."},
+        {"year": 2013, "text": "Then it climbed. Benin passed Bolivia in 2013, and in 2015 South Sudan and Belgium, which had more than three and a half times as many people in 1960."},
+        {"year": 2016, "text": "It passed Tunisia in 2016, for seventh, and Rwanda in 2020, by about four thousand people, for sixth. Benin has been sixth every year since."},
+        {"year": 2023, "text": "In 2023, Benin passed fourteen million people."},
+        {"year": 2025, "text": "In 2025, Benin has about fourteen point eight million people, sixth of twelve, and almost six times its 1960 figure, the most growth in this group."},
+        {"year": null, "text": "It still grows by about two and four tenths percent a year, about as fast as Burundi, the fastest here."},
+        {"year": null, "text": "Guinea, fifth, had about forty percent more people than Benin in 1960. The gap is now about two percent."},
+        {"year": null, "text": "Belgium is now last, with almost three million fewer people than Benin. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Benin's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BEN", "BFA", "CIV", "COD", "GIN", "LBR", "MLI", "NER", "SLE", "SOM", "TGO", "ZWE"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Benin could expect about thirty eight and three quarter years, fifth of these twelve. Zimbabwe led, almost fifteen years ahead."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today: eight more in West Africa, plus DR Congo, Somalia and Zimbabwe."},
+        {"year": 1961, "text": "Through the 1960s and 1970s, Benin moved between fourth and sixth, gaining almost half a year each year."},
+        {"year": 1980, "text": "From 1980, it was fourth every year until 1989, behind Zimbabwe, Togo and Ivory Coast."},
+        {"year": 1990, "text": "Then it moved up: past Ivory Coast in 1990, Togo in 1992, and in 1993, as Zimbabwe's figure fell, past Zimbabwe, for first."},
+        {"year": 1994, "text": "Benin led this chart every year from 1993 to 2007, fifteen years in a row."},
+        {"year": 2000, "text": "But its gains slowed. From 1993 to 2007, its figure rose by only about three and a half years, about a quarter of a year each year."},
+        {"year": 2008, "text": "In 2008, Liberia passed it, and Benin was second for seven years."},
+        {"year": 2015, "text": "Then the others passed it one by one: Togo in 2015, Zimbabwe in 2016, Burkina Faso in 2017, and DR Congo, Ivory Coast and Niger in 2018."},
+        {"year": 2021, "text": "In 2021, during the pandemic, Benin's figure fell by about half a year, and it was eighth. Niger passed it in 2023, for ninth."},
+        {"year": 2024, "text": "In 2024, a baby born in Benin can expect almost sixty one years, ninth of twelve, about two years behind Zimbabwe, first."},
+        {"year": null, "text": "Since 2007, its last year in first place, Benin has gained less than three years, the smallest gain here. Sierra Leone gained almost twelve."},
+        {"year": null, "text": "Across the four races, Benin climbed from last to sixth in people, but slipped from fifth to eighth in the economy, from sixth to eighth in income per person, and from fifth to ninth in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Benin vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Benin in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Benin runs against the eleven countries closest to it on that measure today. How it went from last to sixth in population, how it led its rivals in life expectancy for fifteen years, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Benin with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because Benin's series breaks in 1999 and earlier official exchange rates distort several countries in dollars. Myanmar's figures before 2012 use an official exchange rate and are left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Benin",
+      "Benin economy",
+      "Benin GDP",
+      "Benin GDP per capita",
+      "Benin population",
+      "Benin life expectancy",
+      "CFA franc",
+      "West Africa economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

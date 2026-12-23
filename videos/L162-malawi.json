@@ -1,0 +1,129 @@
+{
+  "slug": "L162-malawi",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-12T14:00:00Z",
+  "segments": [
+    {
+      "title": "Malawi and Its Closest Economies, 2002 to 2024",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2002,
+      "last_year": 2024,
+      "countries": ["COG", "GNQ", "MRT", "MUS", "MWI", "NAM", "PSE", "RWA", "SOM", "TGO", "TJK", "XKX"],
+      "drop": [["SOM", 2002], ["SOM", 2003], ["SOM", 2004], ["SOM", 2005], ["SOM", 2006], ["SOM", 2007], ["SOM", 2008]],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. 2002 to 2024 (Malawi's series). Somalia from 2009 (series halves)",
+      "lines": [
+        {"year": 2002, "text": "This is Malawi in four races: the economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to Malawi on that measure today."},
+        {"year": null, "text": "The money races start in 2002. That year, Malawi's dollar figure doubled with no matching change in its currency, so earlier years do not compare."},
+        {"year": null, "text": "In 2002, Malawi's economy was about five point one billion dollars, first of the ten countries with figures, just ahead of Mauritius."},
+        {"year": 2003, "text": "It did not stay there. Mauritius and Namibia passed it in 2003, and Equatorial Guinea and Congo in 2005, leaving Malawi fifth."},
+        {"year": 2009, "text": "In 2009, its economy grew by about a sixth in dollars while six of its rivals shrank, and it passed Namibia, for fourth."},
+        {"year": 2012, "text": "In 2012, the year the kwacha was devalued, Malawi's economy shrank by a quarter in dollars, and it fell to sixth. Tajikistan passed it in 2013."},
+        {"year": 2014, "text": "From 2013 to 2019, Malawi moved between sixth and seventh, trading places with Tajikistan and Rwanda."},
+        {"year": 2020, "text": "In 2020, during the pandemic, nine of its eleven rivals shrank in dollars, but Malawi grew by about six and a half percent. It passed Congo, Namibia and Equatorial Guinea, for third."},
+        {"year": 2021, "text": "Congo and Namibia moved back ahead in 2021, and Rwanda and Equatorial Guinea in 2022, leaving Malawi seventh."},
+        {"year": 2023, "text": "In 2023, it passed Equatorial Guinea and Namibia again, for fifth, at about thirteen point four billion dollars."},
+        {"year": 2024, "text": "In 2024, after another devaluation at the end of 2023, Malawi's economy shrank by about fifteen percent in dollars. Four countries passed it, and it was ninth."},
+        {"year": null, "text": "Its economy is about eleven point three billion dollars. Mauritius leads, at about sixteen point three billion."},
+        {"year": null, "text": "Since 2002, Malawi's economy has grown about two point two times in dollars, the least of the ten countries here from the start."},
+        {"year": null, "text": "Tajikistan, last in 2002 at about a quarter of Malawi's size, grew almost twelve times and is now fifth. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Malawi's Income Per Person, 2002 to 2024",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2002,
+      "last_year": 2024,
+      "countries": ["CAF", "COD", "ETH", "GMB", "LBR", "MDG", "MOZ", "MWI", "NER", "SLE", "SOM", "TCD"],
+      "drop": [["SOM", 2002], ["SOM", 2003], ["SOM", 2004], ["SOM", 2005], ["SOM", 2006], ["SOM", 2007], ["SOM", 2008]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. 2002 to 2024, as above. Somalia from 2009",
+      "lines": [
+        {"year": 2002, "text": "In 2002, Malawi's income per person was about four hundred and thirty dollars, first of these eleven. Ethiopia was last, at about one hundred and ten."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, all of them in Africa, from Chad and Gambia to Madagascar."},
+        {"year": 2003, "text": "Malawi's lead lasted one year. The Central African Republic and Sierra Leone passed it in 2003, and by 2005 Gambia, Chad and Mozambique had too, for sixth."},
+        {"year": 2006, "text": "Then its figure rose every year until 2011, and Malawi climbed back to third, at about seven hundred and sixty dollars."},
+        {"year": 2012, "text": "In 2012, with the devaluation, it fell by more than a quarter, and Malawi dropped to seventh. By 2013, it was ninth."},
+        {"year": 2016, "text": "In 2016, its figure fell by about a sixth, to about four hundred and fifty dollars, and Malawi was tenth."},
+        {"year": 2018, "text": "It recovered to seventh by 2019, and held that place until 2021."},
+        {"year": 2022, "text": "In 2022, Congo and Niger moved ahead, and Malawi was ninth."},
+        {"year": 2024, "text": "In 2024, after the devaluation, its figure fell by more than a sixth, to about five hundred and twenty dollars, and Malawi was last of the twelve."},
+        {"year": null, "text": "That is its lowest place on this chart, and almost a third below its 2011 peak."},
+        {"year": null, "text": "Ethiopia, last in 2002, now leads, at about one thousand one hundred and thirty dollars, more than ten times its 2002 figure."},
+        {"year": null, "text": "Since 2002, Malawi's figure has grown by only about a fifth in dollars, the least here. Madagascar is next, at about four fifths. Next, people."}
+      ]
+    },
+    {
+      "title": "Malawi's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BFA", "CHL", "KAZ", "LKA", "MLI", "MWI", "ROU", "SEN", "SOM", "SYR", "TCD", "ZMB"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Malawi had about three point six million people, eighth of these twelve. Romania led, with about eighteen point four million, five times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today: six in Africa, and Romania, Sri Lanka, Kazakhstan, Chile and Syria."},
+        {"year": 1961, "text": "Through the 1960s, Malawi grew by about two and a half percent a year, and it was eighth every year until 1987."},
+        {"year": 1974, "text": "Its growth sped up through the 1970s, to about four percent a year by 1981."},
+        {"year": 1987, "text": "From 1987 to 1990, as refugees arrived from the war in neighbouring Mozambique, Malawi grew by four to five and a half percent a year."},
+        {"year": 1988, "text": "It passed Burkina Faso in 1988 and Mali in 1989, for sixth, and in 1992 it passed ten million people."},
+        {"year": 1994, "text": "In 1994 and 1995, as many of the refugees went home, its population fell slightly. Burkina Faso and Mali moved back ahead, and Malawi was eighth again for twenty five years."},
+        {"year": 2007, "text": "At the top, Syria passed Romania in 2007. Syria's population then fell from 2012 to 2016, and Sri Lanka took first place in 2014."},
+        {"year": 2020, "text": "In 2020, Malawi passed Romania, Kazakhstan and Chile in a single year, for fifth, and in 2021 it passed twenty million people."},
+        {"year": 2025, "text": "In 2025, it passed Sri Lanka, for fourth. Malawi has about twenty two point two million people, about six times its 1960 figure."},
+        {"year": null, "text": "Romania, five times Malawi's size in 1960, now has about three million fewer people than Malawi, and is eleventh."},
+        {"year": null, "text": "Malawi still grows by about two and a half percent a year. Zambia, Chad and Somalia grew faster still, almost seven times since 1960. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Malawi's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["ETH", "GAB", "MMR", "MWI", "NAM", "PAK", "RWA", "SDN", "TLS", "TZA", "UGA", "ZMB"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Malawi could expect about thirty five years, eleventh of these twelve, and almost sixteen years less than in Zambia, first."},
+        {"year": null, "text": "Only Timor-Leste was lower. Through the 1960s, Malawi's figure gained less than a quarter of a year each year."},
+        {"year": 1968, "text": "In 1968, Timor-Leste passed it, and Malawi was last for six years in a row."},
+        {"year": 1973, "text": "Then its figure rose by almost a year a year, and in 1974 Malawi passed Ethiopia and Timor-Leste. In 1980, it passed Uganda, for ninth, at about forty four years."},
+        {"year": 1984, "text": "Then it stalled. Malawi's figure fell from 1984 to 1989, and it was last again by 1989."},
+        {"year": 1990, "text": "Through the 1990s, as AIDS spread, it barely moved, staying near forty four years."},
+        {"year": 1999, "text": "Then it took off. From 1998 to 2013, Malawi's figure rose by more than sixteen years, about a year every year."},
+        {"year": 2004, "text": "It passed Zambia in 2004 and Namibia in 2006, for tenth, and stayed tenth for fourteen years."},
+        {"year": 2010, "text": "In those years, the gap to first place shrank from about ten years in 2006 to about two and a third in 2019."},
+        {"year": 2020, "text": "In 2020, Malawi passed Sudan, for ninth. In 2021, during the pandemic, its figure fell by less than half a year."},
+        {"year": 2022, "text": "Then it gained more than a year in each of 2022 and 2023, and in 2023 it passed Ethiopia, Tanzania and Myanmar, for seventh."},
+        {"year": 2024, "text": "In 2024, a baby born in Malawi can expect about sixty seven and a half years, seventh of twelve, and less than a year behind Gabon, first."},
+        {"year": null, "text": "That is about thirty two and a half years more than in 1960. Only Timor-Leste, last in 1960, gained more."},
+        {"year": null, "text": "Zambia, first in 1960, gained the least, almost sixteen years, and is now eleventh."},
+        {"year": null, "text": "Across the four races, Malawi went from first to ninth in the economy and from first to last in income per person, but rose from eighth to fourth in people and from eleventh to seventh in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Malawi vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Malawi in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Malawi runs against the eleven countries closest to it on that measure today. How it went from first to last in income per person among its peers, why its population jumped in the late 1980s, and how it gained more than thirty years of life expectancy.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Malawi with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2002 to 2024, in US dollars of each year, not adjusted for inflation. They start in 2002 because Malawi's dollar figure doubles that year with no matching change in its exchange rate, so earlier years are not comparable; they end in 2024, as Malawi's 2025 figure rises by a quarter in dollars at its official exchange rate, which could not be checked against the market rate. Somalia's figures are shown from 2009, when its series falls by about half. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Malawi",
+      "Malawi economy",
+      "Malawi GDP",
+      "Malawi GDP per capita",
+      "Malawi population",
+      "Malawi life expectancy",
+      "Southern Africa",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

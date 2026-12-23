@@ -1,0 +1,128 @@
+{
+  "slug": "L165-chad",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-22T14:00:00Z",
+  "segments": [
+    {
+      "title": "Chad and Its Closest Economies, 1994 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1994,
+      "last_year": 2025,
+      "countries": ["BWA", "GAB", "JAM", "KGZ", "LAO", "MDA", "MDG", "MKD", "MOZ", "NER", "NIC", "TCD"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1994 (exchange rates)",
+      "lines": [
+        {"year": 1994, "text": "This is Chad in four races: the size of its economy, income per person, population and life expectancy, each against the eleven countries closest to Chad on that measure today."},
+        {"year": null, "text": "The money races start in 1994, the year the CFA franc, Chad's currency, lost half its value. Earlier dollar figures for several of these countries are distorted by official exchange rates."},
+        {"year": null, "text": "In 1994, Chad's economy was about one point two billion dollars, last of these twelve. Jamaica led, more than four and a half times bigger."},
+        {"year": 1995, "text": "Chad was last until 1997. In 1998, it passed Moldova, Kyrgyzstan and Laos, for ninth, but by 2000 it had slipped to tenth."},
+        {"year": 2003, "text": "Then came oil. Chad began exporting oil in 2003, and from 2002 to 2005 its economy grew more than four times in dollars."},
+        {"year": 2005, "text": "In 2005 alone, it almost doubled, and Chad passed three countries, for fifth. It was fourth in 2006 and third in 2007."},
+        {"year": 2009, "text": "In 2009, its economy shrank by about eight percent in dollars, but Gabon, Jamaica and others shrank more, and Chad led this race for the first time, at about twelve point three billion dollars."},
+        {"year": 2010, "text": "Gabon moved back ahead in 2010 and 2011, and Chad led again in 2012 and 2013, at about eighteen billion."},
+        {"year": 2015, "text": "In 2015, as oil prices collapsed, Chad's economy shrank by about a fifth in dollars, and in 2016 by another tenth. It fell to sixth."},
+        {"year": 2017, "text": "From 2016 to 2025, Chad moved between fourth and sixth, as the race tightened."},
+        {"year": 2025, "text": "In 2025, its economy is about twenty one and a half billion dollars, sixth of twelve. Gabon leads, at about twenty three point eight billion."},
+        {"year": null, "text": "All twelve are now within about five and a half billion dollars of each other."},
+        {"year": null, "text": "Since 1994, Chad's economy has grown about eighteen times in dollars, the most in this group. Kyrgyzstan is next, at about thirteen and a half."},
+        {"year": null, "text": "Jamaica, more than four and a half times Chad's size in 1994, is now only about six percent bigger. Next, what this means per person."}
+      ]
+    },
+    {
+      "title": "Chad's Income Per Person, 1994 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1994,
+      "last_year": 2025,
+      "countries": ["BFA", "CAF", "ETH", "GMB", "GNB", "LBR", "LSO", "MLI", "RWA", "SDN", "TCD", "UGA"],
+      "drop": [["SDN", 2024], ["SDN", 2025]],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1994, as above. Sudan until 2023",
+      "lines": [
+        {"year": 1994, "text": "In 1994, Chad's income per person was about one hundred and seventy dollars, ninth of these twelve. Gambia led, at about six hundred and ten."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, from Uganda and Mali to Lesotho."},
+        {"year": 1995, "text": "In the late 1990s, its figure went up and down, and in 2000 it was about one hundred and sixty dollars, eleventh, ahead of only Ethiopia."},
+        {"year": 2003, "text": "With oil, Chad's figure rose almost four times from 2002 to 2005, and Chad jumped from eleventh to third."},
+        {"year": 2007, "text": "In 2007, it passed Lesotho, for second, behind only Sudan."},
+        {"year": 2009, "text": "In 2009, its figure fell by about a ninth in dollars, but Chad stayed second, and by 2011 it was only about twenty five dollars behind Sudan."},
+        {"year": 2012, "text": "In 2012, Chad took first place, at about one thousand three hundred and fifty dollars, and it led for three years."},
+        {"year": 2015, "text": "In 2015 and 2016, its figure fell by about a third, and Chad dropped to fourth."},
+        {"year": 2018, "text": "It was third from 2018 to 2021. In 2022, Sudan, Rwanda and Ethiopia moved ahead, and Chad was sixth."},
+        {"year": 2024, "text": "In 2024, Lesotho and Burkina Faso passed it too, and Chad was eighth."},
+        {"year": 2025, "text": "In 2025, Chad passed Ethiopia, for seventh, at about one thousand and twenty dollars. Uganda leads, at about one thousand two hundred."},
+        {"year": null, "text": "Chad's figure is almost six times its 1994 level, but still about a quarter below its 2012 peak."},
+        {"year": null, "text": "Liberia, last in 1994 at about sixty dollars, has grown almost fifteen times. Next, people."}
+      ]
+    },
+    {
+      "title": "Chad's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["BFA", "CHL", "ECU", "GTM", "KAZ", "LKA", "MWI", "ROU", "SEN", "SOM", "TCD", "ZMB"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Chad had about three million people, eleventh of these twelve. Romania led, with six times as many."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Burkina Faso and Malawi to Ecuador and Senegal."},
+        {"year": 1961, "text": "Through the 1960s, Chad grew by about two percent a year, slower than most of the African countries here, and in 1970 Somalia passed it."},
+        {"year": 1970, "text": "Chad was then last for forty years, from 1970 to 2009."},
+        {"year": 1980, "text": "In 1980 and 1981, its population barely grew. Then, in 1982 and 1983, it grew by about five percent a year."},
+        {"year": 1995, "text": "From 1995, Chad grew by more than three percent every year, on average faster than any other country here. In 2005, it passed ten million people."},
+        {"year": 2008, "text": "At the top, Sri Lanka took first place from Romania in 2008, and Burkina Faso took it in 2022."},
+        {"year": 2010, "text": "In 2010, Chad passed Somalia, its first move up in forty years. It passed Senegal in 2014."},
+        {"year": 2021, "text": "In 2021, it passed Ecuador and Guatemala, for eighth."},
+        {"year": 2023, "text": "In 2023 and 2024, as many refugees arrived from the war in Sudan, Chad grew by about five percent a year. It passed Romania in 2023, and Chile and twenty million people in 2024."},
+        {"year": 2025, "text": "In 2025, it passed Kazakhstan, for fifth. Chad has about twenty one million people, almost seven times its 1960 figure."},
+        {"year": null, "text": "Only Zambia grew a little more. Romania, six times Chad's size in 1960, now has about two million fewer people."},
+        {"year": null, "text": "Burkina Faso leads, with about twenty four million. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Chad's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["BEN", "BFA", "CAF", "GIN", "LSO", "MLI", "NER", "NGA", "SLE", "SOM", "SSD", "TCD"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Chad could expect about thirty nine years, fourth of these twelve, and about eleven years less than in Lesotho, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Sierra Leone and Niger to Nigeria."},
+        {"year": 1962, "text": "Benin passed Chad in 1962. Through the 1960s and 1970s, its figure rose by only about a fifth of a year each year."},
+        {"year": 1975, "text": "Nigeria passed it in 1975 and Burkina Faso in 1976, and Chad was seventh."},
+        {"year": 1987, "text": "In 1987, its figure fell by about two and a half years, then rose by more than three in 1988."},
+        {"year": 1990, "text": "From 1990 to 2005, Chad's figure gained less than four years, and it slipped to ninth."},
+        {"year": 2007, "text": "In 2007 and 2008, it was eleventh."},
+        {"year": 2010, "text": "In the 2010s, it gained about a third of a year each year, and moved between ninth and eleventh."},
+        {"year": 2022, "text": "In 2022, its figure rose by almost one and a half years, and Chad was ninth."},
+        {"year": 2023, "text": "In 2023, Somalia and the Central African Republic moved back ahead, and Chad was eleventh again."},
+        {"year": 2024, "text": "In 2024, a baby born in Chad can expect about fifty five years, eleventh of twelve, ahead of only Nigeria. Sierra Leone leads, at about sixty two."},
+        {"year": null, "text": "Chad has gained about sixteen years since 1960, less than all but Somalia and Lesotho. Mali, second to last in 1960, gained about thirty."},
+        {"year": null, "text": "Across the four races, Chad went from last to sixth in the economy, ninth to seventh in income per person, eleventh to fifth in people, and fourth to eleventh in life expectancy."},
+        {"year": null, "text": "Subscribe for a new full story every Wednesday and Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Chad vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Chad in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Chad runs against the eleven countries closest to it on that measure today. How oil took it from last to first among its economic peers, how it grew from last to fifth in population, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Chad with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1994 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1994, the year of the CFA franc devaluation, because earlier official exchange rates distort several of these countries in dollars. Sudan's 2024 and 2025 figures are left out: they rise during the fighting and could not be checked. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Chad",
+      "Chad economy",
+      "Chad GDP",
+      "Chad GDP per capita",
+      "Chad population",
+      "Chad life expectancy",
+      "Chad oil",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
