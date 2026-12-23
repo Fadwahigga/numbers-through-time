@@ -1,0 +1,86 @@
+{
+  "slug": "043-imports-asia",
+  "format": "short",
+  "title": "The Biggest Importers in Asia, 1974 to 2024",
+  "subtitle": "Imports of goods and services, US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1974,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1974,
+      "text": "In 1974, Japan was Asia's biggest importer, buying about sixty seven billion dollars of goods and services from abroad."
+    },
+    {
+      "year": 1975,
+      "text": "That was more than all the other countries in this race put together."
+    },
+    {
+      "year": 1995,
+      "text": "China passed Hong Kong in 2000, and in 2004 it passed Japan to take first place."
+    },
+    {
+      "year": 2007,
+      "text": "India climbed fast. It passed Singapore in 2009 and Hong Kong in 2011, then slipped back."
+    },
+    {
+      "year": 2019,
+      "text": "In 2021, India passed Hong Kong, South Korea and Singapore in a single year."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China buys about three point three trillion dollars from abroad, more than three times as much as Japan, with India close behind."
+    },
+    {
+      "year": null,
+      "text": "China still sells more than it buys, by about half a trillion dollars."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-14T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Importers in Asia, 1974 to 2024 #shorts",
+    "description": "Which Asian countries buy the most from the rest of the world? Imports of goods and services from 1974 to 2024.\n\nData: World Bank, imports of goods and services in current US dollars (NE.IMP.GNFS.CD). Not adjusted for inflation. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "biggest importers",
+      "Asia trade",
+      "China imports",
+      "Japan imports",
+      "India imports",
+      "trade",
+      "bar chart race"
+    ]
+  }
+}

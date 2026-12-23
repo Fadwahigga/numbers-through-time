@@ -1,0 +1,94 @@
+{
+  "slug": "047-remit-asia",
+  "format": "short",
+  "title": "The Most Money Sent Home in Asia, 2000 to 2025",
+  "subtitle": "Personal remittances received, US dollars",
+  "indicator": "BX.TRF.PWKR.CD.DT",
+  "unit": "usd",
+  "first_year": 2000,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Starts 2000: earlier series jump; Vietnam left out: data only to 2004",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, India received the most money sent home by its people working abroad, about thirteen billion dollars."
+    },
+    {
+      "year": 2001,
+      "text": "The Philippines was second, at about seven billion."
+    },
+    {
+      "year": 2006,
+      "text": "By 2008, India's figure had reached about fifty billion dollars."
+    },
+    {
+      "year": 2012,
+      "text": "China climbed fast, and in 2014 it passed the Philippines for second place, but only for two years."
+    },
+    {
+      "year": 2018,
+      "text": "Pakistan rose from about one billion dollars in 2000 to forty billion, and it is now third."
+    },
+    {
+      "year": 2021,
+      "text": "Uzbekistan's figure about tripled after 2020, to about twenty two billion, now sixth on the list."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India received about one hundred and fifty billion dollars, more than the next four countries combined."
+    },
+    {
+      "year": null,
+      "text": "That is more than eleven times what it received in 2000."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-16T15:00:00Z",
+  "youtube": {
+    "title": "The Most Money Sent Home in Asia, 2000 to 2025 #shorts",
+    "description": "Which Asian countries receive the most money from their people working abroad? Personal remittances received from 2000 to 2025.\n\nData: World Bank, personal remittances, received, current US dollars (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. Starts in 2000 because several series jump sharply in the 1990s. Vietnam is left out because the World Bank has its figures only for 2000 to 2004. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Philippines, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "remittances",
+      "money sent home",
+      "India remittances",
+      "Philippines",
+      "Pakistan",
+      "Uzbekistan",
+      "migrant workers",
+      "Asia",
+      "bar chart race"
+    ]
+  },
+  "exclude": [
+    "VNM"
+  ]
+}

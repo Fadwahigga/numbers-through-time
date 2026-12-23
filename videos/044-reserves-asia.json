@@ -1,0 +1,93 @@
+{
+  "slug": "044-reserves-asia",
+  "format": "short",
+  "title": "The Biggest Reserves in Asia, 1970 to 2025",
+  "subtitle": "Foreign reserves including gold, US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Not adjusted for inflation. Hong Kong left out: its series has gaps",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Japan held Asia's biggest foreign reserves, about five billion dollars, gold included."
+    },
+    {
+      "year": 1977,
+      "text": "China's figures start in 1977, at about four and a half billion dollars."
+    },
+    {
+      "year": 1995,
+      "text": "Japan stayed first for thirty six years. By 2005, it held about eight hundred and fifty billion dollars."
+    },
+    {
+      "year": 2005,
+      "text": "Then, in 2006, China passed Japan, at about one point one trillion."
+    },
+    {
+      "year": 2010,
+      "text": "China's reserves peaked in 2014, at about three point nine trillion dollars."
+    },
+    {
+      "year": 2016,
+      "text": "India and South Korea traded third place, until India pulled ahead for good in 2019."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China holds about three point seven trillion dollars, Japan about one point four trillion, and India about seven hundred billion."
+    },
+    {
+      "year": null,
+      "text": "China alone holds about as much as the next nine countries combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-14T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Reserves in Asia, 1970 to 2025 #shorts",
+    "description": "Which Asian countries hold the most foreign currency and gold? Total reserves from 1970 to 2025, from Japan's long lead to China's.\n\nData: World Bank, total reserves including gold, current US dollars (FI.RES.TOTL.CD). Not adjusted for inflation. China's data starts in 1977. Hong Kong is left out because its series has gaps, including 2024 and 2025. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign reserves",
+      "Asia",
+      "China reserves",
+      "Japan reserves",
+      "India reserves",
+      "central bank",
+      "gold reserves",
+      "bar chart race"
+    ]
+  },
+  "exclude": [
+    "HKG"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "040-old-asia",
+  "format": "short",
+  "title": "The Oldest Populations in Asia, 1960 to 2025",
+  "subtitle": "Share of people aged 65 and over",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Asian countries with more than five million people, Japan had the oldest population. About six percent of its people were sixty five or older."
+    },
+    {
+      "year": 1980,
+      "text": "Hong Kong joined the race in 1980, when its population passed five million, and it was second by 1983."
+    },
+    {
+      "year": 1990,
+      "text": "Japan never gave up first place. By 2005, one in five people there was sixty five or older."
+    },
+    {
+      "year": 2008,
+      "text": "South Korea went from about three percent in 1960 to twenty percent in 2025, more than six times as much."
+    },
+    {
+      "year": 2015,
+      "text": "Thailand, in the top ten since 1992, is now fourth, at about sixteen percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Japan is still first. About thirty percent of its people are sixty five or older, almost one in three."
+    },
+    {
+      "year": null,
+      "text": "In India, the share is about seven percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-12T21:00:00Z",
+  "youtube": {
+    "title": "The Oldest Populations in Asia, 1960 to 2025 #shorts",
+    "description": "Which Asian countries have the largest share of people aged 65 and over? From 1960 to 2025, for countries with more than 5 million people.\n\nData: World Bank, population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS). Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos, once each has more than 5 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "oldest populations",
+      "Asia",
+      "Japan aging",
+      "South Korea aging",
+      "Hong Kong",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

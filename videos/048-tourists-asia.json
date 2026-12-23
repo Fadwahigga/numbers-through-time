@@ -1,0 +1,86 @@
+{
+  "slug": "048-tourists-asia",
+  "format": "short",
+  "title": "The Most Visited Countries in Asia, 1995 to 2019",
+  "subtitle": "International visitor arrivals per year",
+  "indicator": "ST.INT.ARVL",
+  "unit": "count",
+  "first_year": 1995,
+  "last_year": 2019,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (ST.INT.ARVL). China's count includes visitors from Hong Kong, Macao and Taiwan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, China counted the most visitor arrivals in Asia, about forty six million, including visitors from Hong Kong, Macao and Taiwan."
+    },
+    {
+      "year": 1996,
+      "text": "Hong Kong was second, at about ten million."
+    },
+    {
+      "year": 2008,
+      "text": "Thailand took third place for good in 2015, with almost forty million visitors by 2019."
+    },
+    {
+      "year": 2012,
+      "text": "Japan had about eight million visitors in 2012. Then it took off, passing Malaysia in 2017."
+    },
+    {
+      "year": 2016,
+      "text": "Vietnam more than doubled its visitors after 2014, to about eighteen million."
+    },
+    {
+      "year": 2019,
+      "text": "In 2019, China counted about one hundred and sixty three million arrivals, almost three times Hong Kong."
+    },
+    {
+      "year": null,
+      "text": "Japan's visitors grew almost ten times, from about three million in 1995 to thirty two million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-16T21:00:00Z",
+  "youtube": {
+    "title": "The Most Visited Countries in Asia, 1995 to 2019 #shorts",
+    "description": "Which Asian countries welcome the most visitors? International tourist arrivals from 1995 to 2019, the last year before the pandemic.\n\nData: World Bank, international tourism, number of arrivals (ST.INT.ARVL). China's count includes visitors from Hong Kong, Macao and Taiwan. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "tourism",
+      "most visited countries",
+      "Asia travel",
+      "Japan tourism",
+      "Thailand tourism",
+      "Vietnam tourism",
+      "Hong Kong",
+      "bar chart race"
+    ]
+  }
+}

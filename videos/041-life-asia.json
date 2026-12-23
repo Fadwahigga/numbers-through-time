@@ -1,0 +1,92 @@
+{
+  "slug": "041-life-asia",
+  "format": "short",
+  "title": "The Longest Lives in Asia, 1960 to 2024",
+  "subtitle": "Life expectancy at birth, in years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Asian countries with more than five million people, the longest lives were in Japan, at about sixty eight years."
+    },
+    {
+      "year": 1961,
+      "text": "China was at the very bottom, at about thirty three."
+    },
+    {
+      "year": 1978,
+      "text": "Hong Kong joined the race in 1980, in second place, just behind Japan."
+    },
+    {
+      "year": 1999,
+      "text": "From 2001, the two swapped first place again and again."
+    },
+    {
+      "year": 2010,
+      "text": "South Korea gained about thirty years, from fifty four in 1960 to almost eighty four."
+    },
+    {
+      "year": 2020,
+      "text": "Bangladesh, at about forty four years in 1960, reached the top ten in 2022."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Hong Kong leads at about eighty five years, ahead of Japan and South Korea."
+    },
+    {
+      "year": null,
+      "text": "China gained the most of all: about forty five years, to seventy eight."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-13T15:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives in Asia, 1960 to 2024 #shorts",
+    "description": "Where in Asia do people live longest? Life expectancy at birth from 1960 to 2024, for countries with more than 5 million people.\n\nData: World Bank, life expectancy at birth (SP.DYN.LE00.IN). Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos, once each has more than 5 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "Asia",
+      "longest life",
+      "Hong Kong",
+      "Japan life expectancy",
+      "China",
+      "Bangladesh",
+      "health",
+      "bar chart race"
+    ]
+  }
+}

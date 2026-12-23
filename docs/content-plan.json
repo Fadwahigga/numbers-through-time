@@ -628,25 +628,25 @@
    "publish_at": "2027-01-16T21:00:00Z"
   },
   {
-   "slug": "049-tourmoney-asia",
+   "slug": "049-tourmoney-gulf",
    "format": "short",
-   "topic": "The Biggest Tourism Earners in Asia",
+   "topic": "The Biggest Tourism Earners in the Gulf",
    "indicator": "ST.INT.RCPT.CD",
    "unit": "usd",
    "first_year": 1995,
    "last_year": 2019,
-   "scope": "asia",
+   "scope": "gulf",
    "publish_at": "2027-01-17T15:00:00Z"
   },
   {
-   "slug": "050-power-asia",
+   "slug": "050-power-southasia",
    "format": "short",
-   "topic": "The Access to Electricity in Asia",
+   "topic": "Access to Electricity in South Asia",
    "indicator": "EG.ELC.ACCS.ZS",
    "unit": "percent",
    "first_year": 1991,
    "last_year": 2024,
-   "scope": "asia",
+   "scope": "southasia",
    "publish_at": "2027-01-17T21:00:00Z",
    "min_population": 5000000
   },

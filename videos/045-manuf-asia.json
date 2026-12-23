@@ -1,0 +1,87 @@
+{
+  "slug": "045-manuf-asia",
+  "format": "short",
+  "title": "The Biggest Manufacturers in Asia, 2004 to 2024",
+  "subtitle": "Manufacturing value added, US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 2004,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts 2004: no China data before; ends 2024: no Japan data for 2025",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2004,
+      "text": "In 2004, Japan had Asia's biggest manufacturing, worth about one trillion dollars a year. China was second, at about six hundred and twenty five billion."
+    },
+    {
+      "year": 2005,
+      "text": "Just three years later, in 2007, China passed Japan."
+    },
+    {
+      "year": 2010,
+      "text": "By 2014, China's manufacturing was more than three times the size of Japan's."
+    },
+    {
+      "year": 2016,
+      "text": "Vietnam joined the top ten in 2011, and Bangladesh in 2018. Both are now ahead of Malaysia and Singapore."
+    },
+    {
+      "year": 2021,
+      "text": "Measured in dollars, Japan's figure fell from about one trillion in 2021 to under eight hundred billion, as the yen weakened."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China leads at about four point seven trillion dollars, about six times Japan, with South Korea and India close for third."
+    },
+    {
+      "year": null,
+      "text": "China alone now makes more than the other twenty countries here combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-15T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Manufacturers in Asia, 2004 to 2024 #shorts",
+    "description": "Which Asian countries have the biggest manufacturing? Manufacturing value added from 2004 to 2024, the years China passed Japan and pulled far ahead.\n\nData: World Bank, manufacturing value added, current US dollars (NV.IND.MANF.CD). Not adjusted for inflation. Starts in 2004 because the World Bank has no China figures before then, and ends in 2024 because there is no Japan figure for 2025. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "manufacturing",
+      "Asia",
+      "China manufacturing",
+      "Japan manufacturing",
+      "factories",
+      "Vietnam",
+      "Bangladesh",
+      "industry",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "049-tourmoney-gulf",
+  "format": "short",
+  "title": "The Biggest Tourism Earners in the Gulf, 2011 to 2019",
+  "subtitle": "International tourism receipts, US dollars",
+  "indicator": "ST.INT.RCPT.CD",
+  "unit": "usd",
+  "first_year": 2011,
+  "last_year": 2019,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (ST.INT.RCPT.CD). Not adjusted for inflation. Starts 2011: no Qatar data before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2011,
+      "text": "In 2011, Saudi Arabia earned the most from international visitors in the Gulf, about nine billion dollars, just ahead of the UAE."
+    },
+    {
+      "year": 2012,
+      "text": "The UAE took first place in 2012, and it never gave it back."
+    },
+    {
+      "year": 2013,
+      "text": "Qatar passed Saudi Arabia in 2014, and the two swapped second place four times in five years."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015 alone, by the World Bank's count, the UAE's earnings jumped from about fifteen billion dollars to about twenty six billion."
+    },
+    {
+      "year": 2016,
+      "text": "Bahrain more than doubled its earnings after 2011, to almost four billion dollars."
+    },
+    {
+      "year": 2019,
+      "text": "In 2019, the UAE earned about thirty eight billion dollars from visitors, almost twice Saudi Arabia, with Qatar third."
+    },
+    {
+      "year": null,
+      "text": "That is more than four times what the UAE earned in 2011."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-17T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Tourism Earners in the Gulf, 2011 to 2019 #shorts",
+    "description": "Which Gulf countries earn the most from international visitors? Tourism receipts from 2011 to 2019, the last year before the pandemic.\n\nData: World Bank, international tourism, receipts, current US dollars (ST.INT.RCPT.CD). Not adjusted for inflation. Starts in 2011, the first year with figures for Qatar. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "tourism",
+      "Gulf",
+      "UAE tourism",
+      "Dubai",
+      "Saudi Arabia tourism",
+      "Qatar",
+      "tourism receipts",
+      "bar chart race"
+    ]
+  }
+}

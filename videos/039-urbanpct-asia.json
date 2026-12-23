@@ -1,0 +1,92 @@
+{
+  "slug": "039-urbanpct-asia",
+  "format": "short",
+  "title": "The Most Urbanized Countries in Asia, 1960 to 2025",
+  "subtitle": "Share of people living in towns and cities",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL.IN.ZS). Over 5 million people; Hong Kong and Singapore left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among Asian countries with more than five million people, Japan was the most urban, at about sixty three percent."
+    },
+    {
+      "year": 1985,
+      "text": "South Korea rose quickly. From about twenty eight percent in 1960, it passed Japan in 1995, at seventy eight."
+    },
+    {
+      "year": 2000,
+      "text": "Japan took first place back in 2002, and by 2009 it passed ninety percent."
+    },
+    {
+      "year": 2008,
+      "text": "China started near twenty percent. In 2011, for the first time, more than half its people lived in towns and cities."
+    },
+    {
+      "year": 2016,
+      "text": "Thailand climbed into the top ten in 2018. It has gone from about twelve percent to sixty three."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Japan leads at about ninety two percent, ahead of South Korea and Malaysia."
+    },
+    {
+      "year": null,
+      "text": "Singapore and Hong Kong are left out of the race. By this count, both are already fully urban."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-12T15:00:00Z",
+  "youtube": {
+    "title": "The Most Urbanized Countries in Asia, 1960 to 2025 #shorts",
+    "description": "Which Asian countries have the largest share of people living in towns and cities? Urban population as a share of the total, 1960 to 2025, for countries with more than 5 million people.\n\nData: World Bank, urban population (% of total population) (SP.URB.TOTL.IN.ZS). Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Philippines, Vietnam, Bangladesh, Pakistan, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, North Korea, Laos, Mongolia, once each has more than 5 million people. Hong Kong and Singapore are left out because both count as fully urban. Each country uses its own definition of urban.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urbanization",
+      "Asia cities",
+      "urban population",
+      "Japan",
+      "South Korea",
+      "China urbanization",
+      "Thailand",
+      "bar chart race",
+      "data visualization"
+    ]
+  },
+  "exclude": [
+    "HKG",
+    "SGP"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "046-agri-asia",
+  "format": "short",
+  "title": "The Biggest Farm Economies in Asia, 1994 to 2024",
+  "subtitle": "Farming, forestry and fishing, US dollars",
+  "indicator": "NV.AGR.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1994,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NV.AGR.TOTL.CD). Value added. Not adjusted for inflation. Japan has data for 1994 to 2024 only",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1994,
+      "text": "In 1994, China had Asia's biggest farm economy, worth about one hundred and ten billion dollars. Japan and India were close behind."
+    },
+    {
+      "year": 1995,
+      "text": "India passed Japan in 1996, and has been second ever since."
+    },
+    {
+      "year": 2005,
+      "text": "Indonesia passed Japan in 2007, and Pakistan did the same in 2013."
+    },
+    {
+      "year": 2010,
+      "text": "China pulled far ahead. By 2019, its farming was worth more than one trillion dollars a year."
+    },
+    {
+      "year": 2020,
+      "text": "In 2022, measured in dollars, Japan fell from fifth to ninth, passed by Bangladesh, Vietnam, Thailand and the Philippines."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China leads at about one point three trillion dollars, almost twice India, with Indonesia third."
+    },
+    {
+      "year": null,
+      "text": "In dollars of each year, that is more than eleven times China's figure in 1994."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-15T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Farm Economies in Asia, 1994 to 2024 #shorts",
+    "description": "Which Asian countries have the biggest farm economies? Value added by agriculture, forestry and fishing from 1994 to 2024.\n\nData: World Bank, agriculture, forestry, and fishing, value added, current US dollars (NV.AGR.TOTL.CD). Not adjusted for inflation. Starts in 1994 and ends in 2024, the years the World Bank has figures for Japan. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "agriculture",
+      "farming",
+      "Asia",
+      "China agriculture",
+      "India agriculture",
+      "Indonesia",
+      "Pakistan",
+      "bar chart race"
+    ]
+  }
+}

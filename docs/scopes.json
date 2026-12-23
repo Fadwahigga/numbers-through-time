@@ -168,6 +168,15 @@
   ]
  },
  "southasia": {
-  "region": "South Asia"
+  "countries": [
+   "IND",
+   "PAK",
+   "BGD",
+   "LKA",
+   "NPL",
+   "AFG",
+   "BTN",
+   "MDV"
+  ]
  }
 }

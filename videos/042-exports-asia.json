@@ -1,0 +1,91 @@
+{
+  "slug": "042-exports-asia",
+  "format": "short",
+  "title": "The Biggest Exporters in Asia, 1970 to 2024",
+  "subtitle": "Exports of goods and services, US dollars",
+  "indicator": "NE.EXP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Japan was Asia's biggest exporter by far, selling about twenty two billion dollars of goods and services abroad."
+    },
+    {
+      "year": 1971,
+      "text": "China sold about two billion, a tenth as much."
+    },
+    {
+      "year": 1985,
+      "text": "Japan kept first place for thirty five years. By 1990, its exports reached about three hundred and twenty billion dollars."
+    },
+    {
+      "year": 1996,
+      "text": "Then China climbed. It passed Hong Kong in 1998, and Japan in 2005."
+    },
+    {
+      "year": 2008,
+      "text": "Vietnam joined the top ten in 2009, and in 2020 it passed Thailand."
+    },
+    {
+      "year": 2020,
+      "text": "Singapore, a city of about six million people, passed Japan in 2022."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China exported about three point eight trillion dollars, about four times as much as Singapore or Japan."
+    },
+    {
+      "year": null,
+      "text": "Singapore's exports are now almost twice the size of its whole economy."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-13T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Exporters in Asia, 1970 to 2024 #shorts",
+    "description": "Which Asian countries sell the most to the rest of the world? Exports of goods and services from 1970 to 2024, from Japan's long lead to China's rise.\n\nData: World Bank, exports of goods and services in current US dollars (NE.EXP.GNFS.CD). Not adjusted for inflation. Countries counted: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea, Laos, where data exists.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "exports",
+      "biggest exporters",
+      "Asia trade",
+      "China exports",
+      "Japan exports",
+      "Singapore",
+      "Vietnam exports",
+      "trade",
+      "bar chart race"
+    ]
+  }
+}
