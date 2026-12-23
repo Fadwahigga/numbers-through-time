@@ -1,0 +1,97 @@
+{
+  "slug": "102-mobile-europe",
+  "format": "short",
+  "title": "The Most Mobile Phones in Europe, 1990 to 2025",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS). Counts subscriptions, not people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the United Kingdom had the most mobile phone subscriptions in Europe, about one point one million, more than twice Sweden's."
+    },
+    {
+      "year": 1995,
+      "text": "In 1997, Italy took first place, with about twelve million."
+    },
+    {
+      "year": 1999,
+      "text": "In 2000, Germany took over, with about forty eight million."
+    },
+    {
+      "year": 2001,
+      "text": "Russia started late, with about three million in 2000. By 2004, it had about seventy four million, and first place."
+    },
+    {
+      "year": 2006,
+      "text": "By 2010, Russia counted about two hundred and thirty eight million subscriptions, more than one and a half for every person."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Russia leads with about two hundred and seventy eight million, ahead of Germany and the United Kingdom."
+    },
+    {
+      "year": null,
+      "text": "Across these countries, subscriptions grew from about three point four million in 1990 to about one billion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-12T21:00:00Z",
+  "youtube": {
+    "title": "The Most Mobile Phones in Europe, 1990 to 2025 #shorts",
+    "description": "Which European countries have the most mobile phone subscriptions? From 1990 to 2025: early leaders Britain, Italy and Germany, then Russia's fast rise.\n\nData: World Bank, mobile cellular subscriptions (IT.CEL.SETS). It counts subscriptions, so one person with two SIM cards counts twice. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "Europe mobile phones",
+      "mobile subscriptions",
+      "Russia",
+      "Germany",
+      "United Kingdom",
+      "telecom history",
+      "bar chart race"
+    ]
+  }
+}

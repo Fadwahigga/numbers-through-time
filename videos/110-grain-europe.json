@@ -1,0 +1,101 @@
+{
+  "slug": "110-grain-europe",
+  "format": "short",
+  "title": "The Biggest Grain Producers in Europe, 1992 to 2024",
+  "subtitle": "Cereal production, per year",
+  "indicator": "AG.PRD.CREL.MT",
+  "unit": "tons",
+  "first_year": 1992,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (AG.PRD.CREL.MT). Starts 1992: no Soviet Union series",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1992,
+      "text": "In 1992, Russia harvested about one hundred and four million tons of grain, the most in Europe, ahead of France and Ukraine."
+    },
+    {
+      "year": 1996,
+      "text": "In 1998, Russia's harvest fell to about forty seven million tons, and France was first for three years."
+    },
+    {
+      "year": 2000,
+      "text": "Russia took first place back in 2001."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, a drought hit Russia, and France led again for one year."
+    },
+    {
+      "year": 2015,
+      "text": "Ukraine grew too, and passed France for second place in 2016."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Russia harvested about one hundred and fifty three million tons, its biggest harvest in this race."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Russia is first with about one hundred and twenty million tons, and Ukraine is second, just ahead of France."
+    },
+    {
+      "year": null,
+      "text": "Russia's harvest that year was bigger than Ukraine's and France's together."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-16T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Grain Producers in Europe, 1992 to 2024 #shorts",
+    "description": "Which European countries grow the most grain? Cereal production from 1992 to 2024: Russia on top most years, France in the bad Russian years, and Ukraine's rise.\n\nData: World Bank, cereal production in metric tons (AG.PRD.CREL.MT). The race starts in 1992 because there is no Soviet Union series and Russia, Ukraine and Belarus begin that year. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "grain production",
+      "Europe agriculture",
+      "cereal harvest",
+      "Russia wheat",
+      "Ukraine grain",
+      "France agriculture",
+      "farming",
+      "bar chart race"
+    ]
+  }
+}

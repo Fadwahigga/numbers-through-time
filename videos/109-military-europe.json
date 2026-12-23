@@ -1,0 +1,97 @@
+{
+  "slug": "109-military-europe",
+  "format": "short",
+  "title": "The Biggest Military Budgets in Europe, 1995 to 2025",
+  "subtitle": "Military spending, in US dollars",
+  "indicator": "MS.MIL.XPND.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (MS.MIL.XPND.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, France had Europe's biggest military budget, about forty billion dollars, just ahead of Germany and the United Kingdom."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, the United Kingdom took first place, and held it for fourteen years."
+    },
+    {
+      "year": 2003,
+      "text": "Russia's spending rose from under seven billion dollars in 1999 to about seventy billion in 2011, taking first place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Ukraine's spending jumped from about seven billion to about forty two billion. In 2023, it passed France."
+    },
+    {
+      "year": 2024,
+      "text": "In 2025, Germany passed the United Kingdom for second place, at about one hundred and fourteen billion."
+    },
+    {
+      "year": 2025,
+      "text": "Russia leads at about one hundred and ninety billion dollars, almost three times its 2021 figure."
+    },
+    {
+      "year": null,
+      "text": "Poland's budget tripled in three years, from about fifteen billion dollars in 2022 to about forty seven billion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-16T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Military Budgets in Europe, 1995 to 2025 #shorts",
+    "description": "Which European countries spend the most on their militaries? From 1995 to 2025: France and the United Kingdom, Russia's rise, and the jump in spending after 2021.\n\nData: World Bank, military expenditure in current US dollars (MS.MIL.XPND.CD). Not adjusted for inflation, so changes in exchange rates also move the bars. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending",
+      "Europe defense",
+      "defense budgets",
+      "Russia military",
+      "Germany defense",
+      "Ukraine",
+      "Poland defense",
+      "bar chart race"
+    ]
+  }
+}

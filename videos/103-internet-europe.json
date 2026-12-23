@@ -1,0 +1,103 @@
+{
+  "slug": "103-internet-europe",
+  "format": "short",
+  "title": "Who Got Online First in Europe, 1995 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 1000000,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries with over one million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Finland led Europe online. About one person in seven used the internet, while most countries were under five percent."
+    },
+    {
+      "year": 1996,
+      "text": "Then Norway and Sweden took turns in first place."
+    },
+    {
+      "year": 1999,
+      "text": "In 2000, Norway became the first country here with more than half its people online."
+    },
+    {
+      "year": 2006,
+      "text": "In 2008, Norway and Sweden both passed ninety percent."
+    },
+    {
+      "year": 2014,
+      "text": "Ukraine, at about one percent in 2000, passed half only in 2016."
+    },
+    {
+      "year": 2017,
+      "text": "In 2017, Denmark took first place, and traded it with Norway after that."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Denmark leads with almost one hundred percent online, and nineteen of the thirty one countries here are above ninety."
+    },
+    {
+      "year": null,
+      "text": "Even the lowest, Bulgaria and Ukraine, are at about eighty two percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-13T15:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in Europe, 1995 to 2024 #shorts",
+    "description": "Which European countries got online first? The share of people using the internet from 1995 to 2024: Finland's early lead, then Norway, Sweden and Denmark.\n\nData: World Bank, individuals using the internet, percent of population (IT.NET.USER.ZS). Countries with more than one million people, so Iceland and Luxembourg are not shown. Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Slovenia, Lithuania, Latvia, Estonia and Belarus.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet history",
+      "Europe internet",
+      "internet users",
+      "Finland",
+      "Norway",
+      "Denmark",
+      "Sweden",
+      "digital Europe",
+      "bar chart race"
+    ]
+  }
+}

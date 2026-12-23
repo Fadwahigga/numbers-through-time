@@ -1,0 +1,72 @@
+{
+  "slug": "099-tourmoney-southasia",
+  "format": "short",
+  "title": "The Biggest Tourism Earners in South Asia, 2012 to 2020",
+  "subtitle": "Spending by foreign visitors, in US dollars",
+  "indicator": "ST.INT.RCPT.CD",
+  "unit": "usd",
+  "first_year": 2012,
+  "last_year": 2020,
+  "top_n": 10,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "BTN",
+    "MDV",
+    "AFG"
+  ],
+  "source": "Source: World Bank (ST.INT.RCPT.CD). Not adjusted for inflation. Starts 2012: no India data for 2009 to 2011",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2012,
+      "text": "In 2012, India earned about eighteen billion dollars from foreign visitors, more than three times the rest of South Asia together."
+    },
+    {
+      "year": 2013,
+      "text": "In 2013, Sri Lanka passed the Maldives for second place."
+    },
+    {
+      "year": 2015,
+      "text": "Sri Lanka kept climbing, to about five point six billion dollars in 2018, more than three times its 2012 figure."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, after the Easter Sunday attacks, it fell to about four point seven billion."
+    },
+    {
+      "year": 2019,
+      "text": "India reached almost thirty two billion dollars that year, more than one and a half times its 2012 earnings."
+    },
+    {
+      "year": 2020,
+      "text": "Then the pandemic stopped travel. In 2020, India's earnings fell by more than half, and the Maldives took second place back."
+    },
+    {
+      "year": null,
+      "text": "Every year here, the Maldives, with about half a million people, earned more from tourism than Pakistan, with over two hundred million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-11T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Tourism Earners in South Asia, 2012 to 2020 #shorts",
+    "description": "Which South Asian countries earn the most from foreign visitors? From 2012 to 2020: India far ahead, Sri Lanka's rise and fall, and the Maldives.\n\nData: World Bank, international tourism, receipts in current US dollars (ST.INT.RCPT.CD). Not adjusted for inflation. Starts in 2012 because the series has no India figures for 2009 to 2011, and ends in 2020, the last year with data. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, the Maldives and Afghanistan.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia tourism",
+      "tourism earnings",
+      "India tourism",
+      "Sri Lanka tourism",
+      "Maldives tourism",
+      "tourism receipts",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

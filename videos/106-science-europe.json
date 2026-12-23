@@ -1,0 +1,97 @@
+{
+  "slug": "106-science-europe",
+  "format": "short",
+  "title": "The Most Science Papers in Europe, 1996 to 2023",
+  "subtitle": "Science and engineering articles, per year",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, the United Kingdom published the most science and engineering papers in Europe, about seventy two thousand, ahead of Germany."
+    },
+    {
+      "year": 2000,
+      "text": "Germany closed the gap, and in 2008 it took first place by a few hundred papers."
+    },
+    {
+      "year": 2009,
+      "text": "Russia stayed between about thirty and thirty six thousand papers a year until 2012."
+    },
+    {
+      "year": 2013,
+      "text": "Then it surged. Between 2012 and 2020, its output more than doubled."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Italy passed France, and in 2018, Russia passed them both for third place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Germany leads with about one hundred and nine thousand papers, ahead of the United Kingdom and Russia."
+    },
+    {
+      "year": null,
+      "text": "Together, these countries published about twice as many papers as in 1996."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-14T21:00:00Z",
+  "youtube": {
+    "title": "The Most Science Papers in Europe, 1996 to 2023 #shorts",
+    "description": "Which European countries publish the most science? Scientific and technical journal articles from 1996 to 2023: Germany passing the United Kingdom, and Russia's surge after 2012.\n\nData: World Bank, scientific and technical journal articles (IP.JRN.ARTC.SC). Countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "science",
+      "scientific papers",
+      "research output",
+      "Europe science",
+      "Germany",
+      "United Kingdom",
+      "Russia science",
+      "bar chart race"
+    ]
+  }
+}

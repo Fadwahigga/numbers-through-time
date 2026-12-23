@@ -1192,14 +1192,14 @@
    "publish_at": "2027-02-10T21:00:00Z"
   },
   {
-   "slug": "099-tourmoney-europe",
+   "slug": "099-tourmoney-southasia",
    "format": "short",
-   "topic": "The Biggest Tourism Earners in Europe",
+   "topic": "The Biggest Tourism Earners in South Asia",
    "indicator": "ST.INT.RCPT.CD",
    "unit": "usd",
    "first_year": 1995,
    "last_year": 2019,
-   "scope": "europe",
+   "scope": "southasia",
    "publish_at": "2027-02-11T15:00:00Z"
   },
   {
@@ -1259,14 +1259,15 @@
    "publish_at": "2027-02-13T21:00:00Z"
   },
   {
-   "slug": "105-patents-europe",
+   "slug": "105-life-southasia",
    "format": "short",
-   "topic": "The Most Patent Applications in Europe",
-   "indicator": "IP.PAT.RESD",
-   "unit": "count",
-   "first_year": 1996,
+   "topic": "The Longest Lives in South Asia",
+   "indicator": "SP.DYN.LE00.IN",
+   "unit": "years",
+   "first_year": 1960,
    "last_year": 2024,
-   "scope": "europe",
+   "scope": "southasia",
+   "min_population": 100000,
    "publish_at": "2027-02-14T15:00:00Z"
   },
   {
