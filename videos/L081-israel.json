@@ -1,0 +1,152 @@
+{
+  "slug": "L081-israel",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-08T14:00:00Z",
+  "segments": [
+    {
+      "title": "Israel and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["ARE", "ARG", "AUT", "BEL", "IRL", "ISR", "NOR", "PHL", "SGP", "SWE", "THA", "VNM"],
+      "drop": [["VNM", 1985], ["VNM", 1986], ["VNM", 1987], ["VNM", 1988]],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. UAE from 1970. Vietnam from 1989 (official exchange rates before)",
+      "lines": [
+        {"year": 1960, "text": "This is Israel in five races: the economy, income per person, population, life expectancy and exports. In each one, its rivals are the eleven countries closest to Israel on that measure today."},
+        {"year": null, "text": "In 1960, Israel's economy was about three billion dollars, seventh of the ten countries with data, and about a fifth the size of Sweden's, first."},
+        {"year": 1961, "text": "Through the 1960s, it traded places with Thailand, between seventh and eighth."},
+        {"year": 1972, "text": "In 1972, Israel passed the Philippines and Thailand, for sixth, at about nine billion dollars."},
+        {"year": 1975, "text": "From 1975, the Philippines, the UAE and Thailand moved ahead, and Israel was ninth for ten years, from 1976 to 1985."},
+        {"year": 1986, "text": "In 1986, it passed the Philippines and the UAE, for seventh, and held that place for twelve years."},
+        {"year": 1998, "text": "In 1998, as Thailand's economy shrank in dollars, Israel passed it, for sixth, at about one hundred and twenty billion dollars."},
+        {"year": 2002, "text": "Thailand and Ireland passed it in 2002, and Argentina and the UAE in 2004, leaving Israel ninth."},
+        {"year": 2008, "text": "It stayed ninth until 2014, while its economy more than doubled in dollars, to about three hundred and fourteen billion."},
+        {"year": 2015, "text": "In 2015, the Philippines passed it, and Israel was tenth, its lowest place in this race. It climbed to eighth in 2016, and fell to tenth again in 2018."},
+        {"year": 2020, "text": "In 2020, its economy grew in dollars while most here shrank, and Israel passed Argentina, Norway and the UAE, for sixth."},
+        {"year": 2021, "text": "Norway moved back ahead in 2021 and Argentina in 2022, and in 2023 Israel slipped to eighth."},
+        {"year": 2025, "text": "In 2025, it passed the UAE and Singapore, for fifth, its best place in this race, with an economy of about six hundred and seventeen billion dollars."},
+        {"year": null, "text": "That is about two hundred times its 1960 size in dollars. Norway, about two thirds bigger than Israel in 1960, is now about fourteen percent smaller. Next, what that means per person."}
+      ]
+    },
+    {
+      "title": "Israel's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["ARE", "AUS", "AUT", "BEL", "CAN", "DEU", "FIN", "GBR", "HKG", "ISR", "NLD", "SWE"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. UAE data from 1970",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Israel's income per person was about one thousand four hundred and fifty dollars, fourth of the eleven countries with data, behind Canada, Sweden and Australia."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from the Netherlands and Australia to Hong Kong and the UAE, whose bar starts in 1970."},
+        {"year": 1962, "text": "In 1962, when Israel devalued its currency, its figure fell by about a quarter in dollars, and five countries passed it in one year."},
+        {"year": 1971, "text": "It moved between seventh and ninth until 1970. In 1971, four countries passed it, and Israel fell to eleventh."},
+        {"year": 1978, "text": "The United Kingdom passed it again in 1978, and Israel was eleventh every year until 1988."},
+        {"year": 1989, "text": "In 1989, Hong Kong passed it too, and Israel was last."},
+        {"year": 2001, "text": "It stayed last for thirty years, from 1989 to 2018, except in 2001, when it was one place higher."},
+        {"year": 2019, "text": "In 2019, Israel passed the United Kingdom and left last place."},
+        {"year": 2020, "text": "In 2020, it passed Canada and the UAE, and in 2021 Belgium and Hong Kong."},
+        {"year": 2022, "text": "In 2022, it passed Sweden, Austria, Germany and Finland in a single year, for fourth, its best place since 1961."},
+        {"year": 2023, "text": "In 2023, its figure fell in dollars, and five countries moved back ahead."},
+        {"year": 2025, "text": "In 2025, it passed Belgium, Hong Kong and Canada, for sixth, at about sixty one thousand dollars, about forty two times its 1960 figure in dollars."},
+        {"year": null, "text": "Hong Kong, last in 1960, grew about one hundred and thirty times, more than three times as much as Israel. Next, people."}
+      ]
+    },
+    {
+      "title": "Israel's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": ["AUT", "AZE", "CHE", "CUB", "CZE", "GRC", "HND", "HUN", "ISR", "PNG", "SWE", "TJK"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Israel had about two point one million people, ninth of these twelve, and about a fifth as many as Hungary, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Honduras, Cuba and the Czech Republic to Austria and Switzerland."},
+        {"year": 1961, "text": "Israel stayed ninth until 1975, just ahead of Tajikistan."},
+        {"year": 1976, "text": "Tajikistan passed it in 1976, and Honduras in 1984, and Israel was eleventh."},
+        {"year": 1990, "text": "In 1990 and 1991, with large immigration from the former Soviet Union, Israel's population grew by more than nine percent."},
+        {"year": 2000, "text": "In 2000, Israel passed Tajikistan again, but Tajikistan moved back ahead in 2006."},
+        {"year": 2010, "text": "In 2010, Papua New Guinea passed it too, and Israel was last for four years."},
+        {"year": 2014, "text": "In 2014, it passed Switzerland, and in 2018 Austria."},
+        {"year": 2023, "text": "In 2023, it passed Hungary, first on this chart in 1960 and now smaller than it was then. Israel was ninth again."},
+        {"year": 2024, "text": "In 2024, Israel's population passed ten million."},
+        {"year": 2025, "text": "In 2025, it has about ten point one million people, ninth of twelve, and almost five times its 1960 figure."},
+        {"year": null, "text": "Only Honduras, Papua New Guinea and Tajikistan grew more, a little more than five times each. None of the others even tripled."},
+        {"year": null, "text": "Israel now grows by about one point two percent a year, faster than any European country on this chart. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Israel's Life Expectancy, 1966 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1966,
+      "last_year": 2024,
+      "countries": ["ARE", "AUS", "ESP", "FRA", "IRL", "ISR", "ITA", "KOR", "NOR", "PRT", "QAT", "SGP"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Starts 1966, Israel's first year of unbroken data",
+      "lines": [
+        {"year": 1966, "text": "This race starts in 1966, the first year of unbroken data for Israel. A baby born there could expect about seventy two years, second of these twelve, behind only Norway."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Italy, Spain and South Korea to Qatar and Portugal."},
+        {"year": 1967, "text": "Over the next six years, Israel's figure slipped by more than a year, and Spain, France, Italy and Australia passed it."},
+        {"year": 1972, "text": "Israel was sixth every year from 1972 to 1987, sixteen years in a row."},
+        {"year": 1990, "text": "In 1990, it passed France and Norway, for fourth."},
+        {"year": 2001, "text": "In 2001, it reached third, its best place since 1967, and it was third again in 2003."},
+        {"year": 2004, "text": "Then the others closed in, and Israel moved between fifth and eighth for fourteen years."},
+        {"year": 2018, "text": "In 2018, Israel was fourth. In 2019 it was ninth, yet only one year behind Spain, first, in a very tight race."},
+        {"year": 2020, "text": "In 2020, during the pandemic, Israel's figure fell by less than most of the others, and it rose to fifth."},
+        {"year": 2023, "text": "In 2023, it was fourth again."},
+        {"year": 2024, "text": "In 2024, a baby born in Israel can expect about eighty three years, fifth of twelve, and about three quarters of a year less than in Italy, first."},
+        {"year": null, "text": "Israel has gained about eleven years since 1966, the second smallest gain here. South Korea, last in 1966, gained twenty eight and is now third. Last, exports."}
+      ]
+    },
+    {
+      "title": "Israel's Exports, 1970 to 2025",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": ["CHL", "CZE", "FIN", "GRC", "HUN", "ISR", "NOR", "PHL", "PRT", "ROU", "SVK", "ZAF"],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Israel data before 1970. Philippines from 1981, Hungary 1991",
+      "lines": [
+        {"year": 1970, "text": "In 1970, Israel sold about one and a half billion dollars of goods and services abroad, fifth of the seven countries with data, and about a third as much as Norway, first."},
+        {"year": null, "text": "The Philippines join this chart in 1981, the Czech Republic, Romania and Slovakia in 1990, and Hungary in 1991."},
+        {"year": 1974, "text": "In 1974, Israel passed Portugal, for fourth, and for the next ten years it traded places with Greece."},
+        {"year": 1983, "text": "From 1983, it was fourth for four years, until Portugal moved ahead in 1987."},
+        {"year": 1999, "text": "In 1999, it passed Portugal and South Africa, for third. In 2000, its exports grew by almost a quarter, to about forty six billion dollars."},
+        {"year": 2001, "text": "Then they fell in 2001 and 2002, and by 2003 Hungary, South Africa, the Czech Republic and Portugal had all passed it. Israel was seventh."},
+        {"year": 2006, "text": "In 2006, Chile and Portugal passed it too, and Israel was eighth, its lowest place in this race."},
+        {"year": 2008, "text": "From 2008, it climbed back, passing Chile, Portugal, Finland and South Africa, and by 2016 it was fourth."},
+        {"year": 2022, "text": "In 2022, it passed Hungary, for third, its best place since 2001, selling about one hundred and sixty two billion dollars abroad."},
+        {"year": 2023, "text": "Hungary moved back ahead in 2023."},
+        {"year": 2025, "text": "In 2025, Israel sells about one hundred and seventy four billion dollars abroad, fourth of twelve, about five billion behind Hungary."},
+        {"year": null, "text": "That is about one hundred and fifteen times its 1970 figure in dollars, more than any other country here with data back to 1970."},
+        {"year": null, "text": "Across the five races, Israel ends fifth in the economy, its best place in that race, sixth in income, ninth in people, fifth in life expectancy and fourth in exports."},
+        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Israel vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Israel in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Israel runs against the eleven countries closest to it on that measure today. Where Israel started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Israel with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, in US dollars of each year, not adjusted for inflation; the UAE has data from 1970, and Vietnam is shown from 1989 because its earlier figures use an official exchange rate. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1966 to 2024; it starts in 1966, Israel's first year of unbroken data. Exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, not adjusted for inflation; Israel has no earlier data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Israel",
+      "Israel economy",
+      "Israel GDP history",
+      "Israel GDP per capita",
+      "Israel population",
+      "Israel life expectancy",
+      "Israel exports",
+      "Israel vs Norway",
+      "Middle East economy",
+      "bar chart race"
+    ]
+  }
+}

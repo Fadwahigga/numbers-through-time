@@ -1,0 +1,133 @@
+{
+  "slug": "L080-qatar",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-01T14:00:00Z",
+  "segments": [
+    {
+      "title": "Qatar and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": ["DZA", "GRC", "HUN", "IRQ", "KWT", "MAR", "NGA", "NZL", "QAT", "SVK", "UKR", "UZB"],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Nigeria revised up from 2019",
+      "lines": [
+        {"year": 2000, "text": "This is Qatar in four races: the economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to Qatar on that measure today."},
+        {"year": null, "text": "This first race starts in 2000, because earlier dollar figures for Nigeria and Iraq use official exchange rates."},
+        {"year": null, "text": "In 2000, Qatar's economy was about eighteen billion dollars, eleventh of twelve, ahead of only Uzbekistan, and about a seventh the size of Greece's, first."},
+        {"year": 2003, "text": "In 2003, Qatar passed Iraq, and in 2006 Slovakia."},
+        {"year": 2008, "text": "In 2008, its economy passed one hundred billion dollars, and it moved ahead of Morocco, for eighth."},
+        {"year": 2009, "text": "Morocco moved back ahead in 2009, when Qatar's figure fell in dollars."},
+        {"year": 2010, "text": "Then Qatar climbed fast. In 2010, it passed Kuwait and Morocco, and in 2011 Hungary."},
+        {"year": 2012, "text": "In 2012, it passed Ukraine and New Zealand, for fourth, at about one hundred and eighty seven billion dollars, more than ten times its size in 2000."},
+        {"year": 2013, "text": "For the next few years, Qatar traded places with Iraq and New Zealand, between fourth and sixth."},
+        {"year": 2019, "text": "Nigeria's figures were revised upward from 2019, so its bar jumps that year."},
+        {"year": 2020, "text": "In 2020, Qatar's economy shrank by about a sixth in dollars, and Hungary and Ukraine moved ahead. Qatar fell to eighth."},
+        {"year": 2022, "text": "In 2022, its economy grew by almost a third in dollars, and Qatar passed Algeria, Greece, Hungary and Ukraine in a single year, back to fourth."},
+        {"year": 2023, "text": "Algeria and Greece moved back ahead in 2023, and Hungary in 2024."},
+        {"year": 2025, "text": "In 2025, Qatar's economy is about two hundred and sixteen billion dollars, seventh of twelve, about twelve times its size in 2000."},
+        {"year": null, "text": "Only Uzbekistan, last in 2000 and now tenth, grew by a little more. Greece, first in 2000, grew a little more than two times. Next, what that means per person."}
+      ]
+    },
+    {
+      "title": "Qatar's Income Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": ["AUS", "AUT", "BEL", "DEU", "DNK", "GBR", "ISR", "NLD", "NOR", "QAT", "SWE", "USA"],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. No Qatar data before 1970",
+      "lines": [
+        {"year": 1970, "text": "In 1970, Qatar's income per person was about two thousand six hundred dollars, ninth of these twelve, and about half the figure of the United States, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Norway and the United States to Israel and the United Kingdom."},
+        {"year": 1973, "text": "In 1973, it passed Belgium and Australia, for seventh."},
+        {"year": 1974, "text": "In 1974, as oil prices jumped, Qatar's income per person almost tripled in dollars, and it went straight to first, about two thirds ahead of Sweden, second."},
+        {"year": 1980, "text": "In 1980, it reached about twenty eight thousand dollars, still about two thirds ahead of Sweden."},
+        {"year": 1981, "text": "Qatar led every year from 1974 to 1984, eleven years in a row. Then its figure fell in dollars, and the United States passed it in 1985."},
+        {"year": 1986, "text": "In 1986, four countries passed it in a single year, and by 1989 Qatar was eleventh."},
+        {"year": 1994, "text": "In 1994, Israel passed it too, and Qatar was last, ten years after it was first."},
+        {"year": 2000, "text": "In 2000, its figure grew by more than a third, to about twenty nine thousand dollars, and Qatar passed five countries in a single year, for fifth."},
+        {"year": 2005, "text": "In 2005, it passed five more, among them the United States and Denmark, for second, behind only Norway."},
+        {"year": 2012, "text": "In 2012, Qatar passed one hundred thousand dollars per person, less than three percent behind Norway."},
+        {"year": 2015, "text": "It stayed second until 2015, when its figure fell by almost thirty percent in dollars. The United States moved ahead in 2016."},
+        {"year": 2020, "text": "In 2020, its figure fell again, and Qatar dropped to seventh."},
+        {"year": 2022, "text": "In 2022, it rose by more than a fifth, and Qatar was back to second, about eighty one thousand dollars."},
+        {"year": 2023, "text": "The United States moved back ahead in 2023, and Denmark in 2024."},
+        {"year": 2025, "text": "In 2025, Qatar's income is about seventy five thousand dollars, fourth of twelve, and about twenty nine times its 1970 figure in dollars. Next, people."}
+      ]
+    },
+    {
+      "title": "Qatar's Population, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["ARM", "BIH", "BWA", "GAB", "GMB", "JAM", "LTU", "MDA", "NAM", "PRI", "QAT", "URY"],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Ends 2024 (2025 figure is a sharp one-year drop)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, Qatar had about thirty six thousand people, last of these twelve, about a ninetieth of Bosnia and Herzegovina, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it in population today, from Uruguay and Puerto Rico to Botswana and Moldova."},
+        {"year": 1961, "text": "Qatar was last every year from 1960 to 2012, fifty three years in a row, though it grew faster than any other country here."},
+        {"year": 1970, "text": "By 1970, it had more than tripled, to about one hundred and sixteen thousand people."},
+        {"year": 2000, "text": "In 2000, it passed six hundred thousand, still less than half of Gabon, eleventh."},
+        {"year": 2005, "text": "Then its growth sped up. From 2005 to 2010, Qatar's population almost doubled, to about one point seven million."},
+        {"year": 2013, "text": "In 2013, Qatar passed Gabon, its first move up. In 2014, it passed Botswana and Gambia, and in 2015 Namibia."},
+        {"year": 2018, "text": "In 2018, it passed Moldova, and in 2020 Jamaica and Lithuania, for fifth."},
+        {"year": 2021, "text": "In 2021, Qatar's population dipped by about three percent, and it fell to eighth."},
+        {"year": 2022, "text": "It grew again in 2022, back to fifth, and in 2023 it passed Armenia, for fourth."},
+        {"year": 2024, "text": "In 2024, Qatar has about three point one million people, fourth of twelve, and about eighty seven times its 1960 figure."},
+        {"year": null, "text": "No other country here has even seven times its 1960 population. Gambia comes closest."},
+        {"year": null, "text": "Qatar is now only about twenty thousand people behind Bosnia and Herzegovina, which has fewer people than it had in 1960. Next, how long people live."}
+      ]
+    },
+    {
+      "title": "Qatar's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": ["AUS", "AUT", "BEL", "CAN", "DNK", "FIN", "FRA", "IRL", "NZL", "PRT", "QAT", "SVN"],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {"year": 1960, "text": "In 1960, a baby born in Qatar could expect about fifty eight years, last of these twelve, and more than fourteen years less than in Denmark, first."},
+        {"year": null, "text": "Its rivals here are the eleven countries closest to it on this measure today, from Australia, Ireland and France to Canada and New Zealand."},
+        {"year": 1961, "text": "Qatar was last every year until 1982, twenty three years in a row, though it was closing the gap."},
+        {"year": 1983, "text": "In 1983, it passed Slovenia, its first move up."},
+        {"year": 2000, "text": "Slovenia moved back ahead in 2000, and Qatar was last again for nine years."},
+        {"year": 2009, "text": "In 2009, it passed Portugal and Denmark, and the climb began."},
+        {"year": 2012, "text": "It passed Belgium and Portugal in 2012, Ireland in 2013, Finland in 2014, and New Zealand and Austria in 2015."},
+        {"year": 2016, "text": "In 2016, it passed Canada, and in 2018 France, for second."},
+        {"year": 2019, "text": "In 2019, Qatar passed Australia by less than a tenth of a year, and led this chart for the first time, at almost eighty three years."},
+        {"year": 2020, "text": "In 2020, during the pandemic, its figure fell by about two and a half years, and Qatar went from first to last in a single year."},
+        {"year": 2021, "text": "In 2021, it passed Slovenia again."},
+        {"year": 2022, "text": "In 2022, it passed six countries in a single year, for fifth, and in 2024 Belgium, for fourth."},
+        {"year": 2024, "text": "In 2024, a baby born in Qatar can expect about eighty two and a half years, fourth of twelve, about half a year less than in Australia, first."},
+        {"year": null, "text": "That is almost twenty five years more than in 1960, the biggest gain here. Portugal is next, with about eighteen."},
+        {"year": null, "text": "Across the four races, Qatar started ninth or lower in every one, and it now stands fourth in income, in people and in life expectancy, and seventh in the economy."},
+        {"year": null, "text": "Subscribe for a new full story every Saturday."}
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Qatar vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Qatar in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Qatar runs against the eleven countries closest to it on that measure today. Where Qatar started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Qatar with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; it starts in 2000 because earlier official exchange rates distort Nigeria and Iraq in dollars, and Nigeria's figures were revised upward from 2019. GDP per capita (NY.GDP.PCAP.CD), 1970 to 2025, the years with data for Qatar, not adjusted for inflation. Population (SP.POP.TOTL), 1960 to 2024, within today's borders; it ends in 2024 because the 2025 estimate for Qatar shows a sharp one-year drop. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Qatar",
+      "Qatar economy",
+      "Qatar GDP history",
+      "Qatar GDP per capita",
+      "Qatar population",
+      "Qatar life expectancy",
+      "Gulf economy",
+      "Qatar vs Norway",
+      "richest countries per person",
+      "bar chart race"
+    ]
+  }
+}
