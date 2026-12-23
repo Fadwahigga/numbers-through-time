@@ -1,0 +1,77 @@
+{
+  "slug": "050-power-southasia",
+  "format": "short",
+  "title": "Access to Electricity in South Asia, 2000 to 2024",
+  "subtitle": "Share of people with electricity",
+  "indicator": "EG.ELC.ACCS.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (EG.ELC.ACCS.ZS). Afghanistan's survey-based figures jump between years",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, the Maldives led South Asia, at about eighty four percent. Afghanistan was last, at about four."
+    },
+    {
+      "year": 2004,
+      "text": "India went from about sixty percent in 2000 to almost eighty in 2011."
+    },
+    {
+      "year": 2009,
+      "text": "Bhutan climbed from about thirty one percent to full access by 2018."
+    },
+    {
+      "year": 2011,
+      "text": "Afghanistan's figures jumped, from about forty three percent in 2011 to almost ninety eight in 2016."
+    },
+    {
+      "year": 2015,
+      "text": "Bangladesh went from about seventy six percent in 2016 to ninety nine in 2021."
+    },
+    {
+      "year": 2019,
+      "text": "Pakistan started second, at about seventy three percent, but grew more slowly."
+    },
+    {
+      "year": 2024,
+      "text": "By 2024, five of the eight are at or near full access. Nepal is at about ninety eight, and Afghanistan last, at about eighty eight."
+    },
+    {
+      "year": null,
+      "text": "In 2000, four of them were below one in three. By 2024, all eight are above eighty five percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-17T21:00:00Z",
+  "youtube": {
+    "title": "Access to Electricity in South Asia, 2000 to 2024 #shorts",
+    "description": "How South Asia got connected: the share of people with access to electricity from 2000 to 2024, as Afghanistan, Nepal, Bangladesh, Bhutan and India closed the gap.\n\nData: World Bank, Access to electricity (% of population) (EG.ELC.ACCS.ZS). Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Afghanistan's survey-based figures jump between years.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "electricity access",
+      "South Asia",
+      "Bangladesh electricity",
+      "India electricity",
+      "Pakistan electricity",
+      "Nepal",
+      "Bhutan",
+      "energy",
+      "bar chart race"
+    ]
+  }
+}
