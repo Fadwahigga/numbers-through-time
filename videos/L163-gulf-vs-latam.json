@@ -1,0 +1,499 @@
+{
+  "slug": "L163-gulf-vs-latam",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-15T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs Latin America: Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KNA",
+        "KWT",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "drop": [
+        [
+          "ARG",
+          1990
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars. Argentina from 1991. No data for Venezuela after 2011",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the Gulf against Latin America in one race: economies, incomes, lifespans and carbon emissions. First, economies at purchasing power, which adjusts for what money buys in each country."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Brazil led at about one trillion dollars, ahead of Mexico at about seven hundred billion. Saudi Arabia was third, at about four hundred and ninety billion."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were from the Gulf: Saudi Arabia, the UAE, Kuwait and Oman. Together, the six Gulf economies came to about eight hundred billion dollars, about four fifths of Brazil's."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, after the invasion by Iraq, Kuwait's economy fell by almost two fifths, and it dropped out of the top twelve. It was back the next year."
+        },
+        {
+          "year": null,
+          "text": "Argentina's figures here start in 1991, in fourth place."
+        },
+        {
+          "year": 1996,
+          "text": "The UAE passed Colombia in 1996 for sixth place, and Venezuela in 2002 for fifth."
+        },
+        {
+          "year": 2006,
+          "text": "Qatar joined the top twelve in 2006. From then until 2014, five of the twelve were from the Gulf."
+        },
+        {
+          "year": 2012,
+          "text": "Venezuela has no data after 2011, so it leaves the race."
+        },
+        {
+          "year": 2014,
+          "text": "Ecuador passed Oman in 2014 and Kuwait in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Colombia passed the UAE for fifth place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Kuwait dropped out again, leaving three Gulf economies in the top twelve."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil leads at about five trillion dollars, ahead of Mexico at about three point four trillion. Saudi Arabia is third, at about two point seven trillion, as it has been in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf economies add up to about four point seven trillion dollars, more than Mexico's but less than Brazil's, and almost a third of Latin America's fourteen point nine trillion."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Latin America: Highest Incomes, 1990 to 2024",
+      "subtitle": "Income per person at purchasing power",
+      "indicator": "NY.GNP.PCAP.PP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KNA",
+        "KWT",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "min_population": 400000,
+      "exclude": [
+        "BLZ",
+        "BHS"
+      ],
+      "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). GNI per person. Ends 2024: no 2025 figure for Kuwait. At least 400,000 people; Belize, Bahamas left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, income per person, at purchasing power. In 1990, the UAE led at about ninety four thousand dollars per person, ahead of Qatar and Saudi Arabia."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf countries held the top six places. Venezuela, seventh at about eleven and a half thousand, was the highest in Latin America."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about fifty one thousand dollars per person, about eight times Latin America's six thousand three hundred."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar first took the lead in 1999. It traded first place with the UAE until 2006, and has led every year since."
+        },
+        {
+          "year": 2003,
+          "text": "Trinidad and Tobago became the highest in Latin America in 2003. By 2010, it was at about twenty nine thousand dollars per person."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Qatar reached about one hundred and fifty nine thousand dollars per person, the highest figure in this race. Venezuela has no data after 2011."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, the Gulf average dropped from about seventy thousand dollars per person to about fifty four thousand in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Panama became Latin America's highest in 2016, and stayed there until 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Guyana joined the top twelve in seventh place. Its figure had more than doubled in two years."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Guyana passed Oman, the first Latin American country to pass a Gulf country in this race."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Guyana passed Kuwait and Bahrain for fourth place, at about sixty nine thousand dollars per person, more than five times its 2019 figure."
+        },
+        {
+          "year": null,
+          "text": "Qatar leads at about one hundred and twelve thousand dollars per person, ahead of the UAE at about eighty four thousand."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about seventy three thousand dollars per person, about three and a quarter times Latin America's twenty two thousand. In 1990, it was about eight times."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Latin America: Longest Lives, 1990 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KNA",
+        "KWT",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "min_population": 400000,
+      "exclude": [
+        "BLZ",
+        "BHS"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN), from UN estimates. At least 400,000 people; Belize, Bahamas left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, how long people live. In 1990, Costa Rica led at about seventy six years, ahead of Cuba and Chile, both near seventy four."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were from the Gulf: Kuwait, Qatar, Bahrain and the UAE. Weighted by population, the Gulf averaged about seventy years, and Latin America about sixty seven and a half."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Kuwait passed Chile for second place."
+        },
+        {
+          "year": 1997,
+          "text": "The UAE climbed fast in the late 1990s. In 2001, it passed Costa Rica and Chile for first place, at about seventy seven and a half years."
+        },
+        {
+          "year": 2007,
+          "text": "Saudi Arabia joined the top twelve in 2007. From 2012, all six Gulf countries were in it every year."
+        },
+        {
+          "year": 2008,
+          "text": "Bahrain passed Kuwait in 2008 and Cuba in 2009."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Saudi Arabia passed Cuba, Panama and Uruguay for ninth place."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Qatar passed the UAE for first place."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, from 2019 to 2021, the Latin American average fell by more than three years, and the Gulf average by about two."
+        },
+        {
+          "year": 2021,
+          "text": "The UAE led in 2020, Qatar in 2021 and 2022, and Kuwait since 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Kuwait leads at about eighty four and a half years, ahead of the UAE at about eighty three. Puerto Rico, fourth at about eighty two, is the highest in Latin America."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about eighty and a half years, and Latin America's almost seventy six. In 1990, the gap was about two years. Now it is almost five."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Latin America: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "drop": [["KWT", 1991]],
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KNA",
+        "KWT",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "TCA",
+        "TTO",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR"
+      ],
+      "min_population": 400000,
+      "exclude": [
+        "BLZ",
+        "BHS"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. At least 400,000 people; Belize, Bahamas left out; Kuwait 1991 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, from fuels and industry. In 1990, Qatar led at about forty tonnes per person, ahead of the UAE at about thirty and Bahrain at about twenty three."
+        },
+        {
+          "year": null,
+          "text": "The top five were all from the Gulf. Trinidad and Tobago, sixth at about ten tonnes, was the highest in Latin America, just ahead of Oman."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about eighteen tonnes per person, more than eight times Latin America's two point two."
+        },
+        {
+          "year": 1991,
+          "text": "Oman passed Trinidad and Tobago in 1991, and Trinidad and Tobago passed it back in 1994."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar's figure peaked in 1999, at about fifty five tonnes per person, the highest in this race."
+        },
+        {
+          "year": 2001,
+          "text": "Trinidad and Tobago passed Saudi Arabia in 2001, and Bahrain and the UAE in 2005."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it passed Kuwait for second place, at about thirty one tonnes per person."
+        },
+        {
+          "year": 2019,
+          "text": "Bahrain took second place in 2019, and Kuwait passed Trinidad and Tobago in 2021."
+        },
+        {
+          "year": 2020,
+          "text": "Guyana joined the top twelve in 2020."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Qatar leads at about forty three tonnes per person, as it has in every year of this race. Trinidad and Tobago is fourth, at almost twenty."
+        },
+        {
+          "year": null,
+          "text": "The top seven are the six Gulf countries and Trinidad and Tobago. The rest of Latin America is far behind: Puerto Rico, eighth, is under five tonnes."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about twenty tonnes per person, about seven and a half times Latin America's two point seven."
+        },
+        {
+          "year": null,
+          "text": "Latin America's economies are about three times bigger in total, but the Gulf leads in income per person, in long lives and in emissions per person, and Guyana is now closing in on the Gulf's incomes."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs Latin America: Economies, Incomes, Life Expectancy and CO2, 1990 to 2025",
+    "description": "The six Gulf countries and Latin America in the same race since 1990: the biggest economies at purchasing power, the highest incomes per person, the longest lives and carbon dioxide per person. Brazil and Mexico lead in size, while Qatar, Kuwait and the UAE lead per person, and Guyana's income jumps into the Gulf's ranks.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity (NY.GDP.MKTP.PP.CD), GNI per person at purchasing power parity (NY.GNP.PCAP.PP.CD), both in current international dollars and not adjusted for inflation, life expectancy at birth (SP.DYN.LE00.IN, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Latin America means the World Bank's Latin America and Caribbean region. Argentina's GDP starts in 1991, and there is no GDP or income data for Venezuela after 2011. The income race ends in 2024, as Kuwait has no 2025 figure. The income, life and CO2 races show countries with at least 400,000 people, so that Qatar is in from 1990; Belize and the Bahamas, which pass that line only in recent years, are left out. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Gulf vs Latin America",
+      "Saudi Arabia vs Brazil",
+      "Guyana economy",
+      "Qatar income",
+      "richest countries per person",
+      "GNI per capita PPP",
+      "GDP PPP",
+      "life expectancy",
+      "CO2 per person",
+      "bar chart race"
+    ]
+  }
+}

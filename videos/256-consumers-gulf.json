@@ -1,0 +1,72 @@
+{
+  "slug": "256-consumers-gulf",
+  "format": "short",
+  "title": "Top Consumer Markets in the Gulf, 2001 to 2022",
+  "subtitle": "What households spend in a year",
+  "indicator": "NE.CON.PRVT.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NE.CON.PRVT.CD). Not adjusted for inflation. Starts 2001: no earlier UAE data; ends 2022: no later Qatar data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Saudi Arabia was the biggest consumer market in the Gulf. Its households spent about sixty nine billion dollars, just ahead of the UAE."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, the UAE took first place, and it held it for five years."
+    },
+    {
+      "year": 2007,
+      "text": "By 2008, UAE households spent about one hundred and eighty four billion dollars, about a third more than Saudi households."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, the UAE's figure fell by more than a quarter in dollars, and Saudi Arabia moved back ahead."
+    },
+    {
+      "year": 2012,
+      "text": "Further down, Qatar passed Oman in 2013 for fourth place."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, Saudi households spent about four hundred and eighty six billion dollars, almost three times the UAE."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Qatar's household spending is about seventeen times its 2001 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-26T17:00:00Z",
+  "youtube": {
+    "title": "Top Consumer Markets in the Gulf, 2001 to 2022 #shorts",
+    "description": "The Gulf's biggest consumer markets from 2001 to 2022: the UAE leads from 2004 to 2008, then Saudi Arabia pulls far ahead.\n\nData: World Bank, Household final consumption expenditure, current US$ (NE.CON.PRVT.CD). Not adjusted for inflation. Starts in 2001, the first year with data for the UAE; ends in 2022, the last year with data for Qatar. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "consumer spending",
+      "household consumption",
+      "Gulf",
+      "GCC",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "consumer market",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

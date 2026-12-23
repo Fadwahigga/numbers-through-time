@@ -1,0 +1,676 @@
+{
+  "slug": "L153-europe-vs-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-10T14:00:00Z",
+  "segments": [
+    {
+      "title": "Europe vs Africa: Biggest Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "AUT",
+        "BDI",
+        "BEL",
+        "BEN",
+        "BFA",
+        "BGR",
+        "BLR",
+        "BWA",
+        "CAF",
+        "CHE",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ESP",
+        "EST",
+        "ETH",
+        "FIN",
+        "FRA",
+        "GAB",
+        "GBR",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SRB",
+        "SSD",
+        "STP",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UKR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "SDN",
+          1990
+        ],
+        [
+          "SDN",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars, not adjusted for inflation. Sudan's 1990 and 1991 figures left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Europe against Africa in one race: economies, people, cities and carbon emissions. First, economies at purchasing power, which adjusts for what money buys in each country."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Germany led at about one point five trillion dollars, ahead of Russia and Italy. Nigeria, ninth, was the biggest African economy here, just ahead of South Africa."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were European and three African, with Egypt twelfth. All the African economies together came to about one point six trillion dollars, less than a fifth of Europe's."
+        },
+        {
+          "year": 1992,
+          "text": "As the Soviet Union broke up, Russia's economy shrank. Italy and France passed it in 1992, and the United Kingdom in 1993."
+        },
+        {
+          "year": 1993,
+          "text": "Ukraine's economy fell by about two fifths from 1990 to 1994, and Nigeria, South Africa, Poland and Egypt all passed it."
+        },
+        {
+          "year": 2001,
+          "text": "From 2001 to 2015, four of the top twelve were African every year: Nigeria, Egypt, South Africa and Algeria."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Nigeria passed the Netherlands for seventh place, the highest any African economy reaches in this race."
+        },
+        {
+          "year": 2006,
+          "text": "Russia recovered. In 2006, it passed the United Kingdom, France and Italy to take second place again."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Russia passed Germany for first place, at about three point seven trillion dollars. Germany took it back the next year."
+        },
+        {
+          "year": 2016,
+          "text": "Algeria left the top twelve in 2016, and Switzerland took its place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Egypt passed Nigeria to become the biggest African economy here, in seventh place."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Russia passed Germany again, and it has led every year since."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads at about seven point two trillion dollars, ahead of Germany at about six point four trillion. Egypt is seventh, at about two point four trillion, just ahead of Nigeria."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve are European. The African economies add up to about eleven point eight trillion dollars, more than a quarter of Europe's forty four trillion."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Africa: Most Populated, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "AUT",
+        "BDI",
+        "BEL",
+        "BEN",
+        "BFA",
+        "BGR",
+        "BLR",
+        "BWA",
+        "CAF",
+        "CHE",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ESP",
+        "EST",
+        "ETH",
+        "FIN",
+        "FRA",
+        "GAB",
+        "GBR",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SRB",
+        "SSD",
+        "STP",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UKR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "UKR",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Ukraine's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Russia had about one hundred and twenty million, ahead of Germany at about seventy three million and the United Kingdom at about fifty two million."
+        },
+        {
+          "year": null,
+          "text": "Nigeria, sixth with about forty five million, was Africa's most populous country. Only Nigeria, Egypt and Ethiopia made the top twelve."
+        },
+        {
+          "year": null,
+          "text": "All fifty three African countries together had about two hundred and eighty million people, less than half of Europe's six hundred million."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965, Nigeria passed France, and South Africa joined the top twelve."
+        },
+        {
+          "year": 1968,
+          "text": "Nigeria passed Italy in 1968, the United Kingdom in 1970 and Germany in 1982, for second place."
+        },
+        {
+          "year": 1990,
+          "text": "Egypt passed France and the United Kingdom in 1990."
+        },
+        {
+          "year": 1992,
+          "text": "DR Congo joined the top twelve in 1992. Five of the twelve were now African."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, the African countries passed the European ones in total population, at about seven hundred and twelve million each."
+        },
+        {
+          "year": 1995,
+          "text": "Ethiopia passed Italy in 1995, the United Kingdom in 1996 and France in 1997."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Nigeria passed Russia for first place, with about one hundred and forty five million people."
+        },
+        {
+          "year": 2006,
+          "text": "Egypt passed Germany in 2006, and Ethiopia did in 2007."
+        },
+        {
+          "year": 2012,
+          "text": "Tanzania joined the top twelve in 2012, and Kenya in 2015. Since then, seven of the twelve have been African."
+        },
+        {
+          "year": 2016,
+          "text": "DR Congo passed Germany in 2016."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Tanzania passed the United Kingdom and France. Nigeria has about two hundred and thirty eight million people, and Russia about one hundred and forty three and a half million."
+        },
+        {
+          "year": null,
+          "text": "In 2024, the African countries had about one point five billion people, more than twice Europe's seven hundred and thirty million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Africa's population here has grown more than five times, and Europe's by less than a quarter."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Africa: Most City Dwellers, 1960 to 2025",
+      "subtitle": "People living in towns and cities",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "AUT",
+        "BDI",
+        "BEL",
+        "BEN",
+        "BFA",
+        "BGR",
+        "BLR",
+        "BWA",
+        "CAF",
+        "CHE",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ESP",
+        "EST",
+        "ETH",
+        "FIN",
+        "FRA",
+        "GAB",
+        "GBR",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SRB",
+        "SSD",
+        "STP",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UKR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "UKR",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban areas its own way. Ukraine's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, cities. In 1960, Russia had about sixty five million people living in towns and cities, ahead of Germany at about fifty five million."
+        },
+        {
+          "year": null,
+          "text": "Egypt, ninth with about ten million, had the most city dwellers in Africa. South Africa and Nigeria were the only other African countries in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Together, the European countries had about three hundred and forty five million city dwellers, more than six times Africa's fifty two million."
+        },
+        {
+          "year": 1962,
+          "text": "Nigeria passed the Netherlands in 1962, South Africa in 1968 and Egypt in 1979, to become Africa's biggest urban population."
+        },
+        {
+          "year": 1981,
+          "text": "From 1981 to 1997, Nigeria passed Poland, Spain, Ukraine, Italy, France and the United Kingdom."
+        },
+        {
+          "year": 1989,
+          "text": "Algeria joined the top twelve in 1989, the fourth African country there."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Nigeria passed Germany for second place."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009, five of the top twelve were African, with DR Congo climbing fast."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Nigeria passed Russia for first place, with about one hundred and eleven million city dwellers."
+        },
+        {
+          "year": 2017,
+          "text": "The next year, the African countries together passed the European ones, at about five hundred and fifty million city dwellers each."
+        },
+        {
+          "year": 2018,
+          "text": "DR Congo passed Spain in 2018 and Italy in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Ethiopia joined the top twelve in 2022, making it six African and six European countries."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria has about one hundred and fifty one million city dwellers, and Russia about one hundred and eight million. DR Congo passed Egypt for sixth place."
+        },
+        {
+          "year": null,
+          "text": "Russia's city population has barely changed since 1990. In 2024, Africa's towns and cities held about six hundred and ninety million people, about a quarter more than Europe's."
+        }
+      ]
+    },
+    {
+      "title": "Europe vs Africa: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "AUT",
+        "BDI",
+        "BEL",
+        "BEN",
+        "BFA",
+        "BGR",
+        "BLR",
+        "BWA",
+        "CAF",
+        "CHE",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ESP",
+        "EST",
+        "ETH",
+        "FIN",
+        "FRA",
+        "GAB",
+        "GBR",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "RUS",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SRB",
+        "SSD",
+        "STP",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "UKR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). CO2 from fuels and industry, not counting land use. Countries with at least one million people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, from fuels and industry. In 1990, Estonia led at about twenty five and a half tonnes per person, ahead of Russia and the Czech Republic, both about sixteen."
+        },
+        {
+          "year": null,
+          "text": "All twelve places were European. Weighted by population, the European countries averaged about eleven tonnes per person, and the African ones about one."
+        },
+        {
+          "year": 1992,
+          "text": "After 1991, emissions in the former Soviet and Eastern Bloc countries fell fast. By 1995, Estonia's figure had dropped to about fourteen tonnes, and Russia's to about twelve."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, Libya joined the top twelve in ninth place, at almost ten tonnes, the first African country in this race."
+        },
+        {
+          "year": 2000,
+          "text": "The Czech Republic led for one year, in 2000. Estonia took first place back in 2001."
+        },
+        {
+          "year": 2007,
+          "text": "South Africa joined the top twelve in 2007. From 2009, two of the twelve were African in most years: Libya and South Africa."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Libya was fifth, at about ten tonnes per person."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Russia passed Estonia for first place, at almost thirteen tonnes."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic in 2020, the European average fell to about seven tonnes per person."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Libya passed Estonia for second place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia leads at about fourteen tonnes per person, ahead of Libya at about eight point seven and Estonia at almost eight. South Africa is ninth."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, the European average has fallen from about eleven tonnes to about seven. The African average has stayed near one tonne per person."
+        },
+        {
+          "year": null,
+          "text": "Europe still has the bigger economies and much higher emissions per person. Africa now has more than twice the people and more city dwellers, and Egypt and Nigeria are bigger at purchasing power than most European economies."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Europe vs Africa: Economies, Population, Cities and CO2 Per Person, 1960 to 2025",
+    "description": "European and African countries in the same race: the biggest economies at purchasing power since 1990, the most people and the most city dwellers since 1960, and carbon dioxide per person since 1990. Africa passes Europe in population in 1994 and in city dwellers in 2017.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), urban population (SP.URB.TOTL, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). Europe here means 33 countries: Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland. Africa means all 53 African countries in the data, north and south of the Sahara. GDP at purchasing power is not adjusted for inflation; Sudan's 1990 and 1991 figures are left out. Population uses today's borders; Ukraine's 2025 figures are left out. Each country defines urban areas its own way. The CO2 race shows countries with at least one million people; regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Europe vs Africa",
+      "Africa population growth",
+      "Nigeria vs Russia",
+      "Egypt economy",
+      "GDP PPP",
+      "purchasing power parity",
+      "urban population",
+      "CO2 per person",
+      "biggest economies",
+      "bar chart race"
+    ]
+  }
+}

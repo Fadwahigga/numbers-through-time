@@ -1,0 +1,546 @@
+{
+  "slug": "L156-latam-vs-middle-east",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-21T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America vs Middle East: Economies, 1998 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1998,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "EGY",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JAM",
+        "JOR",
+        "KNA",
+        "KWT",
+        "LBN",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "SYR",
+        "TCA",
+        "TTO",
+        "TUR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). From 1998 (Turkey's series). No recent data for Venezuela, Yemen, Syria",
+      "lines": [
+        {
+          "year": 1998,
+          "text": "This is Latin America against the Middle East in one race: economies, people, children and carbon emissions. First, economies at purchasing power, which adjusts for what money buys in each country."
+        },
+        {
+          "year": null,
+          "text": "In 1998, Brazil led at about one point four five trillion dollars, ahead of Mexico at about one trillion. Saudi Arabia, third, was the biggest Middle Eastern economy here, ahead of Iran and Turkey."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were Middle Eastern and five Latin American. Together, the Latin American economies came to about four point three trillion dollars, and the Middle Eastern ones to about three point two trillion."
+        },
+        {
+          "year": 2002,
+          "text": "Iran passed Saudi Arabia for third place in 2002, and the two traded places until 2008."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003, the top twelve were split evenly, six and six, and they still are."
+        },
+        {
+          "year": 2006,
+          "text": "Egypt and Argentina traded sixth place: Argentina passed Egypt in 2006, and Egypt passed it back in 2008."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Turkey passed Iran, and in 2014 it passed Saudi Arabia for third place."
+        },
+        {
+          "year": 2012,
+          "text": "Venezuela has no data after 2011, so it leaves the race."
+        },
+        {
+          "year": 2016,
+          "text": "Colombia passed the UAE in 2016."
+        },
+        {
+          "year": 2019,
+          "text": "Egypt passed Iran in 2019, and Saudi Arabia in 2020, for fourth place."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Turkey passed Mexico for second place, and Saudi Arabia took fourth place back from Egypt."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil leads at about five trillion dollars, ahead of Turkey at about three point nine trillion and Mexico at about three point four. Brazil has been first in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Counting the countries with data, the Middle Eastern economies add up to about fourteen point three trillion dollars, almost as much as Latin America's fourteen point nine trillion. In 1998, they were about three quarters of it."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Middle East: Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "EGY",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JAM",
+        "JOR",
+        "KNA",
+        "KWT",
+        "LBN",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "SYR",
+        "TCA",
+        "TTO",
+        "TUR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "QAT",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. Qatar's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Brazil had about seventy two million, almost twice Mexico's thirty seven million. Turkey, third with about twenty eight million, was the most populous in the Middle East."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were Latin American, and four Middle Eastern: Turkey, Egypt, Iran and Iraq."
+        },
+        {
+          "year": null,
+          "text": "The Latin American countries together had about two hundred and twenty million people, more than twice the Middle East's one hundred million."
+        },
+        {
+          "year": 1981,
+          "text": "Yemen joined the top twelve in 1981, the fifth Middle Eastern country there."
+        },
+        {
+          "year": 1985,
+          "text": "Egypt passed Turkey in 1985, and Iran did in 1987. Since then, Egypt has been the most populous country in the Middle East."
+        },
+        {
+          "year": 1992,
+          "text": "Colombia passed Argentina in 1992."
+        },
+        {
+          "year": 1995,
+          "text": "Syria joined in 1995, and the top twelve was now split evenly, six and six. It has stayed that way every year since."
+        },
+        {
+          "year": 2001,
+          "text": "Iraq passed Venezuela in 2001."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Saudi Arabia replaced Syria in the top twelve. In 1960, it had about two and a half million people."
+        },
+        {
+          "year": 2014,
+          "text": "Yemen passed Peru in 2014 and Venezuela in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "Saudi Arabia passed both in 2016, and passed Peru again in 2024."
+        },
+        {
+          "year": 2024,
+          "text": "Also in 2024, Iraq passed Argentina for seventh place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil has about two hundred and thirteen million people, Mexico about one hundred and thirty two million and Egypt about one hundred and eighteen million."
+        },
+        {
+          "year": null,
+          "text": "In 2024, the Latin American countries had about six hundred and sixty million people, and the Middle East about four hundred and ninety million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Latin America's population here has grown about three times, and the Middle East's almost five times."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Middle East: Youngest, 1960 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "EGY",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JAM",
+        "JOR",
+        "KNA",
+        "KWT",
+        "LBN",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "SYR",
+        "TCA",
+        "TTO",
+        "TUR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "YEM"
+      ],
+      "min_population": 400000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. Countries with at least 400,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, children: the share of each population under fifteen. In 1960, the Dominican Republic led at about forty nine percent, ahead of Nicaragua and Honduras."
+        },
+        {
+          "year": null,
+          "text": "Eleven of the top twelve were Latin American. Jordan was the only Middle Eastern country among them."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty three percent of people in the Latin American countries were under fifteen, and about forty two percent in the Middle East."
+        },
+        {
+          "year": 1967,
+          "text": "In 1967, Jordan took first place, at about forty nine percent."
+        },
+        {
+          "year": 1968,
+          "text": "In 1968, the Middle East's average passed Latin America's, and it has stayed higher every year since."
+        },
+        {
+          "year": 1973,
+          "text": "Iraq and Yemen joined the top twelve in 1973. By 1976, the twelve were split evenly, six and six."
+        },
+        {
+          "year": 1980,
+          "text": "From 1980 to 1991, seven of the top twelve were Middle Eastern."
+        },
+        {
+          "year": 1983,
+          "text": "Yemen took first place in 1983, and it has led every year since."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Yemen's figure was about fifty one percent: more than half its people were under fifteen."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003 to 2006, Latin America held eight of the twelve places."
+        },
+        {
+          "year": 2007,
+          "text": "Egypt joined the top twelve in 2007."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Syria passed Iraq for second place. Iraq took it back in 2017."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Yemen leads at about forty one percent, ahead of Iraq at about thirty six and Egypt at about thirty one and a half. Guatemala, fourth, is the youngest in Latin America."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve are Latin American, but the Middle East's average, about twenty seven and a half percent, is more than five points above Latin America's, at about twenty two."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Latin America's share has almost halved, and the Middle East's has fallen by about a third."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Middle East: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "drop": [["KWT", 1991]],
+      "countries": [
+        "ABW",
+        "ARE",
+        "ARG",
+        "ATG",
+        "BHR",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "CHL",
+        "COL",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "ECU",
+        "EGY",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JAM",
+        "JOR",
+        "KNA",
+        "KWT",
+        "LBN",
+        "LCA",
+        "MAF",
+        "MEX",
+        "NIC",
+        "OMN",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "QAT",
+        "SAU",
+        "SLV",
+        "SUR",
+        "SXM",
+        "SYR",
+        "TCA",
+        "TTO",
+        "TUR",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "YEM"
+      ],
+      "min_population": 400000,
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. At least 400,000 people; Kuwait 1991 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, from fuels and industry. In 1990, Qatar led at about forty tonnes per person, ahead of the UAE at about thirty and Bahrain at about twenty three."
+        },
+        {
+          "year": null,
+          "text": "Trinidad and Tobago, sixth at about ten tonnes, was the highest in Latin America. Eight of the top twelve were Middle Eastern."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Middle East averaged about three point eight tonnes per person, and Latin America about two point two."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar's figure peaked in 1999, at about fifty five tonnes per person, the highest in this race."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Trinidad and Tobago passed Saudi Arabia."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, it passed Bahrain and the UAE too. By 2010, it was second, at about thirty one tonnes, behind only Qatar."
+        },
+        {
+          "year": 2008,
+          "text": "Argentina joined the top twelve in 2008, and Chile in 2011."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Bahrain passed Trinidad and Tobago and Kuwait for second place."
+        },
+        {
+          "year": null,
+          "text": "From that year on, only two of the top twelve were Latin American."
+        },
+        {
+          "year": 2021,
+          "text": "Kuwait passed Trinidad and Tobago in 2021, and Oman passed Saudi Arabia."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Qatar leads at about forty three tonnes per person, as it has in every year of this race. Bahrain and Kuwait follow, at about twenty four each."
+        },
+        {
+          "year": null,
+          "text": "Trinidad and Tobago, fourth at almost twenty tonnes, is still the highest in Latin America."
+        },
+        {
+          "year": null,
+          "text": "Ten of the top twelve are Middle Eastern. The Middle East's average has risen to about six and a half tonnes per person, while Latin America's is about two point seven."
+        },
+        {
+          "year": null,
+          "text": "Latin America has more people and slightly bigger economies at purchasing power. The Middle East has the younger population, and emits more than twice as much carbon dioxide per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America vs Middle East: Economies, Population, Children and CO2, 1960 to 2025",
+    "description": "Latin American and Middle Eastern countries in the same race: the biggest economies at purchasing power since 1998, the most people and the youngest populations since 1960, and carbon dioxide per person since 1990. Brazil leads every year in economy and people, Yemen has been the youngest since 1983, and Qatar leads in CO2 per person.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity in current international dollars (NY.GDP.MKTP.PP.CD), total population (SP.POP.TOTL), population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). Latin America here means the World Bank's Latin America and Caribbean region. The Middle East means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. GDP at purchasing power is not adjusted for inflation; it starts in 1998 because Turkey's earlier figures are not comparable, and there is no data for Venezuela after 2011, Yemen after 2013 or Syria in most years. Population uses today's borders; Qatar's 2025 figure is left out. The children and CO2 races show countries with at least 400,000 people; regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Latin America vs Middle East",
+      "Brazil vs Turkey",
+      "Brazil economy",
+      "Egypt population",
+      "Yemen young population",
+      "GDP PPP",
+      "purchasing power parity",
+      "CO2 per person",
+      "Qatar CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}

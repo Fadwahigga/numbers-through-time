@@ -1,0 +1,462 @@
+{
+  "slug": "L160-gulf-vs-europe",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-07-05T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs Europe: Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KWT",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars, not adjusted for inflation",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the Gulf against Europe in one race: economies, incomes, children and carbon emissions. First, economies at purchasing power, which adjusts for what money buys in each country."
+        },
+        {
+          "year": null,
+          "text": "In 1990, Germany led at about one point five trillion dollars, ahead of Russia and Italy. Saudi Arabia was seventh, at about four hundred and ninety billion, the only Gulf economy in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Europe has thirty three countries here and the Gulf only six, so most places in this race go to Europe. The six Gulf economies together came to about eight hundred billion dollars, about half of Germany's."
+        },
+        {
+          "year": 1992,
+          "text": "As Russia's economy shrank after the Soviet Union broke up, Italy, France and the United Kingdom passed it in 1992 and 1993."
+        },
+        {
+          "year": null,
+          "text": "In 1992, Saudi Arabia passed Spain for sixth place. Spain took it back in 1995."
+        },
+        {
+          "year": 1995,
+          "text": "The UAE joined the top twelve in 1995, passing Belgium and Switzerland."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Russia passed the United Kingdom, France and Italy for second place."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Saudi Arabia passed Spain again for sixth place, at about one point six trillion dollars. Spain passed it back in 2015."
+        },
+        {
+          "year": 2013,
+          "text": "Russia led for one year in 2013, and again every year from 2021."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the UAE's figure fell by about a sixth, and it dropped out of the top twelve. Saudi Arabia was again the only Gulf economy there."
+        },
+        {
+          "year": 2024,
+          "text": "The UAE came back in 2024, and in 2025 it passed Romania for tenth place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads at about seven point two trillion dollars, ahead of Germany at about six point four. Saudi Arabia is seventh, at about two point seven trillion, behind Spain at about three."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf economies together add up to about four point seven trillion dollars, more than the United Kingdom's or France's, and about a tenth of Europe's forty four trillion."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Europe: Highest Incomes, 1990 to 2025",
+      "subtitle": "Income per person at purchasing power",
+      "indicator": "NY.GNP.PCAP.PP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KWT",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "min_population": 380000,
+      "exclude": [
+        "ISL"
+      ],
+      "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). GNI per person, current international dollars. Countries with at least 380,000 people; Iceland left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, income per person, at purchasing power. In 1990, the UAE led at about ninety four thousand dollars per person, ahead of Qatar at about sixty two thousand and Saudi Arabia at about forty nine thousand."
+        },
+        {
+          "year": null,
+          "text": "The top four were all from the Gulf, and all six Gulf countries were in the top twelve. Luxembourg, fifth at about thirty thousand, was the richest in Europe."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about fifty one thousand dollars per person, almost four times Europe's thirteen thousand."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar first took the lead in 1999, and it traded first place with the UAE until 2006."
+        },
+        {
+          "year": 2006,
+          "text": "From 2006, Qatar led every year until 2020."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Qatar reached about one hundred and fifty nine thousand dollars per person, the highest figure in this race. That year, all six Gulf countries were still in the top twelve."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Kuwait's figure dropped by about a third in 2015, and five countries passed it, four of them European."
+        },
+        {
+          "year": 2016,
+          "text": "By 2016, only three Gulf countries were left in the top twelve: Qatar, the UAE and Saudi Arabia."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Luxembourg passed Qatar, the first European country to lead this race."
+        },
+        {
+          "year": 2021,
+          "text": "Qatar took first place back in 2021. Norway led in 2022, and Qatar has led again since 2023."
+        },
+        {
+          "year": 2024,
+          "text": "Saudi Arabia dropped out of the top twelve in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Qatar leads at about one hundred and thirty one thousand dollars per person, ahead of Norway and Luxembourg, both near one hundred and seven thousand. The UAE is sixth."
+        },
+        {
+          "year": null,
+          "text": "In 2024, the Gulf averaged about seventy three thousand dollars per person, and Europe about fifty eight thousand. In 1990, the Gulf was almost four times ahead. Now it is about a quarter ahead."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Europe: Youngest Populations, 1990 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KWT",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "min_population": 380000,
+      "exclude": [
+        "ISL"
+      ],
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. All residents. Countries with at least 380,000 people; Iceland left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, children: the share of each population under fifteen. In 1990, Oman led at about forty three percent, just ahead of Saudi Arabia."
+        },
+        {
+          "year": null,
+          "text": "The top five were all Gulf countries. Ireland, sixth at about twenty seven percent, was the youngest in Europe, and it stays Europe's youngest in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty percent of people in the Gulf were under fifteen, twice Europe's twenty percent."
+        },
+        {
+          "year": 1991,
+          "text": "Saudi Arabia passed Oman in 1991, and led in every year but one until 2020."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Ireland passed the UAE, the first time a European country passed a Gulf country in this race."
+        },
+        {
+          "year": 2001,
+          "text": "Norway passed the UAE in 2001, and Ireland passed Qatar in 2006."
+        },
+        {
+          "year": 2003,
+          "text": "The UAE dropped out of the top twelve in 2003, and Qatar in 2007."
+        },
+        {
+          "year": 2009,
+          "text": "Ireland passed Bahrain in 2009."
+        },
+        {
+          "year": 2010,
+          "text": "Oman led for one year in 2010, and again from 2020."
+        },
+        {
+          "year": 2013,
+          "text": "Kuwait passed Oman for second place in 2013. Oman took it back the next year."
+        },
+        {
+          "year": 2023,
+          "text": "Bahrain passed Kuwait in 2023 and Ireland in 2024. The UAE joined the top twelve again in 2023."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Oman and Saudi Arabia lead, both at about twenty four percent. Five of the top twelve are from the Gulf."
+        },
+        {
+          "year": null,
+          "text": "The UAE passed Norway and Belarus this year, for tenth place, at about sixteen percent."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, the Gulf's average has almost halved, to about twenty one percent. Europe's has fallen from about twenty percent to about fifteen."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Europe: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "drop": [["KWT", 1991]],
+      "countries": [
+        "ARE",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BHR",
+        "BLR",
+        "CHE",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "KWT",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "OMN",
+        "POL",
+        "PRT",
+        "QAT",
+        "ROU",
+        "RUS",
+        "SAU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "UKR"
+      ],
+      "min_population": 380000,
+      "exclude": [
+        "ISL"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. At least 380,000 people; Iceland, Kuwait 1991 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide per person, from fuels and industry. In 1990, Qatar led at about forty tonnes per person. Luxembourg was second, at about thirty one, and the UAE third, at about thirty."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were from the Gulf, and seven from Europe."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about eighteen tonnes per person, and Europe about eleven."
+        },
+        {
+          "year": 1991,
+          "text": "In the early 1990s, emissions fell fast in the former Eastern Bloc. Estonia's figure dropped by about two fifths from 1990 to 1993."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Qatar's figure peaked at about fifty five tonnes per person, the highest in this race, and Oman joined the top twelve. All six Gulf countries were now in it."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Kuwait passed Bahrain for second place."
+        },
+        {
+          "year": 2014,
+          "text": "From 2014, the top six places all went to the six Gulf countries, and they still do."
+        },
+        {
+          "year": 2019,
+          "text": "Bahrain took second place again in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic in 2020, the European average fell to about seven tonnes per person."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Qatar leads at about forty three tonnes per person, as it has in every year of this race. Russia, seventh at about fourteen, is the highest in Europe."
+        },
+        {
+          "year": null,
+          "text": "Luxembourg's figure has fallen from about thirty one tonnes in 1990 to about ten and a half, eighth place."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about twenty tonnes per person, almost three times Europe's seven. Since 1990, Europe's average has fallen by almost two fifths, and the Gulf's has risen by about a tenth."
+        },
+        {
+          "year": null,
+          "text": "Europe's economies are much bigger in total, but the Gulf has the richest country per person, the youngest populations, and by far the highest emissions per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs Europe: Economies, Incomes, Children and CO2 Per Person, 1990 to 2025",
+    "description": "The six Gulf countries and 33 European countries in the same race since 1990: the biggest economies at purchasing power, the highest incomes per person, the youngest populations and carbon dioxide per person. Europe holds most places in economic size, while Qatar, Oman, Saudi Arabia and their neighbours lead in income, children and emissions per person.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity (NY.GDP.MKTP.PP.CD), GNI per person at purchasing power parity (NY.GNP.PCAP.PP.CD), both in current international dollars and not adjusted for inflation, population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Europe means Germany, the United Kingdom, France, Italy, Spain, the Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, the Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland. The income, children and CO2 races show countries with at least 380,000 people, so that Qatar and Luxembourg are in from 1990; Iceland is left out of them. Population shares count everyone living in each country, including foreign residents. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Gulf vs Europe",
+      "Qatar vs Luxembourg",
+      "Saudi Arabia economy",
+      "richest countries per person",
+      "GNI per capita PPP",
+      "GDP PPP",
+      "young population",
+      "CO2 per person",
+      "Qatar CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}
