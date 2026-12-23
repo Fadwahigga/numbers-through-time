@@ -50,6 +50,7 @@ CATEGORY_EDUCATION = "27"
 SCHEDULE_MARGIN = timedelta(minutes=15)  # a publishAt closer than this is treated as already due
 CHANNELS_URL = "https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true"
 UPLOADS_LIST_URL = "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId="
+THUMBNAIL_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId="
 UPLOAD_ATTEMPTS = 3
 RETRY_WAIT_SEC = 30  # times the attempt number
 TRANSIENT_CODES = (308, 408, 429, 500, 502, 503, 504)  # 308 = Resume Incomplete: ask the session, then resume

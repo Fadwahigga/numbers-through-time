@@ -17,6 +17,8 @@ Chapters: a config with "segments" (a list of partial configs) renders each segm
 with every key it does not set taken from the top level, and joins them into one video. Each segment
 needs at least title, subtitle, indicator, first_year, last_year, source and lines. The chapter start
 times go to out/<slug>/chapters.txt, which upload_youtube.py puts in place of "{chapters}".
+A long video also gets out/<slug>/<slug>_thumb.jpg (1280x720), which upload_youtube.py sets as the
+custom thumbnail: the YouTube title's headline and years, and the first chapter's top bars.
 
 Music: when music/ holds .mp3 tracks (YouTube Audio Library, kept in a private repo that the publish
 workflow checks out there, since the licence forbids sharing the files), each race gets one track,
@@ -31,6 +33,7 @@ what is on screen.
 import glob
 import json
 import os
+import re
 import subprocess
 import sys
 import zlib
@@ -219,6 +222,8 @@ def main():
         with open(f"out/{cfg['slug']}/chapters.txt", "w") as f:
             f.write("\n".join(rows) + "\n")
         print(f"wrote {video} ({len(races)} chapters)")
+    if cfg.get("format") == "long":
+        thumbnail(cfg, races)
 
 
 def music(slug, voice, rate):
@@ -335,6 +340,73 @@ def render(cfg):
     ff.stdin.close()
     ff.wait()
     print(f"wrote {video} ({total:.1f}s)")
+
+
+def thumbnail(cfg, races):
+    """out/<slug>/<slug>_thumb.jpg: the headline (YouTube title before ":" or the first ",", years
+    removed) shrunk until it fits beside the bars, the years every chapter spans, and the first
+    chapter's top five bars in its last year. A country named in the headline (a country video's
+    focus) always gets a bar; in "<region> vs <region>" both regions get at least two."""
+    title, race = cfg["youtube"]["title"], races[0]
+    head = re.split(r"[:,]", title)[0]
+    head = re.sub(r"\s*(in the World|by Country)?\s*(\d{4} to \d{4}|Since \d{4})?\s*$", "", head).strip()
+    years = f"{min(r['first_year'] for r in races)} to {max(r['last_year'] for r in races)}"
+    names, values = load(race["indicator"])
+    values = keep_countries(race, values)
+    big, y = population_filter(race), race["last_year"]
+    cur = {c: v[y] for c, v in values.items() if y in v and v[y] and (big is None or c in big.get(y, ()))}
+    ranked = sorted(cur, key=lambda c: -cur[c])
+    top = ranked[:5]
+    named = [c for c in cur if names[c] in head and c not in top]
+    if named:
+        top = top[:4] + named[:1]
+    sides = [side_members(s) for s in head.split(" vs ")] if " vs " in head and "Peers" not in head else []
+    for side in sides:
+        missing = [c for c in ranked if c in side and c not in top][:max(0, 2 - sum(c in side for c in top))]
+        for c in missing:
+            other = [t for t in top if t not in side]
+            top.remove(other[-1])
+            top.append(c)
+    top.sort(key=lambda c: -cur[c])
+    fig = plt.figure(figsize=(12.8, 7.2), dpi=100, facecolor=BG)
+    renderer = fig.canvas.get_renderer()
+    for size, width in ((66, 14), (58, 16), (50, 18), (44, 20)):
+        text = "\n".join(wrap(part, width) for part in head.replace(" vs ", "\nvs ").split("\n"))
+        t = fig.text(0.055, 0.86, text, fontsize=size, weight="bold", color=TEXT, va="top",
+                     linespacing=1.05)
+        box = t.get_window_extent(renderer)
+        if box.width <= 0.46 * 1280 and box.height <= 0.62 * 720:
+            break
+        t.remove()
+    fig.text(0.055, 0.12, years, fontsize=30, weight="semibold", color=MUTED, va="bottom")
+    ax = fig.add_axes([0.56, 0.14, 0.4, 0.72], facecolor=BG)
+    ax.axis("off")
+    xmax = cur[top[0]] * 1.02
+    ax.set_xlim(0, xmax)
+    ax.set_ylim(len(top) - 0.4, -0.6)
+    for i, c in enumerate(top):
+        ax.barh(i, cur[c], height=0.74, color=COLORS.get(c, FALLBACK[i % len(FALLBACK)]))
+        inside = cur[c] > xmax * 0.45
+        x = xmax * 0.03 if inside else cur[c] + xmax * 0.03
+        ax.text(x, i - 0.08, names[c], va="center", ha="left", fontsize=22, weight="bold",
+                color=BG if inside else TEXT)
+        ax.text(x, i + 0.24, fmt(cur[c], race.get("unit", "usd")), va="center", ha="left", fontsize=15,
+                weight="semibold", color=BG if inside else MUTED)
+    os.makedirs(f"out/{cfg['slug']}", exist_ok=True)
+    path = f"out/{cfg['slug']}/{cfg['slug']}_thumb.jpg"
+    fig.savefig(path, dpi=100, facecolor=BG, pil_kwargs={"quality": 90})
+    plt.close(fig)
+    print(f"wrote {path}")
+
+
+def side_members(name):
+    """ISO3 codes of a region named in a "<region> vs <region>" headline, from docs/scopes.json."""
+    plan = json.load(open("docs/content-plan.json"))
+    key = {v.removeprefix("the "): k for k, v in plan["scope_names"].items()}.get(name.strip().removeprefix("The "))
+    scope = json.load(open("docs/scopes.json")).get(key, {})
+    if "region" in scope:
+        return {c["id"] for c in json.load(open("data/countries.json"))[1] if c["region"]["value"].strip() == scope["region"]}
+    return set(scope.get("countries", []))
 
 
 def header(fig, cfg, L, H):

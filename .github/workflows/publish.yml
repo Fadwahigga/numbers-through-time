@@ -5,6 +5,8 @@ name: Publish
 # or delays runs (the first daily run never started), so several runs a day plus the 40-hour window
 # make a missed run harmless; a run with nothing due ends in seconds. A publish_at already past
 # uploads public at once.
+# After the uploads, scripts/playlists.py puts every uploaded video in its playlist (also on runs
+# with nothing due, so it catches up); the state/ lists are committed at the end.
 on:
   schedule:
     - cron: "17 */4 * * *"
@@ -113,10 +115,18 @@ jobs:
             fi
           done < due.txt
 
+      - name: Playlists
+        if: always()
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/playlists.py
+
       - name: Commit the upload list
-        if: always() && steps.due.outputs.count != '0'
+        if: always()
         run: |
-          git add state/uploaded.txt 2>/dev/null || exit 0
+          git add state/ 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
