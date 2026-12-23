@@ -3570,25 +3570,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:CHN"
+    ],
+    [
+     "gdppc",
+     "peers:CHN"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:CHN"
     ],
     [
      "life",
-     "world"
+     "peers:CHN"
+    ],
+    [
+     "exports",
+     "peers:CHN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L046",
@@ -3599,25 +3600,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:IND"
+    ],
+    [
+     "gdppc",
+     "peers:IND"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:IND"
     ],
     [
      "life",
-     "world"
+     "peers:IND"
+    ],
+    [
+     "exports",
+     "peers:IND"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L047",
@@ -3628,25 +3630,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:USA"
+    ],
+    [
+     "gdppc",
+     "peers:USA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:USA"
     ],
     [
      "life",
-     "world"
+     "peers:USA"
+    ],
+    [
+     "exports",
+     "peers:USA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L048",
@@ -3657,25 +3660,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:JPN"
+    ],
+    [
+     "gdppc",
+     "peers:JPN"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:JPN"
     ],
     [
      "life",
-     "world"
+     "peers:JPN"
+    ],
+    [
+     "exports",
+     "peers:JPN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L049",
@@ -3686,25 +3690,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:DEU"
+    ],
+    [
+     "gdppc",
+     "peers:DEU"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:DEU"
     ],
     [
      "life",
-     "world"
+     "peers:DEU"
+    ],
+    [
+     "exports",
+     "peers:DEU"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L050",
@@ -3715,25 +3720,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:GBR"
+    ],
+    [
+     "gdppc",
+     "peers:GBR"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:GBR"
     ],
     [
      "life",
-     "world"
+     "peers:GBR"
+    ],
+    [
+     "exports",
+     "peers:GBR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L051",
@@ -3744,25 +3750,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:FRA"
+    ],
+    [
+     "gdppc",
+     "peers:FRA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:FRA"
     ],
     [
      "life",
-     "world"
+     "peers:FRA"
+    ],
+    [
+     "exports",
+     "peers:FRA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L052",
@@ -3773,25 +3780,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:BRA"
+    ],
+    [
+     "gdppc",
+     "peers:BRA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:BRA"
     ],
     [
      "life",
-     "world"
+     "peers:BRA"
+    ],
+    [
+     "exports",
+     "peers:BRA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L053",
@@ -3802,25 +3810,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:NGA"
+    ],
+    [
+     "gdppc",
+     "peers:NGA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:NGA"
     ],
     [
      "life",
-     "world"
+     "peers:NGA"
+    ],
+    [
+     "exports",
+     "peers:NGA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L054",
@@ -3831,25 +3840,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:SAU"
+    ],
+    [
+     "gdppc",
+     "peers:SAU"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:SAU"
     ],
     [
      "life",
-     "world"
+     "peers:SAU"
+    ],
+    [
+     "exports",
+     "peers:SAU"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L055",
@@ -3860,25 +3870,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:TUR"
+    ],
+    [
+     "gdppc",
+     "peers:TUR"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:TUR"
     ],
     [
      "life",
-     "world"
+     "peers:TUR"
+    ],
+    [
+     "exports",
+     "peers:TUR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L056",
@@ -3889,25 +3900,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:EGY"
+    ],
+    [
+     "gdppc",
+     "peers:EGY"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:EGY"
     ],
     [
      "life",
-     "world"
+     "peers:EGY"
+    ],
+    [
+     "exports",
+     "peers:EGY"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L057",
@@ -3918,25 +3930,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:IDN"
+    ],
+    [
+     "gdppc",
+     "peers:IDN"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:IDN"
     ],
     [
      "life",
-     "world"
+     "peers:IDN"
+    ],
+    [
+     "exports",
+     "peers:IDN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L058",
@@ -3947,25 +3960,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:KOR"
+    ],
+    [
+     "gdppc",
+     "peers:KOR"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:KOR"
     ],
     [
      "life",
-     "world"
+     "peers:KOR"
+    ],
+    [
+     "exports",
+     "peers:KOR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L059",
@@ -3976,25 +3990,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:RUS"
+    ],
+    [
+     "gdppc",
+     "peers:RUS"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:RUS"
     ],
     [
      "life",
-     "world"
+     "peers:RUS"
+    ],
+    [
+     "exports",
+     "peers:RUS"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L060",
@@ -4005,25 +4020,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:MEX"
+    ],
+    [
+     "gdppc",
+     "peers:MEX"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:MEX"
     ],
     [
      "life",
-     "world"
+     "peers:MEX"
+    ],
+    [
+     "exports",
+     "peers:MEX"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L061",
@@ -4034,25 +4050,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:PAK"
+    ],
+    [
+     "gdppc",
+     "peers:PAK"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:PAK"
     ],
     [
      "life",
-     "world"
+     "peers:PAK"
+    ],
+    [
+     "exports",
+     "peers:PAK"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L062",
@@ -4063,25 +4080,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:BGD"
+    ],
+    [
+     "gdppc",
+     "peers:BGD"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:BGD"
     ],
     [
      "life",
-     "world"
+     "peers:BGD"
+    ],
+    [
+     "exports",
+     "peers:BGD"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L063",
@@ -4092,25 +4110,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ETH"
+    ],
+    [
+     "gdppc",
+     "peers:ETH"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ETH"
     ],
     [
      "life",
-     "world"
+     "peers:ETH"
+    ],
+    [
+     "exports",
+     "peers:ETH"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L064",
@@ -4121,25 +4140,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ZAF"
+    ],
+    [
+     "gdppc",
+     "peers:ZAF"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ZAF"
     ],
     [
      "life",
-     "world"
+     "peers:ZAF"
+    ],
+    [
+     "exports",
+     "peers:ZAF"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L065",
@@ -4150,25 +4170,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:IRN"
+    ],
+    [
+     "gdppc",
+     "peers:IRN"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:IRN"
     ],
     [
      "life",
-     "world"
+     "peers:IRN"
+    ],
+    [
+     "exports",
+     "peers:IRN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L066",
@@ -4179,25 +4200,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:VNM"
+    ],
+    [
+     "gdppc",
+     "peers:VNM"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:VNM"
     ],
     [
      "life",
-     "world"
+     "peers:VNM"
+    ],
+    [
+     "exports",
+     "peers:VNM"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L067",
@@ -4208,25 +4230,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ARE"
+    ],
+    [
+     "gdppc",
+     "peers:ARE"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ARE"
     ],
     [
      "life",
-     "world"
+     "peers:ARE"
+    ],
+    [
+     "exports",
+     "peers:ARE"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L068",
@@ -4237,25 +4260,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ITA"
+    ],
+    [
+     "gdppc",
+     "peers:ITA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ITA"
     ],
     [
      "life",
-     "world"
+     "peers:ITA"
+    ],
+    [
+     "exports",
+     "peers:ITA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L069",
@@ -4266,25 +4290,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ESP"
+    ],
+    [
+     "gdppc",
+     "peers:ESP"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ESP"
     ],
     [
      "life",
-     "world"
+     "peers:ESP"
+    ],
+    [
+     "exports",
+     "peers:ESP"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L070",
@@ -4295,25 +4320,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:CAN"
+    ],
+    [
+     "gdppc",
+     "peers:CAN"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:CAN"
     ],
     [
      "life",
-     "world"
+     "peers:CAN"
+    ],
+    [
+     "exports",
+     "peers:CAN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L071",
@@ -4324,25 +4350,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:AUS"
+    ],
+    [
+     "gdppc",
+     "peers:AUS"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:AUS"
     ],
     [
      "life",
-     "world"
+     "peers:AUS"
+    ],
+    [
+     "exports",
+     "peers:AUS"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L072",
@@ -4353,25 +4380,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ARG"
+    ],
+    [
+     "gdppc",
+     "peers:ARG"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ARG"
     ],
     [
      "life",
-     "world"
+     "peers:ARG"
+    ],
+    [
+     "exports",
+     "peers:ARG"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L073",
@@ -4382,25 +4410,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:POL"
+    ],
+    [
+     "gdppc",
+     "peers:POL"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:POL"
     ],
     [
      "life",
-     "world"
+     "peers:POL"
+    ],
+    [
+     "exports",
+     "peers:POL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L074",
@@ -4411,25 +4440,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:PHL"
+    ],
+    [
+     "gdppc",
+     "peers:PHL"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:PHL"
     ],
     [
      "life",
-     "world"
+     "peers:PHL"
+    ],
+    [
+     "exports",
+     "peers:PHL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L075",
@@ -4440,25 +4470,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:THA"
+    ],
+    [
+     "gdppc",
+     "peers:THA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:THA"
     ],
     [
      "life",
-     "world"
+     "peers:THA"
+    ],
+    [
+     "exports",
+     "peers:THA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L076",
@@ -4469,25 +4500,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:MYS"
+    ],
+    [
+     "gdppc",
+     "peers:MYS"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:MYS"
     ],
     [
      "life",
-     "world"
+     "peers:MYS"
+    ],
+    [
+     "exports",
+     "peers:MYS"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L077",
@@ -4498,25 +4530,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:KEN"
+    ],
+    [
+     "gdppc",
+     "peers:KEN"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:KEN"
     ],
     [
      "life",
-     "world"
+     "peers:KEN"
+    ],
+    [
+     "exports",
+     "peers:KEN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L078",
@@ -4527,25 +4560,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:DZA"
+    ],
+    [
+     "gdppc",
+     "peers:DZA"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:DZA"
     ],
     [
      "life",
-     "world"
+     "peers:DZA"
+    ],
+    [
+     "exports",
+     "peers:DZA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L079",
@@ -4556,25 +4590,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:MAR"
+    ],
+    [
+     "gdppc",
+     "peers:MAR"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:MAR"
     ],
     [
      "life",
-     "world"
+     "peers:MAR"
+    ],
+    [
+     "exports",
+     "peers:MAR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L080",
@@ -4585,25 +4620,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:QAT"
+    ],
+    [
+     "gdppc",
+     "peers:QAT"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:QAT"
     ],
     [
      "life",
-     "world"
+     "peers:QAT"
+    ],
+    [
+     "exports",
+     "peers:QAT"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L081",
@@ -4614,25 +4650,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:ISR"
+    ],
+    [
+     "gdppc",
+     "peers:ISR"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:ISR"
     ],
     [
      "life",
-     "world"
+     "peers:ISR"
+    ],
+    [
+     "exports",
+     "peers:ISR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L082",
@@ -4643,25 +4680,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:IRQ"
+    ],
+    [
+     "gdppc",
+     "peers:IRQ"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:IRQ"
     ],
     [
      "life",
-     "world"
+     "peers:IRQ"
+    ],
+    [
+     "exports",
+     "peers:IRQ"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L083",
@@ -4672,25 +4710,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:CHL"
+    ],
+    [
+     "gdppc",
+     "peers:CHL"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:CHL"
     ],
     [
      "life",
-     "world"
+     "peers:CHL"
+    ],
+    [
+     "exports",
+     "peers:CHL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L084",
@@ -4701,25 +4740,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
+     "peers:COL"
+    ],
+    [
+     "gdppc",
+     "peers:COL"
     ],
     [
      "pop",
-     "world"
-    ],
-    [
-     "exports",
-     "world"
-    ],
-    [
-     "co2",
-     "world"
+     "peers:COL"
     ],
     [
      "life",
-     "world"
+     "peers:COL"
+    ],
+    [
+     "exports",
+     "peers:COL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L085",
@@ -5138,21 +5178,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:NLD"
     ],
     [
      "gdppc",
-     "world"
+     "peers:NLD"
+    ],
+    [
+     "pop",
+     "peers:NLD"
     ],
     [
      "life",
-     "world"
+     "peers:NLD"
+    ],
+    [
+     "exports",
+     "peers:NLD"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L102",
@@ -5163,21 +5208,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:CHE"
     ],
     [
      "gdppc",
-     "world"
+     "peers:CHE"
+    ],
+    [
+     "pop",
+     "peers:CHE"
     ],
     [
      "life",
-     "world"
+     "peers:CHE"
+    ],
+    [
+     "exports",
+     "peers:CHE"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L103",
@@ -5188,21 +5238,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:SWE"
     ],
     [
      "gdppc",
-     "world"
+     "peers:SWE"
+    ],
+    [
+     "pop",
+     "peers:SWE"
     ],
     [
      "life",
-     "world"
+     "peers:SWE"
+    ],
+    [
+     "exports",
+     "peers:SWE"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L104",
@@ -5213,21 +5268,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:NOR"
     ],
     [
      "gdppc",
-     "world"
+     "peers:NOR"
+    ],
+    [
+     "pop",
+     "peers:NOR"
     ],
     [
      "life",
-     "world"
+     "peers:NOR"
+    ],
+    [
+     "exports",
+     "peers:NOR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L105",
@@ -5238,21 +5298,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:BEL"
     ],
     [
      "gdppc",
-     "world"
+     "peers:BEL"
+    ],
+    [
+     "pop",
+     "peers:BEL"
     ],
     [
      "life",
-     "world"
+     "peers:BEL"
+    ],
+    [
+     "exports",
+     "peers:BEL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L106",
@@ -5263,21 +5328,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:AUT"
     ],
     [
      "gdppc",
-     "world"
+     "peers:AUT"
+    ],
+    [
+     "pop",
+     "peers:AUT"
     ],
     [
      "life",
-     "world"
+     "peers:AUT"
+    ],
+    [
+     "exports",
+     "peers:AUT"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L107",
@@ -5288,21 +5358,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:IRL"
     ],
     [
      "gdppc",
-     "world"
+     "peers:IRL"
+    ],
+    [
+     "pop",
+     "peers:IRL"
     ],
     [
      "life",
-     "world"
+     "peers:IRL"
+    ],
+    [
+     "exports",
+     "peers:IRL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L108",
@@ -5313,21 +5388,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:PRT"
     ],
     [
      "gdppc",
-     "world"
+     "peers:PRT"
+    ],
+    [
+     "pop",
+     "peers:PRT"
     ],
     [
      "life",
-     "world"
+     "peers:PRT"
+    ],
+    [
+     "exports",
+     "peers:PRT"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L109",
@@ -5338,21 +5418,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:GRC"
     ],
     [
      "gdppc",
-     "world"
+     "peers:GRC"
+    ],
+    [
+     "pop",
+     "peers:GRC"
     ],
     [
      "life",
-     "world"
+     "peers:GRC"
+    ],
+    [
+     "exports",
+     "peers:GRC"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L110",
@@ -5363,21 +5448,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:UKR"
     ],
     [
      "gdppc",
-     "world"
+     "peers:UKR"
+    ],
+    [
+     "pop",
+     "peers:UKR"
     ],
     [
      "life",
-     "world"
+     "peers:UKR"
+    ],
+    [
+     "exports",
+     "peers:UKR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L111",
@@ -5388,21 +5478,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:KAZ"
     ],
     [
      "gdppc",
-     "world"
+     "peers:KAZ"
+    ],
+    [
+     "pop",
+     "peers:KAZ"
     ],
     [
      "life",
-     "world"
+     "peers:KAZ"
+    ],
+    [
+     "exports",
+     "peers:KAZ"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L112",
@@ -5413,21 +5508,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:UZB"
     ],
     [
      "gdppc",
-     "world"
+     "peers:UZB"
+    ],
+    [
+     "pop",
+     "peers:UZB"
     ],
     [
      "life",
-     "world"
+     "peers:UZB"
+    ],
+    [
+     "exports",
+     "peers:UZB"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L113",
@@ -5438,21 +5538,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:LKA"
     ],
     [
      "gdppc",
-     "world"
+     "peers:LKA"
+    ],
+    [
+     "pop",
+     "peers:LKA"
     ],
     [
      "life",
-     "world"
+     "peers:LKA"
+    ],
+    [
+     "exports",
+     "peers:LKA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L114",
@@ -5463,21 +5568,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:NPL"
     ],
     [
      "gdppc",
-     "world"
+     "peers:NPL"
+    ],
+    [
+     "pop",
+     "peers:NPL"
     ],
     [
      "life",
-     "world"
+     "peers:NPL"
+    ],
+    [
+     "exports",
+     "peers:NPL"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L115",
@@ -5488,21 +5598,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:MMR"
     ],
     [
      "gdppc",
-     "world"
+     "peers:MMR"
+    ],
+    [
+     "pop",
+     "peers:MMR"
     ],
     [
      "life",
-     "world"
+     "peers:MMR"
+    ],
+    [
+     "exports",
+     "peers:MMR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L116",
@@ -5513,21 +5628,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:KHM"
     ],
     [
      "gdppc",
-     "world"
+     "peers:KHM"
+    ],
+    [
+     "pop",
+     "peers:KHM"
     ],
     [
      "life",
-     "world"
+     "peers:KHM"
+    ],
+    [
+     "exports",
+     "peers:KHM"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L117",
@@ -5538,21 +5658,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:PER"
     ],
     [
      "gdppc",
-     "world"
+     "peers:PER"
+    ],
+    [
+     "pop",
+     "peers:PER"
     ],
     [
      "life",
-     "world"
+     "peers:PER"
+    ],
+    [
+     "exports",
+     "peers:PER"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L118",
@@ -5563,21 +5688,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:VEN"
     ],
     [
      "gdppc",
-     "world"
+     "peers:VEN"
+    ],
+    [
+     "pop",
+     "peers:VEN"
     ],
     [
      "life",
-     "world"
+     "peers:VEN"
+    ],
+    [
+     "exports",
+     "peers:VEN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L119",
@@ -5588,21 +5718,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:ECU"
     ],
     [
      "gdppc",
-     "world"
+     "peers:ECU"
+    ],
+    [
+     "pop",
+     "peers:ECU"
     ],
     [
      "life",
-     "world"
+     "peers:ECU"
+    ],
+    [
+     "exports",
+     "peers:ECU"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L120",
@@ -5613,21 +5748,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:GHA"
     ],
     [
      "gdppc",
-     "world"
+     "peers:GHA"
+    ],
+    [
+     "pop",
+     "peers:GHA"
     ],
     [
      "life",
-     "world"
+     "peers:GHA"
+    ],
+    [
+     "exports",
+     "peers:GHA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L121",
@@ -5638,21 +5778,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:TZA"
     ],
     [
      "gdppc",
-     "world"
+     "peers:TZA"
+    ],
+    [
+     "pop",
+     "peers:TZA"
     ],
     [
      "life",
-     "world"
+     "peers:TZA"
+    ],
+    [
+     "exports",
+     "peers:TZA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L122",
@@ -5663,21 +5808,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:UGA"
     ],
     [
      "gdppc",
-     "world"
+     "peers:UGA"
+    ],
+    [
+     "pop",
+     "peers:UGA"
     ],
     [
      "life",
-     "world"
+     "peers:UGA"
+    ],
+    [
+     "exports",
+     "peers:UGA"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L123",
@@ -5688,21 +5838,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:AGO"
     ],
     [
      "gdppc",
-     "world"
+     "peers:AGO"
+    ],
+    [
+     "pop",
+     "peers:AGO"
     ],
     [
      "life",
-     "world"
+     "peers:AGO"
+    ],
+    [
+     "exports",
+     "peers:AGO"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L124",
@@ -5713,21 +5868,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:SDN"
     ],
     [
      "gdppc",
-     "world"
+     "peers:SDN"
+    ],
+    [
+     "pop",
+     "peers:SDN"
     ],
     [
      "life",
-     "world"
+     "peers:SDN"
+    ],
+    [
+     "exports",
+     "peers:SDN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L125",
@@ -5738,21 +5898,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:KWT"
     ],
     [
      "gdppc",
-     "world"
+     "peers:KWT"
+    ],
+    [
+     "pop",
+     "peers:KWT"
     ],
     [
      "life",
-     "world"
+     "peers:KWT"
+    ],
+    [
+     "exports",
+     "peers:KWT"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L126",
@@ -5763,21 +5928,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:OMN"
     ],
     [
      "gdppc",
-     "world"
+     "peers:OMN"
+    ],
+    [
+     "pop",
+     "peers:OMN"
     ],
     [
      "life",
-     "world"
+     "peers:OMN"
+    ],
+    [
+     "exports",
+     "peers:OMN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L127",
@@ -5788,21 +5958,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:JOR"
     ],
     [
      "gdppc",
-     "world"
+     "peers:JOR"
+    ],
+    [
+     "pop",
+     "peers:JOR"
     ],
     [
      "life",
-     "world"
+     "peers:JOR"
+    ],
+    [
+     "exports",
+     "peers:JOR"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L128",
@@ -5813,21 +5988,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:LBN"
     ],
     [
      "gdppc",
-     "world"
+     "peers:LBN"
+    ],
+    [
+     "pop",
+     "peers:LBN"
     ],
     [
      "life",
-     "world"
+     "peers:LBN"
+    ],
+    [
+     "exports",
+     "peers:LBN"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L129",
@@ -5838,21 +6018,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:SGP"
     ],
     [
      "gdppc",
-     "world"
+     "peers:SGP"
+    ],
+    [
+     "pop",
+     "peers:SGP"
     ],
     [
      "life",
-     "world"
+     "peers:SGP"
+    ],
+    [
+     "exports",
+     "peers:SGP"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L130",
@@ -5863,21 +6048,26 @@
    "chapters": [
     [
      "gdp",
-     "world"
-    ],
-    [
-     "pop",
-     "world"
+     "peers:HKG"
     ],
     [
      "gdppc",
-     "world"
+     "peers:HKG"
+    ],
+    [
+     "pop",
+     "peers:HKG"
     ],
     [
      "life",
-     "world"
+     "peers:HKG"
+    ],
+    [
+     "exports",
+     "peers:HKG"
     ]
-   ]
+   ],
+   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
   },
   {
    "slug": "L131",
@@ -5887,21 +6077,14 @@
    "chapters": [
     [
      "gdp",
-     "asia"
-    ],
-    [
-     "gdp",
-     "africa"
+     "union:asia+africa"
     ],
     [
      "pop",
-     "asia"
-    ],
-    [
-     "pop",
-     "africa"
+     "union:asia+africa"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare asia and africa countries directly."
   },
   {
    "slug": "L132",
@@ -5910,22 +6093,15 @@
    "theme": "versus:asia:africa",
    "chapters": [
     [
-     "exports",
-     "asia"
-    ],
-    [
-     "exports",
-     "africa"
-    ],
-    [
      "co2",
-     "asia"
+     "union:asia+africa"
     ],
     [
-     "co2",
-     "africa"
+     "exports",
+     "union:asia+africa"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare asia and africa countries directly."
   },
   {
    "slug": "L133",
@@ -5935,21 +6111,14 @@
    "chapters": [
     [
      "gdp",
-     "europe"
-    ],
-    [
-     "gdp",
-     "asia"
+     "union:europe+asia"
     ],
     [
      "pop",
-     "europe"
-    ],
-    [
-     "pop",
-     "asia"
+     "union:europe+asia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and asia countries directly."
   },
   {
    "slug": "L134",
@@ -5958,22 +6127,15 @@
    "theme": "versus:europe:asia",
    "chapters": [
     [
-     "exports",
-     "europe"
-    ],
-    [
-     "exports",
-     "asia"
-    ],
-    [
      "co2",
-     "europe"
+     "union:europe+asia"
     ],
     [
-     "co2",
-     "asia"
+     "exports",
+     "union:europe+asia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and asia countries directly."
   },
   {
    "slug": "L135",
@@ -5983,21 +6145,14 @@
    "chapters": [
     [
      "gdp",
-     "latam"
-    ],
-    [
-     "gdp",
-     "africa"
+     "union:latam+africa"
     ],
     [
      "pop",
-     "latam"
-    ],
-    [
-     "pop",
-     "africa"
+     "union:latam+africa"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare latam and africa countries directly."
   },
   {
    "slug": "L136",
@@ -6006,22 +6161,15 @@
    "theme": "versus:latam:africa",
    "chapters": [
     [
-     "exports",
-     "latam"
-    ],
-    [
-     "exports",
-     "africa"
-    ],
-    [
      "co2",
-     "latam"
+     "union:latam+africa"
     ],
     [
-     "co2",
-     "africa"
+     "exports",
+     "union:latam+africa"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare latam and africa countries directly."
   },
   {
    "slug": "L137",
@@ -6031,21 +6179,14 @@
    "chapters": [
     [
      "gdp",
-     "mideast"
-    ],
-    [
-     "gdp",
-     "asia"
+     "union:mideast+asia"
     ],
     [
      "pop",
-     "mideast"
-    ],
-    [
-     "pop",
-     "asia"
+     "union:mideast+asia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare mideast and asia countries directly."
   },
   {
    "slug": "L138",
@@ -6054,22 +6195,15 @@
    "theme": "versus:mideast:asia",
    "chapters": [
     [
-     "exports",
-     "mideast"
-    ],
-    [
-     "exports",
-     "asia"
-    ],
-    [
      "co2",
-     "mideast"
+     "union:mideast+asia"
     ],
     [
-     "co2",
-     "asia"
+     "exports",
+     "union:mideast+asia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare mideast and asia countries directly."
   },
   {
    "slug": "L139",
@@ -6079,21 +6213,14 @@
    "chapters": [
     [
      "gdp",
-     "europe"
-    ],
-    [
-     "gdp",
-     "latam"
+     "union:europe+latam"
     ],
     [
      "pop",
-     "europe"
-    ],
-    [
-     "pop",
-     "latam"
+     "union:europe+latam"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and latam countries directly."
   },
   {
    "slug": "L140",
@@ -6102,22 +6229,15 @@
    "theme": "versus:europe:latam",
    "chapters": [
     [
-     "exports",
-     "europe"
-    ],
-    [
-     "exports",
-     "latam"
-    ],
-    [
      "co2",
-     "europe"
+     "union:europe+latam"
     ],
     [
-     "co2",
-     "latam"
+     "exports",
+     "union:europe+latam"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and latam countries directly."
   },
   {
    "slug": "L141",
@@ -6127,21 +6247,14 @@
    "chapters": [
     [
      "gdp",
-     "gulf"
-    ],
-    [
-     "gdp",
-     "seasia"
+     "union:gulf+seasia"
     ],
     [
      "pop",
-     "gulf"
-    ],
-    [
-     "pop",
-     "seasia"
+     "union:gulf+seasia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and seasia countries directly."
   },
   {
    "slug": "L142",
@@ -6150,22 +6263,15 @@
    "theme": "versus:gulf:seasia",
    "chapters": [
     [
-     "exports",
-     "gulf"
-    ],
-    [
-     "exports",
-     "seasia"
-    ],
-    [
      "co2",
-     "gulf"
+     "union:gulf+seasia"
     ],
     [
-     "co2",
-     "seasia"
+     "exports",
+     "union:gulf+seasia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare gulf and seasia countries directly."
   },
   {
    "slug": "L143",
@@ -6175,21 +6281,14 @@
    "chapters": [
     [
      "gdp",
-     "southasia"
-    ],
-    [
-     "gdp",
-     "seasia"
+     "union:southasia+seasia"
     ],
     [
      "pop",
-     "southasia"
-    ],
-    [
-     "pop",
-     "seasia"
+     "union:southasia+seasia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare southasia and seasia countries directly."
   },
   {
    "slug": "L144",
@@ -6198,22 +6297,15 @@
    "theme": "versus:southasia:seasia",
    "chapters": [
     [
-     "exports",
-     "southasia"
-    ],
-    [
-     "exports",
-     "seasia"
-    ],
-    [
      "co2",
-     "southasia"
+     "union:southasia+seasia"
     ],
     [
-     "co2",
-     "seasia"
+     "exports",
+     "union:southasia+seasia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare southasia and seasia countries directly."
   },
   {
    "slug": "L145",
@@ -6223,21 +6315,14 @@
    "chapters": [
     [
      "gdp",
-     "africa"
-    ],
-    [
-     "gdp",
-     "mideast"
+     "union:africa+mideast"
     ],
     [
      "pop",
-     "africa"
-    ],
-    [
-     "pop",
-     "mideast"
+     "union:africa+mideast"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare africa and mideast countries directly."
   },
   {
    "slug": "L146",
@@ -6246,22 +6331,15 @@
    "theme": "versus:africa:mideast",
    "chapters": [
     [
-     "exports",
-     "africa"
-    ],
-    [
-     "exports",
-     "mideast"
-    ],
-    [
      "co2",
-     "africa"
+     "union:africa+mideast"
     ],
     [
-     "co2",
-     "mideast"
+     "exports",
+     "union:africa+mideast"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare africa and mideast countries directly."
   },
   {
    "slug": "L147",
@@ -6271,21 +6349,14 @@
    "chapters": [
     [
      "gdp",
-     "europe"
-    ],
-    [
-     "gdp",
-     "mideast"
+     "union:europe+mideast"
     ],
     [
      "pop",
-     "europe"
-    ],
-    [
-     "pop",
-     "mideast"
+     "union:europe+mideast"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and mideast countries directly."
   },
   {
    "slug": "L148",
@@ -6294,22 +6365,15 @@
    "theme": "versus:europe:mideast",
    "chapters": [
     [
-     "exports",
-     "europe"
-    ],
-    [
-     "exports",
-     "mideast"
-    ],
-    [
      "co2",
-     "europe"
+     "union:europe+mideast"
     ],
     [
-     "co2",
-     "mideast"
+     "exports",
+     "union:europe+mideast"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare europe and mideast countries directly."
   },
   {
    "slug": "L149",
@@ -6319,21 +6383,14 @@
    "chapters": [
     [
      "gdp",
-     "latam"
-    ],
-    [
-     "gdp",
-     "asia"
+     "union:latam+asia"
     ],
     [
      "pop",
-     "latam"
-    ],
-    [
-     "pop",
-     "asia"
+     "union:latam+asia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare latam and asia countries directly."
   },
   {
    "slug": "L150",
@@ -6342,22 +6399,15 @@
    "theme": "versus:latam:asia",
    "chapters": [
     [
-     "exports",
-     "latam"
-    ],
-    [
-     "exports",
-     "asia"
-    ],
-    [
      "co2",
-     "latam"
+     "union:latam+asia"
     ],
     [
-     "co2",
-     "asia"
+     "exports",
+     "union:latam+asia"
     ]
-   ]
+   ],
+   "note": "One race per chapter with both regions together; compare latam and asia countries directly."
   }
  ]
 }

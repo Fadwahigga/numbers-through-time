@@ -1,0 +1,556 @@
+{
+  "slug": "L020-south-asia",
+  "format": "long",
+  "top_n": 8,
+  "voice": "af_heart",
+  "publish_at": "2027-05-08T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Longest Lives in South Asia, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is South Asia in four races: how long people live, who got online, carbon dioxide emissions, and mobile phones."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Sri Lanka had the longest lives, at about sixty one years, and Afghanistan the shortest, at about thirty three."
+        },
+        {
+          "year": 1961,
+          "text": "Pakistan passed India in 1963 for second place, and held it until 1985."
+        },
+        {
+          "year": 1970,
+          "text": "In 1970, the year of the Bhola cyclone, Bangladesh's figure fell by six years."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, during its war of independence, it fell to about twenty six and a half years, the lowest in this race. It recovered the next year."
+        },
+        {
+          "year": 1979,
+          "text": "The Maldives, sixth in 1960, passed India and Bangladesh in 1979, and Pakistan in 1985."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, during the war in Afghanistan, its figure fell to about thirty one and a half years, below its 1960 level."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, another cyclone cut Bangladesh's figure by two years, and it fell from fifth to seventh."
+        },
+        {
+          "year": 1994,
+          "text": "India passed Pakistan in 1994. By 2000, Pakistan, second for more than twenty years, had fallen to sixth."
+        },
+        {
+          "year": 2001,
+          "text": "Bhutan, seventh in 2000, jumped to third in 2001, passing four countries."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, the Maldives passed Sri Lanka for first place, ending forty two years of Sri Lankan lead."
+        },
+        {
+          "year": 2004,
+          "text": "Sri Lanka's figure dropped by more than four years in 2004, the year of the tsunami, and dipped again in 2009."
+        },
+        {
+          "year": 2017,
+          "text": "Bangladesh passed Bhutan for third in 2017."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, during the pandemic, every country here except Bhutan was below its 2019 level, and Nepal passed India."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, all eight rose again, and Bangladesh took third place back."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in the Maldives can expect about eighty one years, forty three more than in 1960. Sri Lanka, which started far ahead, gained the least, about seventeen years."
+        },
+        {
+          "year": null,
+          "text": "The gap between first and last has narrowed, from about twenty eight years in 1960 to about fifteen today. Next, the internet."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in South Asia, 2006 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 2006,
+      "last_year": 2024,
+      "top_n": 7,
+      "exclude": [
+        "PAK"
+      ],
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Pakistan left out (no data for 2021 to 2023)",
+      "lines": [
+        {
+          "year": 2006,
+          "text": "In 2006, about one in nine people in the Maldives used the internet, the most in South Asia. In India, it was about three in a hundred."
+        },
+        {
+          "year": null,
+          "text": "Pakistan is left out of this race, because its data has a gap from 2021 to 2023."
+        },
+        {
+          "year": 2007,
+          "text": "The Maldives doubled its share from 2006 to 2008, to about twenty three percent."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Bhutan's share almost doubled in one year, to about fourteen percent."
+        },
+        {
+          "year": 2013,
+          "text": "Then Bhutan almost tripled its share in four years, to almost half in 2016."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, more than half of the Maldives was online, the first country here past that mark."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Sri Lanka passed Nepal for third, and Bangladesh passed India."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, India was sixth of seven, at about one in five."
+        },
+        {
+          "year": 2019,
+          "text": "Then India's share rose by more than twenty points in two years, to about forty three percent in 2020, and it jumped to third."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Bhutan passed the Maldives for first place, at about eighty six percent."
+        },
+        {
+          "year": 2022,
+          "text": "Afghanistan has stayed between about sixteen and eighteen percent since 2018."
+        },
+        {
+          "year": 2023,
+          "text": "Bangladesh climbed fast at the end, passing Sri Lanka and Nepal in 2024 for fourth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Bhutan leads at about ninety one percent, ahead of the Maldives at eighty five."
+        },
+        {
+          "year": null,
+          "text": "India is third at about sixty five percent, which is about nine hundred and forty million people, more than the rest of South Asia combined."
+        },
+        {
+          "year": null,
+          "text": "Next, carbon dioxide, where one country is far ahead of all the others."
+        }
+      ]
+    },
+    {
+      "title": "South Asia's Biggest CO2 Emitters, 1980 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1980,
+      "last_year": 2024,
+      "top_n": 6,
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Top 6 of 8 shown; Bhutan and Maldives under 2 million tonnes",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "In 1980, South Asia's biggest emitter of carbon dioxide was India, at about three hundred million tonnes a year, more than ten times Pakistan."
+        },
+        {
+          "year": 1981,
+          "text": "All the other countries here together emitted less than a sixth of India's total."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Afghanistan briefly passed Sri Lanka for fourth."
+        },
+        {
+          "year": 1990,
+          "text": "Then Afghanistan's emissions fell for years, from about four million tonnes in 1985 to under one million in 2001."
+        },
+        {
+          "year": 1994,
+          "text": "Nepal passed Afghanistan in 1994, for fifth."
+        },
+        {
+          "year": 2001,
+          "text": "India passed one billion tonnes in 2001."
+        },
+        {
+          "year": 2005,
+          "text": "Bangladesh's emissions doubled from 2000 to 2009."
+        },
+        {
+          "year": 2008,
+          "text": "Afghanistan's grew more than ten times from 2004 to 2011, and it passed Nepal again in 2008."
+        },
+        {
+          "year": 2012,
+          "text": "India passed two billion tonnes in 2012, eleven years after its first billion."
+        },
+        {
+          "year": 2016,
+          "text": "Nepal passed Afghanistan once more in 2016."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, India's emissions fell by almost eight percent, while Pakistan's rose by about twelve percent."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, during its economic crisis, Sri Lanka's emissions fell by almost a tenth. Pakistan's peaked that year, at about two hundred and thirty five million tonnes, and fell by more than an eighth by 2024."
+        },
+        {
+          "year": 2023,
+          "text": "India passed three billion tonnes in 2023, again eleven years after the last billion."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India emitted almost three point two billion tonnes, more than ten times its 1980 level, and about eight times all the other countries here combined."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh, third in every year, now emits about sixteen times as much as in 1980. Last, mobile phones."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in South Asia, 1990 to 2024",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2024,
+      "drop": [
+        [
+          "IND",
+          1990
+        ],
+        [
+          "IND",
+          1991
+        ],
+        [
+          "IND",
+          1992
+        ],
+        [
+          "IND",
+          1993
+        ],
+        [
+          "IND",
+          1994
+        ],
+        [
+          "BGD",
+          1990
+        ],
+        [
+          "BGD",
+          1991
+        ],
+        [
+          "NPL",
+          1990
+        ],
+        [
+          "NPL",
+          1991
+        ],
+        [
+          "NPL",
+          1992
+        ],
+        [
+          "NPL",
+          1993
+        ],
+        [
+          "NPL",
+          1994
+        ],
+        [
+          "NPL",
+          1995
+        ],
+        [
+          "NPL",
+          1996
+        ],
+        [
+          "NPL",
+          1997
+        ],
+        [
+          "NPL",
+          1998
+        ],
+        [
+          "AFG",
+          1990
+        ],
+        [
+          "AFG",
+          1991
+        ],
+        [
+          "AFG",
+          1992
+        ],
+        [
+          "AFG",
+          1993
+        ],
+        [
+          "AFG",
+          1994
+        ],
+        [
+          "AFG",
+          1995
+        ],
+        [
+          "AFG",
+          1996
+        ],
+        [
+          "AFG",
+          1997
+        ],
+        [
+          "AFG",
+          1998
+        ],
+        [
+          "AFG",
+          1999
+        ],
+        [
+          "AFG",
+          2000
+        ],
+        [
+          "AFG",
+          2001
+        ],
+        [
+          "BTN",
+          1990
+        ],
+        [
+          "BTN",
+          1991
+        ],
+        [
+          "BTN",
+          1992
+        ],
+        [
+          "BTN",
+          1993
+        ],
+        [
+          "BTN",
+          1994
+        ],
+        [
+          "BTN",
+          1995
+        ],
+        [
+          "BTN",
+          1996
+        ],
+        [
+          "BTN",
+          1997
+        ],
+        [
+          "BTN",
+          1998
+        ],
+        [
+          "BTN",
+          1999
+        ],
+        [
+          "BTN",
+          2000
+        ],
+        [
+          "BTN",
+          2001
+        ],
+        [
+          "BTN",
+          2002
+        ],
+        [
+          "MDV",
+          1990
+        ],
+        [
+          "MDV",
+          1991
+        ],
+        [
+          "MDV",
+          1992
+        ],
+        [
+          "MDV",
+          1993
+        ],
+        [
+          "MDV",
+          1994
+        ],
+        [
+          "MDV",
+          1995
+        ]
+      ],
+      "countries": [
+        "IND",
+        "PAK",
+        "BGD",
+        "LKA",
+        "NPL",
+        "AFG",
+        "BTN",
+        "MDV"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Mobile subscriptions. Each bar starts with the first subscriptions",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, only two countries in South Asia had any mobile phone subscriptions: Pakistan, with about two thousand, and Sri Lanka, with about one thousand."
+        },
+        {
+          "year": 1991,
+          "text": "Bangladesh joined in 1992, with about two hundred and fifty."
+        },
+        {
+          "year": 1994,
+          "text": "Sri Lanka passed Pakistan in 1994."
+        },
+        {
+          "year": 1995,
+          "text": "India's first subscriptions appear in 1995, and it took first place that year, with about seventy seven thousand."
+        },
+        {
+          "year": 1997,
+          "text": "Pakistan and Sri Lanka traded second place until 2001."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002 to 2003, India's count more than doubled, to about thirty four million."
+        },
+        {
+          "year": 2005,
+          "text": "Pakistan's count grew about twelve times from 2004 to 2007, to about sixty three million."
+        },
+        {
+          "year": 2009,
+          "text": "India added about one hundred and eighty million subscriptions in 2009 alone, and more than two hundred and twenty million in 2010."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, India's count fell by about thirty million. Nepal passed Afghanistan that year, and Sri Lanka in 2013, for fourth."
+        },
+        {
+          "year": 2015,
+          "text": "India passed one billion in 2015. That year, Pakistan's count fell by about ten million, when SIM cards had to be verified with fingerprints, and Bangladesh passed it for second."
+        },
+        {
+          "year": 2016,
+          "text": "Since then, Pakistan and Bangladesh have swapped second place five times."
+        },
+        {
+          "year": 2018,
+          "text": "India's count has barely changed since 2017, at about one point one five billion."
+        },
+        {
+          "year": 2019,
+          "text": "Nepal's count peaked at about thirty nine million in 2018, and has not risen since."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Sri Lanka passed Nepal for fourth. India has about one point one five billion subscriptions, Pakistan about one hundred and ninety three million, and Bangladesh about one hundred and eighty eight million."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, India leads on the totals, emissions and phones, while the two smallest countries lead on the per person measures: the Maldives on life expectancy, and Bhutan online."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "South Asia in Numbers: Life Expectancy, Internet, CO2 and Mobile Phones, 1960 to 2024",
+    "description": "Four bar chart races across South Asia: how long people live, who got online first, carbon dioxide emissions and mobile phone subscriptions in India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives.\n\nChapters:\n{chapters}\n\nData: World Bank. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Individuals using the internet, percent of population (IT.NET.USER.ZS), 2006 to 2024; Pakistan left out because its series has no data for 2021 to 2023. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), 1980 to 2024; the top six of eight are shown, as Bhutan and the Maldives emit under two million tonnes a year. Mobile cellular subscriptions (IT.CEL.SETS), 1990 to 2024; each country's bar starts with its first subscriptions, and subscriptions are not the same as people, as one person can have several. Internet users online in India estimated from the World Bank population series (SP.POP.TOTL).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "South Asia",
+      "South Asia in numbers",
+      "India Pakistan Bangladesh",
+      "life expectancy South Asia",
+      "internet users South Asia",
+      "CO2 emissions India",
+      "mobile phones India",
+      "Maldives",
+      "Bhutan",
+      "bar chart race"
+    ]
+  }
+}

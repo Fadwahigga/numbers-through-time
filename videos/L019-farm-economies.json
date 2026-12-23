@@ -1,0 +1,519 @@
+{
+  "slug": "L019-farm-economies",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-05-01T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Biggest Farm Economies, 1997 to 2024",
+      "first_year": 1997,
+      "last_year": 2024,
+      "exclude": [
+        "NGA"
+      ],
+      "drop": [
+        [
+          "PAK",
+          1997
+        ],
+        [
+          "PAK",
+          1998
+        ],
+        [
+          "PAK",
+          1999
+        ]
+      ],
+      "indicator": "NV.AGR.TOTL.CD",
+      "unit": "usd",
+      "subtitle": "Farming, forestry and fishing, in US dollars",
+      "source": "Source: World Bank (NV.AGR.TOTL.CD). Value added. Not adjusted for inflation. Nigeria left out (2019 revision). Pakistan from 2000 (series break)",
+      "lines": [
+        {
+          "year": 1997,
+          "text": "This is the story of the biggest farm economies, measured by what farming, forestry and fishing add each year, told in five races: the world, Asia, Africa, Europe and Latin America."
+        },
+        {
+          "year": null,
+          "text": "In 1997, China led, at about one hundred and seventy billion dollars, ahead of the United States and India."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis of 1998, Indonesia's figure in dollars halved, and it fell from seventh to twelfth."
+        },
+        {
+          "year": 2001,
+          "text": "Japan was fourth every year until 2005, even as its figure in dollars slipped."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003, China pulled away. Its figure more than doubled in five years, to about four hundred and seventy billion dollars in 2008."
+        },
+        {
+          "year": 2005,
+          "text": "In 2006, India passed the United States for second place, and it has stayed ahead every year since."
+        },
+        {
+          "year": 2007,
+          "text": "Brazil, Indonesia, Turkey and Russia all passed Japan by 2007, and Japan fell to eighth."
+        },
+        {
+          "year": 2008,
+          "text": "Russia's figure in dollars grew almost five times from 1999 to 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Indonesia passed Brazil in 2009, for fourth place, and it has held fourth ever since."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, China's farm economy reached about seven hundred billion dollars, more than India, the United States and Indonesia combined."
+        },
+        {
+          "year": 2013,
+          "text": "Pakistan passed Japan in 2013, and by 2015 it was sixth, where it has stayed."
+        },
+        {
+          "year": 2015,
+          "text": "Egypt joined the top twelve in 2015."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, China passed one trillion dollars, the only country in this race to do so."
+        },
+        {
+          "year": 2021,
+          "text": "Mexico climbed to eighth in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the United States reached about three hundred billion dollars, its highest. The same year, Japan's figure in dollars fell by almost a quarter, and Japan dropped out of the top twelve."
+        },
+        {
+          "year": 2023,
+          "text": "Ethiopia joined in 2023, and Vietnam is now tenth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China is at about one point three trillion dollars, almost twice India and more than four and a half times the United States."
+        },
+        {
+          "year": null,
+          "text": "Five of today's top twelve are in the next race: Asia, not counting the Middle East."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Farm Economies, 2000 to 2024",
+      "first_year": 2000,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "indicator": "NV.AGR.TOTL.CD",
+      "unit": "usd",
+      "subtitle": "Farming, forestry and fishing, in US dollars",
+      "source": "Source: World Bank (NV.AGR.TOTL.CD). Value added. Not adjusted for inflation. Middle East not included. From 2000 (Pakistan series break)",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In Asia, China led in 2000, at about one hundred and eighty billion dollars. India was second, and Japan third at about seventy billion."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001 alone, Japan's figure in dollars fell by about a fifth."
+        },
+        {
+          "year": 2003,
+          "text": "Vietnam was eleventh in 2000. By 2024, its farm economy in dollars had grown more than seven times."
+        },
+        {
+          "year": 2007,
+          "text": "Indonesia passed Japan in 2007, for third place. In 2010, it passed one hundred billion dollars."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, South Korea fell from sixth to ninth, passed by Thailand, the Philippines and Malaysia."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, China's figure was about twice India's."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Pakistan passed Japan for fourth. The same year, China's farm economy became bigger than the other twenty countries in this race combined."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Bangladesh jumped from tenth to sixth, passing four countries in one year."
+        },
+        {
+          "year": 2017,
+          "text": "China stayed bigger than the rest of this race combined in every year but 2017, until 2023."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Bangladesh and Vietnam both passed Thailand."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Japan's figure in dollars fell by almost a quarter, and it dropped from fifth to ninth."
+        },
+        {
+          "year": 2023,
+          "text": "Vietnam passed Bangladesh in 2023, for fifth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China leads at about one point three trillion dollars, but the other countries here, together, are slightly ahead of it again. India is second, at about six hundred and sixty billion."
+        },
+        {
+          "year": null,
+          "text": "Japan, third in 2000, is now ninth, with a figure in dollars about two fifths smaller. Next, Africa."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Farm Economies, 2004 to 2025",
+      "first_year": 2004,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "NGA",
+        "UGA",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "COD",
+          2010
+        ]
+      ],
+      "indicator": "NV.AGR.TOTL.CD",
+      "unit": "usd",
+      "subtitle": "Farming, forestry and fishing, in US dollars",
+      "source": "Source: World Bank (NV.AGR.TOTL.CD). Value added. Not adjusted for inflation. Nigeria, Uganda, Zimbabwe left out (series breaks)",
+      "lines": [
+        {
+          "year": 2004,
+          "text": "In Africa, Egypt led in 2004, at about eleven billion dollars, ahead of Sudan and Morocco. Nigeria, far bigger than both, is left out of this race, because a revision in 2019 breaks its series."
+        },
+        {
+          "year": 2005,
+          "text": "Sudan's figure in dollars more than doubled from 2004 to 2007, and in 2006 it took first place."
+        },
+        {
+          "year": 2008,
+          "text": "Ethiopia, eighth in 2004, climbed to third in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Egypt took first place back in 2009."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the first full year after South Sudan's independence, Sudan's figure fell by about a third, and Ethiopia rose to second."
+        },
+        {
+          "year": 2014,
+          "text": "Angola was fourth from 2012 to 2014."
+        },
+        {
+          "year": 2016,
+          "text": "Kenya, tenth as late as 2011, reached fourth in 2016."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, after Egypt floated its pound, its figure in dollars fell by about thirty percent. It still kept first place."
+        },
+        {
+          "year": 2019,
+          "text": "Sudan, first from 2006 to 2008, fell out of the top twelve in 2019, as its currency lost value."
+        },
+        {
+          "year": 2020,
+          "text": "Kenya rose to third in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Angola jumped to third, its highest place here."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Ethiopia took first place, for a single year. Egypt took it back in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, after its currency was floated, Ethiopia's figure in dollars fell by about a fifth, and Algeria passed it for second. Egypt leads at about sixty billion dollars, more than five times its 2004 figure."
+        },
+        {
+          "year": null,
+          "text": "Africa's leader is at less than a twentieth of China. Next, Europe, without Turkey."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Farm Economies, 1995 to 2025",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "indicator": "NV.AGR.TOTL.CD",
+      "unit": "usd",
+      "subtitle": "Farming, forestry and fishing, in US dollars",
+      "source": "Source: World Bank (NV.AGR.TOTL.CD). Value added. Not adjusted for inflation. Turkey not included",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In Europe, France led in 1995, at about thirty seven billion dollars, just ahead of Italy."
+        },
+        {
+          "year": 1996,
+          "text": "Italy took first place in 1996, and Spain passed Germany and Russia for third."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, as the ruble collapsed, Russia's figure in dollars fell by more than forty percent, from fourth to sixth."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, as the new euro weakened, Italy, France and Spain all fell in dollars."
+        },
+        {
+          "year": 2002,
+          "text": "Then Russia climbed. Its figure almost tripled from 1999 to 2006, and in 2006 it took first place. It has led every year since."
+        },
+        {
+          "year": 2008,
+          "text": "By 2008, Russia was at about sixty two billion dollars, almost forty percent ahead of Italy."
+        },
+        {
+          "year": 2010,
+          "text": "Behind it, France, Italy, Spain and Germany kept trading places. France passed Italy in 2010."
+        },
+        {
+          "year": 2011,
+          "text": "Poland, ninth in 1995, rose to seventh in 2011."
+        },
+        {
+          "year": 2015,
+          "text": "When the ruble fell again in 2015, Russia's figure dropped by almost a quarter, but it stayed first."
+        },
+        {
+          "year": 2021,
+          "text": "Ukraine reached about twenty two billion dollars in 2021, seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, after Russia's invasion, Ukraine's figure fell by more than a third. Germany rose to third, its highest place since 1995."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, France fell from second to fifth, passed by Italy, Spain and Germany."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Poland passed Britain for sixth. Russia leads at about seventy eight billion dollars, about one and a half times Italy."
+        },
+        {
+          "year": null,
+          "text": "Last, Latin America, where one country led every year."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Farm Economies, 2001 to 2024",
+      "first_year": 2001,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "indicator": "NV.AGR.TOTL.CD",
+      "unit": "usd",
+      "subtitle": "Farming, forestry and fishing, in US dollars",
+      "source": "Source: World Bank (NV.AGR.TOTL.CD). Value added. Not adjusted for inflation. Venezuela, Cuba left out. From 2001 (Guatemala series break)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In Latin America, Brazil and Mexico were almost level in 2001, at about twenty seven and twenty six billion dollars."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, after Argentina's peso collapsed, its figure in dollars fell by almost a fifth."
+        },
+        {
+          "year": 2004,
+          "text": "Then Brazil pulled away. Its figure more than quadrupled from 2001 to 2011."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, in a severe drought, Argentina's figure fell by about a third."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Argentina passed Mexico for second place, for one year. Brazil was about three times Mexico."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as Brazil's currency weakened, its figure in dollars fell by more than a quarter."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, in another drought and a currency crisis, Argentina's figure fell by more than a quarter."
+        },
+        {
+          "year": 2021,
+          "text": "From 2020 to 2024, Mexico's figure in dollars rose by about seventy percent."
+        },
+        {
+          "year": 2023,
+          "text": "Brazil reached about one hundred and thirty two billion dollars in 2023, its highest."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Colombia passed Argentina for third. Brazil leads at about one hundred and twenty six billion dollars, ahead of Mexico at about seventy one billion."
+        },
+        {
+          "year": null,
+          "text": "Peru's figure has grown more than five times since 2001, and it is fifth."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, no leader is as far ahead as China. In 2024, China's farm economy was more than five times the leaders of Africa, Europe and Latin America combined."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Biggest Farm Economies, 1995 to 2025: World, Asia, Africa, Europe, Latin America",
+    "description": "Which countries have the biggest farm economies? Five bar chart races of the value added by farming, forestry and fishing, in US dollars: the world, Asia, Africa, Europe and Latin America, with China's climb past one trillion dollars, Japan's slide, Ethiopia's rise, Russia's lead in Europe and Brazil's lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, agriculture, forestry and fishing, value added in current US dollars (NV.AGR.TOTL.CD), used in all five chapters. Not adjusted for inflation, so currency swings show up as rises and falls. World chapter: 1997 to 2024, starting when United States data begins; Nigeria left out (a 2019 revision breaks its series); Pakistan shown from 2000 (series break). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included); from 2000 because of a break in Pakistan's series. Africa chapter: from 2004, when Tanzania's data begins; Nigeria, Uganda and Zimbabwe left out (series breaks), DR Congo 2010 left out (outlier). Europe chapter: Turkey not included. Latin America chapter: from 2001 (Guatemala series break), to 2024 (Bolivia has no 2025 data); Venezuela and Cuba left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest farm economies",
+      "agriculture by country",
+      "agriculture GDP",
+      "farming economy",
+      "China agriculture",
+      "India agriculture",
+      "Africa agriculture",
+      "Europe agriculture",
+      "Brazil agriculture",
+      "bar chart race"
+    ]
+  }
+}
