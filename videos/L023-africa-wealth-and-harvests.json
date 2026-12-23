@@ -1,0 +1,681 @@
+{
+  "slug": "L023-africa-wealth-and-harvests",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Africa's Richest Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "GIN",
+        "SDN",
+        "NGA"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "min_population": 500000,
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries over 500,000 people. Not adjusted for inflation. Guinea, Sudan, Nigeria left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Africa in data, in five races: income, age, air travel, grain and reserves."
+        },
+        {
+          "year": 1961,
+          "text": "First, income per person, in countries with more than half a million people. In 1960, South Africa led, at about five hundred and thirty dollars. Senegal was second, at about three hundred."
+        },
+        {
+          "year": 1963,
+          "text": "Libya took first place in 1964. By 1969, its figure was more than twice South Africa's."
+        },
+        {
+          "year": 1968,
+          "text": "Zambia reached fourth place in 1969."
+        },
+        {
+          "year": 1976,
+          "text": "In 1977, Ivory Coast was sixth, ahead of Tunisia and Morocco."
+        },
+        {
+          "year": 1983,
+          "text": "In 1984, Algeria passed South Africa for third place."
+        },
+        {
+          "year": 1988,
+          "text": "Botswana reached fourth place in 1989."
+        },
+        {
+          "year": 1995,
+          "text": "Mauritius passed South Africa in 1996, and Botswana did the same in 1999."
+        },
+        {
+          "year": 2006,
+          "text": "Angola climbed to eighth place by 2008, and its figure peaked in 2012, at about five thousand seven hundred dollars."
+        },
+        {
+          "year": 2010,
+          "text": "South Africa's figure peaked in 2011, at about eight thousand six hundred dollars a person."
+        },
+        {
+          "year": 2013,
+          "text": "Libya's figure fell from about fifteen thousand dollars in 2012 to about nine thousand in 2014."
+        },
+        {
+          "year": 2019,
+          "text": "Cabo Verde, an island country of about half a million people, entered the top twelve in 2008. It is eighth in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mauritius leads at about fourteen thousand dollars a person, ahead of Gabon and Botswana."
+        },
+        {
+          "year": null,
+          "text": "In dollars, Botswana's figure is about one hundred and thirty times its 1960 level, the biggest rise on this chart."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and older",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, age. In 1960, Gabon had Africa's oldest population. Almost eight in every hundred people were sixty five or older."
+        },
+        {
+          "year": 1961,
+          "text": "Seychelles, an island nation of about forty thousand people then, was second, at about six percent."
+        },
+        {
+          "year": 1968,
+          "text": "By 1970, Cabo Verde had risen to third place."
+        },
+        {
+          "year": 1975,
+          "text": "Mauritius entered the top twelve in 1976. About four in every hundred people there were sixty five or older."
+        },
+        {
+          "year": 1982,
+          "text": "In 1983, Seychelles took first place from Gabon, and kept it for twenty eight years."
+        },
+        {
+          "year": 1987,
+          "text": "North Africa started to climb. Tunisia joined the top twelve in 1988, Egypt in 1992, and Algeria and Morocco in 1997."
+        },
+        {
+          "year": 1991,
+          "text": "Mauritius moved up to second place in 1992."
+        },
+        {
+          "year": 1999,
+          "text": "Gabon's share kept falling. From almost eight percent in 1960, it was under five by 2000."
+        },
+        {
+          "year": 2006,
+          "text": "Libya rejoined the top twelve in 2007."
+        },
+        {
+          "year": 2010,
+          "text": "In 2011, Mauritius took first place."
+        },
+        {
+          "year": 2015,
+          "text": "Tunisia passed Seychelles for second place in 2016."
+        },
+        {
+          "year": 2017,
+          "text": "Mauritius passed ten percent in 2018, the first country on this chart to do so."
+        },
+        {
+          "year": 2023,
+          "text": "Libya's share fell from about four percent in 1960 to under two and a half in 1980, then climbed back to about five."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mauritius leads at about fourteen percent, and Tunisia is second, at about ten."
+        },
+        {
+          "year": null,
+          "text": "Morocco's share has more than tripled since 1983, to about eight and a half percent."
+        },
+        {
+          "year": null,
+          "text": "Mauritius, the oldest population here, is also the richest per person, from the first race."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Africa, 1970 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 1970,
+      "last_year": 2023,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "ZWE",
+        "LBY"
+      ],
+      "drop": [
+        [
+          "CMR",
+          2010
+        ],
+        [
+          "SEN",
+          2010
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010. Zimbabwe and Libya left out (gaps)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Third, air travel. In 1970, South Africa's airlines carried about one and a half million passengers, more than the next three countries combined."
+        },
+        {
+          "year": 1972,
+          "text": "In 1973, Kenya, Nigeria and Ethiopia were close together, at about three hundred thousand passengers each."
+        },
+        {
+          "year": 1976,
+          "text": "Nigeria then pulled away, and in 1978 it passed Egypt for third place."
+        },
+        {
+          "year": 1984,
+          "text": "Algeria was second every year from 1970 to 1991, with about four million passengers by 1985."
+        },
+        {
+          "year": 1998,
+          "text": "Morocco passed Algeria in 1999, and Kenya passed Tunisia in 2004."
+        },
+        {
+          "year": 2009,
+          "text": "Several counts jump in 2010. Nigeria's almost tripled in a single year, to about four million."
+        },
+        {
+          "year": 2011,
+          "text": "Ethiopia's count grew every year from 2010 to 2019, from about three point three million to about twelve and a half million."
+        },
+        {
+          "year": 2014,
+          "text": "In 2015, Ethiopia passed Morocco for third place."
+        },
+        {
+          "year": 2017,
+          "text": "Nigeria jumped to fifth in 2018, at almost eight million passengers."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the pandemic cut the total for these countries from about one hundred million passengers to about thirty five million."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Egypt took first place, the first change at the top in fifty two years."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Egypt's airlines carry about seventeen million passengers. South Africa and Ethiopia carry about fifteen million each."
+        },
+        {
+          "year": null,
+          "text": "Togo, with about eight million people, is ninth, ahead of Tanzania."
+        },
+        {
+          "year": null,
+          "text": "And Ethiopia's count is about sixty six times what it was in 1970."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Grain Producers, 1961 to 2024",
+      "subtitle": "Cereal production, in tons",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Fourth, grain. In 1961, Nigeria harvested the most grain in Africa, about eight million tons, just ahead of South Africa."
+        },
+        {
+          "year": 1962,
+          "text": "By 1974, the lead had changed hands seven times, between Nigeria, Egypt and South Africa."
+        },
+        {
+          "year": 1966,
+          "text": "In 1967, South Africa's harvest almost doubled, to about twelve million tons."
+        },
+        {
+          "year": 1980,
+          "text": "Its harvests swing hard: about eighteen million tons in 1981, under seven in 1983, and about five in 1992."
+        },
+        {
+          "year": 1982,
+          "text": "Nigeria took first place in 1983, and its harvest more than doubled by 1992, to about twenty million tons."
+        },
+        {
+          "year": 1988,
+          "text": "Egypt grew more steadily. Its harvest more than tripled between 1961 and 1997."
+        },
+        {
+          "year": 1993,
+          "text": "Morocco's harvest swings even more. It was almost ten million tons in 1994, and under two million in 1995."
+        },
+        {
+          "year": 2008,
+          "text": "Egypt took first place in 2009, and again from 2011 to 2013. Nigeria led again from 2014 to 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Then, in 2017, Ethiopia took first place. Its harvest grew about four times between 2000 and 2019."
+        },
+        {
+          "year": 2018,
+          "text": "Mali passed ten million tons in 2018, more than nine times its harvest in 1961."
+        },
+        {
+          "year": 2023,
+          "text": "Morocco was ninth in 2023. In 2024, with about three million tons, it fell out of the top twelve."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Ethiopia leads with about thirty two million tons, and Tanzania passes South Africa for fourth."
+        },
+        {
+          "year": null,
+          "text": "Across the countries with data, Africa now harvests almost five times as much grain as in 1961."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Reserves, 1970 to 2024",
+      "subtitle": "Foreign currency and gold reserves, US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "COD"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. Ends 2024 (2025 incomplete). DR Congo left out (no 2024 figure)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, reserves: the foreign currency and gold that central banks hold. In 1970, Libya led, with about one point six billion dollars."
+        },
+        {
+          "year": 1971,
+          "text": "Zambia was third in 1970, but by 1973 it had slipped to tenth."
+        },
+        {
+          "year": 1973,
+          "text": "In 1974, after oil prices jumped, Nigeria's reserves rose about nine times in a single year, and it took first place."
+        },
+        {
+          "year": 1979,
+          "text": "In 1980, Libya held about fifteen billion dollars and Nigeria about eleven. Two years later, Nigeria had less than two."
+        },
+        {
+          "year": 1987,
+          "text": "Botswana climbed fast. In 1989, it was third, ahead of Egypt, South Africa and Nigeria."
+        },
+        {
+          "year": 1990,
+          "text": "Egypt's reserves more than tripled between 1990 and 1992, to almost twelve billion dollars, and it took first place."
+        },
+        {
+          "year": 2000,
+          "text": "Algeria took the lead in 2001. By 2013, its reserves had grown more than ten times, to about two hundred billion dollars."
+        },
+        {
+          "year": 2002,
+          "text": "Morocco reached fourth place in 2002, and it has stayed in the top six every year since."
+        },
+        {
+          "year": 2005,
+          "text": "Angola's reserves rose from about one point four billion dollars in 2004 to about thirty one billion in 2013."
+        },
+        {
+          "year": 2010,
+          "text": "In 2011, Egypt's reserves fell by about half, from about thirty seven billion dollars to about nineteen."
+        },
+        {
+          "year": 2014,
+          "text": "Algeria's reserves then fell for eight years in a row, to about fifty six billion dollars in 2021."
+        },
+        {
+          "year": 2018,
+          "text": "Libya took first place again in 2019."
+        },
+        {
+          "year": 2023,
+          "text": "In 2024, Egypt's reserves grew by more than a third, to about forty five billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Libya holds about ninety three billion dollars, ahead of Algeria and South Africa."
+        },
+        {
+          "year": null,
+          "text": "That is about twelve and a half thousand dollars for every Libyan, almost twice Libya's income per person."
+        },
+        {
+          "year": null,
+          "text": "Five races, four leaders: Mauritius in income and age, Egypt in air travel, Ethiopia in grain, and Libya in reserves."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-05-29T14:00:00Z",
+  "youtube": {
+    "title": "Africa in Data: Income Per Person, Oldest Populations, Air Travel, Grain and Reserves",
+    "description": "Five bar chart races across Africa: income per person and the oldest populations since 1960, air passengers since 1970, grain harvests since 1961, and foreign reserves since 1970. Mauritius leads in income and age, Egypt in air travel, Ethiopia in grain, and Libya in reserves.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP per person in current US dollars (NY.GDP.PCAP.CD), countries with more than 500,000 people; Guinea, Sudan and Nigeria left out because of exchange rate jumps, and Zimbabwe's 2017 figure removed. Population aged 65 and older, share of total (SP.POP.65UP.TO.ZS), from UN estimates. Air passengers carried (IS.AIR.PSGR), counting airlines registered in each country; some counts jump in 2010; Zimbabwe and Libya left out because of gaps, and zero values for Cameroon and Senegal in 2010 removed. Cereal production (AG.PRD.CREL.MT), from FAO. Total reserves including gold at market prices (FI.RES.TOTL.CD), ending in 2024 because 2025 is missing most countries; DR Congo left out (no 2024 figure). Money is in US dollars of each year, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa in data",
+      "richest African countries",
+      "GDP per capita Africa",
+      "aging population Africa",
+      "Africa air travel",
+      "African airlines",
+      "Africa grain production",
+      "foreign reserves Africa",
+      "Mauritius",
+      "Ethiopia",
+      "bar chart race"
+    ]
+  }
+}

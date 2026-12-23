@@ -1,0 +1,670 @@
+{
+  "slug": "L022-africa-work-and-power",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Africa's Biggest Workforces, 1990 to 2025",
+      "subtitle": "People working or looking for work",
+      "indicator": "SL.TLF.TOTL.IN",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SL.TLF.TOTL.IN), from ILO estimates. People aged 15 and older",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is Africa in data, in five races: workers, factories, cities, mobile phones and military budgets."
+        },
+        {
+          "year": 1991,
+          "text": "First, the workforce. In 1990, Nigeria had the most people working or looking for work, about forty three million."
+        },
+        {
+          "year": 1992,
+          "text": "That was about twice as many as Ethiopia, in second place, and more than two and a half times Egypt, in third."
+        },
+        {
+          "year": 2001,
+          "text": "DR Congo passed Egypt for third place in 2002, fell back a year later, and passed it for good in 2018."
+        },
+        {
+          "year": 2002,
+          "text": "Uganda climbed steadily. It passed Algeria in 2003, and Morocco in 2008."
+        },
+        {
+          "year": 2005,
+          "text": "In 2006, Tanzania passed South Africa for fifth place."
+        },
+        {
+          "year": 2007,
+          "text": "Madagascar entered the top twelve in 2008."
+        },
+        {
+          "year": 2013,
+          "text": "Egypt's workforce hardly grew between 2014 and 2020. It stayed at about thirty one million."
+        },
+        {
+          "year": 2015,
+          "text": "Angola entered the top twelve in 2016, and passed Ghana and Algeria a year later."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, the year of the pandemic, South Africa's workforce shrank by more than one and a half million people."
+        },
+        {
+          "year": 2020,
+          "text": "Nigeria's workforce passed one hundred million in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "Kenya was seventh in 1990, and it is still seventh, but its workforce has almost tripled."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria leads with about one hundred and seventeen million, more than Ethiopia and DR Congo combined."
+        },
+        {
+          "year": null,
+          "text": "Uganda's workforce is now about three and a half times its size in 1990, the fastest growth of any country that has been on this chart."
+        },
+        {
+          "year": null,
+          "text": "Across the fifty countries with data, the workforce grew from about two hundred and thirty million to about six hundred million."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Manufacturers, 2011 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2011,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "ZWE",
+        "UGA",
+        "GHA"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. From 2011 (series breaks before). Zimbabwe, Uganda, Ghana left out (series breaks)",
+      "lines": [
+        {
+          "year": 2011,
+          "text": "Next, factories. In 2011, South Africa had Africa's biggest manufacturing, worth about fifty nine billion dollars a year."
+        },
+        {
+          "year": 2012,
+          "text": "That is still its highest figure. Since then, in dollars, it has stayed between about thirty nine and fifty one billion."
+        },
+        {
+          "year": 2013,
+          "text": "Nigeria climbed fast, and in 2014 it took first place, at about fifty five billion dollars."
+        },
+        {
+          "year": 2014,
+          "text": "A year later, Egypt was first. And in 2015, Algeria's figure in dollars fell by more than forty percent, as Morocco passed it for fourth."
+        },
+        {
+          "year": 2016,
+          "text": "Ethiopia entered the top twelve in 2016. Between 2011 and 2024, its manufacturing grew more than five times in dollars."
+        },
+        {
+          "year": 2017,
+          "text": "South Africa led again in 2017 and 2018."
+        },
+        {
+          "year": 2018,
+          "text": "Then Nigeria took first place in 2019, at about sixty one billion dollars, its highest."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Egypt moved ahead again, and it has led every year since."
+        },
+        {
+          "year": 2020,
+          "text": "Ivory Coast kept climbing, from thirteenth in 2011 to sixth in 2021. By 2024, its figure had more than tripled."
+        },
+        {
+          "year": 2021,
+          "text": "Egypt's manufacturing peaked in 2022, at about seventy six billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "As the naira lost value, Nigeria's figure in dollars fell from about fifty nine billion in 2022 to about twenty two billion in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "Algeria climbed back to third place in 2024, at about twenty five billion dollars, just ahead of Morocco."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt leads at about fifty four billion dollars, ahead of South Africa, at about fifty."
+        },
+        {
+          "year": null,
+          "text": "Nigeria has about three times Egypt's workforce. But in dollars, Egypt's manufacturing is now almost two and a half times Nigeria's."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Urban Populations, 1960 to 2025",
+      "subtitle": "People living in cities and towns",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country uses its own definition of urban",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now cities. In 1960, Egypt had the most people living in cities and towns in Africa, about ten million, ahead of South Africa and Nigeria."
+        },
+        {
+          "year": 1961,
+          "text": "Back then, only about one Nigerian in seven lived in a city or town."
+        },
+        {
+          "year": 1967,
+          "text": "Nigeria passed South Africa in 1968."
+        },
+        {
+          "year": 1978,
+          "text": "In 1979, it passed Egypt too, and it has led every year since."
+        },
+        {
+          "year": 1984,
+          "text": "Sudan's cities grew fast in the 1980s. It passed Ghana in 1985 and Ethiopia in 1986."
+        },
+        {
+          "year": 1993,
+          "text": "DR Congo passed Morocco in 1994, and Algeria in 2003."
+        },
+        {
+          "year": 2003,
+          "text": "Angola, which entered the top twelve in 1994, passed Ghana and Sudan in 2004."
+        },
+        {
+          "year": 2012,
+          "text": "Nigeria's cities passed one hundred million people in 2014."
+        },
+        {
+          "year": 2016,
+          "text": "In 2017, DR Congo passed South Africa for third place."
+        },
+        {
+          "year": 2018,
+          "text": "Ethiopia is sixth, even though only about one Ethiopian in four lives in a city or town."
+        },
+        {
+          "year": 2021,
+          "text": "Morocco, fifth in 1960, has slipped to ninth. Angola passed it in 2021, and Tanzania in 2024."
+        },
+        {
+          "year": 2023,
+          "text": "Angola and Tanzania grew the most here. Each has about fifty times as many city dwellers as in 1960."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, DR Congo edges past Egypt for second place, at about fifty one million."
+        },
+        {
+          "year": null,
+          "text": "Nigeria leads with about one hundred and fifty million, more than Egypt, South Africa and DR Congo combined."
+        },
+        {
+          "year": null,
+          "text": "That is more people than Nigeria's whole workforce, about one hundred and seventeen million."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Africa, 1995 to 2017",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1995,
+      "last_year": 2017,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Subscriptions, not people. Ends 2017: no 2018 figure for Ethiopia",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Fourth, mobile phones. In 1995, South Africa had about half a million subscriptions. Morocco was a distant second, with about thirty thousand."
+        },
+        {
+          "year": 1996,
+          "text": "Mauritius, an island of about one million people, was third in 1996."
+        },
+        {
+          "year": 1997,
+          "text": "In 1998, Ivory Coast reached third place, just ahead of Egypt."
+        },
+        {
+          "year": 1998,
+          "text": "Zimbabwe and Botswana rose too. In 1999, they were fifth and seventh."
+        },
+        {
+          "year": 1999,
+          "text": "In 2000, Morocco's count grew more than six times, to about two point three million."
+        },
+        {
+          "year": 2001,
+          "text": "Nigeria was still fourteenth in 2001. A year later, it was fourth, with about one and a half million."
+        },
+        {
+          "year": 2004,
+          "text": "In 2005, Algeria's count almost tripled, to about fourteen million, and it reached third place."
+        },
+        {
+          "year": 2007,
+          "text": "In 2008, Nigeria passed South Africa for first place. In six years, its count had grown about forty times."
+        },
+        {
+          "year": 2009,
+          "text": "Sudan held eighth place every year from 2007 to 2011."
+        },
+        {
+          "year": 2011,
+          "text": "DR Congo climbed from twelfth in 2011 to sixth in 2014."
+        },
+        {
+          "year": 2013,
+          "text": "Egypt reached about one hundred million in 2013, then dipped to about ninety four million by 2015."
+        },
+        {
+          "year": 2015,
+          "text": "Ethiopia reached fourth place in 2016, with about fifty one million, then fell to eighth in 2017."
+        },
+        {
+          "year": 2016,
+          "text": "Nigeria peaked in 2016, at about one hundred and fifty four million, and lost about nine million the next year."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Nigeria leads with about one hundred and forty five million subscriptions, ahead of Egypt, with about one hundred and three million."
+        },
+        {
+          "year": null,
+          "text": "That is more subscriptions than Nigeria had people in its cities that year, about one hundred and fifteen million."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Military Budgets, 1999 to 2025",
+      "subtitle": "Military spending, US dollars of each year",
+      "indicator": "MS.MIL.XPND.CD",
+      "unit": "usd",
+      "first_year": 1999,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "SDN",
+        "SSD",
+        "LBY",
+        "TCD",
+        "COG",
+        "GNQ",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (MS.MIL.XPND.CD), from SIPRI. Not adjusted for inflation. From 1999. Seven countries left out (gaps, exchange rates)",
+      "lines": [
+        {
+          "year": 1999,
+          "text": "Last, military budgets. In 1999, Egypt spent the most in Africa, about two and a half billion dollars, ahead of Algeria and South Africa."
+        },
+        {
+          "year": 2000,
+          "text": "Ethiopia and Eritrea were at war. In 2000, Ethiopia was fifth here, and Eritrea ninth."
+        },
+        {
+          "year": 2002,
+          "text": "South Africa took first place in 2003, and held it for four years."
+        },
+        {
+          "year": 2006,
+          "text": "In 2007, Algeria moved to the top. It has led every year since."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, Uganda's budget doubled, and it reached eighth place."
+        },
+        {
+          "year": 2012,
+          "text": "Angola was second in 2013 and 2014, at almost seven billion dollars. By 2020, it was below one billion."
+        },
+        {
+          "year": 2016,
+          "text": "Morocco rose steadily. It was second in 2018, and it has been second every year since 2020."
+        },
+        {
+          "year": 2019,
+          "text": "Mali entered the top twelve in 2020, and Burkina Faso in 2023. Burkina Faso's budget almost tripled between 2019 and 2024."
+        },
+        {
+          "year": 2020,
+          "text": "Nigeria's budget peaked in 2021, at about four point four billion dollars, fourth in Africa."
+        },
+        {
+          "year": 2021,
+          "text": "As Egypt's pound lost value, its budget in dollars fell by more than half between 2021 and 2024."
+        },
+        {
+          "year": 2022,
+          "text": "In 2023, Algeria's budget doubled, to about eighteen billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Uganda, Burkina Faso and Mali all spent more than Angola."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Algeria spends about twenty five billion dollars, almost fourteen times its budget in 1999."
+        },
+        {
+          "year": null,
+          "text": "That is about twelve times Nigeria's budget, although Nigeria's workforce is more than eight times Algeria's."
+        },
+        {
+          "year": null,
+          "text": "Five races, two patterns. Nigeria leads in workers, city dwellers and phones, while North Africa leads in factories and military spending."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-05-22T14:00:00Z",
+  "youtube": {
+    "title": "Africa in Data: Workforces, Factories, Cities, Mobile Phones and Military Budgets",
+    "description": "Five bar chart races across Africa: the biggest workforces since 1990, manufacturing since 2011, city populations since 1960, mobile phones from 1995 to 2017, and military budgets since 1999. Nigeria leads in people, while Egypt and Algeria lead in factories and military spending.\n\nChapters:\n{chapters}\n\nData: World Bank. Labor force, total (SL.TLF.TOTL.IN), from ILO modeled estimates. Manufacturing, value added in current US dollars (NV.IND.MANF.CD), from 2011 because of series breaks before; Zimbabwe, Uganda and Ghana left out (series breaks). Urban population (SP.URB.TOTL), from UN estimates; each country uses its own definition of urban. Mobile cellular subscriptions (IT.CEL.SETS), from the ITU, counting subscriptions, not people; ends in 2017 because there is no 2018 figure for Ethiopia and later years miss several countries. Military expenditure in current US dollars (MS.MIL.XPND.CD), from SIPRI, from 1999 because Nigeria's earlier figures use its old official exchange rate; Sudan, South Sudan, Libya, Chad, Congo, Equatorial Guinea and Zimbabwe left out (gaps in the data or exchange rates). Money is in US dollars of each year, not adjusted for inflation, so currency changes move the bars. Countries: the 53 African countries in this channel's Africa list.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Africa in data",
+      "Africa economy",
+      "Africa workforce",
+      "Africa manufacturing",
+      "African cities",
+      "Africa urbanization",
+      "mobile phones Africa",
+      "Africa military spending",
+      "Nigeria",
+      "Egypt",
+      "bar chart race"
+    ]
+  }
+}

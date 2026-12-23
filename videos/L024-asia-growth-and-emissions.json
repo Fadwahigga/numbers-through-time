@@ -1,0 +1,500 @@
+{
+  "slug": "L024-asia-growth-and-emissions",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Asia's Biggest Economies, 1976 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1976,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Middle East not included. Vietnam from 1989 (official exchange rate before)",
+      "lines": [
+        {
+          "year": 1976,
+          "text": "This is Asia in data, in five races: economies, people, life expectancy, the internet and carbon emissions."
+        },
+        {
+          "year": 1977,
+          "text": "First, the economy. In 1976, Japan's economy was about six hundred billion dollars, almost four times China's."
+        },
+        {
+          "year": 1978,
+          "text": "South Korea passed Indonesia in 1978, lost the place in 1980, and took it back for good in 1983."
+        },
+        {
+          "year": 1985,
+          "text": "In 1986, as the yen rose, Japan's economy in dollars grew by about half in a single year."
+        },
+        {
+          "year": 1986,
+          "text": "In 1987, India briefly passed China for second place. China took it back the next year."
+        },
+        {
+          "year": 1990,
+          "text": "In 1991, South Korea passed India for third."
+        },
+        {
+          "year": 1997,
+          "text": "During the Asian financial crisis, Hong Kong, with about six and a half million people, rose to fifth place in 1998."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, China passed Japan. Five years later, its economy was about two and a half times Japan's."
+        },
+        {
+          "year": 2014,
+          "text": "Vietnam entered the top twelve in 2014."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Hong Kong, Singapore, the Philippines, Pakistan and Malaysia were all within about twenty billion dollars of each other."
+        },
+        {
+          "year": 2021,
+          "text": "From 2022 to 2024, Singapore and Thailand swapped sixth place three times."
+        },
+        {
+          "year": 2024,
+          "text": "Japan's economy in dollars, about four point four trillion in 2025, is smaller than it was in 1995."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China leads at about nineteen and a half trillion dollars, more than four times Japan."
+        },
+        {
+          "year": null,
+          "text": "Since 1976, in dollars, India's economy has grown about thirty eight times, and China's about one hundred and twenty six times."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Most Populated Countries, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Second, people. In 1960, China had about six hundred and sixty seven million people, and India about four hundred and thirty six million."
+        },
+        {
+          "year": 1961,
+          "text": "Together, they held about seven in every ten people on this chart."
+        },
+        {
+          "year": 1962,
+          "text": "Indonesia passed Japan in 1963 for third place."
+        },
+        {
+          "year": 1975,
+          "text": "In the 1970s alone, China added about one hundred and sixty million people, more than Japan's whole population."
+        },
+        {
+          "year": 1989,
+          "text": "India added even more. In the 1990s alone, it grew by about one hundred and ninety million people, its biggest decade on this chart."
+        },
+        {
+          "year": 1993,
+          "text": "In 1994, Uzbekistan passed North Korea for twelfth place."
+        },
+        {
+          "year": 1995,
+          "text": "By 1997, Japan had slipped from third to sixth, passed by Indonesia, Pakistan and Bangladesh."
+        },
+        {
+          "year": 2007,
+          "text": "Malaysia held twelfth place from 2008 to 2021. Then Uzbekistan took it back."
+        },
+        {
+          "year": 2010,
+          "text": "Japan's population peaked in 2010, at about one hundred and twenty eight million. By 2025, it had almost five million fewer people."
+        },
+        {
+          "year": 2018,
+          "text": "Thailand's population has hardly changed since 2019, at about seventy one and a half million."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, by the World Bank's count, India passed China. China's population peaked that same year, and it has fallen every year since."
+        },
+        {
+          "year": 2023,
+          "text": "In 1960, the Philippines had about sixty five million fewer people than Japan. Now the gap is under seven million."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people, and China about one point four one billion."
+        },
+        {
+          "year": null,
+          "text": "India now has more people, but China's economy, from the first race, is about five times bigger."
+        }
+      ]
+    },
+    {
+      "title": "The Longest Lives in Asia, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 1 million people. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Third, life expectancy, in countries with more than one million people. In 1960, a baby born in Japan could expect about sixty eight years."
+        },
+        {
+          "year": 1961,
+          "text": "Hong Kong and Singapore were close behind, at about sixty six."
+        },
+        {
+          "year": 1966,
+          "text": "China entered the top twelve in 1967. In 1960, its figure had been about thirty three years."
+        },
+        {
+          "year": 1970,
+          "text": "North Korea passed South Korea in 1971. South Korea passed it back in 1987."
+        },
+        {
+          "year": 1974,
+          "text": "In 1975, Vietnam passed China and the Philippines."
+        },
+        {
+          "year": 1991,
+          "text": "Kazakhstan dropped out of the top twelve in 1992, and did not come back until 2012."
+        },
+        {
+          "year": 2000,
+          "text": "Japan led every year until 2000. In 2001, Hong Kong passed it for the first time."
+        },
+        {
+          "year": 2003,
+          "text": "In 2004, the year of the Indian Ocean tsunami, Sri Lanka's figure fell from about seventy two to sixty eight. It recovered the next year."
+        },
+        {
+          "year": 2009,
+          "text": "From 2001 to 2024, the lead changed hands seven times, and Japan led in only eight of those years."
+        },
+        {
+          "year": 2017,
+          "text": "Bangladesh entered the top twelve in 2018, and passed North Korea in 2022 and Vietnam in 2023."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, South Korea passed Singapore. The two swapped places again in 2022 and 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Hong Kong leads at about eighty five years, ahead of Japan and South Korea."
+        },
+        {
+          "year": null,
+          "text": "South Koreans now live about ten years longer than North Koreans."
+        },
+        {
+          "year": null,
+          "text": "And China has gained about forty five years since 1960, more than any other country here."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Asia, 1995 to 2024",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "exclude": [
+        "MNG",
+        "KHM"
+      ],
+      "min_population": 1000000,
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Countries over 1 million people. Middle East not included. Mongolia, Cambodia left out (gaps)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Fourth, the internet. In 1995, Hong Kong led, but only about three people in every hundred there were online."
+        },
+        {
+          "year": 1996,
+          "text": "Singapore took first place in 1996."
+        },
+        {
+          "year": 1999,
+          "text": "In 2000, South Korea's share almost doubled in a single year, to about forty five percent, and it took first place."
+        },
+        {
+          "year": 2006,
+          "text": "Malaysia's share stalled at about fifty six percent from 2007 to 2010, before climbing again."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, the share of people online in the Philippines almost tripled, to about twenty five percent."
+        },
+        {
+          "year": 2012,
+          "text": "In 2013, Japan took first place, at about eighty eight percent. South Korea took it back in 2017."
+        },
+        {
+          "year": 2016,
+          "text": "Indonesia passed twenty five percent in 2016. By 2024, it had almost tripled, to about seventy three."
+        },
+        {
+          "year": 2018,
+          "text": "Uzbekistan rose from about fifty five percent in 2018 to about ninety in 2024."
+        },
+        {
+          "year": 2021,
+          "text": "In 2022, Malaysia took first place, at about ninety seven percent."
+        },
+        {
+          "year": 2023,
+          "text": "In 2024, China passed Japan, with about nine in ten people online. That is roughly one point three billion people."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Malaysia and South Korea lead, at about ninety eight percent, and seven countries here are above ninety."
+        },
+        {
+          "year": null,
+          "text": "Japan, first in 2013, is now ninth, at about eighty six percent in this data."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use. Middle East not included",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, carbon dioxide. In 1970, China emitted about nine hundred million tons, just ahead of Japan, at about eight hundred and fifty million."
+        },
+        {
+          "year": 1971,
+          "text": "All the countries on this chart together emitted about two and a half billion tons that year."
+        },
+        {
+          "year": 1977,
+          "text": "Pakistan and Malaysia swapped places seven times between 1978 and 1996."
+        },
+        {
+          "year": 1990,
+          "text": "Between 1990 and 1995, China's emissions grew by almost a billion tons."
+        },
+        {
+          "year": 2000,
+          "text": "India passed one billion tons in 2001."
+        },
+        {
+          "year": 2002,
+          "text": "In 2003, China emitted more than all the other countries here put together, and it has every year since."
+        },
+        {
+          "year": 2005,
+          "text": "India passed Japan for second place in 2006."
+        },
+        {
+          "year": 2008,
+          "text": "Kazakhstan and Thailand swapped places six times between 2008 and 2014."
+        },
+        {
+          "year": 2012,
+          "text": "China's emissions barely changed from 2013 to 2016, at about ten point eight billion tons, then rose again."
+        },
+        {
+          "year": 2014,
+          "text": "Vietnam's emissions almost doubled between 2014 and 2020."
+        },
+        {
+          "year": 2021,
+          "text": "Indonesia passed South Korea in 2022. Its emissions are now about twenty six times their 1970 level."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China emits about thirteen billion tons, more than three fifths of this chart's total."
+        },
+        {
+          "year": null,
+          "text": "That is about four times India's emissions, even though India now has more people."
+        },
+        {
+          "year": null,
+          "text": "Five races in Asia: China leads in economy and emissions, India in people, Hong Kong in long lives, and Malaysia online."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-06-05T14:00:00Z",
+  "youtube": {
+    "title": "Asia in Data: Economies, Population, Life Expectancy, Internet and CO2 Emissions",
+    "description": "Five bar chart races across Asia: the biggest economies since 1976, population since 1960, life expectancy since 1960, internet use since 1995, and carbon dioxide emissions since 1970. China leads in economy and emissions, India in people, Hong Kong in long lives, and Malaysia online.\n\nChapters:\n{chapters}\n\nData: World Bank. GDP in current US dollars (NY.GDP.MKTP.CD), from 1976; Vietnam's figures for 1985 to 1988 removed (official exchange rate). Total population (SP.POP.TOTL). Life expectancy at birth (SP.DYN.LE00.IN), countries with more than 1 million people. Individuals using the internet, share of population (IT.NET.USER.ZS), from the ITU, countries with more than 1 million people; Mongolia and Cambodia left out because of gaps and outliers. CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Money is in US dollars of each year, not adjusted for inflation. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Asia in data",
+      "Asia economy",
+      "China vs India",
+      "Asia population",
+      "life expectancy Asia",
+      "internet users Asia",
+      "CO2 emissions Asia",
+      "China economy",
+      "Japan economy",
+      "bar chart race"
+    ]
+  }
+}
