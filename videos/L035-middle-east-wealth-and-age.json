@@ -1,0 +1,407 @@
+{
+  "slug": "L035-middle-east-wealth-and-age",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-08-21T14:00:00Z",
+  "segments": [
+    {
+      "title": "Richest Per Person in the Middle East, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "IRQ",
+          1990
+        ],
+        [
+          "IRQ",
+          1991
+        ],
+        [
+          "IRQ",
+          1992
+        ],
+        [
+          "IRQ",
+          1993
+        ],
+        [
+          "IRQ",
+          1994
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts 1970: no earlier Gulf data. Iraq 1990 to 1994 left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the Middle East in data, part two: four races, from income per person and ageing to air travel and foreign reserves."
+        },
+        {
+          "year": 1971,
+          "text": "First, GDP per person. In 1970, Kuwait's was more than seven times Turkey's, and more than nine times Iran's."
+        },
+        {
+          "year": 1973,
+          "text": "When oil prices jumped, Saudi Arabia's figure grew more than five times from 1971 to 1974."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, the UAE's figure was about forty three thousand dollars, about twenty eight times Turkey's."
+        },
+        {
+          "year": 1986,
+          "text": "As oil prices fell in the 1980s, Israel moved up. It passed Bahrain and Oman in 1986, Saudi Arabia in 1987, and Kuwait in 1988."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, after the Iraqi invasion, Kuwait's figure fell by about a quarter, and Bahrain passed it."
+        },
+        {
+          "year": 1994,
+          "text": "From 1994 to 1999, Israel and Qatar swapped second place four times."
+        },
+        {
+          "year": 2001,
+          "text": "In Turkey's 2001 crisis, its figure fell by more than a quarter in dollars, and Lebanon passed it."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, at the height of the oil boom, Kuwait passed the UAE for second, and Oman passed Bahrain."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell after 2014, Qatar's figure dropped by almost two fifths in two years."
+        },
+        {
+          "year": 2015,
+          "text": "Israel, with no big oil exports, passed Kuwait in 2015, for third."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, as Lebanon's currency collapsed, its figure fell by more than half in dollars."
+        },
+        {
+          "year": 2023,
+          "text": "Saudi Arabia passed Kuwait in 2023, for fourth."
+        },
+        {
+          "year": 2025,
+          "text": "Turkey's figure rose from about eleven thousand dollars in 2022 to about eighteen and a half thousand in 2025."
+        },
+        {
+          "year": null,
+          "text": "And a person in Qatar now produces more than fifteen times as much as one in Iran, by this measure."
+        }
+      ]
+    },
+    {
+      "title": "Oldest Populations in the Middle East, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, ageing: the share of people sixty five or older. In 1960, it was under six percent in every country here."
+        },
+        {
+          "year": 1961,
+          "text": "Lebanon led, and Syria was second, with about five percent, just ahead of Israel."
+        },
+        {
+          "year": 1965,
+          "text": "From 1960 to 1975, the share actually fell in eleven of these fifteen countries. Syria's dropped to about three percent."
+        },
+        {
+          "year": 1970,
+          "text": "Israel's kept rising, from about five percent in 1960 to almost nine in 1980."
+        },
+        {
+          "year": 1982,
+          "text": "Iraq's share stayed near four and a half percent through the 1970s. It was third in 1982, then fell to about three by 2005."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, Israel's share was about nine percent, almost twice Turkey's."
+        },
+        {
+          "year": 1999,
+          "text": "Iran passed Egypt in 1999, for fourth place."
+        },
+        {
+          "year": 2005,
+          "text": "From 1995 to 2010, Israel's share hardly moved, staying near ten percent."
+        },
+        {
+          "year": 2016,
+          "text": "Syria's share rose from about three and a half percent in 2010 to more than four by 2015, and it passed Egypt in 2016."
+        },
+        {
+          "year": 2019,
+          "text": "From 2015 to 2020, Lebanon's share jumped from under seven percent to more than nine."
+        },
+        {
+          "year": 2020,
+          "text": "Israel's started rising again after 2010, and passed twelve percent in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Bahrain's share almost doubled from 2010 to 2025, to about four percent."
+        },
+        {
+          "year": 2024,
+          "text": "Turkey's share has more than doubled since 1990, to about ten and a half percent by 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, about one person in eight in Israel is sixty five or older. In Saudi Arabia, it is about one in thirty three."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in the Middle East, 2010 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 2010,
+      "last_year": 2023,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Starts 2010: gaps for the UAE, Oman, Bahrain and jumps before",
+      "lines": [
+        {
+          "year": 2010,
+          "text": "Next, air travel: passengers carried by each country's airlines. In 2010, airlines from Turkey and the UAE carried about forty five million each."
+        },
+        {
+          "year": 2011,
+          "text": "Saudi Arabia was a distant third, with about twenty million, just ahead of Iran."
+        },
+        {
+          "year": 2012,
+          "text": "Turkey's count grew every year until 2018, and passed one hundred million in 2016."
+        },
+        {
+          "year": 2013,
+          "text": "The UAE's grew almost as fast. It doubled from 2010 to 2016."
+        },
+        {
+          "year": 2014,
+          "text": "By 2014, Turkey's airlines carried more passengers than those of Saudi Arabia, Qatar and Iran combined."
+        },
+        {
+          "year": 2015,
+          "text": "Qatar's airlines carried about twelve million passengers in 2010, and more than thirty one million in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Oman's count more than tripled from 2010 to 2019, to about eleven million."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Kuwait's count jumped by about two fifths, to almost six million."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, the region's airlines carried about three hundred and fifty seven million passengers, twice as many as in 2010."
+        },
+        {
+          "year": 2019,
+          "text": "Saudi Arabia's count jumped by about sixteen percent in 2019, to about forty six million."
+        },
+        {
+          "year": 2020,
+          "text": "Then, in 2020, the pandemic cut the total by almost two thirds. Israel's count fell by more than four fifths."
+        },
+        {
+          "year": 2021,
+          "text": "Turkey recovered first. In 2021, its airlines carried almost two and a half times as many passengers as the UAE's."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Turkey was back to about one hundred and five million, close to its 2019 level."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Saudi Arabia's airlines carried about forty eight million, their most yet. The UAE's, at about ninety one million, were still below their 2018 high."
+        },
+        {
+          "year": null,
+          "text": "Across the region, airlines carried about three hundred and eighty million passengers in 2023, more than in any year before."
+        }
+      ]
+    },
+    {
+      "title": "Biggest Reserves in the Middle East, 2005 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "ISR",
+        "TUR",
+        "IRN",
+        "IRQ",
+        "QAT",
+        "KWT",
+        "EGY",
+        "OMN",
+        "BHR",
+        "JOR",
+        "LBN",
+        "SYR",
+        "YEM"
+      ],
+      "exclude": [
+        "IRN",
+        "SYR"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), gold at market prices. Starts 2005 (Saudi series break). Iran and Syria left out (no recent data)",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "Last, foreign reserves: the foreign currency and gold each country holds. In 2005, Saudi Arabia held almost half of everything on this chart."
+        },
+        {
+          "year": 2006,
+          "text": "Turkey was second, with about fifty two billion dollars, and Israel third."
+        },
+        {
+          "year": 2007,
+          "text": "By 2008, with oil prices at a peak, Saudi reserves reached about four hundred and fifty billion dollars, almost three times their 2005 level."
+        },
+        {
+          "year": 2008,
+          "text": "Iraq's reserves quadrupled from 2005 to 2008, to about fifty billion dollars, and it rose to third."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Lebanon, with about five million people, held about thirty nine billion dollars, and passed Egypt."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Egypt's reserves fell by about half, and it dropped from sixth to eighth."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Saudi Arabia alone held more than all the other twelve countries here combined."
+        },
+        {
+          "year": 2016,
+          "text": "Then, from 2014 to 2017, Saudi reserves fell by almost a third."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Qatar's reserves fell by more than half, to about fifteen billion dollars, and it dropped to eleventh."
+        },
+        {
+          "year": 2018,
+          "text": "Egypt's reserves rose from about sixteen billion dollars in 2015 to about forty two billion in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, Israel's reserves grew by more than two thirds, to about two hundred and thirteen billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "Iraq's climbed to about one hundred and twelve billion dollars in 2023, more than nine times their 2005 level."
+        },
+        {
+          "year": 2023,
+          "text": "Lebanon's fell by about half, from about fifty five billion dollars in 2017 to about twenty seven billion in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the UAE's reserves jumped by about a quarter, to about two hundred and thirty eight billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia still holds the most, about four hundred and sixty four billion, but its share of this chart has fallen from almost half to about a third."
+        },
+        {
+          "year": null,
+          "text": "Across these four races, a different country leads each one at the end: Qatar in income per person, Israel in ageing, Turkey in air travel, and Saudi Arabia in reserves."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Middle East in Data: Income Per Person, Ageing, Air Travel and Foreign Reserves",
+    "description": "Four bar chart races across the Middle East: who is richest per person, whose population is oldest, whose airlines carry the most passengers and who holds the biggest foreign reserves. Oil booms and busts, currency crises and the pandemic all reshape the rankings.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per person in current US dollars (NY.GDP.PCAP.CD), population aged 65 and over as a share of the total (SP.POP.65UP.TO.ZS, from UN estimates), air passengers carried by airlines registered in each country (IS.AIR.PSGR) and total reserves including gold at market prices (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Countries: Saudi Arabia, the United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Income per person: starts in 1970, as there is no earlier data for the UAE, Qatar and Bahrain; Iraq 1990 to 1994 left out because of exchange rate swings. Air travel: starts in 2010, as the UAE, Oman and Bahrain have no figures for 2005 to 2008 and several counts jump in 2010. Reserves: starts in 2005, when Saudi Arabia's series breaks, and ends in 2024; Iran (no data after 1982) and Syria (no data after 2010) left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East in data",
+      "richest countries Middle East",
+      "GDP per capita Middle East",
+      "Qatar GDP per capita",
+      "ageing population Middle East",
+      "Middle East air travel",
+      "Gulf airlines passengers",
+      "foreign reserves Middle East",
+      "Saudi Arabia reserves",
+      "bar chart race"
+    ]
+  }
+}

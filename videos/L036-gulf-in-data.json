@@ -1,0 +1,414 @@
+{
+  "slug": "L036-gulf-in-data",
+  "format": "long",
+  "top_n": 6,
+  "voice": "af_heart",
+  "publish_at": "2027-08-28T14:00:00Z",
+  "segments": [
+    {
+      "title": "Biggest Economies in the Gulf, 1970 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Starts 1970: no earlier data for the UAE, Qatar and Bahrain",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the Gulf in data: five races across six countries, from the size of their economies and populations to life expectancy, internet use and carbon dioxide."
+        },
+        {
+          "year": 1971,
+          "text": "First, the economy. In 1970, all six together produced about ten billion dollars a year, and Saudi Arabia more than half of it."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974 alone, as oil prices quadrupled, the six economies together almost tripled in dollars."
+        },
+        {
+          "year": 1980,
+          "text": "By 1981, they were worth about two hundred and eighty billion dollars, twenty eight times their 1970 size."
+        },
+        {
+          "year": 1983,
+          "text": "While Saudi Arabia, the UAE and Kuwait shrank in the early 1980s, Oman kept growing, and it passed Qatar in 1983."
+        },
+        {
+          "year": 1986,
+          "text": "By 1986, the six together were down by more than two fifths from 1981."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, after the Iraqi invasion, Kuwait's economy was less than half its 1989 size, in dollars. It was back in third place by 1992."
+        },
+        {
+          "year": 2004,
+          "text": "Qatar, a gas exporter, passed Oman in 2004. Its economy grew about seven times in the eight years from 2003 to 2011."
+        },
+        {
+          "year": 2009,
+          "text": "In the 2009 recession, the six economies together shrank by about a fifth."
+        },
+        {
+          "year": 2014,
+          "text": "When oil prices fell, Kuwait's economy shrank by more than a third in dollars, from 2013 to 2016."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the pandemic year, the six together lost about a sixth."
+        },
+        {
+          "year": 2022,
+          "text": "Then, in 2022, the total jumped by a quarter, to about two point three trillion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "The UAE has grown every year since 2021, to about six hundred and fourteen billion dollars in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia is still more than half of the Gulf total, just as it was in 1970."
+        }
+      ]
+    },
+    {
+      "title": "Most Populated in the Gulf, 1960 to 2025",
+      "subtitle": "Total population, including foreign residents",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Everyone living in each country, including foreign residents",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, these six countries had about three and a half million people, about two thirds of them in Saudi Arabia."
+        },
+        {
+          "year": 1961,
+          "text": "The UAE had about one hundred and thirty thousand people, and Qatar about thirty six thousand."
+        },
+        {
+          "year": 1965,
+          "text": "Kuwait's population grew more than two and a half times in the 1960s."
+        },
+        {
+          "year": 1975,
+          "text": "In the 1970s, the UAE grew fastest of the six. Its population grew about three and a half times from 1970 to 1980."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990 and 1991, after the Iraqi invasion, Kuwait's population fell by almost two fifths, and it dropped from second to fourth."
+        },
+        {
+          "year": 1995,
+          "text": "Kuwait did not get back to its 1989 population until 2005."
+        },
+        {
+          "year": 2006,
+          "text": "From 2005 to 2010, the UAE added more than two million people, almost half again."
+        },
+        {
+          "year": 2008,
+          "text": "Qatar's population almost doubled in those same five years. And in 2008, Kuwait passed Oman again."
+        },
+        {
+          "year": 2012,
+          "text": "Then Oman grew faster. From 2010 to 2014, it added more than a million people, and it passed Kuwait in 2012."
+        },
+        {
+          "year": 2016,
+          "text": "By 2016, the six countries had more than fifty two million people."
+        },
+        {
+          "year": 2021,
+          "text": "Around the pandemic, Kuwait, Oman and Qatar all had fewer people in 2021 than in 2019."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the six have about sixty three million people, more than seventeen times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Bahrain, fourth in 1960, now has about one point six million, the fewest of the six."
+        }
+      ]
+    },
+    {
+      "title": "Longest Lives in the Gulf, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Now, how long people live. In 1960, a baby born in Saudi Arabia could expect about forty five years, and one in Qatar almost fifty eight."
+        },
+        {
+          "year": 1961,
+          "text": "From first to last, the gap across the six was almost twenty four years."
+        },
+        {
+          "year": 1964,
+          "text": "Bahrain gained about six years from 1960 to 1964, and passed the UAE in 1961."
+        },
+        {
+          "year": 1972,
+          "text": "In 1972, Bahrain passed Qatar for second place."
+        },
+        {
+          "year": 1980,
+          "text": "From 1960 to 1980, Saudi Arabia added about seventeen years."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Qatar took second place back from Bahrain."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the year of the Iraqi invasion, Kuwait's figure fell by almost two years. By 1992, it was higher than before."
+        },
+        {
+          "year": 1997,
+          "text": "From 1996 to 2004, the UAE gained about eight and a half years, far more than any other country here."
+        },
+        {
+          "year": 2005,
+          "text": "By 2005, it led by almost four years."
+        },
+        {
+          "year": 2008,
+          "text": "Bahrain passed Kuwait in 2008, for third."
+        },
+        {
+          "year": 2016,
+          "text": "By 2016, all six were above seventy eight years."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Oman's figure was almost four years below its 2019 level, and Saudi Arabia passed it."
+        },
+        {
+          "year": 2023,
+          "text": "By 2023, five of the six were above their 2019 levels. Only Qatar was still below."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the gap from first to last is about five and a half years, down from almost twenty four in 1960."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in the Gulf, 1996 to 2018",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1996,
+      "last_year": 2018,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "drop": [
+        [
+          "OMN",
+          1996
+        ]
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS), from the ITU. Oman from 1997. Ends 2018: later years sit near 100% for almost all",
+      "lines": [
+        {
+          "year": 1996,
+          "text": "Next, the internet. In 1996, Qatar led the Gulf, with fewer than one person in a hundred online."
+        },
+        {
+          "year": 1997,
+          "text": "Oman's figures begin in 1997, at under half a percent."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, only about one person in a thousand was online in Saudi Arabia."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, the UAE's share more than doubled, to about fifteen percent, three times any other country here."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Bahrain's share more than doubled, to about fifteen percent, and it moved up to second."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Kuwait's share more than doubled, and Qatar's almost doubled."
+        },
+        {
+          "year": 2006,
+          "text": "Saudi Arabia's share rose from about thirteen percent in 2005 to thirty in 2007."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Bahrain's jumped from about a third to more than half."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Qatar took the lead by one point, and the UAE took it back in 2011."
+        },
+        {
+          "year": 2011,
+          "text": "Oman, last for most of the race, passed Saudi Arabia in 2011, and stayed ahead until 2017."
+        },
+        {
+          "year": 2012,
+          "text": "Bahrain led in 2012 and 2013, when about nine in ten of its people were online."
+        },
+        {
+          "year": 2016,
+          "text": "By 2016, Bahrain had reached ninety eight percent."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Kuwait jumped to first, also at ninety eight percent."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, five of the six were above ninety three percent. Only Oman was below ninety."
+        },
+        {
+          "year": null,
+          "text": "Across the six, about one person in five hundred was online in 1996. By 2018, it was more than nine in ten."
+        }
+      ]
+    },
+    {
+      "title": "Biggest CO2 Emitters in the Gulf, 1980 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1980,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry. Starts 1980: Oman's 1970s figures look inconsistent",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "Last, carbon dioxide from fuels and industry. In 1980, the six together emitted about three hundred million tons."
+        },
+        {
+          "year": 1981,
+          "text": "Saudi Arabia emitted almost two thirds of it."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, the UAE's emissions rose by more than a third, while Saudi Arabia's fell."
+        },
+        {
+          "year": 1989,
+          "text": "Kuwait's emissions almost doubled from 1980 to 1989, to about sixty six million tons."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, after the war, they were about twenty seven million tons, less than half the 1989 level."
+        },
+        {
+          "year": 1994,
+          "text": "By 1994, Kuwait was back above forty million."
+        },
+        {
+          "year": 2000,
+          "text": "From 1990 to 2010, Saudi emissions almost tripled."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, the UAE's emissions jumped by about a fifth, passing one hundred and fifty million tons."
+        },
+        {
+          "year": 2011,
+          "text": "Qatar's emissions more than doubled from 2005 to 2013, to about one hundred million tons."
+        },
+        {
+          "year": 2015,
+          "text": "Saudi emissions reached about six hundred and eleven million tons in 2015, then fell for five years in a row."
+        },
+        {
+          "year": 2018,
+          "text": "The UAE's fell by more than a tenth from 2016 to 2018."
+        },
+        {
+          "year": 2021,
+          "text": "Since 2020, Saudi emissions have risen by about thirteen percent, to a new high in 2024."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the six emit about one point two four billion tons, more than four times their 1980 total."
+        },
+        {
+          "year": null,
+          "text": "Per person, Qatar emits the most here, about forty three tons a year, more than twice Saudi Arabia's."
+        },
+        {
+          "year": null,
+          "text": "Across these five races, Saudi Arabia led three from start to finish: the biggest economy, the most people and the most carbon dioxide. In life expectancy and internet use, its smaller neighbours took turns at the top."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
+    "description": "Five bar chart races across the six Gulf states, Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain: the size of their economies, how many people live there, how long they live, who got online first and who emits the most carbon dioxide. Saudi Arabia leads three races from start to finish; in the other two, its smaller neighbours trade places.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population including foreign residents (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN, from UN estimates), individuals using the internet (IT.NET.USER.ZS, from the ITU) and CO2 emissions from fuels and industry, not counting land use (EN.GHG.CO2.MT.CE.AR5). Money is in US dollars of each year, not adjusted for inflation. Economy: starts in 1970, as there is no earlier data for the UAE, Qatar and Bahrain. Internet: Oman from 1997; ends in 2018, as later years sit near 100% for almost every country. CO2: starts in 1980, as Oman's 1970s figures look inconsistent. Per person CO2 uses World Bank population for 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Gulf in data",
+      "GCC countries",
+      "Saudi Arabia economy",
+      "UAE economy",
+      "Gulf population growth",
+      "life expectancy Gulf",
+      "internet use Gulf",
+      "Gulf CO2 emissions",
+      "Qatar Kuwait Oman Bahrain",
+      "bar chart race"
+    ]
+  }
+}
