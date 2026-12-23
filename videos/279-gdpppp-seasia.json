@@ -1,0 +1,71 @@
+{
+  "slug": "279-gdpppp-seasia",
+  "format": "short",
+  "title": "Southeast Asia by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, Indonesia had the biggest economy in Southeast Asia, more than twice the size of Thailand."
+    },
+    {
+      "year": 1992,
+      "text": "In 1994, Malaysia passed the Philippines for third place."
+    },
+    {
+      "year": 2008,
+      "text": "Then Vietnam climbed. In 2017, it passed Malaysia and the Philippines, and took third."
+    },
+    {
+      "year": 2019,
+      "text": "Since 2020, Malaysia and the Philippines have been almost level, in fourth and fifth."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia is at about five trillion international dollars, with Thailand at one point nine trillion and Vietnam close behind."
+    },
+    {
+      "year": null,
+      "text": "Indonesia alone makes up almost two fifths of the whole region's economy."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-04T13:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "Southeast Asia's economies at purchasing power parity from 1990 to 2025: Indonesia leads every year, and Vietnam climbs from fifth to third.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "Southeast Asia economy",
+      "ASEAN",
+      "Indonesia economy",
+      "Vietnam economy",
+      "Thailand",
+      "bar chart race"
+    ]
+  }
+}

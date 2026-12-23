@@ -1,0 +1,71 @@
+{
+  "slug": "289-gdpppp-southasia",
+  "format": "short",
+  "title": "South Asian Economies by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "exclude": [
+    "AFG"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Afghanistan (data 2000 to 2024 only) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, India had by far the biggest economy in South Asia, more than four times Pakistan's."
+    },
+    {
+      "year": 1992,
+      "text": "Pakistan stayed second for more than thirty years, with Bangladesh third."
+    },
+    {
+      "year": 2004,
+      "text": "At the bottom, Bhutan and the Maldives swapped places nine times."
+    },
+    {
+      "year": 2021,
+      "text": "Then, in 2023, Bangladesh passed Pakistan for second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India is at about seventeen trillion international dollars, more than ten times Pakistan."
+    },
+    {
+      "year": null,
+      "text": "By this measure, India's economy is now more than four times all its neighbours on this chart combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-06T21:00:00Z",
+  "youtube": {
+    "title": "South Asian Economies by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "South Asia's economies at purchasing power parity from 1990 to 2025: India far ahead, and Bangladesh passing Pakistan in 2023.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. Afghanistan is left out: the series covers it only from 2000 to 2024. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "South Asia economy",
+      "India economy",
+      "Bangladesh economy",
+      "Pakistan economy",
+      "Sri Lanka",
+      "bar chart race"
+    ]
+  }
+}

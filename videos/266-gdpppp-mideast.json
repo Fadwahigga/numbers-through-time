@@ -1,0 +1,75 @@
+{
+  "slug": "266-gdpppp-mideast",
+  "format": "short",
+  "title": "Middle East Economies by Purchasing Power, 2000 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 2000,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Starts in 2000: earlier Turkey, Iran, Iraq figures unreliable",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, adjusted for what money buys in each country, Saudi Arabia had the biggest economy in the Middle East, just ahead of Iran, with Turkey third."
+    },
+    {
+      "year": 2001,
+      "text": "From 2002 to 2008, Iran and Saudi Arabia swapped first place four times."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, Turkey passed Iran, and in 2014, it passed Saudi Arabia for first place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Egypt passed Saudi Arabia for second, by the World Bank's count, but only for one year."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Turkey is first at about three point nine trillion international dollars, with Saudi Arabia second and Egypt third."
+    },
+    {
+      "year": null,
+      "text": "By this measure, Turkey's economy is now more than forty percent bigger than Saudi Arabia's."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-01T09:00:00Z",
+  "youtube": {
+    "title": "Middle East Economies by Purchasing Power, 2000 to 2025 #shorts",
+    "description": "The Middle East's ten biggest economies at purchasing power parity from 2000 to 2025: Saudi Arabia and Iran trade the lead, then Turkey takes it in 2014.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. Starts in 2000: before that, Turkey's figures drop by almost a quarter in one year (1998) and Iran's and Iraq's figures are not reliable. Syria and Yemen have only some years. Countries: Saudi Arabia, United Arab Emirates, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria, Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "Middle East economy",
+      "Turkey economy",
+      "Saudi Arabia economy",
+      "Iran economy",
+      "Egypt economy",
+      "bar chart race"
+    ]
+  }
+}

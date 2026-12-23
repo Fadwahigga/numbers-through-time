@@ -1,0 +1,70 @@
+{
+  "slug": "296-gdpppp-gulf",
+  "format": "short",
+  "title": "Gulf Economies by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, Saudi Arabia had the biggest economy in the Gulf, almost three times the UAE's."
+    },
+    {
+      "year": null,
+      "text": "Kuwait was third."
+    },
+    {
+      "year": 1991,
+      "text": "In 1991, after the Iraqi invasion, Kuwait's economy fell by almost two fifths, and it dropped to fourth for a year."
+    },
+    {
+      "year": 2004,
+      "text": "Qatar climbed next. It passed Oman in 2006, and Kuwait in 2010, for third place."
+    },
+    {
+      "year": 2015,
+      "text": "The UAE has been second every single year."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia is at about two point seven trillion international dollars, the UAE at about one trillion."
+    },
+    {
+      "year": null,
+      "text": "By this measure, Saudi Arabia is still bigger than the other five Gulf economies combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-08T17:00:00Z",
+  "youtube": {
+    "title": "Gulf Economies by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "The six Gulf economies at purchasing power parity from 1990 to 2025: Saudi Arabia leads every year, and Qatar climbs to third.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. Countries: Saudi Arabia, United Arab Emirates, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "Gulf economy",
+      "GCC",
+      "Saudi Arabia economy",
+      "UAE economy",
+      "Qatar economy",
+      "bar chart race"
+    ]
+  }
+}

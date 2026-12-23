@@ -1,0 +1,97 @@
+{
+  "slug": "240-gdpppp-europe",
+  "format": "short",
+  "title": "European Economies by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Russia and Ukraine on their own territory",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, Germany had the biggest economy in Europe, with Russia second and Italy third."
+    },
+    {
+      "year": 1991,
+      "text": "As the Soviet Union broke up, Russia's economy shrank, and by 1993 it had fallen to fifth."
+    },
+    {
+      "year": 2004,
+      "text": "Then it climbed back, and in 2006 it passed Britain, France and Italy."
+    },
+    {
+      "year": 2011,
+      "text": "In 2013, Russia passed Germany for one year."
+    },
+    {
+      "year": 2019,
+      "text": "In 2021, it passed Germany again, by the World Bank's count, and it has stayed first since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Russia is at about seven point two trillion international dollars, Germany about six point four, and Britain is third."
+    },
+    {
+      "year": null,
+      "text": "Poland, ninth in 1990, is now seventh, at about two trillion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-22T17:00:00Z",
+  "youtube": {
+    "title": "European Economies by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "Europe's ten biggest economies at purchasing power parity from 1990 to 2025: Germany leads, Russia falls and climbs back, and passes Germany in 2021.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. No series for the Soviet Union; Russia and Ukraine are shown on their own territory from 1990. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus, Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "Europe economy",
+      "Germany economy",
+      "Russia economy",
+      "Poland economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "201-gdpppp-world",
+  "format": "short",
+  "title": "The Biggest Economies by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Russia shown on its own territory from 1990",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, the United States had the biggest economy in the world, about six trillion international dollars."
+    },
+    {
+      "year": null,
+      "text": "Japan was second, China fifth, and India seventh."
+    },
+    {
+      "year": 1997,
+      "text": "In 1999, China passed Japan for second place."
+    },
+    {
+      "year": 2007,
+      "text": "In 2009, India passed Japan too, and took third."
+    },
+    {
+      "year": 2012,
+      "text": "In 2014, China passed the United States, by the World Bank's count. At market exchange rates, it is still second."
+    },
+    {
+      "year": 2022,
+      "text": "In 2024, Russia passed Japan for fourth."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China is at about forty one trillion international dollars, about a third more than the United States."
+    },
+    {
+      "year": null,
+      "text": "And India, by this measure, is now bigger than Japan and Germany combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-12T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Economies by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "The world's ten biggest economies at purchasing power parity from 1990 to 2025: China passes Japan, India passes Japan, and in 2014 China passes the United States.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. No series for the Soviet Union; Russia is shown on its own territory from 1990.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "biggest economies",
+      "China vs USA",
+      "India economy",
+      "world economy",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

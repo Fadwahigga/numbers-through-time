@@ -1,0 +1,66 @@
+{
+  "slug": "253-gdpppp-latam",
+  "format": "short",
+  "title": "Latin American Economies by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation. Venezuela (no data after 2011) left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, Brazil had the biggest economy in Latin America, about one trillion international dollars."
+    },
+    {
+      "year": null,
+      "text": "Mexico was second, and Argentina and Colombia came next."
+    },
+    {
+      "year": 1995,
+      "text": "Those four kept their places every single year that followed."
+    },
+    {
+      "year": 2003,
+      "text": "Below them, the Dominican Republic climbed, and in 2020 it passed Ecuador for seventh."
+    },
+    {
+      "year": 2014,
+      "text": "Panama joined the top ten in 2016."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil is at about five trillion international dollars, and Mexico about three point four trillion."
+    },
+    {
+      "year": null,
+      "text": "Brazil, by this measure, is bigger than Argentina, Colombia, Chile and Peru combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-25T21:00:00Z",
+  "youtube": {
+    "title": "Latin American Economies by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "Latin America's ten biggest economies at purchasing power parity from 1990 to 2025: Brazil leads every year, and the Dominican Republic and Panama climb.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. World Bank Latin America and Caribbean region, which includes Puerto Rico, a US territory. Venezuela is left out: the series has no figures for it after 2011. Cuba has no figures in this series.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "Latin America economy",
+      "Brazil economy",
+      "Mexico economy",
+      "Dominican Republic",
+      "Panama",
+      "bar chart race"
+    ]
+  }
+}

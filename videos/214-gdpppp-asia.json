@@ -1,0 +1,82 @@
+{
+  "slug": "214-gdpppp-asia",
+  "format": "short",
+  "title": "Asian Economies by Purchasing Power, 1990 to 2025",
+  "subtitle": "GDP at purchasing power (international dollars)",
+  "indicator": "NY.GDP.MKTP.PP.CD",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, adjusted for what money buys in each country, Japan had the biggest economy in Asia, bigger than China and India combined."
+    },
+    {
+      "year": 1997,
+      "text": "In 1999, China passed Japan. At market exchange rates, that did not happen until 2010."
+    },
+    {
+      "year": 2007,
+      "text": "In 2009, India passed Japan for second place."
+    },
+    {
+      "year": 2015,
+      "text": "In 2017, Vietnam passed Malaysia and the Philippines, and in 2023, Bangladesh passed Pakistan."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China is at about forty one trillion international dollars, six times the size of Japan."
+    },
+    {
+      "year": null,
+      "text": "India is second, at about seventeen trillion, but China is still more than twice its size."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-16T09:00:00Z",
+  "youtube": {
+    "title": "Asian Economies by Purchasing Power, 1990 to 2025 #shorts",
+    "description": "Asia's ten biggest economies at purchasing power parity from 1990 to 2025: China passes Japan in 1999, India in 2009.\n\nData: World Bank, GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD). Adjusted for price differences between countries; not adjusted for inflation over time. North Korea has no figures in this series. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "GDP PPP",
+      "purchasing power parity",
+      "Asia economy",
+      "China economy",
+      "India economy",
+      "Japan economy",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}
