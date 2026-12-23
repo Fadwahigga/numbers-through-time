@@ -1,0 +1,374 @@
+{
+  "slug": "L155-ivory-coast",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-17T14:00:00Z",
+  "segments": [
+    {
+      "title": "Ivory Coast and Its Closest Economies, 2001 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "BLR",
+        "CIV",
+        "COD",
+        "CRI",
+        "HRV",
+        "LKA",
+        "LTU",
+        "OMN",
+        "PAN",
+        "SRB",
+        "TZA",
+        "VEN"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2001 (exchange rates). Venezuela left out (official rates)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "This is Ivory Coast in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Ivory Coast on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2001, Ivory Coast's economy was about seventeen billion dollars, third of these eleven, behind Croatia and Oman. Croatia led, at about twenty three billion."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 2001, because DR Congo's and Serbia's dollar figures before then rest on official exchange rates. Venezuela is left out for the same reason."
+        },
+        {
+          "year": 2003,
+          "text": "Serbia passed Ivory Coast in 2003. In 2005, its economy grew by only about two percent in dollars, and Belarus, Lithuania and Sri Lanka passed it in a single year."
+        },
+        {
+          "year": 2006,
+          "text": "Ivory Coast was seventh every year from 2005 to 2009."
+        },
+        {
+          "year": 2010,
+          "text": "Costa Rica passed it in 2010. In 2012, its economy shrank by about one percent in dollars, and Panama and Tanzania moved ahead. Ivory Coast was tenth, ahead of only DR Congo."
+        },
+        {
+          "year": 2013,
+          "text": "Then it grew fast: by almost a fifth in dollars in 2013, and by about a seventh in 2014, when it passed Lithuania, for ninth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its economy shrank by about six percent in dollars, but Serbia's shrank more, and Ivory Coast passed it. In 2016, it passed Belarus, for seventh."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Ivory Coast's economy grew by more than four percent in dollars, while seven of the other ten shrank. It passed four countries in a single year, for fourth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it grew by more than fifteen percent, to about seventy three billion dollars, less than half a billion behind Tanzania."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it shrank by almost three percent in dollars, and four countries passed it. Ivory Coast was eighth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it grew by about fourteen percent and passed Belarus, but Lithuania and Serbia moved ahead, and it was ninth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Panama, Lithuania and Tanzania, for sixth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its economy grew by about fourteen and a half percent in dollars, to just under one hundred billion. Ivory Coast is sixth of eleven, about one point eight billion behind Serbia."
+        },
+        {
+          "year": null,
+          "text": "Oman leads, at about one hundred and ten billion. In 2001, it was about a third bigger than Ivory Coast. Now it is only about ten percent bigger."
+        },
+        {
+          "year": null,
+          "text": "Since 2001, Ivory Coast's economy has grown about six times in dollars. Only Croatia and Oman grew less in this race. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Ivory Coast's Income Per Person, 2001 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "EGY",
+        "GHA",
+        "GIN",
+        "HTI",
+        "KGZ",
+        "KHM",
+        "NIC",
+        "PNG",
+        "PSE",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2001, as above. No Zimbabwe 2017 (official rate)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In 2001, Ivory Coast's income per person was about nine hundred and twenty five dollars, fourth of these twelve. The West Bank and Gaza led, with about forty five percent more."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Ghana and Nicaragua to Guinea and Haiti. Zimbabwe's 2017 figure is left out, as it rests on an official exchange rate."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, its figure rose by about fifteen percent, and Ivory Coast passed Egypt and Nicaragua, for third. It stayed third for three years."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, its figure barely moved. In 2006, Egypt, Nicaragua and Papua New Guinea passed it, and Ivory Coast was sixth."
+        },
+        {
+          "year": 2007,
+          "text": "It passed Nicaragua back in 2007, and was fifth for four years. In 2008, its figure passed one thousand five hundred dollars."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011 and 2012, it barely changed, and Nicaragua moved ahead. In 2013, Ghana did too, and Ivory Coast was seventh."
+        },
+        {
+          "year": 2014,
+          "text": "In 2013 and 2014, its figure rose by more than a quarter in total, to almost two thousand dollars, and it passed Nicaragua and Ghana, for fifth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by about nine percent in dollars. Ivory Coast was seventh from 2016 to 2018, and eighth in 2019, when Cambodia passed it."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure still rose by about two percent, while Angola's fell by about thirty. Ivory Coast passed Cambodia, Zimbabwe and Angola, for fifth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its figure rose by about an eighth, to almost two thousand five hundred dollars. It fell by about five percent in 2022, and Angola moved ahead."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Ivory Coast passed Angola by about seven dollars, for fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its figure rose by about twelve percent, to about three thousand and fifty dollars. But Ghana, Angola and Kyrgyzstan rose faster and passed it, and Ivory Coast is eighth of twelve."
+        },
+        {
+          "year": null,
+          "text": "Ghana leads, at about three thousand two hundred and sixty, about two hundred dollars ahead. All twelve are within less than six hundred dollars of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 2001, Ivory Coast's figure has grown about three and a third times in dollars. In 2001, it was three and a half times Ghana's. Now Ghana's is about seven percent higher. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Ivory Coast's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CIV",
+        "CMR",
+        "GHA",
+        "MDG",
+        "MOZ",
+        "MYS",
+        "NPL",
+        "PER",
+        "POL",
+        "SAU",
+        "UZB",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Ivory Coast had about three point seven million people, eleventh of these twelve, ahead of only Saudi Arabia. Poland led, with eight times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Uzbekistan and Saudi Arabia to Nepal and Venezuela."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, its population grew by about four percent a year, and by almost four point seven percent a year from 1973 to 1975."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, it passed Cameroon, for tenth. In 1985, it passed ten million people."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, it passed Madagascar, for ninth. From 1960 to 1990, only Saudi Arabia grew faster here."
+        },
+        {
+          "year": 1999,
+          "text": "Then its growth slowed: to under three percent a year from 2000, and to about two percent by 2013."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Saudi Arabia passed it, and Ivory Coast was tenth. In 2005, it passed twenty million people."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Madagascar moved back ahead, and Ivory Coast was eleventh again."
+        },
+        {
+          "year": 2015,
+          "text": "From 2015, its growth picked up again, to almost three percent a year for three years."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, it passed Venezuela, and in 2021 Nepal, for ninth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Ivory Coast has about thirty two point seven million people, ninth of twelve, only about thirty thousand behind Madagascar."
+        },
+        {
+          "year": null,
+          "text": "That is almost nine times its 1960 figure, the second biggest rise here, after Saudi Arabia, at about fifteen times."
+        },
+        {
+          "year": null,
+          "text": "Cameroon had about two fifths more people than Ivory Coast in 1960. Now it has about two point eight million fewer. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Ivory Coast's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BEN",
+        "BFA",
+        "CIV",
+        "COD",
+        "GIN",
+        "LBR",
+        "MLI",
+        "MOZ",
+        "NER",
+        "SLE",
+        "TGO",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Ivory Coast could expect about thirty seven years, seventh of these twelve. Zimbabwe led, at about fifty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Mozambique and Zimbabwe to Guinea and Mali."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, its figure rose by about three quarters of a year every year, faster than any other country here."
+        },
+        {
+          "year": 1962,
+          "text": "It passed Liberia in 1962, Benin in 1966, Mozambique in 1967 and DR Congo in 1969, for third. Ivory Coast stayed third for twenty one years, behind Zimbabwe and Togo."
+        },
+        {
+          "year": 1980,
+          "text": "In the 1980s, its gains slowed, and in 1987 its figure peaked, at about fifty three point one years."
+        },
+        {
+          "year": 1988,
+          "text": "Then, as HIV and AIDS spread, it fell every year from 1988 to 1998, by almost two years in total."
+        },
+        {
+          "year": 1990,
+          "text": "Benin passed it in 1990. In 1995, Ivory Coast passed Zimbabwe, whose figure was falling even faster, for third again."
+        },
+        {
+          "year": 1998,
+          "text": "From 1998 to 2003, six countries passed it, and Ivory Coast was ninth. In 2003, its figure was about the same as in 1980."
+        },
+        {
+          "year": 2004,
+          "text": "Then it rose again, by about half a year every year, but Ivory Coast stayed ninth for fifteen years, until 2017."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, it passed Niger and Benin, and in 2019 DR Congo and Burkina Faso, for fifth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its figure slipped slightly, and three countries passed it. In 2021, during the pandemic, it rose slightly while most others fell, and Ivory Coast passed five countries in a single year, for third."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure rose by more than a year and a quarter, but Mozambique and Zimbabwe rose faster and passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Ivory Coast can expect about sixty two point one years, fifth of twelve, a few hundredths of a year ahead of DR Congo. Mozambique leads, at about sixty three point eight."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Ivory Coast has gained about twenty five years, more than seven of these countries."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Ivory Coast moved up in people and in life expectancy, from eleventh to ninth and from seventh to fifth."
+        },
+        {
+          "year": null,
+          "text": "In the money races, it moved down: from third to sixth in the economy, and from fourth to eighth in income per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Ivory Coast vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Ivory Coast in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Ivory Coast runs against the eleven countries closest to it on that measure today. How its economy came close to one hundred billion dollars, how its life expectancy fell for eleven years and recovered, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Ivory Coast with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2001 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2001 because earlier dollar figures for DR Congo and Serbia rest on official exchange rates; Venezuela and Zimbabwe's 2017 figure are left out for the same reason. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Ivory Coast",
+      "Cote d'Ivoire",
+      "Ivory Coast economy",
+      "Ivory Coast GDP",
+      "Ivory Coast GDP per capita",
+      "Ivory Coast population",
+      "Ivory Coast life expectancy",
+      "West Africa economy",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

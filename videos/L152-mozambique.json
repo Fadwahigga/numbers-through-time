@@ -1,0 +1,493 @@
+{
+  "slug": "L152-mozambique",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-07T14:00:00Z",
+  "segments": [
+    {
+      "title": "Mozambique and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BFA",
+        "GAB",
+        "JAM",
+        "KGZ",
+        "MDA",
+        "MKD",
+        "MNG",
+        "MOZ",
+        "NER",
+        "NIC",
+        "TCD",
+        "TTO"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (new currencies and inflation distort earlier dollar figures)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Mozambique in four races: the size of the economy, income per person, population and life expectancy. Each race has its own rivals, the eleven countries closest to Mozambique on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Mozambique's economy was about three billion dollars, sixth of these twelve. Jamaica led, with more than twice as much."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 1995, as earlier dollar figures for several of these countries swing with new currencies and very high inflation."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Mozambique's economy grew by almost a third in dollars. It passed Nicaragua and North Macedonia in 1997, and Gabon in 1998, for third."
+        },
+        {
+          "year": 1999,
+          "text": "It stayed third every year from 1998 to 2004, behind Jamaica and Trinidad and Tobago, which took first place in 2003."
+        },
+        {
+          "year": 2005,
+          "text": "Gabon passed it in 2005, and Chad in 2006, and Mozambique was fifth."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its economy shrank by about five percent in dollars, but Jamaica and Gabon shrank more, and Mozambique was third again."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it shrank again, by about seven percent, and fell to fifth. In 2011, it grew by more than a quarter in dollars, for fourth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its economy shrank by about a tenth in dollars, but Chad and Gabon shrank faster, and Mozambique was second, its best place on this chart."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, as the metical lost value, it shrank by about a quarter in dollars, to about twelve billion. Five countries passed it in a single year, and it was seventh."
+        },
+        {
+          "year": 2018,
+          "text": "It climbed back: past Nicaragua in 2018, Chad in 2019 and Jamaica in 2021, for fifth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it grew by about a sixth in dollars, and passed Burkina Faso and Chad, for third."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mongolia and Burkina Faso passed it, but Mozambique passed Gabon and Jamaica, and stayed fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its economy grew by only about three percent in dollars, and Gabon moved ahead by about two hundred million. Mozambique is fifth, at about twenty three and a half billion."
+        },
+        {
+          "year": null,
+          "text": "Burkina Faso, seventh in 1995, now leads, at about twenty seven and a half billion. It ended twenty two years of Trinidad and Tobago in first place."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, Mozambique's economy has grown almost eight times in dollars. Six rivals grew faster, led by Mongolia, at more than seventeen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Mozambique's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "COD",
+        "ETH",
+        "GMB",
+        "LBR",
+        "MDG",
+        "MOZ",
+        "MWI",
+        "NER",
+        "SLE",
+        "SOM",
+        "TCD"
+      ],
+      "drop": [
+        [
+          "SLE",
+          1995
+        ],
+        [
+          "SLE",
+          1996
+        ],
+        [
+          "SLE",
+          1997
+        ],
+        [
+          "SLE",
+          1998
+        ],
+        [
+          "SLE",
+          1999
+        ],
+        [
+          "SLE",
+          2000
+        ],
+        [
+          "COD",
+          2000
+        ],
+        [
+          "MWI",
+          1995
+        ],
+        [
+          "MWI",
+          1996
+        ],
+        [
+          "MWI",
+          1997
+        ],
+        [
+          "MWI",
+          1998
+        ],
+        [
+          "MWI",
+          1999
+        ],
+        [
+          "MWI",
+          2000
+        ],
+        [
+          "MWI",
+          2001
+        ],
+        [
+          "SOM",
+          1995
+        ],
+        [
+          "SOM",
+          1996
+        ],
+        [
+          "SOM",
+          1997
+        ],
+        [
+          "SOM",
+          1998
+        ],
+        [
+          "SOM",
+          1999
+        ],
+        [
+          "SOM",
+          2000
+        ],
+        [
+          "SOM",
+          2001
+        ],
+        [
+          "SOM",
+          2002
+        ],
+        [
+          "SOM",
+          2003
+        ],
+        [
+          "SOM",
+          2004
+        ],
+        [
+          "SOM",
+          2005
+        ],
+        [
+          "SOM",
+          2006
+        ],
+        [
+          "SOM",
+          2007
+        ],
+        [
+          "SOM",
+          2008
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Sierra Leone from 2001, Malawi 2002, Somalia 2009. No DR Congo 2000",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Mozambique's income per person was about one hundred and ninety dollars, sixth of nine with figures. Gambia led, with more than three times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, from Chad and Gambia to Malawi and Madagascar."
+        },
+        {
+          "year": null,
+          "text": "Sierra Leone joins in 2001, Malawi in 2002 and Somalia in 2009, as their figures jump or halve in that year. DR Congo's 2000 figure is left out for the same reason."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Mozambique's figure rose by more than a quarter, and it passed Niger and Chad. In 1997, it passed Madagascar, for third."
+        },
+        {
+          "year": 1999,
+          "text": "By 1999, its figure had grown by more than four fifths since 1995, to about three hundred and fifty dollars."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, Sierra Leone joined above it and Madagascar passed it, and Mozambique was fifth, where it stayed in most years until 2012."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, its figure rose by about a quarter in dollars. In 2013, it passed Gambia and the Central African Republic, for fourth."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, its figure reached about seven hundred dollars, its highest on this chart."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, as the metical lost value, it fell by more than a quarter in dollars, and seven countries passed Mozambique in a single year. It dropped from fifth to last."
+        },
+        {
+          "year": 2017,
+          "text": "It passed DR Congo in 2017, and Somalia and Madagascar in 2018, for tenth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure fell by about eleven percent in dollars, and it was eleventh again."
+        },
+        {
+          "year": 2023,
+          "text": "It passed Somalia in 2023 and Malawi in 2024, for ninth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its figure barely moved, and Somalia passed it. Mozambique's income per person is about six hundred and sixty dollars, tenth of twelve. Chad leads, at about one thousand and twenty."
+        },
+        {
+          "year": null,
+          "text": "That is about three and a half times its 1995 figure in dollars, but still about five percent below its 2014 peak. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Mozambique's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "GHA",
+        "MAR",
+        "MDG",
+        "MOZ",
+        "MYS",
+        "PER",
+        "POL",
+        "SAU",
+        "UKR",
+        "UZB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Mozambique had about six point seven million people, eighth of these twelve. Ukraine led, with more than six times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: five others in Africa, plus Ukraine, Poland, Uzbekistan, Saudi Arabia, Malaysia and Peru."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, it grew by about two percent a year, slower than every country here except Angola, Poland and Ukraine."
+        },
+        {
+          "year": 1974,
+          "text": "From 1974 to 1979, its growth sped up to more than three percent a year. In 1977, it passed ten million people."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987 and 1988, during the civil war, its population barely grew, and in 1988 it fell slightly, by the World Bank's count."
+        },
+        {
+          "year": 1994,
+          "text": "The war ended in 1992. As refugees returned, Mozambique's population grew by about seven percent in 1994 and six percent in 1995."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, it passed twenty million, but Saudi Arabia passed it, and in 2009 Angola did too. Mozambique was tenth."
+        },
+        {
+          "year": 2010,
+          "text": "From 2010, its growth picked up again, and from 2016 it reached about three percent a year."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it passed Saudi Arabia, for ninth, but Saudi Arabia moved back ahead in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mozambique passed Ghana and Peru in a single year, for eighth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mozambique has about thirty five and a half million people, eighth of twelve, the same place as in 1960, and more than five times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "It grows by almost three percent a year, the third fastest here, after Saudi Arabia and Angola."
+        },
+        {
+          "year": null,
+          "text": "Ukraine had more than six times Mozambique's population in 1960. Now it has only about nine percent more. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Mozambique's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "CMR",
+        "GNB",
+        "GNQ",
+        "HTI",
+        "KEN",
+        "MDG",
+        "MOZ",
+        "SWZ",
+        "TGO",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "CMR",
+          1960
+        ],
+        [
+          "CMR",
+          1961
+        ]
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Cameroon from 1962 (its figure jumps by seven years in 1962)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Mozambique could expect about forty one years, ninth of the eleven with figures. Zimbabwe led, at about fifty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: ten in Africa, from Angola and Eswatini to Zimbabwe and Togo, and Haiti. Cameroon joins in 1962, after its figure jumps by more than seven years."
+        },
+        {
+          "year": 1961,
+          "text": "From 1960 to 1980, its figure rose by less than three years in total, and Mozambique stayed between eighth and tenth."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, it fell by more than two years, and Mozambique was last of twelve."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984, it fell by about two point seven years more, to about thirty nine, its lowest on this chart. Mozambique was last every year from 1981 to 1986."
+        },
+        {
+          "year": 1986,
+          "text": "Then it recovered: by about two years in 1986, and by almost two point seven years in 1988."
+        },
+        {
+          "year": 1991,
+          "text": "Through the 1990s, it gained about half a year every year. In 1998, it passed Guinea-Bissau and Zimbabwe, and in 1999 it was seventh, its best place on this chart."
+        },
+        {
+          "year": 2000,
+          "text": "In the 2000s, it kept gaining more than half a year a year, but others gained faster, and Mozambique slipped to tenth by 2006."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Zimbabwe passed it, and Mozambique was eleventh for three years, ahead of only Eswatini."
+        },
+        {
+          "year": 2019,
+          "text": "It climbed to ninth by 2019. In 2021, during the pandemic, its figure fell by more than a year, and it was tenth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by almost two and three quarter years, its biggest one-year rise on this chart, and Mozambique passed Burundi, Cameroon and Togo, for eighth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Cameroon and Burundi moved back ahead, and Mozambique was tenth again."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Mozambique can expect about sixty three point eight years, tenth of twelve. Haiti leads, at about sixty five point one."
+        },
+        {
+          "year": null,
+          "text": "The middle of this race is a near tie: Madagascar, Kenya, Burundi and Mozambique are within about four hundredths of a year of each other."
+        },
+        {
+          "year": null,
+          "text": "Since its 1984 low, Mozambique has gained almost twenty five years. Since 1960, it has gained about twenty two and a half, the third most here, after Angola and Guinea-Bissau."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Mozambique ends near where it began: from sixth to fifth in the economy, eighth in people both times, and from ninth to tenth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Only in income per person did it fall further, from sixth to tenth, after the metical lost value in 2016."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Mozambique vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Mozambique in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Mozambique runs against the eleven countries closest to it on that measure today. How it rose to second in the economy, fell back when the metical lost value in 2016, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Mozambique with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier dollar figures for several countries swing with new currencies and very high inflation. In income per person, Sierra Leone is shown from 2001, Malawi from 2002 and Somalia from 2009, as their figures jump or halve in that year, and DR Congo's 2000 figure is left out for the same reason. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Cameroon is shown from 1962, as its figure jumps by more than seven years from 1961 to 1962.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Mozambique",
+      "Mozambique economy",
+      "Mozambique GDP",
+      "Mozambique GDP per capita",
+      "Mozambique population",
+      "Mozambique life expectancy",
+      "Southern Africa",
+      "African economies",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}

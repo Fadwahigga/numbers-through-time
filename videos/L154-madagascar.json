@@ -1,0 +1,537 @@
+{
+  "slug": "L154-madagascar",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-14T14:00:00Z",
+  "segments": [
+    {
+      "title": "Madagascar and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BWA",
+        "KGZ",
+        "LAO",
+        "MDA",
+        "MDG",
+        "MKD",
+        "MUS",
+        "NER",
+        "NIC",
+        "PSE",
+        "TCD",
+        "TJK"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (new currencies and inflation distort earlier dollar figures)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Madagascar in four races: the size of the economy, income per person, population and life expectancy. In each one, its rivals are the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Madagascar's economy was about three point eight billion dollars, fifth of these twelve. Botswana led, with about a quarter more."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 1995. Before then, the former Soviet and Yugoslav countries here had new currencies and very high inflation, which distort their dollar figures."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Madagascar's economy grew by more than a quarter in dollars, and it passed four countries in a single year. It led, at about four point nine billion."
+        },
+        {
+          "year": 1997,
+          "text": "It led for a single year. In 1997, it shrank by more than an eighth in dollars, and Madagascar was third."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, it grew by more than a sixth, and passed Nicaragua and Mauritius, for second. It stayed second for three years, behind Botswana."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, its economy shrank by about a fifth in dollars, to about five billion, and three countries passed it. In 2005, Chad did too, and Madagascar was sixth."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, it grew by a third in dollars, and passed North Macedonia, Mauritius and Nicaragua, for third. In 2008, it passed ten billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it shrank by about a tenth in dollars. Then Mauritius passed it in 2010, the West Bank and Gaza in 2012 and Laos in 2014, and Madagascar was sixth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it shrank by about a tenth again, and Nicaragua passed it. It took sixth place back in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its economy shrank by about seven and a half percent in dollars. Niger passed it, but Madagascar passed Mauritius, and stayed sixth."
+        },
+        {
+          "year": 2021,
+          "text": "North Macedonia passed it in 2021, and Moldova in 2023, and Madagascar was eighth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024 and 2025, it grew by about a tenth each year in dollars, but the others grew too."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Madagascar's economy is about nineteen and a half billion dollars, eighth of twelve, about four hundred and fifty million behind Botswana."
+        },
+        {
+          "year": null,
+          "text": "Kyrgyzstan, tenth in 1995, now leads, at about twenty two and a half billion. All twelve are within about five and a half billion dollars of each other."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, Madagascar's economy has grown about five times in dollars. Only Botswana, North Macedonia and Mauritius grew less. Chad grew the most, almost fifteen times. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Madagascar's Income Per Person, 1991 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1991,
+      "last_year": 2025,
+      "countries": [
+        "CAF",
+        "COD",
+        "ETH",
+        "GMB",
+        "LBR",
+        "MDG",
+        "MOZ",
+        "MWI",
+        "NER",
+        "SLE",
+        "SOM",
+        "TCD"
+      ],
+      "drop": [
+        [
+          "SLE",
+          1991
+        ],
+        [
+          "SLE",
+          1992
+        ],
+        [
+          "SLE",
+          1993
+        ],
+        [
+          "SLE",
+          1994
+        ],
+        [
+          "SLE",
+          1995
+        ],
+        [
+          "SLE",
+          1996
+        ],
+        [
+          "SLE",
+          1997
+        ],
+        [
+          "SLE",
+          1998
+        ],
+        [
+          "SLE",
+          1999
+        ],
+        [
+          "SLE",
+          2000
+        ],
+        [
+          "COD",
+          2000
+        ],
+        [
+          "MWI",
+          1991
+        ],
+        [
+          "MWI",
+          1992
+        ],
+        [
+          "MWI",
+          1993
+        ],
+        [
+          "MWI",
+          1994
+        ],
+        [
+          "MWI",
+          1995
+        ],
+        [
+          "MWI",
+          1996
+        ],
+        [
+          "MWI",
+          1997
+        ],
+        [
+          "MWI",
+          1998
+        ],
+        [
+          "MWI",
+          1999
+        ],
+        [
+          "MWI",
+          2000
+        ],
+        [
+          "MWI",
+          2001
+        ],
+        [
+          "SOM",
+          1991
+        ],
+        [
+          "SOM",
+          1992
+        ],
+        [
+          "SOM",
+          1993
+        ],
+        [
+          "SOM",
+          1994
+        ],
+        [
+          "SOM",
+          1995
+        ],
+        [
+          "SOM",
+          1996
+        ],
+        [
+          "SOM",
+          1997
+        ],
+        [
+          "SOM",
+          1998
+        ],
+        [
+          "SOM",
+          1999
+        ],
+        [
+          "SOM",
+          2000
+        ],
+        [
+          "SOM",
+          2001
+        ],
+        [
+          "SOM",
+          2002
+        ],
+        [
+          "SOM",
+          2003
+        ],
+        [
+          "SOM",
+          2004
+        ],
+        [
+          "SOM",
+          2005
+        ],
+        [
+          "SOM",
+          2006
+        ],
+        [
+          "SOM",
+          2007
+        ],
+        [
+          "SOM",
+          2008
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Sierra Leone from 2001, Malawi 2002, Somalia 2009. No DR Congo 2000",
+      "lines": [
+        {
+          "year": 1991,
+          "text": "In 1991, Madagascar's income per person was about two hundred and sixty dollars, seventh of nine with figures. The Central African Republic led, with almost three times as much."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all in Africa, from Chad and Gambia to Mozambique and Malawi."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 1991, when Gambia's figure doubles in a single year. Sierra Leone joins in 2001, Malawi in 2002 and Somalia in 2009, as their figures jump or halve in that year, and DR Congo's 2000 figure is left out."
+        },
+        {
+          "year": 1992,
+          "text": "Madagascar passed Ethiopia and Mozambique in 1992, and Chad in 1993, for fourth."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, its figure fell by about a sixth in dollars. But the CFA franc, used by Niger, Chad and the Central African Republic, lost half its value, and Madagascar passed Niger, for third."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, its figure rose by about a quarter, to about three hundred and forty dollars, almost a hundred ahead of Mozambique."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, it fell by about a sixth, and Mozambique passed it. Madagascar was fourth for three years."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, it rose by more than a seventh, to about three hundred and fifty dollars, and was fourth again."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, it fell by more than a fifth in dollars, and five countries passed Madagascar in a single year. It dropped from fourth to ninth."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007 and 2008, its figure grew by more than half in dollars, to about five hundred and ten, and it was seventh."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it fell by about an eighth, and Madagascar was ninth. For the next five years, its figure stayed around five hundred dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by about an eighth again, and Madagascar was eleventh."
+        },
+        {
+          "year": 2018,
+          "text": "From 2018 to 2023, Madagascar was last of twelve, six years in a row."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Malawi, for eleventh. In 2025, its figure rose by about eight percent, but Malawi moved back ahead."
+        },
+        {
+          "year": 2025,
+          "text": "Madagascar's income per person is now about five hundred and ninety five dollars, last of twelve. Chad leads, with about one point seven times as much."
+        },
+        {
+          "year": null,
+          "text": "In 1996, Madagascar's figure was more than twice Ethiopia's. Now Ethiopia's is more than half again Madagascar's. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Madagascar's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CIV",
+        "CMR",
+        "GHA",
+        "MDG",
+        "MOZ",
+        "MYS",
+        "NPL",
+        "PER",
+        "POL",
+        "SAU",
+        "UZB",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Madagascar had about five point one million people, tenth of these twelve. Poland led, with almost six times as many."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: four others in Africa, plus Poland, Uzbekistan, Saudi Arabia, Malaysia, Peru, Nepal and Venezuela."
+        },
+        {
+          "year": 1961,
+          "text": "In 1961, it passed Cameroon, for ninth, and stayed there for twenty eight years."
+        },
+        {
+          "year": 1970,
+          "text": "From 1970 to 2010, Madagascar's population grew by about three percent every year. In 1984, it passed ten million people."
+        },
+        {
+          "year": 1989,
+          "text": "In 1989, Ivory Coast passed it, and in 2001 Saudi Arabia did too, and Madagascar was eleventh."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, it passed twenty million people, about four times its 1960 figure."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Ivory Coast back, for tenth."
+        },
+        {
+          "year": 2017,
+          "text": "From 2017, Venezuela's population fell, by about two and a half million in five years, by the World Bank's count. Madagascar passed it in 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Madagascar passed Nepal, for eighth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Madagascar has about thirty two point seven million people, eighth of twelve, and about six and a half times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Its lead over Ivory Coast, ninth, is only about thirty thousand people. Both now grow by about two point four percent a year."
+        },
+        {
+          "year": null,
+          "text": "Uzbekistan took first place in 2025, ending sixty five years of Poland in the lead. Poland had almost six times Madagascar's population in 1960. Now it has about eleven percent more."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Madagascar's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "CMR",
+        "GNB",
+        "GNQ",
+        "HTI",
+        "KEN",
+        "MDG",
+        "MOZ",
+        "SWZ",
+        "TGO",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "CMR",
+          1960
+        ],
+        [
+          "CMR",
+          1961
+        ]
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Cameroon from 1962 (its figure jumps by seven years in 1962)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Madagascar could expect about forty three years, sixth of the eleven with figures. Zimbabwe led, at about fifty three and a half."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. All but Haiti are in Africa. Cameroon joins in 1962, after its figure jumps by more than seven years."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, its figure rose by almost half a year every year, and in 1963 it passed Haiti, for fourth."
+        },
+        {
+          "year": 1976,
+          "text": "Then progress stalled. From 1976 to 1984, its figure gained less than half a year in total, and Madagascar slipped to eighth by 1985."
+        },
+        {
+          "year": 1987,
+          "text": "From 1987, it rose again, by about a third of a year each year at first, and faster in the 1990s."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Madagascar passed Togo, Cameroon and Zimbabwe in a single year, for fourth. It passed Eswatini in 1996 and Kenya in 1997, for second."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, it passed Haiti, and Madagascar led this race for sixteen years in a row, until 2016."
+        },
+        {
+          "year": 2012,
+          "text": "But its gains slowed. From 2012 to 2019, its figure rose by only about half a year in total."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Haiti moved back ahead. In 2020, during the pandemic, Madagascar's figure fell by almost a year, and Angola passed it too."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, three countries passed it, and in 2023 three more. Madagascar was ninth, its lowest place on this chart."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Kenya and Burundi. A baby born in Madagascar can expect about sixty three point eight years, seventh of twelve. Haiti leads, at about sixty five point one."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, Madagascar has gained about twenty and a half years. Only four countries here gained less."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Madagascar led twice: the economy for a single year, in 1996, and life expectancy for sixteen years."
+        },
+        {
+          "year": null,
+          "text": "Today it is eighth in the economy and in people, seventh in life expectancy, and last in income per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Madagascar vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Madagascar in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Madagascar runs against the eleven countries closest to it on that measure today. How it led the economy race in 1996 and life expectancy for sixteen years, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Madagascar with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1995 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1991 to 2025, in US dollars of each year, not adjusted for inflation. GDP starts in 1995 because earlier dollar figures for the former Soviet and Yugoslav countries swing with new currencies and very high inflation. Income per person starts in 1991, when Gambia's figure doubles in a single year; Sierra Leone is shown from 2001, Malawi from 2002 and Somalia from 2009, as their figures jump or halve in that year, and DR Congo's 2000 figure is left out for the same reason. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024; Cameroon is shown from 1962, as its figure jumps by more than seven years from 1961 to 1962.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Madagascar",
+      "Madagascar economy",
+      "Madagascar GDP",
+      "Madagascar GDP per capita",
+      "Madagascar population",
+      "Madagascar life expectancy",
+      "African economies",
+      "Indian Ocean",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
