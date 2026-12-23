@@ -1,0 +1,684 @@
+{
+  "slug": "L135-latam-vs-africa",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-07-21T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America vs Africa: Biggest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AGO",
+        "ARG",
+        "ATG",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BWA",
+        "CAF",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "DZA",
+        "ECU",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KEN",
+        "KNA",
+        "LBR",
+        "LBY",
+        "LCA",
+        "LSO",
+        "MAF",
+        "MAR",
+        "MDG",
+        "MEX",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NIC",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SSD",
+        "STP",
+        "SUR",
+        "SWZ",
+        "SXM",
+        "SYC",
+        "TCA",
+        "TCD",
+        "TGO",
+        "TTO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "VEN",
+          2016
+        ],
+        [
+          "VEN",
+          2017
+        ],
+        [
+          "VEN",
+          2018
+        ],
+        [
+          "VEN",
+          2019
+        ],
+        [
+          "VEN",
+          2020
+        ],
+        [
+          "VEN",
+          2021
+        ],
+        [
+          "VEN",
+          2022
+        ],
+        [
+          "VEN",
+          2023
+        ],
+        [
+          "VEN",
+          2024
+        ],
+        [
+          "VEN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Cuba left out; Venezuela to 2015. Nigeria revised up from 2019",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Latin America against Africa in one race: their economies, their people and their wealth per person. First, the economies. In 2000, Mexico led at about seven hundred and forty billion dollars, ahead of Brazil."
+        },
+        {
+          "year": null,
+          "text": "South Africa, fourth, was the biggest African economy. Four of the top twelve were African: South Africa, Egypt, Nigeria and Algeria."
+        },
+        {
+          "year": null,
+          "text": "That year, the Latin American economies on this chart added up to about two point three trillion dollars, more than three times the African ones."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, after its peso was devalued, Argentina's economy fell by almost two thirds in dollars, and South Africa moved up to third."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Brazil passed Mexico for first place. It has led every year since."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Nigeria passed South Africa for the first time in this race, and Morocco joined the top twelve. Five of the twelve were now African."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Brazil's economy was about two point two trillion dollars, twice the size of Mexico's. A year later, Angola, an oil exporter, joined the top twelve."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Nigeria passed Argentina for third place, at about five hundred and seventy billion dollars."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Nigeria, Angola and Venezuela all shrank in dollars. Venezuela's figures after 2015 use an official exchange rate, so it leaves the chart."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Egypt passed South Africa. Then Egypt floated its currency, and in 2017 its economy fell by about a quarter in dollars."
+        },
+        {
+          "year": 2019,
+          "text": "Nigeria's figure jumps in 2019, the year its revised official statistics begin, and it took third place again."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the Latin American economies here fell by about fifteen percent in dollars, the African ones by about five. Africa's total reached about sixty percent of Latin America's, its closest in this race."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Kenya joined the top twelve. Since then, six of the twelve have been African and six Latin American."
+        },
+        {
+          "year": 2023,
+          "text": "Then the naira lost much of its value. In dollars, Nigeria's economy fell by about a quarter in 2023 and almost halved in 2024, to tenth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Colombia passed South Africa, Egypt and Nigeria for fourth place."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil leads at about two point three trillion dollars, and Mexico follows at about one point eight trillion."
+        },
+        {
+          "year": null,
+          "text": "Kenya, about thirteen billion dollars in 2000, is twelfth at about one hundred and thirty six billion, more than ten times as much."
+        },
+        {
+          "year": null,
+          "text": "The African economies here add up to about three point two trillion, less than half the Latin American ones."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Africa: Most Populated, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AGO",
+        "ARG",
+        "ATG",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BWA",
+        "CAF",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "DZA",
+        "ECU",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KEN",
+        "KNA",
+        "LBR",
+        "LBY",
+        "LCA",
+        "LSO",
+        "MAF",
+        "MAR",
+        "MDG",
+        "MEX",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NIC",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SSD",
+        "STP",
+        "SUR",
+        "SWZ",
+        "SXM",
+        "SYC",
+        "TCA",
+        "TCD",
+        "TGO",
+        "TTO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Brazil had about seventy two million, the most on this chart. Nigeria was second, at about forty five million, and Mexico third."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve were African and five Latin American. All the African countries together had about two hundred and eighty million people, the Latin American ones about two hundred and twenty million."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, Tanzania joined the top twelve. For the next fifty years, only four Latin American countries were in it: Brazil, Mexico, Argentina and Colombia."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, South Africa passed Argentina, and in 1984, DR Congo did too."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Nigeria had about ninety seven million people, more than twice as many as in 1960. Brazil had about one hundred and fifty million."
+        },
+        {
+          "year": 1995,
+          "text": "Kenya joined the top twelve in 1995. In 1960, it had about eight million people."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, eight of the top twelve were African, and the African countries together had about one point six times as many people as the Latin American ones."
+        },
+        {
+          "year": 2006,
+          "text": "Tanzania passed Argentina in 2006, and Kenya did in 2010."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Ethiopia passed Egypt for fourth place."
+        },
+        {
+          "year": 2015,
+          "text": "Sudan joined the top twelve in 2015, and Kenya passed Colombia."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Nigeria passed Brazil for first place, at about two hundred and nine million people."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Uganda pushed Argentina out of the top twelve. Since then, nine of the twelve have been African. Brazil, Mexico and Colombia are the only Latin American countries left."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Ethiopia passed Mexico for third place. In 1960, Mexico had about seventy percent more people."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Nigeria has about two hundred and thirty eight million people and Brazil about two hundred and thirteen million. Since 2020, Nigeria has added about twenty four million, Brazil about four million."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Latin American countries on this chart have grown about three times, to about six hundred and seventy million. The African ones have grown about five and a half times, to more than one and a half billion."
+        },
+        {
+          "year": null,
+          "text": "Uganda, twelfth, has grown almost seven times since 1960, to about fifty one million."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Africa: Richest Per Person, 1991 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1991,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AGO",
+        "ARG",
+        "ATG",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BWA",
+        "CAF",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "DZA",
+        "ECU",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KEN",
+        "KNA",
+        "LBR",
+        "LBY",
+        "LCA",
+        "LSO",
+        "MAF",
+        "MAR",
+        "MDG",
+        "MEX",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NIC",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SSD",
+        "STP",
+        "SUR",
+        "SWZ",
+        "SXM",
+        "SYC",
+        "TCA",
+        "TCD",
+        "TGO",
+        "TTO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 500000,
+      "exclude": [
+        "CUB"
+      ],
+      "drop": [
+        [
+          "SDN",
+          1991
+        ],
+        [
+          "ZWE",
+          2017
+        ],
+        [
+          "VEN",
+          2008
+        ],
+        [
+          "VEN",
+          2009
+        ],
+        [
+          "VEN",
+          2010
+        ],
+        [
+          "VEN",
+          2011
+        ],
+        [
+          "VEN",
+          2012
+        ],
+        [
+          "VEN",
+          2013
+        ],
+        [
+          "VEN",
+          2014
+        ],
+        [
+          "VEN",
+          2015
+        ],
+        [
+          "VEN",
+          2016
+        ],
+        [
+          "VEN",
+          2017
+        ],
+        [
+          "VEN",
+          2018
+        ],
+        [
+          "VEN",
+          2019
+        ],
+        [
+          "VEN",
+          2020
+        ],
+        [
+          "VEN",
+          2021
+        ],
+        [
+          "VEN",
+          2022
+        ],
+        [
+          "VEN",
+          2023
+        ],
+        [
+          "VEN",
+          2024
+        ],
+        [
+          "VEN",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Over 500,000 people. Cuba left out; Venezuela to 2007 (exchange rates)",
+      "lines": [
+        {
+          "year": 1991,
+          "text": "Last, wealth per person, among countries over half a million people. In 1991, Puerto Rico led at about nine thousand dollars, ahead of Libya at about seven thousand."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were African: Libya, Gabon, South Africa, Botswana and Mauritius. The other seven were Latin American."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Latin American countries on this chart averaged about two thousand six hundred dollars per person, more than three times the African ones."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Argentina passed Libya for second place."
+        },
+        {
+          "year": 2003,
+          "text": "After the currency crises of 2002, Argentina dropped out of the top twelve and Uruguay fell to twelfth. In 2003, Mauritius rose to fourth."
+        },
+        {
+          "year": 2004,
+          "text": "Then oil prices rose. In 2004, Equatorial Guinea joined the top twelve, and six of the twelve were African, as many as Latin American."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Equatorial Guinea passed Mexico, Libya and Chile in a single year, for third place. It held third until 2012."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its income per person peaked at about eighteen thousand dollars, and Libya was fourth."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, during its civil war, Libya fell out of the top twelve. Brazil rose to sixth, at about thirteen thousand four hundred dollars, more than twice its 2006 figure."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell, Equatorial Guinea's figure dropped by about two fifths in 2015, from fourth to tenth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Mauritius was the only African country left in the top twelve."
+        },
+        {
+          "year": 2022,
+          "text": "Guyana began pumping oil at the end of 2019. In 2022, its income per person rose by more than four fifths, and it passed six countries in one year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Guyana passed Uruguay for second place, at about thirty thousand dollars. In 2015, it had been about five thousand six hundred."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Puerto Rico leads at about forty thousand six hundred dollars. Mauritius, ninth, is the only African country in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Latin American average is now about eleven thousand three hundred dollars, more than five times the African one, about two thousand one hundred."
+        },
+        {
+          "year": null,
+          "text": "Africa now has more than twice as many people as Latin America, but less than half its economy, and the gap per person is wider than in the 1990s."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America vs Africa: Biggest Economies, Populations and Wealth Per Person, 1960 to 2025",
+    "description": "Latin American and African countries in the same race: the biggest economies since 2000, the most people since 1960, and the highest income per person since 1991, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and GDP per person in current US dollars (NY.GDP.PCAP.CD). Latin America means the World Bank's Latin America and Caribbean region; Africa means all 53 African countries in the data, north and south of the Sahara. GDP is not adjusted for inflation, so currency changes move the bars. GDP starts in 2000 because earlier figures for Nigeria and others swing with official exchange rates; Nigeria's figures were revised up from 2019. Cuba is left out of the money chapters (official exchange rate), and Venezuela is shown to 2015 in GDP and to 2007 per person, because its later dollar figures use an official exchange rate. The per person chapter shows countries over 500,000 people and starts in 1991 (Argentina's earlier figures are unreliable); Sudan 1991 and Zimbabwe 2017 are left out. Regional averages are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America vs Africa",
+      "Africa vs Latin America economy",
+      "biggest economies",
+      "most populated countries",
+      "GDP per capita",
+      "Nigeria vs Brazil",
+      "Guyana oil",
+      "Africa population growth",
+      "bar chart race",
+      "GDP by country"
+    ]
+  }
+}

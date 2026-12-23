@@ -1,0 +1,609 @@
+{
+  "slug": "L137-mideast-vs-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-08-04T14:00:00Z",
+  "segments": [
+    {
+      "title": "Middle East vs Asia: Biggest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "EGY",
+        "HKG",
+        "IDN",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LBN",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TUR",
+        "UZB",
+        "VNM",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995 (Iran's exchange rates). No data for North Korea",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is the Middle East against the rest of Asia in one race: their economies, their people and their wealth per person."
+        },
+        {
+          "year": null,
+          "text": "First, the economies. In 1995, Japan's was about five point six trillion dollars, more than seven times China's."
+        },
+        {
+          "year": null,
+          "text": "Turkey, fifth, was the biggest Middle Eastern economy. Saudi Arabia, Israel and Iran were also in the top twelve: four Middle Eastern economies and eight Asian."
+        },
+        {
+          "year": null,
+          "text": "That year, the Middle Eastern economies on this chart added up to about eight hundred billion dollars, about a tenth of the Asian ones."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, Indonesia's economy fell by more than half in dollars from 1997 to 1998, and Saudi Arabia, Israel and Iran all passed it."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the UAE joined the top twelve, and Saudi Arabia passed Hong Kong for sixth place."
+        },
+        {
+          "year": 2008,
+          "text": "Oil prices rose through the 2000s. By 2008, the Middle Eastern economies here had reached about a fifth of the Asian ones, their biggest share in this race."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China passed Japan for first place, at about six point two trillion dollars."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Indonesia passed Turkey for fifth place. The two have traded that place several times since."
+        },
+        {
+          "year": 2012,
+          "text": "Iran's economy peaked in dollars in 2012, at about six hundred and forty billion. By 2020, it had fallen to about two hundred and eighty billion, and it had left the top twelve."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, the Middle Eastern total fell by about a tenth in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, six of the top twelve were Middle Eastern, the most in this race: Turkey, Saudi Arabia, Iran, the UAE, Egypt and Israel."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Turkey's economy shrank in dollars, and Saudi Arabia passed it for sixth place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Egypt passed Bangladesh and the Philippines, which had both joined the top twelve."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Israel and the UAE passed Thailand. Oil and gas prices rose that year, and the Middle Eastern total grew by about a sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Turkey passed Saudi Arabia again."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Turkey passed Indonesia for fifth place, at about one point six trillion dollars. China's economy is about nineteen and a half trillion, more than three times all the Middle Eastern economies here combined."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are Middle Eastern: Turkey, Saudi Arabia, Israel and the UAE. Together, the Middle Eastern economies here add up to about five point eight trillion dollars, about a sixth of the Asian ones."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Asia: Most Populated, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "EGY",
+        "HKG",
+        "IDN",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LBN",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TUR",
+        "UZB",
+        "VNM",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, China had about six hundred and seventy million, and India about four hundred and forty million."
+        },
+        {
+          "year": null,
+          "text": "Turkey, eighth, and Egypt, tenth, were the only Middle Eastern countries in the top twelve, at about twenty eight and twenty seven million."
+        },
+        {
+          "year": null,
+          "text": "All fifteen Middle Eastern countries together had about one hundred million people, less than a quarter of India's population."
+        },
+        {
+          "year": 1963,
+          "text": "In 1963, Indonesia passed Japan for third place, at about ninety six million people."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978, Iran joined the top twelve, and South Korea left it. Since then, three of the twelve have been Middle Eastern."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Egypt passed Turkey and Thailand. By 1987, Iran had passed both of them too."
+        },
+        {
+          "year": 1987,
+          "text": "Pakistan passed Bangladesh in 1987, and Japan in 1993."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, Egypt and Iran each had about fifty eight million people, more than twice as many as in 1960."
+        },
+        {
+          "year": 1997,
+          "text": "Bangladesh passed Japan in 1997, and the Philippines passed Vietnam in 1998."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Egypt passed Vietnam for eighth place."
+        },
+        {
+          "year": 2010,
+          "text": "Japan's population peaked in 2010, at about one hundred and twenty eight million. It has shrunk to about one hundred and twenty three million since."
+        },
+        {
+          "year": 2015,
+          "text": "By 2015, the Middle Eastern countries here had more than four hundred million people, about a tenth as many as the Asian ones."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, by the World Bank's count, India passed China for first place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt passed the Philippines for seventh place, the highest a Middle Eastern country has reached in this race."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, India has about one point four six billion people and China about one point four one. China's population has shrunk each year from 2022 on."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Middle Eastern countries on this chart have grown about five times, to about half a billion. The Asian ones have grown about two and three quarter times, to about four point three billion."
+        },
+        {
+          "year": null,
+          "text": "Egypt has grown about four and a half times since 1960, and Iran more than four times. Japan has grown by about a third."
+        },
+        {
+          "year": null,
+          "text": "Turkey, eleventh, has about eighty six million people, three times as many as in 1960."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Asia: Richest Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "EGY",
+        "HKG",
+        "IDN",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LBN",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TUR",
+        "UZB",
+        "VNM",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "IRN",
+          1970
+        ],
+        [
+          "IRN",
+          1971
+        ],
+        [
+          "IRN",
+          1972
+        ],
+        [
+          "IRN",
+          1973
+        ],
+        [
+          "IRN",
+          1974
+        ],
+        [
+          "IRN",
+          1975
+        ],
+        [
+          "IRN",
+          1976
+        ],
+        [
+          "IRN",
+          1977
+        ],
+        [
+          "IRN",
+          1978
+        ],
+        [
+          "IRN",
+          1979
+        ],
+        [
+          "IRN",
+          1980
+        ],
+        [
+          "IRN",
+          1981
+        ],
+        [
+          "IRN",
+          1982
+        ],
+        [
+          "IRN",
+          1983
+        ],
+        [
+          "IRN",
+          1984
+        ],
+        [
+          "IRN",
+          1985
+        ],
+        [
+          "IRN",
+          1986
+        ],
+        [
+          "IRN",
+          1987
+        ],
+        [
+          "IRN",
+          1988
+        ],
+        [
+          "IRN",
+          1989
+        ],
+        [
+          "IRN",
+          1990
+        ],
+        [
+          "IRN",
+          1991
+        ],
+        [
+          "IRN",
+          1992
+        ],
+        [
+          "IRN",
+          1993
+        ],
+        [
+          "IRN",
+          1994
+        ],
+        [
+          "IRQ",
+          1989
+        ],
+        [
+          "IRQ",
+          1990
+        ],
+        [
+          "IRQ",
+          1991
+        ],
+        [
+          "IRQ",
+          1992
+        ],
+        [
+          "IRQ",
+          1993
+        ],
+        [
+          "IRQ",
+          1994
+        ],
+        [
+          "IRQ",
+          1995
+        ],
+        [
+          "IRQ",
+          1996
+        ],
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ],
+        [
+          "MNG",
+          1980
+        ],
+        [
+          "MNG",
+          1981
+        ],
+        [
+          "MNG",
+          1982
+        ],
+        [
+          "MNG",
+          1983
+        ],
+        [
+          "MNG",
+          1984
+        ],
+        [
+          "MNG",
+          1985
+        ],
+        [
+          "MNG",
+          1986
+        ],
+        [
+          "MNG",
+          1987
+        ],
+        [
+          "MNG",
+          1988
+        ],
+        [
+          "MNG",
+          1989
+        ],
+        [
+          "MNG",
+          1990
+        ],
+        [
+          "MNG",
+          1991
+        ],
+        [
+          "MNG",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Iran from 1995, Iraq 1989 to 1996 and some early Asian years left out",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, wealth per person. In 1970, Kuwait led at about three thousand five hundred dollars per person, ahead of Qatar and Israel."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were Middle Eastern. Japan, fifth, was the richest Asian country here, ahead of Hong Kong and Singapore."
+        },
+        {
+          "year": 1973,
+          "text": "When oil prices jumped in 1973 and 1974, the UAE took first place, and Saudi Arabia passed Japan."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, the UAE's figure was about forty three thousand dollars, more than four times Japan's. Saudi Arabia was third, at about twenty seven thousand."
+        },
+        {
+          "year": 1986,
+          "text": "Then oil prices fell. In 1986, Japan passed Qatar and Saudi Arabia."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, Japan passed the UAE for first place. Apart from 1990, it led until 2003."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, South Korea's figure fell by about a third in 1998, and Bahrain and Saudi Arabia passed it."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Qatar passed Japan for first place. It held the lead for thirteen years."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Kuwait passed the UAE for second place. Eight of the twelve were Middle Eastern."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Qatar's figure was about seventy three thousand dollars, and Singapore passed Japan for second place."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell in 2014, Kuwait dropped from fourth place to eighth in 2015, behind Hong Kong, Israel, Japan and South Korea."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Singapore passed Qatar for first place, at about sixty one thousand dollars."
+        },
+        {
+          "year": 2020,
+          "text": "China joined the top twelve in 2020, at about ten thousand six hundred dollars, more than ninety times its 1970 figure."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Kuwait and Saudi Arabia passed Japan and South Korea."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Singapore leads at about ninety nine thousand dollars, ahead of Qatar at about seventy five thousand. Israel is third, at about sixty one thousand."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve are Middle Eastern. Japan, fifth in 1970, is now seventh, behind South Korea."
+        },
+        {
+          "year": null,
+          "text": "Across the three races, the Middle East has about a ninth of the people of these Asian countries and a sixth of their economy, but it holds most of the top places for wealth per person."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Middle East vs Asia: Biggest Economies, Populations and Wealth Per Person, 1960 to 2025",
+    "description": "Middle Eastern and Asian countries in the same race: the biggest economies since 1995, the most people since 1960, and the highest income per person since 1970, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL) and GDP per person in current US dollars (NY.GDP.PCAP.CD). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. GDP is not adjusted for inflation, so currency changes move the bars. The GDP chapter starts in 1995 because Iran's earlier figures use official exchange rates; there is no GDP data for North Korea. The per person chapter leaves out Iran before 1995, Iraq from 1989 to 1996, and early years for Vietnam, Laos and Mongolia, for the same reason. It starts in 1970, the first year with data for the UAE, Qatar and Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East vs Asia",
+      "Middle East economy",
+      "biggest economies in Asia",
+      "most populated countries",
+      "GDP per capita",
+      "Qatar vs Singapore",
+      "Turkey economy",
+      "Saudi Arabia economy",
+      "bar chart race",
+      "GDP by country"
+    ]
+  }
+}

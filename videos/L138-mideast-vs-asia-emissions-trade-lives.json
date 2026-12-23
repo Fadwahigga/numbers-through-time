@@ -1,0 +1,401 @@
+{
+  "slug": "L138-mideast-vs-asia-emissions-trade-lives",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-08-11T14:00:00Z",
+  "segments": [
+    {
+      "title": "Middle East vs Asia: Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "CO2 emissions per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "EGY",
+        "HKG",
+        "IDN",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LBN",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TUR",
+        "UZB",
+        "VNM",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "MYS",
+          1970
+        ],
+        [
+          "MYS",
+          1971
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Not counting land use. Malaysia from 1972. Ex-Soviet states: today's territory",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the Middle East against the rest of Asia in one race: carbon dioxide, exports, and how long people live."
+        },
+        {
+          "year": null,
+          "text": "First, emissions. In 1970, China emitted about nine hundred million tonnes, just ahead of Japan. Kazakhstan, then part of the Soviet Union, was fourth."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve were Middle Eastern: Iran, Saudi Arabia, Turkey and Kuwait. Together, the Middle Eastern countries emitted about a seventh as much as the Asian ones."
+        },
+        {
+          "year": 1975,
+          "text": "Iraq joined the top twelve in 1975. From 1970 to 1980, Saudi Arabia's emissions grew more than three and a half times."
+        },
+        {
+          "year": 1984,
+          "text": "Saudi Arabia and South Korea had both passed Iran in 1979. In 1984, South Korea passed Saudi Arabia, and Iran moved back ahead of it."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, South Korea passed Kazakhstan for fourth place. Its emissions had more than quadrupled since 1970."
+        },
+        {
+          "year": 1993,
+          "text": "After the Soviet Union broke up, Kazakhstan's emissions fell by about half from 1990 to 1999. Iran, Saudi Arabia, Indonesia, Turkey and Thailand all passed it."
+        },
+        {
+          "year": 2001,
+          "text": "By 2001, the Middle Eastern countries emitted almost a fifth as much as the Asian ones, their biggest share in this race."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, India passed Japan for second place, at about one point three billion tonnes."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Iran passed South Korea for fourth place, and Saudi Arabia passed Indonesia for sixth."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, India emitted about one point seven billion tonnes, while Japan's emissions had grown by only about five percent since 1990."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, with the UAE in the top twelve, five of the twelve were Middle Eastern, as many as in 1997, the most in this race."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam joined the top twelve in 2016. Its emissions in 2024 are more than seven times their level in 2000."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Iran passed South Korea again. It has been fourth every year since."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Saudi Arabia passed South Korea too. South Korea's emissions peaked in 2018 and are now about thirteen percent lower."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China emits about thirteen point one billion tonnes, about four times as much as India, and about four times all the Middle Eastern countries here combined."
+        },
+        {
+          "year": null,
+          "text": "Iran, fourth, emits more than ten times as much as in 1970. Saudi Arabia, sixth, emits more than twelve times as much."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are Middle Eastern: Iran, Saudi Arabia, Turkey and Egypt. Vietnam is now ninth."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Asia: Biggest Exporters, 2001 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "EGY",
+        "HKG",
+        "IDN",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LBN",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TUR",
+        "UZB",
+        "VNM",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 2001: no UAE data before. No data for Myanmar or North Korea",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "Next, exports of goods and services. In 2001, Japan led at about four hundred and forty billion dollars, ahead of China and Hong Kong."
+        },
+        {
+          "year": null,
+          "text": "Three of the top twelve were Middle Eastern: Saudi Arabia, eighth, Turkey, eleventh, and the UAE, twelfth, in the first year of its data."
+        },
+        {
+          "year": null,
+          "text": "Together, the Middle Eastern exports on this chart added up to about a fifth of the Asian ones."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, South Korea passed Hong Kong for third place, and the UAE passed Indonesia."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, China passed Japan for first place, at about seven hundred and seventy billion dollars."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, the UAE passed Thailand, and India passed Malaysia."
+        },
+        {
+          "year": 2008,
+          "text": "Oil prices peaked in 2008. Saudi Arabia was sixth, at about three hundred and twenty billion dollars, and the Middle Eastern exports here reached more than a quarter of the Asian ones, their biggest share in this race."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Saudi Arabia's exports fell by more than a third, and India passed it."
+        },
+        {
+          "year": 2011,
+          "text": "With oil prices high again in 2011, the Middle Eastern exports here grew by about a third in a single year."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, the UAE passed Saudi Arabia. It has been seventh every year since."
+        },
+        {
+          "year": 2015,
+          "text": "After oil prices fell, Saudi Arabia dropped from eighth to tenth in 2015, behind Thailand and Turkey."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam joined the top twelve in 2016. By 2020, it was eighth, ahead of Thailand."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Singapore passed South Korea and Hong Kong for third place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Saudi Arabia fell out of the top twelve for a year, leaving only the UAE and Turkey."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Singapore passed Japan for second place, and Saudi Arabia climbed from eleventh to eighth."
+        },
+        {
+          "year": 2023,
+          "text": "India, tenth in 2001 at about sixty one billion dollars, passed South Korea in 2023 for fourth place, at about seven hundred and eighty billion."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China exports about three point eight trillion dollars. Singapore passed Japan again for second place, at about one trillion."
+        },
+        {
+          "year": null,
+          "text": "The UAE's exports have grown almost thirteen times since 2001, to about six hundred and fifty billion dollars. Turkey, ninth, and Saudi Arabia, eleventh, are the other Middle Eastern countries in the top twelve."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Asia: Longest Lives, 1966 to 2023",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1966,
+      "last_year": 2023,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "EGY",
+        "HKG",
+        "IDN",
+        "IND",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LBN",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TUR",
+        "UZB",
+        "VNM",
+        "YEM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN). From 1966 (Israel's gaps). Ends 2023: Kuwait's 2024 figure could not be checked",
+      "lines": [
+        {
+          "year": 1966,
+          "text": "Last, how long people live. In 1966, Israel led at about seventy two years, ahead of Japan and Hong Kong."
+        },
+        {
+          "year": null,
+          "text": "Five of the top twelve were Middle Eastern: Israel, Lebanon, Kuwait, Qatar and Bahrain."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Middle Eastern countries averaged about fifty one years, and the Asian ones about fifty two."
+        },
+        {
+          "year": 1968,
+          "text": "In 1968, Japan passed Israel for first place. It led for more than thirty years, until Hong Kong passed it in 2001."
+        },
+        {
+          "year": 1973,
+          "text": "The UAE joined the top twelve in 1973. Six of the twelve were now Middle Eastern."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, the Middle Eastern average passed the Asian one, at about sixty three and a half years. It has been ahead every year since, except 2020."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, Kuwait passed Singapore and Israel for third place."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, the year Iraq invaded Kuwait, Kuwait's figure fell by almost two years."
+        },
+        {
+          "year": 1994,
+          "text": "Oman joined the top twelve in 1994, making seven Middle Eastern countries in it."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, the UAE passed Kuwait, South Korea and Qatar."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, the UAE passed Israel for third place, and Saudi Arabia joined the top twelve. Eight of the twelve were now Middle Eastern."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Hong Kong passed Japan for first place, at about eighty three years, and China joined the top twelve."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the Middle Eastern average fell by more than a year, and the Asian one by less than half a year."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, South Korea passed Singapore, and Thailand joined the top twelve. Six of the twelve were Asian, the most since 1993."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Hong Kong leads at about eighty five years. Kuwait's figure rose by more than two and a half years, to fifth place."
+        },
+        {
+          "year": null,
+          "text": "Seven of the top twelve are Middle Eastern. The Middle Eastern average is about seventy five years, the Asian one about seventy four and a half."
+        },
+        {
+          "year": null,
+          "text": "Across the three races, the Asian countries emit more than six times as much carbon dioxide as the Middle Eastern ones and export more than four times as much, but their people now live about as long."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Middle East vs Asia: CO2 Emissions, Exports and Life Expectancy, 1966 to 2024",
+    "description": "Middle Eastern and Asian countries in the same race: the biggest carbon dioxide emitters since 1970, the biggest exporters since 2001, and the longest lives since 1966, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), exports of goods and services in current US dollars (NE.EXP.GNFS.CD) and life expectancy at birth (SP.DYN.LE00.IN). The Middle East here means 15 countries: Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Asia means 22 countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. Emissions for Kazakhstan and Uzbekistan before 1992 are for today's territory; Malaysia's start in 1972. Exports are not adjusted for inflation and start in 2001, the first year with UAE figures; there is no data for Myanmar or North Korea, and none for Qatar after 2022 or Syria after 2022. Life expectancy starts in 1966 because Israel's earlier figures have gaps, and ends in 2023 because Kuwait's 2024 figure rises sharply and could not be checked. Regional averages are weighted by population.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Middle East vs Asia",
+      "CO2 emissions by country",
+      "biggest exporters",
+      "life expectancy by country",
+      "Saudi Arabia exports",
+      "UAE exports",
+      "Iran emissions",
+      "China emissions",
+      "bar chart race",
+      "Middle East economy"
+    ]
+  }
+}

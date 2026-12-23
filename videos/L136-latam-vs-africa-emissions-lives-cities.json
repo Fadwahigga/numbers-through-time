@@ -1,0 +1,566 @@
+{
+  "slug": "L136-latam-vs-africa-emissions-lives-cities",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-07-28T14:00:00Z",
+  "segments": [
+    {
+      "title": "Latin America vs Africa: Biggest CO2 Emitters, 1970 to 2024",
+      "subtitle": "CO2 emissions per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1970,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "AGO",
+        "ARG",
+        "ATG",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BWA",
+        "CAF",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "DZA",
+        "ECU",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KEN",
+        "KNA",
+        "LBR",
+        "LBY",
+        "LCA",
+        "LSO",
+        "MAF",
+        "MAR",
+        "MDG",
+        "MEX",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NIC",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SSD",
+        "STP",
+        "SUR",
+        "SWZ",
+        "SXM",
+        "SYC",
+        "TCA",
+        "TCD",
+        "TGO",
+        "TTO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). CO2 from fuels and industry, not counting land use",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is Latin America against Africa in one race: carbon dioxide, how long people live, and how many live in cities. First, emissions. In 1970, South Africa emitted the most, about one hundred and eighty six million tonnes."
+        },
+        {
+          "year": null,
+          "text": "Mexico was second and Brazil third. Four of the top twelve were African: South Africa, Libya, Nigeria and Egypt."
+        },
+        {
+          "year": null,
+          "text": "All the African countries together emitted about two thirds as much as the Latin American ones."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, Nigeria passed Venezuela for fifth place."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Brazil's and Mexico's emissions had both about doubled since 1970."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Mexico passed South Africa for first place. South Africa took it back in 1983."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, Mexico passed South Africa again, and stayed first for seventeen years."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Morocco joined the top twelve. For the next twenty three years, six of the twelve were African and six Latin American."
+        },
+        {
+          "year": 2000,
+          "text": "From 1990 to 2000, Brazil's emissions grew by more than half, and in 2000 it passed South Africa for second place, for one year."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Egypt passed Venezuela for fourth place. It has been fourth every year since."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, South Africa was first again for one year, at about four hundred and eighty eight million tonnes, its highest in this race."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Brazil passed Mexico and took first place for the first time. Its emissions peaked the next year, at about five hundred and forty six million tonnes."
+        },
+        {
+          "year": 2016,
+          "text": "Mexico took the lead back in 2016. Meanwhile, Venezuela's emissions fell by about three fifths from 2013 to 2021, and Algeria passed it in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Latin America's emissions here fell by about ten percent, and Africa's by about four. South Africa led for one more year."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Brazil passed South Africa and Mexico for first place. It has led since."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brazil emits about four hundred and ninety million tonnes, Mexico about four hundred and seventy six million, and South Africa about four hundred and forty million."
+        },
+        {
+          "year": null,
+          "text": "Egypt, fourth, emits more than eleven times as much as in 1970. Algeria, fifth, emits more than nine times as much."
+        },
+        {
+          "year": null,
+          "text": "Africa's emissions here are now close to nine tenths of Latin America's, up from two thirds in 1970. Africa's total is at its highest, while Latin America's peaked in 2014."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Africa: Longest Lives, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ABW",
+        "AGO",
+        "ARG",
+        "ATG",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BWA",
+        "CAF",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "DZA",
+        "ECU",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KEN",
+        "KNA",
+        "LBR",
+        "LBY",
+        "LCA",
+        "LSO",
+        "MAF",
+        "MAR",
+        "MDG",
+        "MEX",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NIC",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SSD",
+        "STP",
+        "SUR",
+        "SWZ",
+        "SXM",
+        "SYC",
+        "TCA",
+        "TCD",
+        "TGO",
+        "TTO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "min_population": 500000,
+      "source": "Source: World Bank (SP.DYN.LE00.IN). Countries and territories over 500,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, how long people live, among countries over half a million people. In 1960, Puerto Rico led at about sixty eight and a half years, ahead of Uruguay."
+        },
+        {
+          "year": null,
+          "text": "Mauritius, an island nation, was the only African country in the top twelve. The other eleven were Latin American."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Latin American countries averaged about fifty five years, and the African ones about forty two."
+        },
+        {
+          "year": 1974,
+          "text": "Cuba passed Uruguay in 1974, and Costa Rica did the next year."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Costa Rica passed Puerto Rico for first place, at about seventy three years. It led for more than thirty years."
+        },
+        {
+          "year": 1984,
+          "text": "Libya joined the top twelve in 1984, and Tunisia in 1985. For the first time, Mauritius was not the only African country in it."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, the gap between the two averages was about fifteen years: about sixty seven and a half in Latin America and fifty three in Africa."
+        },
+        {
+          "year": 1995,
+          "text": "From 1995, Tunisia was often the only African country in the top twelve."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, the gap between the averages was at its widest, about sixteen and a half years. After that, African life expectancy rose faster."
+        },
+        {
+          "year": 2006,
+          "text": "Algeria joined in 2006. In 1960, its life expectancy had been about forty one years."
+        },
+        {
+          "year": 2010,
+          "text": "Brazil joined the top twelve in 2010, at about seventy four years."
+        },
+        {
+          "year": 2013,
+          "text": "From 2013, Puerto Rico, Costa Rica and Chile traded first place."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, before the pandemic, the Latin American average was about seventy five years, and the African one about sixty three."
+        },
+        {
+          "year": 2021,
+          "text": "Then Covid hit Latin America hard. From 2019 to 2021, its average fell by more than three years, Africa's by about half a year."
+        },
+        {
+          "year": null,
+          "text": "In 2021, four of the top twelve were African, the most in this race: Algeria, Cabo Verde, Mauritius and Morocco. Cuba fell from fifth to eleventh."
+        },
+        {
+          "year": 2023,
+          "text": "By 2023, Latin American countries had taken back most of the places."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Puerto Rico leads at about eighty two years, ahead of Chile and Costa Rica. Tunisia, eleventh, and Algeria, twelfth, are the only African countries in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Latin American average has risen about twenty one years, to almost seventy six. The African one has risen about twenty three years, to about sixty four."
+        }
+      ]
+    },
+    {
+      "title": "Latin America vs Africa: Most City Dwellers, 1960 to 2025",
+      "subtitle": "People living in urban areas",
+      "indicator": "SP.URB.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ABW",
+        "AGO",
+        "ARG",
+        "ATG",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BHS",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BWA",
+        "CAF",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CUB",
+        "CUW",
+        "CYM",
+        "DMA",
+        "DOM",
+        "DZA",
+        "ECU",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HTI",
+        "JAM",
+        "KEN",
+        "KNA",
+        "LBR",
+        "LBY",
+        "LCA",
+        "LSO",
+        "MAF",
+        "MAR",
+        "MDG",
+        "MEX",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "NIC",
+        "PAN",
+        "PER",
+        "PRI",
+        "PRY",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SSD",
+        "STP",
+        "SUR",
+        "SWZ",
+        "SXM",
+        "SYC",
+        "TCA",
+        "TCD",
+        "TGO",
+        "TTO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "URY",
+        "VCT",
+        "VEN",
+        "VGB",
+        "VIR",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.URB.TOTL), from UN estimates. Each country defines urban in its own way",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Last, people living in cities and towns. In 1960, Brazil had about thirty two million city dwellers, the most here, ahead of Mexico and Argentina."
+        },
+        {
+          "year": null,
+          "text": "Eight of the top twelve were Latin American. Together, the Latin American countries had about one hundred and seven million city dwellers, about twice as many as the African ones."
+        },
+        {
+          "year": 1968,
+          "text": "In 1968, Nigeria passed South Africa, and in 1974 it passed Colombia."
+        },
+        {
+          "year": 1979,
+          "text": "In 1979, Nigeria passed Egypt, and became the African country with the most city dwellers."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, Nigeria passed Argentina for third place."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, DR Congo joined the top twelve. For the next thirty two years, six of the twelve were African and six Latin American."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Nigeria had about fifty five million city dwellers, and Africa's total was about three quarters of Latin America's."
+        },
+        {
+          "year": 2007,
+          "text": "Egypt passed Argentina in 2007."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Nigeria passed Mexico for second place, with about ninety million city dwellers, fourteen times as many as in 1960."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, the city population of the African countries passed Latin America's, at about four hundred and ninety five million."
+        },
+        {
+          "year": 2017,
+          "text": "DR Congo passed South Africa in 2017, Colombia in 2018 and Argentina in 2021."
+        },
+        {
+          "year": 2020,
+          "text": "Ethiopia passed Venezuela in 2020. Venezuela's city population has stayed at about twenty five million since 2011."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Angola pushed Venezuela out of the top twelve. Since then, seven of the twelve have been African."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Brazil still leads, at about one hundred and eighty eight million. Nigeria is second, at about one hundred and fifty one million. Since 2021, Nigeria has added about nineteen million, Brazil about five million."
+        },
+        {
+          "year": null,
+          "text": "This year, DR Congo passed Egypt for fourth place. In 1960, it had about three and a half million city dwellers. Now it has about fifty one million."
+        },
+        {
+          "year": null,
+          "text": "Africa's city dwellers here now number about seven hundred and twenty million, about a third more than Latin America's, about five hundred and forty million."
+        },
+        {
+          "year": null,
+          "text": "Across all three races, the balance has moved toward Africa: its emissions are close to Latin America's and its city population is bigger, but Latin Americans still live about eleven years longer on average."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Latin America vs Africa: CO2 Emissions, Life Expectancy and City Populations, 1960 to 2025",
+    "description": "Latin American and African countries in the same race: the biggest carbon dioxide emitters since 1970, the longest lives since 1960, and the most people living in cities since 1960, and how the balance between the two regions shifted.\n\nChapters:\n{chapters}\n\nData: World Bank, CO2 emissions excluding land use (EN.GHG.CO2.MT.CE.AR5), life expectancy at birth (SP.DYN.LE00.IN) and urban population (SP.URB.TOTL, from UN estimates). Latin America means the World Bank's Latin America and Caribbean region; Africa means all 53 African countries in the data, north and south of the Sahara. The life expectancy chapter shows countries and territories over 500,000 people; regional averages are weighted by population. Each country uses its own definition of urban, so city populations are not strictly comparable.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Latin America vs Africa",
+      "CO2 emissions by country",
+      "life expectancy by country",
+      "urban population",
+      "Africa urbanization",
+      "Brazil emissions",
+      "South Africa emissions",
+      "Nigeria cities",
+      "bar chart race",
+      "Africa vs Latin America"
+    ]
+  }
+}
