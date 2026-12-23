@@ -2092,13 +2092,13 @@
    "publish_at": "2027-03-22T21:00:00Z"
   },
   {
-   "slug": "179-military-gulf",
+   "slug": "179-science-gulf",
    "format": "short",
-   "topic": "The Biggest Military Budgets in the Gulf",
-   "indicator": "MS.MIL.XPND.CD",
-   "unit": "usd",
-   "first_year": 1995,
-   "last_year": 2025,
+   "topic": "The Most Science Papers in the Gulf",
+   "indicator": "IP.JRN.ARTC.SC",
+   "unit": "count",
+   "first_year": 1996,
+   "last_year": 2023,
    "scope": "gulf",
    "publish_at": "2027-03-23T15:00:00Z"
   },

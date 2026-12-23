@@ -1,0 +1,70 @@
+{
+  "slug": "175-co2-gulf",
+  "format": "short",
+  "title": "The Biggest CO2 Emitters in the Gulf, 1980 to 2024",
+  "subtitle": "Carbon dioxide emissions, per year",
+  "indicator": "EN.GHG.CO2.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1980,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5). Starts 1980: Oman's 1970s figures look inconsistent",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1980,
+      "text": "In 1980, Saudi Arabia emitted the most carbon dioxide in the Gulf, about one hundred and ninety three million tons, more than four times the UAE."
+    },
+    {
+      "year": 1983,
+      "text": "In 1984, Saudi emissions fell by almost a quarter in a single year."
+    },
+    {
+      "year": 1987,
+      "text": "In 1988, Kuwait passed the UAE for second place."
+    },
+    {
+      "year": 1989,
+      "text": "In 1990, the year of the Iraqi invasion, Kuwait's emissions fell by half, and it dropped back to third."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Qatar passed Kuwait for third place, and it has stayed ahead since."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia emitted about six hundred and fifty three million tons, more than three times the UAE."
+    },
+    {
+      "year": null,
+      "text": "Oman's emissions are now more than seven times their 1980 level."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-21T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest CO2 Emitters in the Gulf, 1980 to 2024 #shorts",
+    "description": "The biggest carbon dioxide emitters in the Gulf from 1980 to 2024: Saudi Arabia's lead, Kuwait's fall in 1990, and Qatar's rise to third.\n\nData: World Bank, Carbon dioxide (CO2) emissions excluding LULUCF, Mt CO2e (EN.GHG.CO2.MT.CE.AR5). Starts in 1980 because Oman's figures for 1975 to 1979 more than triple and then halve again, which looks like a change in how they were counted. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "CO2 emissions",
+      "carbon dioxide",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "climate",
+      "bar chart race"
+    ]
+  }
+}

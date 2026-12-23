@@ -1,0 +1,70 @@
+{
+  "slug": "180-labor-gulf",
+  "format": "short",
+  "title": "The Biggest Workforces in the Gulf, 1990 to 2025",
+  "subtitle": "People in the labor force",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SL.TLF.TOTL.IN). Modeled estimates from the ILO",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Saudi Arabia had the biggest workforce in the Gulf, about three point one million people. The UAE had about one million."
+    },
+    {
+      "year": 1991,
+      "text": "From 1991 to 1995, Oman and Kuwait swapped third place four times."
+    },
+    {
+      "year": 2005,
+      "text": "From 2005 to 2015, Saudi Arabia's workforce doubled, to more than thirteen million."
+    },
+    {
+      "year": 2006,
+      "text": "Qatar's grew even faster. It more than doubled from 2005 to 2009, and passed Oman."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Oman passed Kuwait for third place, until Kuwait took it back in 2018."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia's workforce is about eighteen point four million, more than twice the UAE's."
+    },
+    {
+      "year": null,
+      "text": "That is almost six times its size in 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-23T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces in the Gulf, 1990 to 2025 #shorts",
+    "description": "Which Gulf countries have the most workers? The labor force from 1990 to 2025: Saudi Arabia's lead, and the close races between Kuwait, Oman and Qatar.\n\nData: World Bank, Labor force, total (SL.TLF.TOTL.IN). Modeled estimates from the International Labour Organization. Includes foreign workers living in each country. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "workforce",
+      "labor force",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "jobs",
+      "bar chart race"
+    ]
+  }
+}

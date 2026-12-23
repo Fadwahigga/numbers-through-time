@@ -1,0 +1,70 @@
+{
+  "slug": "178-air-gulf",
+  "format": "short",
+  "title": "The Most Air Passengers in the Gulf, 2009 to 2023",
+  "subtitle": "Passengers carried by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 2009,
+  "last_year": 2023,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IS.AIR.PSGR). Starts 2009: no UAE, Oman or Bahrain data for 2005 to 2008",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2009,
+      "text": "In 2009, airlines from the UAE carried the most passengers in the Gulf, about thirty two million."
+    },
+    {
+      "year": 2010,
+      "text": "By 2018, the UAE's count had tripled, to about ninety six million."
+    },
+    {
+      "year": 2019,
+      "text": "Then came the pandemic. In 2020, the UAE's count fell to about twenty six million."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Saudi Arabia took first place for one year, with about twenty nine million."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, the UAE took it back, and Qatar edged past Saudi Arabia for second, just for one year."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, the UAE's airlines carried about ninety one million passengers, and Saudi Arabia's a record forty eight million."
+    },
+    {
+      "year": null,
+      "text": "Kuwait's airlines carried more than three and a half times as many as in 2009."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-22T21:00:00Z",
+  "youtube": {
+    "title": "The Most Air Passengers in the Gulf, 2009 to 2023 #shorts",
+    "description": "Which Gulf countries' airlines carry the most passengers? From 2009 to 2023: the UAE's lead, the pandemic drop of 2020 and the recovery.\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR). Domestic and international passengers of airlines registered in each country. Starts in 2009 because the UAE, Oman and Bahrain have no data for 2005 to 2008, and earlier figures for them split Gulf Air's passengers evenly. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air passengers",
+      "airlines",
+      "Gulf",
+      "UAE",
+      "Saudi Arabia",
+      "Qatar",
+      "aviation",
+      "bar chart race"
+    ]
+  }
+}

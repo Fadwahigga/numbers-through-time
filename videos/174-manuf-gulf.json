@@ -1,0 +1,70 @@
+{
+  "slug": "174-manuf-gulf",
+  "format": "short",
+  "title": "Top Manufacturers in the Gulf, 2006 to 2025",
+  "subtitle": "Manufacturing output, US dollars",
+  "indicator": "NV.IND.MANF.CD",
+  "unit": "usd",
+  "first_year": 2006,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. From 2006: no earlier Bahrain data",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2006,
+      "text": "In 2006, Saudi Arabia was the biggest manufacturer in the Gulf, about thirty six billion dollars a year. The UAE was second."
+    },
+    {
+      "year": 2008,
+      "text": "Further down, Oman and Kuwait swapped fourth place in 2008, and again in 2010."
+    },
+    {
+      "year": 2010,
+      "text": "By 2014, Saudi Arabia's figure had more than doubled, to about eighty seven billion."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, Bahrain passed Oman for fifth place, and the two swapped three more times by 2022."
+    },
+    {
+      "year": 2020,
+      "text": "From 2020 to 2022, Saudi Arabia's figure grew by more than eighty percent."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia is at about two hundred and three billion dollars, more than three and a half times the UAE."
+    },
+    {
+      "year": null,
+      "text": "That is more than five and a half times its 2006 figure."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-20T21:00:00Z",
+  "youtube": {
+    "title": "Top Manufacturers in the Gulf, 2006 to 2025 #shorts",
+    "description": "Which Gulf countries make the most? Manufacturing value added in US dollars from 2006 to 2025: Saudi Arabia's lead keeps growing, and the close races further down.\n\nData: World Bank, Manufacturing, value added, current US$ (NV.IND.MANF.CD). In US dollars of each year, not adjusted for inflation. Starts in 2006, the first year with a figure for Bahrain (Kuwait starts in 1995 and Oman in 1998). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "manufacturing",
+      "Gulf industry",
+      "Saudi Arabia manufacturing",
+      "UAE",
+      "Qatar",
+      "GCC",
+      "economy",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "179-science-gulf",
+  "format": "short",
+  "title": "The Most Science Papers in the Gulf, 1996 to 2023",
+  "subtitle": "Scientific and technical journal articles",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, Saudi Arabia published the most science papers in the Gulf, about one thousand seven hundred. Kuwait was second, with under five hundred."
+    },
+    {
+      "year": 2002,
+      "text": "In 2003, the UAE passed Kuwait, and from 2005 it held second place."
+    },
+    {
+      "year": 2008,
+      "text": "Then Saudi output took off. From 2008 to 2014, it more than tripled."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Qatar passed Oman, and in 2014 it passed Kuwait for third place."
+    },
+    {
+      "year": 2018,
+      "text": "Saudi Arabia more than doubled its count again from 2018 to 2023."
+    },
+    {
+      "year": 2020,
+      "text": "In 2021, Oman passed Kuwait for fourth place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Saudi Arabia published about twenty four and a half thousand papers, more than three times the UAE."
+    },
+    {
+      "year": null,
+      "text": "That is almost fifteen times its count in 1996."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-23T15:00:00Z",
+  "youtube": {
+    "title": "The Most Science Papers in the Gulf, 1996 to 2023 #shorts",
+    "description": "Which Gulf countries publish the most science? Scientific and technical journal articles from 1996 to 2023: Saudi Arabia's fast climb, and the UAE and Qatar rising behind it.\n\nData: World Bank, Scientific and technical journal articles (IP.JRN.ARTC.SC). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "science",
+      "research papers",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Qatar",
+      "universities",
+      "bar chart race"
+    ]
+  }
+}

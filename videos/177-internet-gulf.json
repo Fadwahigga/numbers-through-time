@@ -1,0 +1,71 @@
+{
+  "slug": "177-internet-gulf",
+  "format": "short",
+  "title": "Who Got Online First in the Gulf, 1995 to 2018",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 1995,
+  "last_year": 2018,
+  "top_n": 6,
+  "min_population": 400000,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IT.NET.USER.ZS). Ends 2018: later years sit near 100% for almost all",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Bahrain led the Gulf in internet use, but only about one person in three hundred was online."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, the UAE took the lead, and kept it for thirteen years."
+    },
+    {
+      "year": 2004,
+      "text": "By 2005, four in ten people in the UAE were online."
+    },
+    {
+      "year": 2009,
+      "text": "From 2010 to 2018, first place changed hands seven times."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Saudi Arabia jumped from about seventy five to ninety four percent, passing Oman."
+    },
+    {
+      "year": 2018,
+      "text": "By 2018, Qatar and Kuwait were close to one hundred percent. Oman, the lowest, was at about eighty five."
+    },
+    {
+      "year": null,
+      "text": "Back in 2005, Oman was at about seven percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-22T15:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in the Gulf, 1995 to 2018 #shorts",
+    "description": "Which Gulf countries got online first? The share of people using the internet from 1995 to 2018: the UAE's long lead, then seven changes at the top.\n\nData: World Bank, Individuals using the Internet (% of population) (IT.NET.USER.ZS). Oman has no figure for 1995. Ends in 2018 because in later years almost every Gulf country reports close to 100 percent. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet",
+      "internet users",
+      "Gulf",
+      "UAE",
+      "Qatar",
+      "Bahrain",
+      "Saudi Arabia",
+      "bar chart race"
+    ]
+  }
+}

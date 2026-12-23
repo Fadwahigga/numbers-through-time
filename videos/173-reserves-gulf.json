@@ -1,0 +1,74 @@
+{
+  "slug": "173-reserves-gulf",
+  "format": "short",
+  "title": "The Biggest Reserves in the Gulf, 2005 to 2024",
+  "subtitle": "Foreign reserves incl. gold, US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 2005,
+  "last_year": 2024,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. Not adjusted for inflation. Starts 2005: earlier Saudi figures use a narrower basis",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2005,
+      "text": "In 2005, Saudi Arabia held the biggest foreign reserves in the Gulf, about one hundred and fifty seven billion dollars."
+    },
+    {
+      "year": 2006,
+      "text": "By 2014, Saudi reserves had grown almost five times."
+    },
+    {
+      "year": 2009,
+      "text": "From 2010, Qatar and Kuwait swapped third place five times."
+    },
+    {
+      "year": 2014,
+      "text": "After oil prices fell in 2014, Saudi reserves shrank by more than a third by 2020."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Qatar's reserves fell by more than half, to about fifteen billion dollars."
+    },
+    {
+      "year": 2020,
+      "text": "Then, from 2020 to 2024, the UAE's reserves more than doubled."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Saudi Arabia is still first, at about four hundred and sixty four billion dollars, about twice the UAE."
+    },
+    {
+      "year": null,
+      "text": "That is more than eleven times what the UAE held in 2005."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-20T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Reserves in the Gulf, 2005 to 2024 #shorts",
+    "description": "Which Gulf countries hold the biggest foreign reserves? From 2005 to 2024: Saudi Arabia's lead, the swaps for third place, and the UAE's recent climb.\n\nData: World Bank, Total reserves including gold, current US$ (FI.RES.TOTL.CD). In US dollars of each year, not adjusted for inflation. Central bank reserves only, not sovereign wealth funds. Starts in 2005 because Saudi Arabia's figures before then are counted on a narrower basis. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign reserves",
+      "Gulf",
+      "Saudi Arabia reserves",
+      "UAE reserves",
+      "Qatar",
+      "Kuwait",
+      "central bank",
+      "bar chart race"
+    ]
+  }
+}

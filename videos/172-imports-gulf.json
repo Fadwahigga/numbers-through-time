@@ -1,0 +1,74 @@
+{
+  "slug": "172-imports-gulf",
+  "format": "short",
+  "title": "The Biggest Importers in the Gulf, 2001 to 2022",
+  "subtitle": "Imports of goods and services, US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. Starts 2001: no UAE data before; ends 2022: no Qatar data after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Saudi Arabia imported the most in the Gulf, about forty four billion dollars, just ahead of the UAE."
+    },
+    {
+      "year": 2002,
+      "text": "A year later, the UAE moved into first place."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, Saudi Arabia edged back in front, by about half a billion dollars."
+    },
+    {
+      "year": 2007,
+      "text": "Then in 2007, the UAE's imports jumped by almost half, and it has led ever since."
+    },
+    {
+      "year": 2010,
+      "text": "In 2011, Qatar passed Kuwait for third place."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, during the pandemic, imports fell in five of the six countries."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, the UAE imported about three hundred and ninety five billion dollars, more than nine times its 2001 figure."
+    },
+    {
+      "year": null,
+      "text": "Saudi Arabia's imports grew almost six times in the same years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-19T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Importers in the Gulf, 2001 to 2022 #shorts",
+    "description": "The biggest importers in the Gulf from 2001 to 2022: imports of goods and services in US dollars, and how the UAE and Saudi Arabia traded first place before the UAE pulled ahead.\n\nData: World Bank, Imports of goods and services, current US$ (NE.IMP.GNFS.CD). In US dollars of each year, not adjusted for inflation. Starts in 2001, the first year with a figure for the UAE, and ends in 2022, the last year with a figure for Qatar. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "Gulf imports",
+      "UAE imports",
+      "Saudi Arabia imports",
+      "Qatar",
+      "GCC",
+      "trade",
+      "bar chart race"
+    ]
+  }
+}

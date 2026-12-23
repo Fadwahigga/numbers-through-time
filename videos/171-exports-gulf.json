@@ -1,0 +1,70 @@
+{
+  "slug": "171-exports-gulf",
+  "format": "short",
+  "title": "The Biggest Exporters in the Gulf, 2001 to 2022",
+  "subtitle": "Exports of goods and services, US dollars",
+  "indicator": "NE.EXP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 2001,
+  "last_year": 2022,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Starts 2001: no UAE data before; ends 2022: no Qatar data after",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2001,
+      "text": "In 2001, Saudi Arabia was the biggest exporter in the Gulf, about seventy three billion dollars, ahead of the UAE."
+    },
+    {
+      "year": 2003,
+      "text": "Then oil prices climbed, and by 2008, Saudi exports had grown more than four times."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, they fell by more than a third, and the UAE drew almost level."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, the UAE took first place, and it has led every year since."
+    },
+    {
+      "year": 2014,
+      "text": "After oil prices fell in 2014, Saudi exports dropped by more than forty percent in two years."
+    },
+    {
+      "year": 2022,
+      "text": "In 2022, the UAE exported about five hundred and seventy nine billion dollars, more than eleven times its 2001 figure."
+    },
+    {
+      "year": null,
+      "text": "Qatar's exports grew almost fourteen times in the same years."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-19T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Exporters in the Gulf, 2001 to 2022 #shorts",
+    "description": "The biggest exporters in the Gulf from 2001 to 2022: exports of goods and services in US dollars, the oil booms and busts, and the UAE passing Saudi Arabia in 2013.\n\nData: World Bank, Exports of goods and services, current US$ (NE.EXP.GNFS.CD). In US dollars of each year, not adjusted for inflation. Starts in 2001, the first year with a figure for the UAE, and ends in 2022, the last year with a figure for Qatar. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "exports",
+      "Gulf exports",
+      "Saudi Arabia exports",
+      "UAE exports",
+      "Qatar",
+      "GCC",
+      "trade",
+      "bar chart race"
+    ]
+  }
+}

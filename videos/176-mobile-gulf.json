@@ -1,0 +1,74 @@
+{
+  "slug": "176-mobile-gulf",
+  "format": "short",
+  "title": "The Most Mobile Phones in the Gulf, 1990 to 2025",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, the UAE had the most mobile phone subscriptions in the Gulf, about thirty four thousand."
+    },
+    {
+      "year": 1991,
+      "text": "In 1992, Kuwait took first place, for one year."
+    },
+    {
+      "year": 1995,
+      "text": "From 1995 to 1997, Saudi Arabia's count grew more than twenty times, and it took first place."
+    },
+    {
+      "year": 1999,
+      "text": "The UAE led again in 2000, but from 2001, Saudi Arabia pulled far ahead."
+    },
+    {
+      "year": 2010,
+      "text": "By 2011, Saudi Arabia had about fifty four million subscriptions, more than two for every person."
+    },
+    {
+      "year": 2015,
+      "text": "Then the count fell, to about forty million by 2017."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Saudi Arabia is at a new high of about fifty six million, more than twice the UAE."
+    },
+    {
+      "year": null,
+      "text": "Kuwait and Oman swapped third place four times between 2006 and 2013."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-21T21:00:00Z",
+  "youtube": {
+    "title": "The Most Mobile Phones in the Gulf, 1990 to 2025 #shorts",
+    "description": "Which Gulf countries have the most mobile phone subscriptions? From 1990 to 2025: early swaps between the UAE and Kuwait, then Saudi Arabia's long lead.\n\nData: World Bank, Mobile cellular subscriptions (IT.CEL.SETS). Counts subscriptions, so one person can have several. Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "Gulf",
+      "Saudi Arabia",
+      "UAE",
+      "Kuwait",
+      "telecom",
+      "subscriptions",
+      "bar chart race"
+    ]
+  }
+}
