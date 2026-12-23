@@ -617,14 +617,14 @@
    "publish_at": "2027-01-16T15:00:00Z"
   },
   {
-   "slug": "048-tourists-asia",
+   "slug": "048-gdp-southasia",
    "format": "short",
-   "topic": "The Most Visited Countries in Asia",
-   "indicator": "ST.INT.ARVL",
-   "unit": "count",
-   "first_year": 1995,
-   "last_year": 2019,
-   "scope": "asia",
+   "topic": "The Biggest Economies in South Asia",
+   "indicator": "NY.GDP.MKTP.CD",
+   "unit": "usd",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "southasia",
    "publish_at": "2027-01-16T21:00:00Z"
   },
   {
@@ -1484,14 +1484,14 @@
    "publish_at": "2027-02-23T21:00:00Z"
   },
   {
-   "slug": "125-tourists-latam",
+   "slug": "125-pop-southasia",
    "format": "short",
-   "topic": "The Most Visited Countries in Latin America",
-   "indicator": "ST.INT.ARVL",
-   "unit": "count",
-   "first_year": 1995,
-   "last_year": 2019,
-   "scope": "latam",
+   "topic": "The Most Populated Countries in South Asia",
+   "indicator": "SP.POP.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "southasia",
    "publish_at": "2027-02-24T15:00:00Z"
   },
   {
@@ -1777,15 +1777,16 @@
    "publish_at": "2027-03-08T21:00:00Z"
   },
   {
-   "slug": "151-tourists-mideast",
+   "slug": "151-gdppc-southasia",
    "format": "short",
-   "topic": "The Most Visited Countries in the Middle East",
-   "indicator": "ST.INT.ARVL",
-   "unit": "count",
-   "first_year": 1995,
-   "last_year": 2019,
-   "scope": "mideast",
-   "publish_at": "2027-03-09T15:00:00Z"
+   "topic": "The Richest Countries Per Person in South Asia",
+   "indicator": "NY.GDP.PCAP.CD",
+   "unit": "usd_small",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-03-09T15:00:00Z",
+   "min_population": 1000000
   },
   {
    "slug": "152-tourmoney-mideast",
@@ -2274,13 +2275,13 @@
    "publish_at": "2027-03-30T21:00:00Z"
   },
   {
-   "slug": "195-tourists-seasia",
+   "slug": "195-air-seasia",
    "format": "short",
-   "topic": "The Most Visited Countries in Southeast Asia",
-   "indicator": "ST.INT.ARVL",
+   "topic": "The Most Air Passengers in Southeast Asia",
+   "indicator": "IS.AIR.PSGR",
    "unit": "count",
-   "first_year": 1995,
-   "last_year": 2019,
+   "first_year": 1970,
+   "last_year": 2023,
    "scope": "seasia",
    "publish_at": "2027-03-31T15:00:00Z"
   },
@@ -2878,27 +2879,23 @@
    "slug": "L020",
    "format": "long",
    "publish_at": "2027-05-08T14:00:00Z",
-   "theme": "Most Visited Countries: around the world",
+   "theme": "South Asia in numbers",
    "chapters": [
     [
-     "tourists",
-     "world"
+     "life",
+     "southasia"
     ],
     [
-     "tourists",
-     "asia"
+     "internet",
+     "southasia"
     ],
     [
-     "tourists",
-     "europe"
+     "co2",
+     "southasia"
     ],
     [
-     "tourists",
-     "latam"
-    ],
-    [
-     "tourists",
-     "mideast"
+     "mobile",
+     "southasia"
     ]
    ]
   },
