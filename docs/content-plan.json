@@ -3600,26 +3600,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:IND"
+     "peers:IND:gdp"
     ],
     [
      "gdppc",
-     "peers:IND"
+     "peers:IND:gdppc"
     ],
     [
      "pop",
-     "peers:IND"
+     "peers:IND:pop"
     ],
     [
      "life",
-     "peers:IND"
+     "peers:IND:life"
     ],
     [
      "exports",
-     "peers:IND"
+     "peers:IND:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L047",
@@ -3630,26 +3630,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:USA"
+     "peers:USA:gdp"
     ],
     [
      "gdppc",
-     "peers:USA"
+     "peers:USA:gdppc"
     ],
     [
      "pop",
-     "peers:USA"
+     "peers:USA:pop"
     ],
     [
      "life",
-     "peers:USA"
+     "peers:USA:life"
     ],
     [
      "exports",
-     "peers:USA"
+     "peers:USA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L048",
@@ -3660,26 +3660,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:JPN"
+     "peers:JPN:gdp"
     ],
     [
      "gdppc",
-     "peers:JPN"
+     "peers:JPN:gdppc"
     ],
     [
      "pop",
-     "peers:JPN"
+     "peers:JPN:pop"
     ],
     [
      "life",
-     "peers:JPN"
+     "peers:JPN:life"
     ],
     [
      "exports",
-     "peers:JPN"
+     "peers:JPN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L049",
@@ -3690,26 +3690,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:DEU"
+     "peers:DEU:gdp"
     ],
     [
      "gdppc",
-     "peers:DEU"
+     "peers:DEU:gdppc"
     ],
     [
      "pop",
-     "peers:DEU"
+     "peers:DEU:pop"
     ],
     [
      "life",
-     "peers:DEU"
+     "peers:DEU:life"
     ],
     [
      "exports",
-     "peers:DEU"
+     "peers:DEU:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L050",
@@ -3720,26 +3720,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:GBR"
+     "peers:GBR:gdp"
     ],
     [
      "gdppc",
-     "peers:GBR"
+     "peers:GBR:gdppc"
     ],
     [
      "pop",
-     "peers:GBR"
+     "peers:GBR:pop"
     ],
     [
      "life",
-     "peers:GBR"
+     "peers:GBR:life"
     ],
     [
      "exports",
-     "peers:GBR"
+     "peers:GBR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L051",
@@ -3750,26 +3750,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:FRA"
+     "peers:FRA:gdp"
     ],
     [
      "gdppc",
-     "peers:FRA"
+     "peers:FRA:gdppc"
     ],
     [
      "pop",
-     "peers:FRA"
+     "peers:FRA:pop"
     ],
     [
      "life",
-     "peers:FRA"
+     "peers:FRA:life"
     ],
     [
      "exports",
-     "peers:FRA"
+     "peers:FRA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L052",
@@ -3780,26 +3780,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:BRA"
+     "peers:BRA:gdp"
     ],
     [
      "gdppc",
-     "peers:BRA"
+     "peers:BRA:gdppc"
     ],
     [
      "pop",
-     "peers:BRA"
+     "peers:BRA:pop"
     ],
     [
      "life",
-     "peers:BRA"
+     "peers:BRA:life"
     ],
     [
      "exports",
-     "peers:BRA"
+     "peers:BRA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L053",
@@ -3810,26 +3810,22 @@
    "chapters": [
     [
      "gdp",
-     "peers:NGA"
+     "peers:NGA:gdp"
     ],
     [
      "gdppc",
-     "peers:NGA"
+     "peers:NGA:gdppc"
     ],
     [
      "pop",
-     "peers:NGA"
+     "peers:NGA:pop"
     ],
     [
      "life",
-     "peers:NGA"
-    ],
-    [
-     "exports",
-     "peers:NGA"
+     "peers:NGA:life"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L054",
@@ -3840,26 +3836,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:SAU"
+     "peers:SAU:gdp"
     ],
     [
      "gdppc",
-     "peers:SAU"
+     "peers:SAU:gdppc"
     ],
     [
      "pop",
-     "peers:SAU"
+     "peers:SAU:pop"
     ],
     [
      "life",
-     "peers:SAU"
+     "peers:SAU:life"
     ],
     [
      "exports",
-     "peers:SAU"
+     "peers:SAU:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L055",
@@ -3870,26 +3866,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:TUR"
+     "peers:TUR:gdp"
     ],
     [
      "gdppc",
-     "peers:TUR"
+     "peers:TUR:gdppc"
     ],
     [
      "pop",
-     "peers:TUR"
+     "peers:TUR:pop"
     ],
     [
      "life",
-     "peers:TUR"
+     "peers:TUR:life"
     ],
     [
      "exports",
-     "peers:TUR"
+     "peers:TUR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L056",
@@ -3900,26 +3896,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:EGY"
+     "peers:EGY:gdp"
     ],
     [
      "gdppc",
-     "peers:EGY"
+     "peers:EGY:gdppc"
     ],
     [
      "pop",
-     "peers:EGY"
+     "peers:EGY:pop"
     ],
     [
      "life",
-     "peers:EGY"
+     "peers:EGY:life"
     ],
     [
      "exports",
-     "peers:EGY"
+     "peers:EGY:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L057",
@@ -3930,26 +3926,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:IDN"
+     "peers:IDN:gdp"
     ],
     [
      "gdppc",
-     "peers:IDN"
+     "peers:IDN:gdppc"
     ],
     [
      "pop",
-     "peers:IDN"
+     "peers:IDN:pop"
     ],
     [
      "life",
-     "peers:IDN"
+     "peers:IDN:life"
     ],
     [
      "exports",
-     "peers:IDN"
+     "peers:IDN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L058",
@@ -3960,26 +3956,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:KOR"
+     "peers:KOR:gdp"
     ],
     [
      "gdppc",
-     "peers:KOR"
+     "peers:KOR:gdppc"
     ],
     [
      "pop",
-     "peers:KOR"
+     "peers:KOR:pop"
     ],
     [
      "life",
-     "peers:KOR"
+     "peers:KOR:life"
     ],
     [
      "exports",
-     "peers:KOR"
+     "peers:KOR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L059",
@@ -3990,26 +3986,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:RUS"
+     "peers:RUS:gdp"
     ],
     [
      "gdppc",
-     "peers:RUS"
+     "peers:RUS:gdppc"
     ],
     [
      "pop",
-     "peers:RUS"
+     "peers:RUS:pop"
     ],
     [
      "life",
-     "peers:RUS"
+     "peers:RUS:life"
     ],
     [
      "exports",
-     "peers:RUS"
+     "peers:RUS:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L060",
@@ -4020,26 +4016,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:MEX"
+     "peers:MEX:gdp"
     ],
     [
      "gdppc",
-     "peers:MEX"
+     "peers:MEX:gdppc"
     ],
     [
      "pop",
-     "peers:MEX"
+     "peers:MEX:pop"
     ],
     [
      "life",
-     "peers:MEX"
+     "peers:MEX:life"
     ],
     [
      "exports",
-     "peers:MEX"
+     "peers:MEX:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L061",
@@ -4050,26 +4046,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:PAK"
+     "peers:PAK:gdp"
     ],
     [
      "gdppc",
-     "peers:PAK"
+     "peers:PAK:gdppc"
     ],
     [
      "pop",
-     "peers:PAK"
+     "peers:PAK:pop"
     ],
     [
      "life",
-     "peers:PAK"
+     "peers:PAK:life"
     ],
     [
      "exports",
-     "peers:PAK"
+     "peers:PAK:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L062",
@@ -4080,26 +4076,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:BGD"
+     "peers:BGD:gdp"
     ],
     [
      "gdppc",
-     "peers:BGD"
+     "peers:BGD:gdppc"
     ],
     [
      "pop",
-     "peers:BGD"
+     "peers:BGD:pop"
     ],
     [
      "life",
-     "peers:BGD"
+     "peers:BGD:life"
     ],
     [
      "exports",
-     "peers:BGD"
+     "peers:BGD:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L063",
@@ -4110,26 +4106,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ETH"
+     "peers:ETH:gdp"
     ],
     [
      "gdppc",
-     "peers:ETH"
+     "peers:ETH:gdppc"
     ],
     [
      "pop",
-     "peers:ETH"
+     "peers:ETH:pop"
     ],
     [
      "life",
-     "peers:ETH"
+     "peers:ETH:life"
     ],
     [
      "exports",
-     "peers:ETH"
+     "peers:ETH:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L064",
@@ -4140,26 +4136,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ZAF"
+     "peers:ZAF:gdp"
     ],
     [
      "gdppc",
-     "peers:ZAF"
+     "peers:ZAF:gdppc"
     ],
     [
      "pop",
-     "peers:ZAF"
+     "peers:ZAF:pop"
     ],
     [
      "life",
-     "peers:ZAF"
+     "peers:ZAF:life"
     ],
     [
      "exports",
-     "peers:ZAF"
+     "peers:ZAF:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L065",
@@ -4170,26 +4166,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:IRN"
+     "peers:IRN:gdp"
     ],
     [
      "gdppc",
-     "peers:IRN"
+     "peers:IRN:gdppc"
     ],
     [
      "pop",
-     "peers:IRN"
+     "peers:IRN:pop"
     ],
     [
      "life",
-     "peers:IRN"
+     "peers:IRN:life"
     ],
     [
      "exports",
-     "peers:IRN"
+     "peers:IRN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L066",
@@ -4200,26 +4196,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:VNM"
+     "peers:VNM:gdp"
     ],
     [
      "gdppc",
-     "peers:VNM"
+     "peers:VNM:gdppc"
     ],
     [
      "pop",
-     "peers:VNM"
+     "peers:VNM:pop"
     ],
     [
      "life",
-     "peers:VNM"
+     "peers:VNM:life"
     ],
     [
      "exports",
-     "peers:VNM"
+     "peers:VNM:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L067",
@@ -4230,26 +4226,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ARE"
+     "peers:ARE:gdp"
     ],
     [
      "gdppc",
-     "peers:ARE"
+     "peers:ARE:gdppc"
     ],
     [
      "pop",
-     "peers:ARE"
+     "peers:ARE:pop"
     ],
     [
      "life",
-     "peers:ARE"
+     "peers:ARE:life"
     ],
     [
      "exports",
-     "peers:ARE"
+     "peers:ARE:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L068",
@@ -4260,26 +4256,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ITA"
+     "peers:ITA:gdp"
     ],
     [
      "gdppc",
-     "peers:ITA"
+     "peers:ITA:gdppc"
     ],
     [
      "pop",
-     "peers:ITA"
+     "peers:ITA:pop"
     ],
     [
      "life",
-     "peers:ITA"
+     "peers:ITA:life"
     ],
     [
      "exports",
-     "peers:ITA"
+     "peers:ITA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L069",
@@ -4290,26 +4286,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ESP"
+     "peers:ESP:gdp"
     ],
     [
      "gdppc",
-     "peers:ESP"
+     "peers:ESP:gdppc"
     ],
     [
      "pop",
-     "peers:ESP"
+     "peers:ESP:pop"
     ],
     [
      "life",
-     "peers:ESP"
+     "peers:ESP:life"
     ],
     [
      "exports",
-     "peers:ESP"
+     "peers:ESP:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L070",
@@ -4320,26 +4316,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:CAN"
+     "peers:CAN:gdp"
     ],
     [
      "gdppc",
-     "peers:CAN"
+     "peers:CAN:gdppc"
     ],
     [
      "pop",
-     "peers:CAN"
+     "peers:CAN:pop"
     ],
     [
      "life",
-     "peers:CAN"
+     "peers:CAN:life"
     ],
     [
      "exports",
-     "peers:CAN"
+     "peers:CAN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L071",
@@ -4350,26 +4346,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:AUS"
+     "peers:AUS:gdp"
     ],
     [
      "gdppc",
-     "peers:AUS"
+     "peers:AUS:gdppc"
     ],
     [
      "pop",
-     "peers:AUS"
+     "peers:AUS:pop"
     ],
     [
      "life",
-     "peers:AUS"
+     "peers:AUS:life"
     ],
     [
      "exports",
-     "peers:AUS"
+     "peers:AUS:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L072",
@@ -4380,26 +4376,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ARG"
+     "peers:ARG:gdp"
     ],
     [
      "gdppc",
-     "peers:ARG"
+     "peers:ARG:gdppc"
     ],
     [
      "pop",
-     "peers:ARG"
+     "peers:ARG:pop"
     ],
     [
      "life",
-     "peers:ARG"
+     "peers:ARG:life"
     ],
     [
      "exports",
-     "peers:ARG"
+     "peers:ARG:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L073",
@@ -4410,26 +4406,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:POL"
+     "peers:POL:gdp"
     ],
     [
      "gdppc",
-     "peers:POL"
+     "peers:POL:gdppc"
     ],
     [
      "pop",
-     "peers:POL"
+     "peers:POL:pop"
     ],
     [
      "life",
-     "peers:POL"
+     "peers:POL:life"
     ],
     [
      "exports",
-     "peers:POL"
+     "peers:POL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L074",
@@ -4440,26 +4436,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:PHL"
+     "peers:PHL:gdp"
     ],
     [
      "gdppc",
-     "peers:PHL"
+     "peers:PHL:gdppc"
     ],
     [
      "pop",
-     "peers:PHL"
+     "peers:PHL:pop"
     ],
     [
      "life",
-     "peers:PHL"
+     "peers:PHL:life"
     ],
     [
      "exports",
-     "peers:PHL"
+     "peers:PHL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L075",
@@ -4470,26 +4466,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:THA"
+     "peers:THA:gdp"
     ],
     [
      "gdppc",
-     "peers:THA"
+     "peers:THA:gdppc"
     ],
     [
      "pop",
-     "peers:THA"
+     "peers:THA:pop"
     ],
     [
      "life",
-     "peers:THA"
+     "peers:THA:life"
     ],
     [
      "exports",
-     "peers:THA"
+     "peers:THA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L076",
@@ -4500,26 +4496,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:MYS"
+     "peers:MYS:gdp"
     ],
     [
      "gdppc",
-     "peers:MYS"
+     "peers:MYS:gdppc"
     ],
     [
      "pop",
-     "peers:MYS"
+     "peers:MYS:pop"
     ],
     [
      "life",
-     "peers:MYS"
+     "peers:MYS:life"
     ],
     [
      "exports",
-     "peers:MYS"
+     "peers:MYS:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L077",
@@ -4530,26 +4526,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:KEN"
+     "peers:KEN:gdp"
     ],
     [
      "gdppc",
-     "peers:KEN"
+     "peers:KEN:gdppc"
     ],
     [
      "pop",
-     "peers:KEN"
+     "peers:KEN:pop"
     ],
     [
      "life",
-     "peers:KEN"
+     "peers:KEN:life"
     ],
     [
      "exports",
-     "peers:KEN"
+     "peers:KEN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L078",
@@ -4560,26 +4556,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:DZA"
+     "peers:DZA:gdp"
     ],
     [
      "gdppc",
-     "peers:DZA"
+     "peers:DZA:gdppc"
     ],
     [
      "pop",
-     "peers:DZA"
+     "peers:DZA:pop"
     ],
     [
      "life",
-     "peers:DZA"
+     "peers:DZA:life"
     ],
     [
      "exports",
-     "peers:DZA"
+     "peers:DZA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L079",
@@ -4590,26 +4586,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:MAR"
+     "peers:MAR:gdp"
     ],
     [
      "gdppc",
-     "peers:MAR"
+     "peers:MAR:gdppc"
     ],
     [
      "pop",
-     "peers:MAR"
+     "peers:MAR:pop"
     ],
     [
      "life",
-     "peers:MAR"
+     "peers:MAR:life"
     ],
     [
      "exports",
-     "peers:MAR"
+     "peers:MAR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L080",
@@ -4620,26 +4616,22 @@
    "chapters": [
     [
      "gdp",
-     "peers:QAT"
+     "peers:QAT:gdp"
     ],
     [
      "gdppc",
-     "peers:QAT"
+     "peers:QAT:gdppc"
     ],
     [
      "pop",
-     "peers:QAT"
+     "peers:QAT:pop"
     ],
     [
      "life",
-     "peers:QAT"
-    ],
-    [
-     "exports",
-     "peers:QAT"
+     "peers:QAT:life"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L081",
@@ -4650,26 +4642,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ISR"
+     "peers:ISR:gdp"
     ],
     [
      "gdppc",
-     "peers:ISR"
+     "peers:ISR:gdppc"
     ],
     [
      "pop",
-     "peers:ISR"
+     "peers:ISR:pop"
     ],
     [
      "life",
-     "peers:ISR"
+     "peers:ISR:life"
     ],
     [
      "exports",
-     "peers:ISR"
+     "peers:ISR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L082",
@@ -4680,26 +4672,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:IRQ"
+     "peers:IRQ:gdp"
     ],
     [
      "gdppc",
-     "peers:IRQ"
+     "peers:IRQ:gdppc"
     ],
     [
      "pop",
-     "peers:IRQ"
+     "peers:IRQ:pop"
     ],
     [
      "life",
-     "peers:IRQ"
+     "peers:IRQ:life"
     ],
     [
      "exports",
-     "peers:IRQ"
+     "peers:IRQ:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L083",
@@ -4710,26 +4702,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:CHL"
+     "peers:CHL:gdp"
     ],
     [
      "gdppc",
-     "peers:CHL"
+     "peers:CHL:gdppc"
     ],
     [
      "pop",
-     "peers:CHL"
+     "peers:CHL:pop"
     ],
     [
      "life",
-     "peers:CHL"
+     "peers:CHL:life"
     ],
     [
      "exports",
-     "peers:CHL"
+     "peers:CHL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L084",
@@ -4740,26 +4732,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:COL"
+     "peers:COL:gdp"
     ],
     [
      "gdppc",
-     "peers:COL"
+     "peers:COL:gdppc"
     ],
     [
      "pop",
-     "peers:COL"
+     "peers:COL:pop"
     ],
     [
      "life",
-     "peers:COL"
+     "peers:COL:life"
     ],
     [
      "exports",
-     "peers:COL"
+     "peers:COL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L085",
@@ -5178,26 +5170,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:NLD"
+     "peers:NLD:gdp"
     ],
     [
      "gdppc",
-     "peers:NLD"
+     "peers:NLD:gdppc"
     ],
     [
      "pop",
-     "peers:NLD"
+     "peers:NLD:pop"
     ],
     [
      "life",
-     "peers:NLD"
+     "peers:NLD:life"
     ],
     [
      "exports",
-     "peers:NLD"
+     "peers:NLD:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L102",
@@ -5208,26 +5200,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:CHE"
+     "peers:CHE:gdp"
     ],
     [
      "gdppc",
-     "peers:CHE"
+     "peers:CHE:gdppc"
     ],
     [
      "pop",
-     "peers:CHE"
+     "peers:CHE:pop"
     ],
     [
      "life",
-     "peers:CHE"
+     "peers:CHE:life"
     ],
     [
      "exports",
-     "peers:CHE"
+     "peers:CHE:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L103",
@@ -5238,26 +5230,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:SWE"
+     "peers:SWE:gdp"
     ],
     [
      "gdppc",
-     "peers:SWE"
+     "peers:SWE:gdppc"
     ],
     [
      "pop",
-     "peers:SWE"
+     "peers:SWE:pop"
     ],
     [
      "life",
-     "peers:SWE"
+     "peers:SWE:life"
     ],
     [
      "exports",
-     "peers:SWE"
+     "peers:SWE:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L104",
@@ -5268,26 +5260,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:NOR"
+     "peers:NOR:gdp"
     ],
     [
      "gdppc",
-     "peers:NOR"
+     "peers:NOR:gdppc"
     ],
     [
      "pop",
-     "peers:NOR"
+     "peers:NOR:pop"
     ],
     [
      "life",
-     "peers:NOR"
+     "peers:NOR:life"
     ],
     [
      "exports",
-     "peers:NOR"
+     "peers:NOR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L105",
@@ -5298,26 +5290,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:BEL"
+     "peers:BEL:gdp"
     ],
     [
      "gdppc",
-     "peers:BEL"
+     "peers:BEL:gdppc"
     ],
     [
      "pop",
-     "peers:BEL"
+     "peers:BEL:pop"
     ],
     [
      "life",
-     "peers:BEL"
+     "peers:BEL:life"
     ],
     [
      "exports",
-     "peers:BEL"
+     "peers:BEL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L106",
@@ -5328,26 +5320,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:AUT"
+     "peers:AUT:gdp"
     ],
     [
      "gdppc",
-     "peers:AUT"
+     "peers:AUT:gdppc"
     ],
     [
      "pop",
-     "peers:AUT"
+     "peers:AUT:pop"
     ],
     [
      "life",
-     "peers:AUT"
+     "peers:AUT:life"
     ],
     [
      "exports",
-     "peers:AUT"
+     "peers:AUT:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L107",
@@ -5358,26 +5350,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:IRL"
+     "peers:IRL:gdp"
     ],
     [
      "gdppc",
-     "peers:IRL"
+     "peers:IRL:gdppc"
     ],
     [
      "pop",
-     "peers:IRL"
+     "peers:IRL:pop"
     ],
     [
      "life",
-     "peers:IRL"
+     "peers:IRL:life"
     ],
     [
      "exports",
-     "peers:IRL"
+     "peers:IRL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L108",
@@ -5388,26 +5380,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:PRT"
+     "peers:PRT:gdp"
     ],
     [
      "gdppc",
-     "peers:PRT"
+     "peers:PRT:gdppc"
     ],
     [
      "pop",
-     "peers:PRT"
+     "peers:PRT:pop"
     ],
     [
      "life",
-     "peers:PRT"
+     "peers:PRT:life"
     ],
     [
      "exports",
-     "peers:PRT"
+     "peers:PRT:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L109",
@@ -5418,26 +5410,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:GRC"
+     "peers:GRC:gdp"
     ],
     [
      "gdppc",
-     "peers:GRC"
+     "peers:GRC:gdppc"
     ],
     [
      "pop",
-     "peers:GRC"
+     "peers:GRC:pop"
     ],
     [
      "life",
-     "peers:GRC"
+     "peers:GRC:life"
     ],
     [
      "exports",
-     "peers:GRC"
+     "peers:GRC:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L110",
@@ -5448,26 +5440,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:UKR"
+     "peers:UKR:gdp"
     ],
     [
      "gdppc",
-     "peers:UKR"
+     "peers:UKR:gdppc"
     ],
     [
      "pop",
-     "peers:UKR"
+     "peers:UKR:pop"
     ],
     [
      "life",
-     "peers:UKR"
+     "peers:UKR:life"
     ],
     [
      "exports",
-     "peers:UKR"
+     "peers:UKR:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L111",
@@ -5478,26 +5470,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:KAZ"
+     "peers:KAZ:gdp"
     ],
     [
      "gdppc",
-     "peers:KAZ"
+     "peers:KAZ:gdppc"
     ],
     [
      "pop",
-     "peers:KAZ"
+     "peers:KAZ:pop"
     ],
     [
      "life",
-     "peers:KAZ"
+     "peers:KAZ:life"
     ],
     [
      "exports",
-     "peers:KAZ"
+     "peers:KAZ:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L112",
@@ -5508,26 +5500,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:UZB"
+     "peers:UZB:gdp"
     ],
     [
      "gdppc",
-     "peers:UZB"
+     "peers:UZB:gdppc"
     ],
     [
      "pop",
-     "peers:UZB"
+     "peers:UZB:pop"
     ],
     [
      "life",
-     "peers:UZB"
+     "peers:UZB:life"
     ],
     [
      "exports",
-     "peers:UZB"
+     "peers:UZB:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L113",
@@ -5538,26 +5530,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:LKA"
+     "peers:LKA:gdp"
     ],
     [
      "gdppc",
-     "peers:LKA"
+     "peers:LKA:gdppc"
     ],
     [
      "pop",
-     "peers:LKA"
+     "peers:LKA:pop"
     ],
     [
      "life",
-     "peers:LKA"
+     "peers:LKA:life"
     ],
     [
      "exports",
-     "peers:LKA"
+     "peers:LKA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L114",
@@ -5568,26 +5560,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:NPL"
+     "peers:NPL:gdp"
     ],
     [
      "gdppc",
-     "peers:NPL"
+     "peers:NPL:gdppc"
     ],
     [
      "pop",
-     "peers:NPL"
+     "peers:NPL:pop"
     ],
     [
      "life",
-     "peers:NPL"
+     "peers:NPL:life"
     ],
     [
      "exports",
-     "peers:NPL"
+     "peers:NPL:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L115",
@@ -5598,26 +5590,22 @@
    "chapters": [
     [
      "gdp",
-     "peers:MMR"
+     "peers:MMR:gdp"
     ],
     [
      "gdppc",
-     "peers:MMR"
+     "peers:MMR:gdppc"
     ],
     [
      "pop",
-     "peers:MMR"
+     "peers:MMR:pop"
     ],
     [
      "life",
-     "peers:MMR"
-    ],
-    [
-     "exports",
-     "peers:MMR"
+     "peers:MMR:life"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L116",
@@ -5628,26 +5616,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:KHM"
+     "peers:KHM:gdp"
     ],
     [
      "gdppc",
-     "peers:KHM"
+     "peers:KHM:gdppc"
     ],
     [
      "pop",
-     "peers:KHM"
+     "peers:KHM:pop"
     ],
     [
      "life",
-     "peers:KHM"
+     "peers:KHM:life"
     ],
     [
      "exports",
-     "peers:KHM"
+     "peers:KHM:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L117",
@@ -5658,26 +5646,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:PER"
+     "peers:PER:gdp"
     ],
     [
      "gdppc",
-     "peers:PER"
+     "peers:PER:gdppc"
     ],
     [
      "pop",
-     "peers:PER"
+     "peers:PER:pop"
     ],
     [
      "life",
-     "peers:PER"
+     "peers:PER:life"
     ],
     [
      "exports",
-     "peers:PER"
+     "peers:PER:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L118",
@@ -5688,26 +5676,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:VEN"
+     "peers:VEN:gdp"
     ],
     [
      "gdppc",
-     "peers:VEN"
+     "peers:VEN:gdppc"
     ],
     [
      "pop",
-     "peers:VEN"
+     "peers:VEN:pop"
     ],
     [
      "life",
-     "peers:VEN"
+     "peers:VEN:life"
     ],
     [
      "exports",
-     "peers:VEN"
+     "peers:VEN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L119",
@@ -5718,26 +5706,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:ECU"
+     "peers:ECU:gdp"
     ],
     [
      "gdppc",
-     "peers:ECU"
+     "peers:ECU:gdppc"
     ],
     [
      "pop",
-     "peers:ECU"
+     "peers:ECU:pop"
     ],
     [
      "life",
-     "peers:ECU"
+     "peers:ECU:life"
     ],
     [
      "exports",
-     "peers:ECU"
+     "peers:ECU:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L120",
@@ -5748,26 +5736,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:GHA"
+     "peers:GHA:gdp"
     ],
     [
      "gdppc",
-     "peers:GHA"
+     "peers:GHA:gdppc"
     ],
     [
      "pop",
-     "peers:GHA"
+     "peers:GHA:pop"
     ],
     [
      "life",
-     "peers:GHA"
+     "peers:GHA:life"
     ],
     [
      "exports",
-     "peers:GHA"
+     "peers:GHA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L121",
@@ -5778,26 +5766,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:TZA"
+     "peers:TZA:gdp"
     ],
     [
      "gdppc",
-     "peers:TZA"
+     "peers:TZA:gdppc"
     ],
     [
      "pop",
-     "peers:TZA"
+     "peers:TZA:pop"
     ],
     [
      "life",
-     "peers:TZA"
+     "peers:TZA:life"
     ],
     [
      "exports",
-     "peers:TZA"
+     "peers:TZA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L122",
@@ -5808,26 +5796,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:UGA"
+     "peers:UGA:gdp"
     ],
     [
      "gdppc",
-     "peers:UGA"
+     "peers:UGA:gdppc"
     ],
     [
      "pop",
-     "peers:UGA"
+     "peers:UGA:pop"
     ],
     [
      "life",
-     "peers:UGA"
+     "peers:UGA:life"
     ],
     [
      "exports",
-     "peers:UGA"
+     "peers:UGA:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L123",
@@ -5838,26 +5826,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:AGO"
+     "peers:AGO:gdp"
     ],
     [
      "gdppc",
-     "peers:AGO"
+     "peers:AGO:gdppc"
     ],
     [
      "pop",
-     "peers:AGO"
+     "peers:AGO:pop"
     ],
     [
      "life",
-     "peers:AGO"
+     "peers:AGO:life"
     ],
     [
      "exports",
-     "peers:AGO"
+     "peers:AGO:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L124",
@@ -5868,26 +5856,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:SDN"
+     "peers:SDN:gdp"
     ],
     [
      "gdppc",
-     "peers:SDN"
+     "peers:SDN:gdppc"
     ],
     [
      "pop",
-     "peers:SDN"
+     "peers:SDN:pop"
     ],
     [
      "life",
-     "peers:SDN"
+     "peers:SDN:life"
     ],
     [
      "exports",
-     "peers:SDN"
+     "peers:SDN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L125",
@@ -5898,26 +5886,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:KWT"
+     "peers:KWT:gdp"
     ],
     [
      "gdppc",
-     "peers:KWT"
+     "peers:KWT:gdppc"
     ],
     [
      "pop",
-     "peers:KWT"
+     "peers:KWT:pop"
     ],
     [
      "life",
-     "peers:KWT"
+     "peers:KWT:life"
     ],
     [
      "exports",
-     "peers:KWT"
+     "peers:KWT:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L126",
@@ -5928,26 +5916,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:OMN"
+     "peers:OMN:gdp"
     ],
     [
      "gdppc",
-     "peers:OMN"
+     "peers:OMN:gdppc"
     ],
     [
      "pop",
-     "peers:OMN"
+     "peers:OMN:pop"
     ],
     [
      "life",
-     "peers:OMN"
+     "peers:OMN:life"
     ],
     [
      "exports",
-     "peers:OMN"
+     "peers:OMN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L127",
@@ -5958,26 +5946,22 @@
    "chapters": [
     [
      "gdp",
-     "peers:JOR"
+     "peers:JOR:gdp"
     ],
     [
      "gdppc",
-     "peers:JOR"
+     "peers:JOR:gdppc"
     ],
     [
      "pop",
-     "peers:JOR"
+     "peers:JOR:pop"
     ],
     [
      "life",
-     "peers:JOR"
-    ],
-    [
-     "exports",
-     "peers:JOR"
+     "peers:JOR:life"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L128",
@@ -5988,26 +5972,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:LBN"
+     "peers:LBN:gdp"
     ],
     [
      "gdppc",
-     "peers:LBN"
+     "peers:LBN:gdppc"
     ],
     [
      "pop",
-     "peers:LBN"
+     "peers:LBN:pop"
     ],
     [
      "life",
-     "peers:LBN"
+     "peers:LBN:life"
     ],
     [
      "exports",
-     "peers:LBN"
+     "peers:LBN:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L129",
@@ -6018,26 +6002,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:SGP"
+     "peers:SGP:gdp"
     ],
     [
      "gdppc",
-     "peers:SGP"
+     "peers:SGP:gdppc"
     ],
     [
      "pop",
-     "peers:SGP"
+     "peers:SGP:pop"
     ],
     [
      "life",
-     "peers:SGP"
+     "peers:SGP:life"
     ],
     [
      "exports",
-     "peers:SGP"
+     "peers:SGP:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L130",
@@ -6048,26 +6032,26 @@
    "chapters": [
     [
      "gdp",
-     "peers:HKG"
+     "peers:HKG:gdp"
     ],
     [
      "gdppc",
-     "peers:HKG"
+     "peers:HKG:gdppc"
     ],
     [
      "pop",
-     "peers:HKG"
+     "peers:HKG:pop"
     ],
     [
      "life",
-     "peers:HKG"
+     "peers:HKG:life"
     ],
     [
      "exports",
-     "peers:HKG"
+     "peers:HKG:exports"
     ]
    ],
-   "note": "Peer group: the 11 countries with the closest GDP (over 1M people). Narrate the focus country's path among them."
+   "note": "Each chapter's peer group is the 11 countries (over 1M people) closest to the focus country on that chapter's own measure. Narrate the focus country's path among them; never exclude it."
   },
   {
    "slug": "L131",
