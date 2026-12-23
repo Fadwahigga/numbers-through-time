@@ -22,7 +22,7 @@
     "TLS"
   ],
   "min_population": 1000000,
-  "source": "Source: World Bank (IT.NET.USER.ZS). Countries over 1 million people. No data for Myanmar after 2020 or Timor-Leste after 2021. Three one-year outliers left out",
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries over 1 million people. Gaps and three outliers are listed in the description",
   "voice": "af_heart",
   "lines": [
     {
