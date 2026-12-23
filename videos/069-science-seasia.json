@@ -1,0 +1,76 @@
+{
+  "slug": "069-science-seasia",
+  "format": "short",
+  "title": "The Most Science Papers in Southeast Asia, 1996 to 2023",
+  "subtitle": "Science and technical journal articles",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, Singapore published the most science and technical articles in Southeast Asia, about two thousand four hundred, almost three times Thailand."
+    },
+    {
+      "year": 2005,
+      "text": "Then Malaysia climbed fast. It passed Thailand in 2008, and Singapore in 2010, with about ten thousand eight hundred."
+    },
+    {
+      "year": 2014,
+      "text": "Indonesia started slower. Then in 2017 its count nearly doubled, to about eleven thousand, and it passed Thailand."
+    },
+    {
+      "year": 2017,
+      "text": "It passed Singapore in 2018, and Malaysia in 2020, for first place."
+    },
+    {
+      "year": 2019,
+      "text": "Vietnam grew too, from fewer than two hundred articles in 1996 to more than ten thousand in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Indonesia published about thirty nine thousand articles, more than Malaysia and Singapore combined."
+    },
+    {
+      "year": null,
+      "text": "That is more than a hundred and twenty times what it published in 1996."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-27T15:00:00Z",
+  "youtube": {
+    "title": "The Most Science Papers in Southeast Asia, 1996 to 2023 #shorts",
+    "description": "Which Southeast Asian countries publish the most science papers? From 1996 to 2023: Singapore's early lead, Malaysia's climb, and Indonesia's rise to first.\n\nData: World Bank, Scientific and technical journal articles (IP.JRN.ARTC.SC). Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Southeast Asia",
+      "science papers",
+      "scientific articles",
+      "Indonesia science",
+      "Malaysia research",
+      "Singapore research",
+      "academic publishing",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

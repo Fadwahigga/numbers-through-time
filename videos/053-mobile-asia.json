@@ -1,0 +1,86 @@
+{
+  "slug": "053-mobile-asia",
+  "format": "short",
+  "title": "The Most Mobile Phones in Asia, 1990 to 2023",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IT.CEL.SETS). Ends in 2023: no 2024 figure for Japan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, mobile phones were rare. Japan had about eight hundred and seventy thousand subscriptions, more than the rest of these countries together."
+    },
+    {
+      "year": 1992,
+      "text": "In 1993, China moved into second place."
+    },
+    {
+      "year": 1999,
+      "text": "In 2000, China passed Japan, with about eighty five million subscriptions."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, India passed Japan for second place."
+    },
+    {
+      "year": 2009,
+      "text": "By 2010, India had about seven hundred and fifty million, not far behind China."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China has about one point eight billion subscriptions, more than one for every person."
+    },
+    {
+      "year": null,
+      "text": "Across these countries, the total grew from about one point three million in 1990 to about four point seven billion."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-19T15:00:00Z",
+  "youtube": {
+    "title": "The Most Mobile Phones in Asia, 1990 to 2023 #shorts",
+    "description": "Which Asian countries have the most mobile phone subscriptions? From 1990 to 2023: Japan's early lead, then China and India.\n\nData: World Bank, mobile cellular subscriptions (IT.CEL.SETS). Ends in 2023 because Japan has no 2024 figure. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "Asia",
+      "China",
+      "India",
+      "Japan",
+      "telecom",
+      "smartphones",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "070-broadband-seasia",
+  "format": "short",
+  "title": "The Most Broadband in Southeast Asia, 2011 to 2023",
+  "subtitle": "Fixed broadband subscriptions",
+  "indicator": "IT.NET.BBND",
+  "unit": "count",
+  "first_year": 2011,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "drop": [
+    [
+      "MMR",
+      2005
+    ],
+    [
+      "MMR",
+      2006
+    ],
+    [
+      "MMR",
+      2007
+    ],
+    [
+      "MMR",
+      2008
+    ],
+    [
+      "MMR",
+      2009
+    ],
+    [
+      "MMR",
+      2010
+    ],
+    [
+      "MMR",
+      2011
+    ]
+  ],
+  "source": "Source: World Bank (IT.NET.BBND). Years outside 2011 to 2023 miss countries. Myanmar from 2015, after a gap",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2011,
+      "text": "In 2011, Thailand had the most fixed broadband connections in Southeast Asia, about three point nine million, just ahead of Vietnam."
+    },
+    {
+      "year": 2012,
+      "text": "Then Vietnam and Thailand swapped first place three times in three years."
+    },
+    {
+      "year": 2014,
+      "text": "From 2014, Vietnam stayed first, and kept pulling away."
+    },
+    {
+      "year": 2015,
+      "text": "Myanmar's count starts in 2015, at about thirty three thousand. By 2023, it was about one point five million."
+    },
+    {
+      "year": 2016,
+      "text": "In 2016, the Philippines passed Malaysia for fourth place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Indonesia passed Thailand for second. Thailand took it back the next year, then lost it again in 2022."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Vietnam has almost twenty three million connections, far ahead of Indonesia, with about thirteen and a half million."
+    },
+    {
+      "year": null,
+      "text": "That is almost six times what Vietnam had in 2011."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-27T21:00:00Z",
+  "youtube": {
+    "title": "The Most Broadband in Southeast Asia, 2011 to 2023 #shorts",
+    "description": "Which Southeast Asian countries have the most fixed broadband connections? From 2011 to 2023: Vietnam and Thailand's fight for first, and Vietnam's lead since 2014.\n\nData: World Bank, Fixed broadband subscriptions (IT.NET.BBND). Home and business lines, not mobile data. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei, Timor-Leste. Starts in 2011 because earlier years are missing Thailand or the Philippines; Myanmar is shown from 2015, after a gap in its data. Ends in 2023 because later years are missing Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Southeast Asia",
+      "broadband",
+      "fixed broadband",
+      "internet connections",
+      "Vietnam internet",
+      "Thailand internet",
+      "Indonesia internet",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

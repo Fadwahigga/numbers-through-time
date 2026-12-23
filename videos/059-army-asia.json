@@ -1,0 +1,82 @@
+{
+  "slug": "059-army-asia",
+  "format": "short",
+  "title": "The Biggest Armed Forces in Asia, 1989 to 2020",
+  "subtitle": "Armed forces, including paramilitary",
+  "indicator": "MS.MIL.TOTL.P1",
+  "unit": "count",
+  "first_year": 1989,
+  "last_year": 2020,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (MS.MIL.TOTL.P1). Starts in 1989: no data for 1986 to 1988",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1989,
+      "text": "In 1989, China had about three point nine million people in its armed forces, about three times India."
+    },
+    {
+      "year": 1990,
+      "text": "Vietnam was third. Over the 1990s it cut its forces by about half, and North Korea took third place."
+    },
+    {
+      "year": 2006,
+      "text": "From 2007, China's forces shrank, while India's grew."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, India passed China for first place, by the World Bank's count."
+    },
+    {
+      "year": 2020,
+      "text": "In 2020, India has about three point one million, China about two point five million."
+    },
+    {
+      "year": null,
+      "text": "North Korea is third, with about one point five million, roughly one in every eighteen people in the country."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-22T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Armed Forces in Asia, 1989 to 2020 #shorts",
+    "description": "Which Asian countries have the biggest armed forces? Armed forces personnel, including paramilitary forces, from 1989 to 2020.\n\nData: World Bank, armed forces personnel, total (MS.MIL.TOTL.P1), which includes paramilitary forces. Starts in 1989 because there is no data for 1986 to 1988; no Vietnam figure for 2004. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "armed forces",
+      "military",
+      "Asia",
+      "India military",
+      "China military",
+      "North Korea",
+      "Vietnam",
+      "bar chart race"
+    ]
+  }
+}

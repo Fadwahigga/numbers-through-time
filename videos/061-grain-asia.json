@@ -1,0 +1,86 @@
+{
+  "slug": "061-grain-asia",
+  "format": "short",
+  "title": "The Biggest Grain Producers in Asia, 1961 to 2024",
+  "subtitle": "Cereal production, in tons",
+  "indicator": "AG.PRD.CREL.MT",
+  "unit": "tons",
+  "first_year": 1961,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (AG.PRD.CREL.MT). Kazakhstan from 1992",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1961,
+      "text": "In 1961, China harvested about a hundred and seven million tons of grain, the most in Asia, with India second at about eighty seven million."
+    },
+    {
+      "year": 1966,
+      "text": "In 1969, Indonesia passed Japan for third place. Japan's harvest has since fallen by about half."
+    },
+    {
+      "year": 1975,
+      "text": "China's harvest doubled between 1970 and 1990, to about four hundred million tons."
+    },
+    {
+      "year": 1999,
+      "text": "Then it dipped for a few years after 1998."
+    },
+    {
+      "year": 2004,
+      "text": "From 2004, it climbed again, past six hundred million in 2015."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China harvests about six hundred and fifty million tons, six times as much as in 1961. India harvests about three hundred and ninety million."
+    },
+    {
+      "year": null,
+      "text": "Among today's top ten, Pakistan's harvest grew the most since 1961, about eight times."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-23T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Grain Producers in Asia, 1961 to 2024 #shorts",
+    "description": "Which Asian countries grow the most grain? Cereal production (rice, wheat, maize and more) from 1961 to 2024.\n\nData: World Bank, cereal production in metric tons (AG.PRD.CREL.MT). Kazakhstan and Uzbekistan data start in 1992. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "grain production",
+      "cereal",
+      "rice",
+      "wheat",
+      "Asia",
+      "China agriculture",
+      "India agriculture",
+      "bar chart race"
+    ]
+  }
+}

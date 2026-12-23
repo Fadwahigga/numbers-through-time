@@ -1,0 +1,90 @@
+{
+  "slug": "051-co2-asia",
+  "format": "short",
+  "title": "The Biggest CO2 Emitters in Asia, 1970 to 2024",
+  "subtitle": "Carbon dioxide emissions, per year",
+  "indicator": "EN.GHG.CO2.MT.CE.AR5",
+  "unit": "mt_co2",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, China emitted about nine hundred million tons of carbon dioxide, the most in Asia. Japan was close behind, at about eight hundred and fifty million."
+    },
+    {
+      "year": 1975,
+      "text": "Then China pulled away. By 1986, it emitted twice as much as Japan."
+    },
+    {
+      "year": 2000,
+      "text": "The biggest jump came next. Between 2000 and 2010, China's emissions grew about two and a half times, to more than nine billion tons."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, India passed Japan for second place."
+    },
+    {
+      "year": 2012,
+      "text": "Japan's emissions peaked in 2013, and have fallen by about a quarter since."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Indonesia passed South Korea for fourth."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China emits about thirteen billion tons, more than four times India."
+    },
+    {
+      "year": null,
+      "text": "That is more than the other twenty one countries here put together."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-18T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest CO2 Emitters in Asia, 1970 to 2024 #shorts",
+    "description": "The biggest carbon dioxide emitters in Asia from 1970 to 2024: China pulls away, and India passes Japan.\n\nData: World Bank, carbon dioxide emissions excluding land use (EN.GHG.CO2.MT.CE.AR5). Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "CO2 emissions",
+      "Asia",
+      "China emissions",
+      "India emissions",
+      "Japan",
+      "climate data",
+      "carbon dioxide",
+      "bar chart race"
+    ]
+  }
+}

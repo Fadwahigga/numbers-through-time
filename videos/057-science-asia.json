@@ -1,0 +1,90 @@
+{
+  "slug": "057-science-asia",
+  "format": "short",
+  "title": "The Most Science Papers in Asia, 1996 to 2023",
+  "subtitle": "Science and technical journal articles",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, Japan published the most science and engineering papers in Asia, about eighty nine thousand, more than twice China."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, China passed Japan."
+    },
+    {
+      "year": 2006,
+      "text": "Japan's output peaked in 2006, and has slipped since."
+    },
+    {
+      "year": 2010,
+      "text": "China kept climbing, to about three hundred thousand papers by 2010."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, India passed Japan for second place."
+    },
+    {
+      "year": 2018,
+      "text": "Among the top ten, Indonesia rose fastest, from about seven hundred papers in 2006 to about thirty nine thousand in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China published about nine hundred and thirty thousand, more than three of every five papers in these countries."
+    },
+    {
+      "year": null,
+      "text": "India is second, at about two hundred and thirty thousand, more than twice Japan."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-21T15:00:00Z",
+  "youtube": {
+    "title": "The Most Science Papers in Asia, 1996 to 2023 #shorts",
+    "description": "Which Asian countries publish the most science? Scientific and technical journal articles from 1996 to 2023.\n\nData: World Bank, scientific and technical journal articles (IP.JRN.ARTC.SC). Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "science",
+      "research papers",
+      "Asia",
+      "China science",
+      "India",
+      "Japan",
+      "Indonesia",
+      "bar chart race"
+    ]
+  }
+}

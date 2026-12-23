@@ -1,0 +1,90 @@
+{
+  "slug": "058-air-asia",
+  "format": "short",
+  "title": "The Most Air Passengers in Asia, 1980 to 2023",
+  "subtitle": "Passengers carried by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 1980,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IS.AIR.PSGR). Starts in 1980: no data for China before 1974",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1980,
+      "text": "In 1980, Japan's airlines carried about forty five million passengers, more than the rest of these countries together."
+    },
+    {
+      "year": 1986,
+      "text": "In 1988, China moved into second place."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, China passed Japan for first."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, India passed Japan for second."
+    },
+    {
+      "year": 2019,
+      "text": "In 2019, China's airlines carried about six hundred and sixty million passengers."
+    },
+    {
+      "year": 2020,
+      "text": "Then the pandemic cut that by more than a third in 2020, and India's by more than half."
+    },
+    {
+      "year": 2023,
+      "text": "By 2023, most of it was back. China carried about six hundred and twenty million, India about one hundred and eighty million."
+    },
+    {
+      "year": null,
+      "text": "That is about two hundred and forty times as many as China's airlines carried in 1980."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-21T21:00:00Z",
+  "youtube": {
+    "title": "The Most Air Passengers in Asia, 1980 to 2023 #shorts",
+    "description": "Which Asian countries fly the most passengers? Passengers carried by each country's airlines from 1980 to 2023.\n\nData: World Bank, air transport, passengers carried (IS.AIR.PSGR). Starts in 1980 because China has no data before 1974 and Vietnam none for 1976 to 1979. Hong Kong data starts in 1997. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air travel",
+      "airlines",
+      "Asia",
+      "China aviation",
+      "India aviation",
+      "Japan",
+      "air passengers",
+      "bar chart race"
+    ]
+  }
+}

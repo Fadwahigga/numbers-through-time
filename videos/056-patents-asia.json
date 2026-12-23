@@ -1,0 +1,93 @@
+{
+  "slug": "056-patents-asia",
+  "format": "short",
+  "title": "The Most Patent Applications in Asia, 1996 to 2024",
+  "subtitle": "Patent applications by residents",
+  "indicator": "IP.PAT.RESD",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "exclude": [
+    "PRK"
+  ],
+  "source": "Source: World Bank (IP.PAT.RESD). North Korea left out: its series has many gaps",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, people and companies in Japan filed the most patent applications in Asia, about three hundred and forty thousand, five times South Korea."
+    },
+    {
+      "year": 1999,
+      "text": "Japan's count peaked in 2000, at almost three hundred and ninety thousand."
+    },
+    {
+      "year": 2006,
+      "text": "In 2007, China passed South Korea for second place."
+    },
+    {
+      "year": 2009,
+      "text": "And in 2010, it passed Japan."
+    },
+    {
+      "year": 2015,
+      "text": "By 2016, China filed more than one point two million, more than four times Japan."
+    },
+    {
+      "year": 2021,
+      "text": "India's count more than doubled between 2021 and 2024."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, China filed about one point seven million, about seven times Japan."
+    },
+    {
+      "year": null,
+      "text": "That is about three of every four patent applications filed by residents in these countries."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-20T21:00:00Z",
+  "youtube": {
+    "title": "The Most Patent Applications in Asia, 1996 to 2024 #shorts",
+    "description": "Which Asian countries file the most patents? Patent applications by residents from 1996 to 2024: China passes South Korea, then Japan.\n\nData: World Bank, patent applications by residents (IP.PAT.RESD). North Korea is left out because its series has many missing years. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "patents",
+      "innovation",
+      "Asia",
+      "China patents",
+      "Japan",
+      "South Korea",
+      "India",
+      "bar chart race"
+    ]
+  }
+}

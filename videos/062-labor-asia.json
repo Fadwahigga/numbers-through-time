@@ -1,0 +1,86 @@
+{
+  "slug": "062-labor-asia",
+  "format": "short",
+  "title": "The Biggest Workforces in Asia, 1990 to 2025",
+  "subtitle": "People working or looking for work",
+  "indicator": "SL.TLF.TOTL.IN",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (SL.TLF.TOTL.IN)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, China had the biggest workforce in Asia, about six hundred and forty million people, twice India's."
+    },
+    {
+      "year": 1995,
+      "text": "Indonesia was third, and Japan fourth."
+    },
+    {
+      "year": 2012,
+      "text": "In 2013, Pakistan passed Japan, and in 2019, so did Bangladesh."
+    },
+    {
+      "year": 2015,
+      "text": "China's workforce has barely changed since 2013, at about seven hundred and seventy to seven hundred and eighty million."
+    },
+    {
+      "year": 2023,
+      "text": "India's kept growing, past six hundred million in 2024."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India's workforce is about six hundred and twenty million, twice what it was in 1990."
+    },
+    {
+      "year": null,
+      "text": "China and India together hold about two of every three workers in these countries."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-23T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Workforces in Asia, 1990 to 2025 #shorts",
+    "description": "Which Asian countries have the biggest workforces? The labor force, people working or looking for work, from 1990 to 2025.\n\nData: World Bank, labor force, total (SL.TLF.TOTL.IN), modeled estimates. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "labor force",
+      "workforce",
+      "jobs",
+      "Asia",
+      "China",
+      "India",
+      "Pakistan",
+      "bar chart race"
+    ]
+  }
+}

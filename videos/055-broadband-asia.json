@@ -1,0 +1,86 @@
+{
+  "slug": "055-broadband-asia",
+  "format": "short",
+  "title": "The Most Broadband Connections in Asia, 2002 to 2023",
+  "subtitle": "Fixed broadband subscriptions",
+  "indicator": "IT.NET.BBND",
+  "unit": "count",
+  "first_year": 2002,
+  "last_year": 2023,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND). Ends in 2023: no later figure for Japan",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, South Korea had the most fixed broadband connections in Asia, about ten million, just ahead of Japan."
+    },
+    {
+      "year": 2003,
+      "text": "In 2003, Japan took the lead."
+    },
+    {
+      "year": 2004,
+      "text": "A year later, China passed both, with about twenty five million."
+    },
+    {
+      "year": 2009,
+      "text": "By 2010, China had about a hundred and twenty six million, more than three times Japan."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, India passed South Korea for third place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, China has about six hundred and thirty six million connections, about three of every four in these countries."
+    },
+    {
+      "year": null,
+      "text": "Together, these countries went from about twenty five million connections in 2002 to about eight hundred and fifty million."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-20T15:00:00Z",
+  "youtube": {
+    "title": "The Most Broadband Connections in Asia, 2002 to 2023 #shorts",
+    "description": "Which Asian countries have the most fixed broadband connections? From 2002 to 2023: South Korea and Japan lead, then China takes over.\n\nData: World Bank, fixed broadband subscriptions (IT.NET.BBND). Ends in 2023 because Japan has no later figure. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "broadband",
+      "internet",
+      "Asia",
+      "China",
+      "South Korea",
+      "Japan",
+      "India",
+      "bar chart race"
+    ]
+  }
+}

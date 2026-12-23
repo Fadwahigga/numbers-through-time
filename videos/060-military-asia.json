@@ -1,0 +1,89 @@
+{
+  "slug": "060-military-asia",
+  "format": "short",
+  "title": "The Biggest Military Budgets in Asia, 1995 to 2025",
+  "subtitle": "Military spending in US dollars of each year",
+  "indicator": "MS.MIL.XPND.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "exclude": [
+    "MMR"
+  ],
+  "source": "Source: World Bank (MS.MIL.XPND.CD). Not adjusted for inflation. Myanmar left out: exchange rate distortions",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Japan had Asia's biggest military budget, about fifty billion dollars, more than South Korea, China and India together."
+    },
+    {
+      "year": 2003,
+      "text": "China's budget kept growing, and in 2006 it passed Japan."
+    },
+    {
+      "year": 2009,
+      "text": "By 2010, China spent about a hundred and five billion dollars, almost twice Japan."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, India passed Japan for second place."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, measured in dollars, South Korea briefly passed Japan."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China spends about three hundred and thirty six billion dollars, more than three and a half times India."
+    },
+    {
+      "year": null,
+      "text": "That is more than all the other countries here combined."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-22T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Military Budgets in Asia, 1995 to 2025 #shorts",
+    "description": "Which Asian countries spend the most on their militaries? Military spending in US dollars from 1995 to 2025.\n\nData: World Bank, military expenditure in current US dollars (MS.MIL.XPND.CD). Not adjusted for inflation. Myanmar is left out because official exchange rates distort its figures. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "military spending",
+      "defense budget",
+      "Asia",
+      "China military",
+      "India",
+      "Japan",
+      "South Korea",
+      "bar chart race"
+    ]
+  }
+}

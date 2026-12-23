@@ -1,0 +1,91 @@
+{
+  "slug": "054-internet-asia",
+  "format": "short",
+  "title": "Who Got Online First in Asia, 1995 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 1995,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "min_population": 5000000,
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, the internet was new in Asia. Even in Hong Kong, the leader, only about three in every hundred people were online."
+    },
+    {
+      "year": 1998,
+      "text": "In 1999, South Korea took first place, and by 2005, almost three in four South Koreans were online."
+    },
+    {
+      "year": 2004,
+      "text": "Malaysia was fourth, with about half its people online by 2005."
+    },
+    {
+      "year": 2010,
+      "text": "Central Asia climbed fast. Uzbekistan went from about three percent in 2005 to about ninety percent in 2024."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Malaysia took first place."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, China passed Japan, with about nine in ten people online."
+    },
+    {
+      "year": 2024,
+      "text": "Malaysia and South Korea now lead, with about ninety eight in every hundred people online."
+    },
+    {
+      "year": null,
+      "text": "In 1995, China had about five internet users for every hundred thousand people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-19T21:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in Asia, 1995 to 2024 #shorts",
+    "description": "Which Asian countries got online first? The share of people using the internet from 1995 to 2024, for countries with more than 5 million people.\n\nData: World Bank, individuals using the internet, % of population (IT.NET.USER.ZS). Countries with more than 5 million people, so Singapore appears from 2010. Japan's series has breaks in 2013 and 2021. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users",
+      "Asia",
+      "South Korea",
+      "Malaysia",
+      "China internet",
+      "Hong Kong",
+      "digital",
+      "bar chart race"
+    ]
+  }
+}

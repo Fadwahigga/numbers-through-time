@@ -1,0 +1,86 @@
+{
+  "slug": "052-forest-asia",
+  "format": "short",
+  "title": "The Most Forest in Asia, 1990 to 2025",
+  "subtitle": "Forest area, in square kilometers",
+  "indicator": "AG.LND.FRST.K2",
+  "unit": "km2",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "source": "Source: World Bank (AG.LND.FRST.K2)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, China had the most forest in Asia, about one point six million square kilometers, with Indonesia close behind."
+    },
+    {
+      "year": 1991,
+      "text": "By this count, Indonesia lost about a fifth of its forest in the 1990s."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Vietnam replaced Cambodia in the top ten. Vietnam's forest grew by more than half, while Cambodia's shrank by more than forty percent."
+    },
+    {
+      "year": 2005,
+      "text": "Myanmar lost almost a third of its forest."
+    },
+    {
+      "year": 2015,
+      "text": "China went the other way. Its forest grew every decade."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, China has about two point three million square kilometers of forest, seven hundred thousand more than in 1990."
+    },
+    {
+      "year": null,
+      "text": "That gain alone is almost as much as all the forest in India."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-01-18T21:00:00Z",
+  "youtube": {
+    "title": "The Most Forest in Asia, 1990 to 2025 #shorts",
+    "description": "Which Asian countries have the most forest? Forest area from 1990 to 2025: China's forest grows while others shrink.\n\nData: World Bank, forest area (AG.LND.FRST.K2). Changes are 1990 to 2025. Kazakhstan and Uzbekistan data start in 1992. Countries included: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "forest area",
+      "deforestation",
+      "Asia",
+      "China forest",
+      "Indonesia forest",
+      "Myanmar",
+      "Cambodia",
+      "bar chart race"
+    ]
+  }
+}
