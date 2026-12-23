@@ -1,0 +1,341 @@
+{
+  "slug": "L038-gulf-wealth-and-travel",
+  "format": "long",
+  "top_n": 6,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "The Gulf's Richest Per Person, 1970 to 2025",
+      "subtitle": "GDP per person, US dollars",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Starts 1970: no earlier data for the UAE, Qatar and Bahrain",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the Gulf in data: four races across Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain, from income per person and the age of the population to air travel and reserves."
+        },
+        {
+          "year": 1971,
+          "text": "First, income per person. In 1970, Kuwait led, and Oman was last, at under four hundred dollars a person."
+        },
+        {
+          "year": 1974,
+          "text": "Then oil prices jumped. In 1974, every country here except Bahrain at least doubled its figure in a single year."
+        },
+        {
+          "year": 1976,
+          "text": "In 1976, Saudi Arabia passed Kuwait, and by 1981 it was at about twenty nine thousand dollars, third in the Gulf."
+        },
+        {
+          "year": 1986,
+          "text": "In 1987, Kuwait passed Saudi Arabia, and the two swapped places twice more by 1992."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, after the Iraqi invasion, Kuwait's figure fell by about a quarter, and Bahrain passed it."
+        },
+        {
+          "year": 1999,
+          "text": "In 2000, Qatar's figure jumped by more than a third, to within about one thousand dollars of the UAE."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Oman passed Saudi Arabia, and a year later it passed Bahrain too."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Kuwait passed the UAE for second place, at about fifty five thousand dollars."
+        },
+        {
+          "year": 2009,
+          "text": "The 2009 downturn cut every figure here. Qatar's fell by a quarter, and Kuwait's by almost a third."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Qatar's figure was almost twice Kuwait's or the UAE's."
+        },
+        {
+          "year": 2015,
+          "text": "When oil prices fell, Kuwait's figure dropped by about a third in 2015 alone."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Bahrain passed Saudi Arabia by about four dollars a person."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Saudi Arabia passed Kuwait, for the first time since 1991."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Qatar is still first, and the UAE is second, at about fifty three thousand dollars, its highest yet."
+        },
+        {
+          "year": null,
+          "text": "Oman, last in 1970, is still last, but its figure is more than fifty times higher, in dollars of each year."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Counts everyone living in each country",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, age. In 1960, only about three in every hundred people here were sixty five or older. Qatar had the highest share, just ahead of Oman."
+        },
+        {
+          "year": 1961,
+          "text": "Oman took first place in 1961, and kept it for more than fifty years."
+        },
+        {
+          "year": 1970,
+          "text": "Through the 1970s, the older share fell in every one of these countries."
+        },
+        {
+          "year": 1985,
+          "text": "By 1985, fewer than one in a hundred people in Qatar was sixty five or older."
+        },
+        {
+          "year": 1990,
+          "text": "Kuwait's share rose from about one point eight percent in 1990 to about two point two in 1992, then fell to about one point three by 1996, by this data."
+        },
+        {
+          "year": 2000,
+          "text": "The UAE's share rose from about one point three percent in 2000 to about one point eight in 2006, then fell back to about one point four by 2010, while its population grew by more than a third."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Qatar's share was the lowest on this chart in any year, under nine people in every thousand."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Bahrain ended Oman's long run in first place."
+        },
+        {
+          "year": 2016,
+          "text": "Then Kuwait took the lead. By this data, its share climbed to about four percent in 2020, then fell back below three percent by 2022."
+        },
+        {
+          "year": 2021,
+          "text": "Bahrain took first place again in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "Saudi Arabia's share has risen every year since 2016, to just over three percent in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Bahrain is first, at about four percent, the highest share on this chart in any year."
+        },
+        {
+          "year": null,
+          "text": "Qatar, the richest per person in the last race, has the smallest share of older people here, under two in every hundred."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia's three percent is more than one million people sixty five or older, about fourteen times as many as in 1960."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in the Gulf, 2009 to 2023",
+      "subtitle": "Passengers carried by each country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "first_year": 2009,
+      "last_year": 2023,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Starts 2009: no UAE, Oman or Bahrain data for 2005 to 2008",
+      "lines": [
+        {
+          "year": 2009,
+          "text": "Next, air travel, counted by the country where each airline is registered. In 2009, the six countries' airlines carried about seventy million passengers."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010 alone, the UAE's count rose by about forty percent, and Kuwait's by about three quarters."
+        },
+        {
+          "year": 2011,
+          "text": "Oman passed Kuwait in 2011, as Kuwait's count fell for three years in a row."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the UAE's airlines carried more passengers than those of the other five combined, and they stayed ahead of them until 2018."
+        },
+        {
+          "year": 2013,
+          "text": "Oman passed Bahrain in 2013. They swapped again the next year, and Oman moved ahead for good in 2015."
+        },
+        {
+          "year": 2014,
+          "text": "Saudi Arabia's count passed thirty million in 2014."
+        },
+        {
+          "year": 2016,
+          "text": "Qatar's count more than tripled from 2009 to 2016, to about thirty one million."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Kuwait passed Bahrain for fifth place."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, the six carried about one hundred and ninety eight million passengers, almost three times as many as in 2009."
+        },
+        {
+          "year": 2020,
+          "text": "Then, in 2020, the pandemic cut the total by more than two thirds."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, the UAE's count was still under a third of its 2019 level, while Saudi Arabia's was almost two thirds."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Qatar's count about doubled, to about twenty nine and a half million."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the six carried about two hundred million passengers, just above the 2019 level."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia, Qatar and Kuwait set new records, but the UAE was still about five percent below its 2018 peak."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf's Biggest Reserves, 2005 to 2024",
+      "subtitle": "Foreign currency and gold, in US dollars",
+      "indicator": "FI.RES.TOTL.CD",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2024,
+      "countries": [
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT",
+        "OMN",
+        "BHR"
+      ],
+      "source": "Source: World Bank (FI.RES.TOTL.CD), with gold. Not adjusted for inflation. From 2005 (Saudi series break); no 2025 Oman figure",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "Last, reserves of foreign money and gold. In 2005, Saudi Arabia held almost four fifths of all the reserves on this chart."
+        },
+        {
+          "year": 2006,
+          "text": "The UAE was second, at about twenty one billion dollars, and Bahrain last, at about two billion."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Saudi reserves jumped by about one hundred and forty billion dollars in a single year, to about four hundred and fifty billion."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, Qatar's reserves jumped to about thirty one billion dollars, almost level with the UAE. In 2011, they fell by almost half."
+        },
+        {
+          "year": 2012,
+          "text": "By 2012, the six countries held about eight hundred billion dollars, four times as much as in 2005."
+        },
+        {
+          "year": 2014,
+          "text": "The total peaked in 2014, at about nine hundred and twenty billion dollars, more than four fifths of it Saudi."
+        },
+        {
+          "year": 2015,
+          "text": "As Saudi reserves shrank after 2014, the UAE's kept rising, to about ninety four billion dollars in 2015."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Oman passed Qatar for fourth place, and Qatar passed it back the next year."
+        },
+        {
+          "year": 2018,
+          "text": "Bahrain's reserves fell from about six billion dollars in 2014 to about two point three billion in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Kuwait's reserves rose by about a fifth, to about fifty three billion dollars."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, the UAE's reserves passed one hundred and thirty billion dollars, more than six times their 2005 level."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023 alone, the UAE's reserves grew by about fifty one billion dollars, and in 2024 by almost fifty billion more."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Qatar passed Kuwait for third place, with about fifty four billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia still leads, but its share of this chart has fallen from almost four fifths in 2005 to just over half."
+        },
+        {
+          "year": null,
+          "text": "Across these four races, Qatar is the richest per person, Bahrain has the oldest population, the UAE flies the most passengers, and Saudi Arabia holds the most reserves."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-09-11T14:00:00Z",
+  "youtube": {
+    "title": "The Gulf in Data: Income Per Person, Ageing, Air Travel and Reserves, 1960 to 2025",
+    "description": "Four bar chart races across Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain: who earns the most per person, whose population is oldest, whose airlines carry the most passengers and who holds the biggest reserves. The oil booms and busts, the 2020 pandemic and the rise of the UAE's reserves all move the bars.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP per person (NY.GDP.PCAP.CD), population aged 65 and over as a share of the total (SP.POP.65UP.TO.ZS, from UN estimates), air passengers carried (IS.AIR.PSGR) and total reserves including gold (FI.RES.TOTL.CD). Money is in US dollars of each year, not adjusted for inflation. Income per person: from 1970, the first year with data for the UAE, Qatar and Bahrain. Age: shares count everyone living in each country, including workers from abroad. Air passengers: counted by the country where each airline is registered; 2009 to 2023, as the UAE, Oman and Bahrain have no data for 2005 to 2008. Reserves: gold at market prices; from 2005, when the Saudi series breaks; ends 2024, as Oman has no 2025 figure.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Gulf in data",
+      "GCC countries",
+      "richest countries per person",
+      "Qatar GDP per capita",
+      "ageing population Gulf",
+      "Gulf airlines passengers",
+      "UAE air travel",
+      "Saudi Arabia reserves",
+      "foreign reserves",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "slug": "L039-southeast-asia-in-data",
+  "format": "long",
+  "top_n": 11,
+  "voice": "af_heart",
+  "segments": [
+    {
+      "title": "Southeast Asia's Biggest Economies, 1967 to 2025",
+      "subtitle": "GDP, US dollars",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1967,
+      "last_year": 2025,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "drop": [
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ],
+        [
+          "LAO",
+          1984
+        ],
+        [
+          "LAO",
+          1985
+        ],
+        [
+          "LAO",
+          1986
+        ],
+        [
+          "LAO",
+          1987
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Vietnam from 1989, Laos from 1988 (earlier figures not comparable)",
+      "lines": [
+        {
+          "year": 1967,
+          "text": "This is Southeast Asia in data: five races, from economies and populations to life expectancy, the internet and carbon dioxide."
+        },
+        {
+          "year": 1968,
+          "text": "First, economies. In 1967, the Philippines had the biggest economy here, at about eight billion dollars, ahead of Indonesia and Thailand."
+        },
+        {
+          "year": 1970,
+          "text": "Indonesia took first place in 1970. After oil prices jumped in 1974, its economy grew by more than half in a single year."
+        },
+        {
+          "year": 1974,
+          "text": "Brunei, a small oil producer, saw its economy grow more than five times in 1974. By 1980, it was almost as big as Singapore's, with less than a tenth of the people."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Thailand passed the Philippines for second place."
+        },
+        {
+          "year": 1989,
+          "text": "Vietnam's figures start in 1989, in sixth place, at about six billion dollars."
+        },
+        {
+          "year": 1990,
+          "text": "From 1990 to 1996, Thailand's economy more than doubled, to about one hundred and eighty billion dollars."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Singapore passed Malaysia by about one hundred million dollars. Then, in the crisis that followed, the total on this chart fell by almost a third in one year."
+        },
+        {
+          "year": 2001,
+          "text": "Malaysia passed Singapore again in 2001, and the two did not swap places again until 2015."
+        },
+        {
+          "year": 2009,
+          "text": "In 2010, Indonesia's economy grew by about forty percent in dollars, to about seven hundred and fifty five billion."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Singapore and the Philippines both passed Malaysia."
+        },
+        {
+          "year": 2019,
+          "text": "In 2020, Vietnam passed Malaysia for the first time, and in 2022 it passed the Philippines too."
+        },
+        {
+          "year": 2023,
+          "text": "The Philippines moved back ahead in 2023, and Vietnam passed it again in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the eleven economies here add up to about four point three trillion dollars, and Indonesia is about a third of that."
+        },
+        {
+          "year": null,
+          "text": "The Philippines, first in 1967, is now fifth."
+        }
+      ]
+    },
+    {
+      "title": "Most Populated in Southeast Asia, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, about two hundred and fifteen million people lived in these eleven countries, about two in five of them in Indonesia."
+        },
+        {
+          "year": 1961,
+          "text": "Thailand and the Philippines had about twenty seven and twenty eight million, and Malaysia about eight million."
+        },
+        {
+          "year": 1973,
+          "text": "The region passed three hundred million people in 1973, and four hundred million in 1986."
+        },
+        {
+          "year": 1996,
+          "text": "Indonesia passed two hundred million people in 1996, and the whole region passed five hundred million a year later."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999 and 2000, after the violence around its independence vote, Timor-Leste's population fell by about a fifth, by this data."
+        },
+        {
+          "year": 2010,
+          "text": "Singapore passed five million people in 2010, more than three times its 1960 population."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, the Philippines passed one hundred million people, and Indonesia passed two hundred and fifty million."
+        },
+        {
+          "year": 2013,
+          "text": "Myanmar passed fifty million in 2013, and Malaysia thirty million."
+        },
+        {
+          "year": 2020,
+          "text": "Singapore's population fell by about a quarter of a million in 2020 and 2021, then grew again, past six million in 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, the eleven countries have about seven hundred million people, more than three times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Brunei grew the fastest here, more than five times, and Myanmar the slowest, about two and a half times."
+        },
+        {
+          "year": null,
+          "text": "And Indonesia's share has hardly changed: about two in five people here, in 1960 and today."
+        }
+      ]
+    },
+    {
+      "title": "Longest Lives in Southeast Asia, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, life expectancy at birth. In 1960, it was about sixty six years in Singapore, and about thirty two in Timor-Leste."
+        },
+        {
+          "year": 1961,
+          "text": "Indonesia, the biggest country here, was seventh, at about forty seven years."
+        },
+        {
+          "year": 1968,
+          "text": "In Vietnam, the figure dipped during the war, to about fifty three years in 1968 and about fifty two in 1972."
+        },
+        {
+          "year": 1974,
+          "text": "After the war ended in 1975, it jumped by about seven years, and Vietnam passed the Philippines, Thailand and Indonesia."
+        },
+        {
+          "year": 1975,
+          "text": "In Cambodia, under the Khmer Rouge, the figure fell from about thirty nine years in 1974 to about twelve in 1975, by UN estimates. Timor-Leste's fell to about twenty four."
+        },
+        {
+          "year": 1979,
+          "text": "Cambodia's recovered from 1979, and by 1981 it was about forty eight years."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Vietnam passed Malaysia for third place, and Malaysia took it back in 2001."
+        },
+        {
+          "year": 2007,
+          "text": "In 2008, the year Cyclone Nargis struck, Myanmar's figure fell by six years. It recovered the next year."
+        },
+        {
+          "year": 2015,
+          "text": "Lower down, Indonesia, the Philippines and Cambodia kept trading places from 2015 to 2022."
+        },
+        {
+          "year": 2020,
+          "text": "In 2021, the Philippines' figure fell by more than three years, and in 2022, Brunei's fell by about two."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Malaysia moved up to second place, just ahead of Thailand, and it is still second in 2024."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the gap between the longest and shortest lives here is about sixteen years, from Singapore to Myanmar. In 1960, it was about thirty three."
+        },
+        {
+          "year": null,
+          "text": "Singapore has led in every year since 1960, and its people now live about eighteen years longer than they did then."
+        }
+      ]
+    },
+    {
+      "title": "Who Got Online First in Southeast Asia, 1995 to 2020",
+      "subtitle": "Share of people using the internet",
+      "indicator": "IT.NET.USER.ZS",
+      "unit": "percent",
+      "first_year": 1995,
+      "last_year": 2020,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "exclude": [
+        "KHM"
+      ],
+      "source": "Source: World Bank (IT.NET.USER.ZS). Ends 2020: no later Myanmar data. Cambodia left out (erratic series)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Next, the internet. In 1995, fewer than one person in a hundred was online in every country here except Singapore and Brunei."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, Singapore's share almost tripled, to about eight percent."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Malaysia passed Brunei for second place, and by 2002, almost a third of its people were online."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Brunei's share jumped by half, to about thirty percent."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Vietnam moved into fourth place, behind Singapore, Malaysia and Brunei."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, the Philippines' share almost tripled, to about one in four, by this data, and it passed Thailand."
+        },
+        {
+          "year": 2012,
+          "text": "In Myanmar, fewer than one and a half people in every hundred were online in 2012."
+        },
+        {
+          "year": 2013,
+          "text": "Brunei passed Malaysia in 2013, and in 2016 it passed Singapore for first place."
+        },
+        {
+          "year": 2016,
+          "text": "That year, Brunei's share jumped from about seventy one percent to ninety, by this data."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Vietnam's share rose from about fifty eight percent to about seventy."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Laos passed the Philippines, and in 2020 it passed Indonesia too."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Thailand passed Vietnam for fourth place, with about seventy eight percent online."
+        },
+        {
+          "year": null,
+          "text": "Brunei leads, with about ninety six people in every hundred online. Timor-Leste is last, at about one in three."
+        },
+        {
+          "year": null,
+          "text": "Myanmar's share went from under one and a half percent in 2012 to about forty five percent in 2020, more than thirty times higher."
+        }
+      ]
+    },
+    {
+      "title": "Southeast Asia's Biggest CO2 Emitters, 1990 to 2024",
+      "subtitle": "Carbon dioxide emissions, per year",
+      "indicator": "EN.GHG.CO2.MT.CE.AR5",
+      "unit": "mt_co2",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "MMR",
+        "KHM",
+        "LAO",
+        "BRN",
+        "TLS"
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.MT.CE.AR5)",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, carbon dioxide. In 1990, these eleven countries emitted about four hundred and twenty six million tons, almost two fifths of it from Indonesia."
+        },
+        {
+          "year": 1991,
+          "text": "Thailand was second, at about ninety five million tons, and Vietnam only sixth, at about twenty one million."
+        },
+        {
+          "year": 1993,
+          "text": "Thailand's emissions almost doubled from 1990 to 1996, to about one hundred and eighty four million tons."
+        },
+        {
+          "year": 1997,
+          "text": "In the 1998 crisis, they fell by about eleven percent, and the total on this chart fell for the only time in the 1990s."
+        },
+        {
+          "year": 2003,
+          "text": "Singapore's emissions have barely grown since 1995, staying between about forty one and fifty nine million tons a year."
+        },
+        {
+          "year": 2008,
+          "text": "In 2009, Malaysia's emissions fell by about eight percent, while Vietnam's grew by about twelve."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Indonesia's emissions jumped by about thirteen percent, and in 2012 they passed half a billion tons."
+        },
+        {
+          "year": 2015,
+          "text": "Laos's emissions doubled in 2015, passing Brunei and Cambodia, and rose by about four fifths more in 2016."
+        },
+        {
+          "year": 2017,
+          "text": "Myanmar's jumped by almost half in 2017."
+        },
+        {
+          "year": 2018,
+          "text": "From 2017 to 2019, Vietnam's emissions grew by almost half, to about three hundred and thirty six million tons."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the total on this chart fell by about three percent, but Vietnam's emissions still grew."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Indonesia's emissions jumped by about one hundred million tons in a single year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, the eleven countries emitted about two point one billion tons, five times as much as in 1990."
+        },
+        {
+          "year": null,
+          "text": "Per person, Brunei emits the most here, about twenty tons a year, more than twice as much as Singapore."
+        },
+        {
+          "year": null,
+          "text": "Across these five races, Indonesia leads in economy, people and emissions, Singapore in life expectancy, and Brunei in internet use by 2020."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "publish_at": "2027-09-18T14:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia in Data: Economies, Population, Life Expectancy, Internet and CO2, 1960 to 2025",
+    "description": "Five bar chart races across the eleven countries of Southeast Asia: the biggest economies, the most people, the longest lives, who got online first and who emits the most carbon dioxide. Indonesia leads three of the five; Singapore and Brunei lead the other two.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP in current US dollars (NY.GDP.MKTP.CD), total population (SP.POP.TOTL), life expectancy at birth (SP.DYN.LE00.IN), individuals using the internet as a share of the population (IT.NET.USER.ZS) and carbon dioxide emissions (EN.GHG.CO2.MT.CE.AR5). Countries: Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. Economies: not adjusted for inflation; starts in 1967, the first year with Indonesia data; Vietnam shown from 1989 and Laos from 1988, as earlier figures at official exchange rates are not comparable. Population and life expectancy: UN estimates. Internet: ends in 2020, as there is no later data for Myanmar; Cambodia left out because its series jumps up and down between years.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Southeast Asia in data",
+      "ASEAN economy",
+      "Indonesia economy",
+      "Vietnam economy",
+      "Southeast Asia population",
+      "life expectancy Southeast Asia",
+      "internet in Southeast Asia",
+      "CO2 emissions Southeast Asia",
+      "Singapore",
+      "bar chart race"
+    ]
+  }
+}
