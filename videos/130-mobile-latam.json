@@ -1,0 +1,68 @@
+{
+  "slug": "130-mobile-latam",
+  "format": "short",
+  "title": "Latin America's Most Mobile Phones, 1990 to 2024",
+  "subtitle": "Mobile phone subscriptions",
+  "indicator": "IT.CEL.SETS",
+  "unit": "count",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2024: no 2025 data for Chile",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Latin America had about one hundred and twenty five thousand mobile phone subscriptions, half of them in Mexico."
+    },
+    {
+      "year": 1993,
+      "text": "In 1994, Brazil passed Mexico, and it has been first ever since."
+    },
+    {
+      "year": 1999,
+      "text": "Then phones spread fast. Brazil went from about twenty three million subscriptions in 2000 to almost two hundred million in 2010."
+    },
+    {
+      "year": 2013,
+      "text": "In 2014, Brazil peaked at about two hundred and eighty one million, then had almost eighty million fewer by 2019."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, Colombia passed Argentina for third place."
+    },
+    {
+      "year": 2018,
+      "text": "Venezuela's subscriptions fell by almost half between 2013 and 2020."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil has about two hundred and sixteen million, a little more than one per person."
+    },
+    {
+      "year": null,
+      "text": "Mexico, in second place, has about one point two for every person."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-26T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Mobile Phones, 1990 to 2024 #shorts",
+    "description": "Which countries in Latin America have the most mobile phone subscriptions? From 1990 to 2024: from a few thousand phones to more subscriptions than people.\n\nData: World Bank, mobile cellular subscriptions (IT.CEL.SETS), from the ITU. Counts subscriptions, not people: one person can have several. World Bank Latin America and Caribbean region. Ends in 2024 because there is no 2025 figure for Chile. Per person figures use World Bank population (SP.POP.TOTL).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones",
+      "cell phones",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Colombia",
+      "telecom",
+      "smartphones",
+      "bar chart race"
+    ]
+  }
+}

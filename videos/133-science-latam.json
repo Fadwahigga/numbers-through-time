@@ -1,0 +1,68 @@
+{
+  "slug": "133-science-latam",
+  "format": "short",
+  "title": "Latin America's Most Science Papers, 1996 to 2023",
+  "subtitle": "Science and engineering articles per year",
+  "indicator": "IP.JRN.ARTC.SC",
+  "unit": "count",
+  "first_year": 1996,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (IP.JRN.ARTC.SC)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1996,
+      "text": "In 1996, Brazil published about seven thousand six hundred science and engineering papers, the most in Latin America, almost twice Mexico."
+    },
+    {
+      "year": 2005,
+      "text": "In 2006, Colombia passed Venezuela for fifth place."
+    },
+    {
+      "year": 2007,
+      "text": "Brazil's output kept growing, to more than thirty two thousand papers in 2008."
+    },
+    {
+      "year": 2015,
+      "text": "Ecuador went from under sixty papers in 1996 to about three and a half thousand in 2023."
+    },
+    {
+      "year": 2018,
+      "text": "In 2019, Colombia passed Chile, and in 2022 it passed Argentina for third place."
+    },
+    {
+      "year": 2020,
+      "text": "Brazil peaked at about sixty seven thousand papers in 2020."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Brazil published about fifty eight thousand papers, three times Mexico."
+    },
+    {
+      "year": null,
+      "text": "That is about half of all the papers from Latin America and the Caribbean."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-28T15:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Science Papers, 1996 to 2023 #shorts",
+    "description": "Which countries in Latin America publish the most science? Scientific and technical journal articles from 1996 to 2023: Brazil's lead and Colombia's climb.\n\nData: World Bank, scientific and technical journal articles (IP.JRN.ARTC.SC). World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "science",
+      "research",
+      "scientific papers",
+      "Latin America",
+      "Brazil science",
+      "Mexico",
+      "Colombia",
+      "universities",
+      "bar chart race"
+    ]
+  }
+}

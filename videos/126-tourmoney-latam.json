@@ -1,0 +1,64 @@
+{
+  "slug": "126-tourmoney-latam",
+  "format": "short",
+  "title": "Latin America's Top Tourism Earners, 1995 to 2018",
+  "subtitle": "Money spent by foreign visitors, US dollars",
+  "indicator": "ST.INT.RCPT.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2018,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (ST.INT.RCPT.CD). International tourism receipts. Ends 2018: no 2019 data for the Dominican Republic",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Mexico earned the most from foreign visitors in Latin America, about six point eight billion dollars, more than twice Argentina."
+    },
+    {
+      "year": 2000,
+      "text": "In 2001, the Dominican Republic moved up to second."
+    },
+    {
+      "year": 2003,
+      "text": "From 2004, Brazil was second almost every year for more than a decade."
+    },
+    {
+      "year": 2011,
+      "text": "Panama rose fast, from under four hundred million dollars in 1995 to more than five billion in 2013, when it took third place."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, the Dominican Republic passed Brazil and took second place again."
+    },
+    {
+      "year": 2018,
+      "text": "In 2018, Mexico earned about twenty four billion dollars from tourism, about three times the Dominican Republic."
+    },
+    {
+      "year": null,
+      "text": "That is three and a half times Mexico's figure in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-24T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Top Tourism Earners, 1995 to 2018 #shorts",
+    "description": "Which countries in Latin America earn the most from tourism? International tourism receipts from 1995 to 2018: Mexico far ahead, and the race for second.\n\nData: World Bank, international tourism receipts, current US dollars (ST.INT.RCPT.CD). Not adjusted for inflation. World Bank Latin America and Caribbean region, including Puerto Rico. Ends in 2018 because the Dominican Republic and several Caribbean countries have no 2019 figure.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "tourism",
+      "tourism revenue",
+      "Latin America",
+      "Mexico tourism",
+      "Dominican Republic",
+      "Panama",
+      "Brazil",
+      "travel",
+      "bar chart race"
+    ]
+  }
+}

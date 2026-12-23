@@ -1,0 +1,69 @@
+{
+  "slug": "124-remit-latam",
+  "format": "short",
+  "title": "Most Money Sent Home in Latin America, 1990 to 2024",
+  "subtitle": "Money sent home by workers abroad, US dollars",
+  "indicator": "BX.TRF.PWKR.CD.DT",
+  "unit": "usd",
+  "first_year": 1990,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Personal remittances received. Ends 2024: no 2025 data for Nicaragua and Haiti",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Mexico received about three billion dollars from workers abroad, more than five times any other country here."
+    },
+    {
+      "year": 2001,
+      "text": "In 2002, Guatemala's figure more than doubled, to about one point six billion dollars."
+    },
+    {
+      "year": 2002,
+      "text": "Mexico's rose from about eleven billion dollars in 2002 to almost twenty eight billion in 2007."
+    },
+    {
+      "year": 2008,
+      "text": "In 2009, during the global recession, it fell to about twenty three billion."
+    },
+    {
+      "year": 2009,
+      "text": "In 2010, Guatemala passed Colombia for second place, and it has stayed second ever since."
+    },
+    {
+      "year": 2020,
+      "text": "After 2020, Mexico's figure jumped, to about sixty eight billion dollars in 2024."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Guatemala received about twenty two billion, and Colombia passed the Dominican Republic for third."
+    },
+    {
+      "year": null,
+      "text": "Mexico alone received about forty percent of all the money sent home to the region."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-23T21:00:00Z",
+  "youtube": {
+    "title": "Most Money Sent Home in Latin America, 1990 to 2024 #shorts",
+    "description": "Which countries in Latin America receive the most money sent home by workers abroad? Personal remittances from 1990 to 2024: Mexico far ahead, and Guatemala's rise to second.\n\nData: World Bank, personal remittances received, current US dollars (BX.TRF.PWKR.CD.DT). Not adjusted for inflation. World Bank Latin America and Caribbean region. Ends in 2024 because Nicaragua and Haiti have no 2025 figure yet. The share for Mexico is of the countries in the region with 2024 data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "remittances",
+      "money sent home",
+      "Latin America",
+      "Mexico remittances",
+      "Guatemala",
+      "Colombia",
+      "Dominican Republic",
+      "Honduras",
+      "migrant workers",
+      "bar chart race"
+    ]
+  }
+}

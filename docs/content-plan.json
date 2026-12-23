@@ -1507,16 +1507,15 @@
    "publish_at": "2027-02-24T21:00:00Z"
   },
   {
-   "slug": "127-power-latam",
+   "slug": "127-urban-southasia",
    "format": "short",
-   "topic": "The Access to Electricity in Latin America",
-   "indicator": "EG.ELC.ACCS.ZS",
-   "unit": "percent",
-   "first_year": 1991,
-   "last_year": 2024,
-   "scope": "latam",
-   "publish_at": "2027-02-25T15:00:00Z",
-   "min_population": 5000000
+   "topic": "The Biggest Urban Populations in South Asia",
+   "indicator": "SP.URB.TOTL",
+   "unit": "people",
+   "first_year": 1960,
+   "last_year": 2025,
+   "scope": "southasia",
+   "publish_at": "2027-02-25T15:00:00Z"
   },
   {
    "slug": "128-co2-latam",

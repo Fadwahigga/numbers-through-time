@@ -1,0 +1,68 @@
+{
+  "slug": "132-broadband-latam",
+  "format": "short",
+  "title": "Latin America's Most Broadband Lines, 2002 to 2024",
+  "subtitle": "Fixed broadband subscriptions",
+  "indicator": "IT.NET.BBND",
+  "unit": "count",
+  "first_year": 2002,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (IT.NET.BBND). Ends 2024: no 2025 data for Bolivia",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2002,
+      "text": "In 2002, Brazil had about seven hundred and thirty thousand fixed broadband connections, more than three times Mexico."
+    },
+    {
+      "year": 2003,
+      "text": "Chile was third, until Argentina passed it in 2004."
+    },
+    {
+      "year": 2007,
+      "text": "In 2008, Colombia passed Chile for fourth place."
+    },
+    {
+      "year": 2011,
+      "text": "By 2012, Brazil had about nineteen million connections."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Peru passed Venezuela for sixth place."
+    },
+    {
+      "year": 2021,
+      "text": "Bolivia joined the top ten in 2021. Its connections grew more than twelve times after 2012."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Brazil has about fifty one million connections, Mexico about twenty nine million, and Argentina about twelve million."
+    },
+    {
+      "year": null,
+      "text": "In Brazil, that is about one connection for every four people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-27T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Broadband Lines, 2002 to 2024 #shorts",
+    "description": "Which countries in Latin America have the most fixed broadband connections? From 2002 to 2024: Brazil's lead and the race behind it.\n\nData: World Bank, fixed broadband subscriptions (IT.NET.BBND), from the ITU. Counts home and business lines, not mobile data. World Bank Latin America and Caribbean region. Ends in 2024 because there is no 2025 figure for Bolivia. Per person figure uses World Bank population (SP.POP.TOTL).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "broadband",
+      "internet",
+      "Latin America",
+      "Brazil internet",
+      "Mexico",
+      "Argentina",
+      "Colombia",
+      "telecom",
+      "bar chart race"
+    ]
+  }
+}

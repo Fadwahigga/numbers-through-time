@@ -1,0 +1,75 @@
+{
+  "slug": "134-air-latam",
+  "format": "short",
+  "title": "Latin America's Most Air Passengers, 1970 to 2023",
+  "subtitle": "Passengers carried by each country's airlines",
+  "indicator": "IS.AIR.PSGR",
+  "unit": "count",
+  "first_year": 1970,
+  "last_year": 2023,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "drop": [
+    [
+      "VEN",
+      2001
+    ]
+  ],
+  "source": "Source: World Bank (IS.AIR.PSGR). Passengers of airlines registered in each country. Venezuela 2001 left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Brazil's airlines carried the most passengers in Latin America, about three point three million."
+    },
+    {
+      "year": 1980,
+      "text": "In 1981, Mexico took first place, and the two traded the lead."
+    },
+    {
+      "year": 1993,
+      "text": "From 1995, Brazil was first every year."
+    },
+    {
+      "year": 2006,
+      "text": "Brazil grew from about forty five million passengers in 2007 to seventy five million in 2010."
+    },
+    {
+      "year": 2012,
+      "text": "Panama grew from about one million passengers in 2000 to about sixteen million in 2023."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, the pandemic cut Brazil's passengers by more than half, and Colombia's by two thirds."
+    },
+    {
+      "year": 2023,
+      "text": "In 2023, Brazil carried about ninety five million passengers, and Mexico about seventy nine million."
+    },
+    {
+      "year": null,
+      "text": "Panama's airlines now carry more than three passengers for every person who lives there."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-28T21:00:00Z",
+  "youtube": {
+    "title": "Latin America's Most Air Passengers, 1970 to 2023 #shorts",
+    "description": "Which countries in Latin America fly the most air passengers? Passengers carried by each country's airlines from 1970 to 2023: Brazil and Mexico's early fight for first, and Panama's rise.\n\nData: World Bank, air transport, passengers carried (IS.AIR.PSGR), from ICAO. Counts passengers of airlines registered in each country, wherever they fly. World Bank Latin America and Caribbean region. Venezuela's 2001 figure is left out: it is more than double the year before. Per person figure uses World Bank population (SP.POP.TOTL).\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air travel",
+      "airlines",
+      "air passengers",
+      "Latin America",
+      "Brazil",
+      "Mexico",
+      "Colombia",
+      "Panama",
+      "aviation",
+      "bar chart race"
+    ]
+  }
+}

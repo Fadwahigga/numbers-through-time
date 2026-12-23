@@ -1,0 +1,72 @@
+{
+  "slug": "123-agri-latam",
+  "format": "short",
+  "title": "Latin America's Biggest Farm Economies, 1991 to 2024",
+  "subtitle": "Agriculture value added, US dollars",
+  "indicator": "NV.AGR.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1991,
+  "last_year": 2024,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "exclude": [
+    "VEN",
+    "CUB"
+  ],
+  "source": "Source: World Bank (NV.AGR.TOTL.CD). Not adjusted for inflation. Starts 1991: no Peru data before. Venezuela and Cuba left out",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, Brazil had Latin America's biggest farm economy, about twenty three billion dollars, just ahead of Mexico."
+    },
+    {
+      "year": 1992,
+      "text": "In 1993, Mexico edged ahead for a single year."
+    },
+    {
+      "year": 1994,
+      "text": "Then Brazil pulled away. In 1994, its figure almost doubled in dollars, to about forty six billion."
+    },
+    {
+      "year": 2010,
+      "text": "By 2011, Brazil reached about one hundred and fourteen billion dollars, three times Mexico."
+    },
+    {
+      "year": 2015,
+      "text": "In 2015, Brazil's currency weakened, and in dollars its farm output fell by about a quarter."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, Colombia passed Argentina for third place."
+    },
+    {
+      "year": 2024,
+      "text": "Brazil now leads at about one hundred and twenty six billion dollars, ahead of Mexico at about seventy one billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Peru's farming is now worth about eight times its 1991 figure."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-23T15:00:00Z",
+  "youtube": {
+    "title": "Latin America's Biggest Farm Economies, 1991 to 2024 #shorts",
+    "description": "The biggest farm economies in Latin America from 1991 to 2024, by agriculture value added: Brazil's long lead and the race behind it.\n\nData: World Bank, agriculture, forestry and fishing, value added, current US dollars (NV.AGR.TOTL.CD). Not adjusted for inflation, so currency swings move the bars. World Bank Latin America and Caribbean region. Starts in 1991 because there is no Peru figure before then, and ends in 2024 because several countries have no 2025 figure yet. Venezuela and Cuba are left out: Venezuela's figures after 1990 are not usable, and Cuba's use an official exchange rate.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "agriculture",
+      "farming",
+      "Latin America",
+      "Brazil agriculture",
+      "Mexico",
+      "Colombia",
+      "Argentina",
+      "agribusiness",
+      "bar chart race"
+    ]
+  }
+}

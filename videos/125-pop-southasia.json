@@ -1,0 +1,73 @@
+{
+  "slug": "125-pop-southasia",
+  "format": "short",
+  "title": "South Asia's Most Populated Countries, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 8,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, India had about four hundred and thirty six million people, more than eight times anyone else in South Asia."
+    },
+    {
+      "year": 1961,
+      "text": "Bangladesh and Pakistan came next. Until 1971, they were one country, Pakistan."
+    },
+    {
+      "year": 1979,
+      "text": "Afghanistan fell from about thirteen point seven million people in 1979 to under eleven million in 1983, as war drove millions abroad."
+    },
+    {
+      "year": 1986,
+      "text": "In 1987, Pakistan passed Bangladesh for second place, and it has stayed there."
+    },
+    {
+      "year": 1996,
+      "text": "Afghanistan passed Sri Lanka in 1997, and Nepal in 2009."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, India has about one point four six billion people, Pakistan about two hundred and fifty five million, and Bangladesh about one hundred and seventy six million."
+    },
+    {
+      "year": null,
+      "text": "Together, these eight countries are home to almost two billion people."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-24T15:00:00Z",
+  "youtube": {
+    "title": "South Asia's Most Populated Countries, 1960 to 2025 #shorts",
+    "description": "The most populated countries in South Asia from 1960 to 2025: India far ahead, and Pakistan and Bangladesh racing for second.\n\nData: World Bank, total population (SP.POP.TOTL). All years use today's borders, so Bangladesh and Pakistan are shown separately before 1971. Countries counted: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan, Maldives.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "population",
+      "South Asia",
+      "India population",
+      "Pakistan population",
+      "Bangladesh population",
+      "Afghanistan",
+      "Nepal",
+      "most populated countries",
+      "bar chart race"
+    ]
+  }
+}

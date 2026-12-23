@@ -1,0 +1,68 @@
+{
+  "slug": "129-forest-latam",
+  "format": "short",
+  "title": "The Most Forest in Latin America, 1990 to 2025",
+  "subtitle": "Forest area, square kilometers",
+  "indicator": "AG.LND.FRST.K2",
+  "unit": "km2",
+  "first_year": 1990,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (AG.LND.FRST.K2), from the FAO",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1990,
+      "text": "In 1990, Brazil had about six point two million square kilometers of forest, eight times as much as any other country in Latin America."
+    },
+    {
+      "year": 1991,
+      "text": "Peru, Mexico, Colombia and Bolivia came next, with six to eight hundred thousand each."
+    },
+    {
+      "year": 2000,
+      "text": "Brazil lost the most: about one point three million square kilometers by 2025, more than a fifth of its forest."
+    },
+    {
+      "year": 2008,
+      "text": "Paraguay lost more than forty percent of its forest, and in 2009 Guyana passed it."
+    },
+    {
+      "year": 2010,
+      "text": "Chile went the other way. Its forest grew, and it passed Paraguay in 2011."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Venezuela passed Argentina for sixth place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Brazil still has about four point nine million square kilometers, more than seven times Peru."
+    },
+    {
+      "year": null,
+      "text": "Across the region, about a sixth of the forest has gone since 1990."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-26T15:00:00Z",
+  "youtube": {
+    "title": "The Most Forest in Latin America, 1990 to 2025 #shorts",
+    "description": "Which countries in Latin America have the most forest? Forest area from 1990 to 2025, and how much of it has been lost.\n\nData: World Bank, forest area in square kilometers (AG.LND.FRST.K2), from the FAO. World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "forest",
+      "deforestation",
+      "Amazon",
+      "Latin America",
+      "Brazil forest",
+      "Paraguay",
+      "Peru",
+      "forest area",
+      "bar chart race"
+    ]
+  }
+}

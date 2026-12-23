@@ -1,0 +1,69 @@
+{
+  "slug": "131-internet-latam",
+  "format": "short",
+  "title": "Who Got Online First in Latin America, 2000 to 2024",
+  "subtitle": "Share of people using the internet",
+  "indicator": "IT.NET.USER.ZS",
+  "unit": "percent",
+  "first_year": 2000,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "region": "Latin America & Caribbean",
+  "source": "Source: World Bank (IT.NET.USER.ZS). Countries with more than 5 million people. Starts 2000: almost everyone under 5% before",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2000,
+      "text": "In 2000, among Latin American countries with more than five million people, Chile was the most online, with about seventeen percent of people using the internet."
+    },
+    {
+      "year": 2001,
+      "text": "Argentina was second at seven percent, and most countries were under five."
+    },
+    {
+      "year": 2011,
+      "text": "In 2012, Argentina passed Chile, at about fifty six percent, and stayed first for three years."
+    },
+    {
+      "year": 2014,
+      "text": "In 2015, Chile took first place back, at about seventy seven percent."
+    },
+    {
+      "year": 2015,
+      "text": "In 2016, the Dominican Republic jumped into the top three."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, Costa Rica passed five million people and joined the race in fifth place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Chile leads at about ninety six percent, and the Dominican Republic passed Argentina for second."
+    },
+    {
+      "year": null,
+      "text": "Even Haiti, last on this list, now has almost half of its people online."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-27T15:00:00Z",
+  "youtube": {
+    "title": "Who Got Online First in Latin America, 2000 to 2024 #shorts",
+    "description": "Which countries in Latin America got online first? The share of people using the internet from 2000 to 2024, among countries with more than 5 million people.\n\nData: World Bank, individuals using the internet, percent of population (IT.NET.USER.ZS), from the ITU. World Bank Latin America and Caribbean region; countries appear once they pass 5 million people (Costa Rica in 2020), so Uruguay and Panama are not shown. Starts in 2000 because almost every country was under 5 percent before then.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "internet users",
+      "internet access",
+      "Latin America",
+      "Chile",
+      "Argentina",
+      "Dominican Republic",
+      "Costa Rica",
+      "digital",
+      "bar chart race"
+    ]
+  }
+}
