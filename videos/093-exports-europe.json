@@ -1,0 +1,123 @@
+{
+  "slug": "093-exports-europe",
+  "format": "short",
+  "title": "The Biggest Exporters in Europe, 1970 to 2024",
+  "subtitle": "Exports of goods and services, in US dollars",
+  "indicator": "NE.EXP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Soviet Union; Russia from 1994. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Germany was Europe's biggest exporter, selling about thirty three billion dollars of goods and services abroad, ahead of the United Kingdom and France."
+    },
+    {
+      "year": 1972,
+      "text": "Germany has stayed first every year since."
+    },
+    {
+      "year": 1980,
+      "text": "Behind it, France and the United Kingdom swapped second place again and again, fourteen times in all."
+    },
+    {
+      "year": 1993,
+      "text": "The data has no Soviet Union. Russia appears in 1994, in eighth place."
+    },
+    {
+      "year": 2000,
+      "text": "Ireland entered the top ten in 2001, and by 2020 it was fifth."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, Poland entered the top ten, as Russia dropped out."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Germany exported about two trillion dollars, far ahead of the United Kingdom at about one point one trillion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Ireland's exports are now more than six hundred times what they were in 1970."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-08T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Exporters in Europe, 1970 to 2024 #shorts",
+    "description": "Which European countries export the most goods and services? From 1970 to 2024: Germany's unbroken lead, the long fight for second, and Ireland's rise.\n\nData: World Bank, exports of goods and services in current US dollars (NE.EXP.GNFS.CD). Not adjusted for inflation. The World Bank has no Soviet Union series; Russia's figures for 1989 to 1993 are left out because of exchange rate swings, so Russia appears from 1994. Poland's data starts in 1995. Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "exports",
+      "biggest exporters in Europe",
+      "Germany exports",
+      "Ireland exports",
+      "trade",
+      "Europe",
+      "bar chart race",
+      "data visualization"
+    ]
+  },
+  "drop": [
+    [
+      "RUS",
+      1989
+    ],
+    [
+      "RUS",
+      1990
+    ],
+    [
+      "RUS",
+      1991
+    ],
+    [
+      "RUS",
+      1992
+    ],
+    [
+      "RUS",
+      1993
+    ]
+  ]
+}

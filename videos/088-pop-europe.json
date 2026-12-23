@@ -1,0 +1,101 @@
+{
+  "slug": "088-pop-europe",
+  "format": "short",
+  "title": "The Most Populated Countries in Europe, 1960 to 2025",
+  "subtitle": "Total population",
+  "indicator": "SP.POP.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.POP.TOTL). Turkey not included. Germany within today's borders",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Russia had the most people in Europe, about one hundred and twenty million, ahead of Germany at about seventy three million."
+    },
+    {
+      "year": 1984,
+      "text": "Italy, the United Kingdom and France were close behind. In 1985, France took third place."
+    },
+    {
+      "year": 1991,
+      "text": "Russia's population peaked in 1992, at about one hundred and forty eight and a half million."
+    },
+    {
+      "year": 2008,
+      "text": "In 2010, Spain passed Ukraine for sixth place."
+    },
+    {
+      "year": 2020,
+      "text": "Ukraine's count fell from about forty four million in 2021 to about thirty eight million in 2023."
+    },
+    {
+      "year": 2023,
+      "text": "In 2024, the United Kingdom passed France for third place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Russia is still first, with about one hundred and forty four million people, ahead of Germany at about eighty four million."
+    },
+    {
+      "year": null,
+      "text": "Spain has about sixty percent more people than in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-05T21:00:00Z",
+  "youtube": {
+    "title": "The Most Populated Countries in Europe, 1960 to 2025 #shorts",
+    "description": "The countries in Europe with the most people, from 1960 to 2025: Russia and Germany on top, and a close race for third.\n\nData: World Bank, total population (SP.POP.TOTL). Each country within today's borders, so Germany is counted as one country for the whole period. Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Europe population",
+      "most populated countries in Europe",
+      "Russia population",
+      "Germany population",
+      "UK population",
+      "France population",
+      "Ukraine population",
+      "bar chart race"
+    ]
+  }
+}

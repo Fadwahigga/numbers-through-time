@@ -1,0 +1,101 @@
+{
+  "slug": "089-urban-europe",
+  "format": "short",
+  "title": "The Biggest Urban Populations in Europe, 1960 to 2025",
+  "subtitle": "People living in cities and towns",
+  "indicator": "SP.URB.TOTL",
+  "unit": "people",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL). Each country's own definition of urban. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Russia had the biggest urban population in Europe, about sixty five million people in cities and towns, ahead of Germany at about fifty five million."
+    },
+    {
+      "year": 1988,
+      "text": "Russia's urban population peaked in 1991, at about one hundred and nine million."
+    },
+    {
+      "year": 2001,
+      "text": "France passed the United Kingdom for third place in 2002."
+    },
+    {
+      "year": 2003,
+      "text": "In 2004, Spain passed Ukraine for sixth place."
+    },
+    {
+      "year": 2006,
+      "text": "The United Kingdom took third place back in 2007, and has kept it since."
+    },
+    {
+      "year": 2020,
+      "text": "Belgium entered the top ten in 2021, passing Romania."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Russia is first, with about one hundred and eight million city dwellers, ahead of Germany at about sixty nine million."
+    },
+    {
+      "year": null,
+      "text": "The Netherlands now has about two and a half times as many city dwellers as in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-06T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Urban Populations in Europe, 1960 to 2025 #shorts",
+    "description": "Which European countries have the most people living in cities and towns? From 1960 to 2025: Russia and Germany on top, and a long race for third.\n\nData: World Bank, urban population (SP.URB.TOTL). Each country uses its own definition of urban, so figures are not strictly comparable. Each country within today's borders. Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urban population",
+      "cities in Europe",
+      "urbanization",
+      "Europe",
+      "Russia",
+      "Germany",
+      "United Kingdom",
+      "bar chart race"
+    ]
+  }
+}

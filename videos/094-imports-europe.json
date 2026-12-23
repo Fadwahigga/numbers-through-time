@@ -1,0 +1,123 @@
+{
+  "slug": "094-imports-europe",
+  "format": "short",
+  "title": "The Biggest Importers in Europe, 1974 to 2024",
+  "subtitle": "Imports of goods and services, in US dollars",
+  "indicator": "NE.IMP.GNFS.CD",
+  "unit": "usd",
+  "first_year": 1974,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NE.IMP.GNFS.CD). Not adjusted for inflation. No Soviet Union; Russia from 1994. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1974,
+      "text": "In 1974, Germany was Europe's biggest importer, buying about eighty three billion dollars of goods and services from abroad."
+    },
+    {
+      "year": 1976,
+      "text": "Germany has stayed first every year since."
+    },
+    {
+      "year": 1985,
+      "text": "Behind it, the United Kingdom and France swapped second place ten times."
+    },
+    {
+      "year": 1993,
+      "text": "The data has no Soviet Union. Russia appears in 1994, in ninth place."
+    },
+    {
+      "year": 2007,
+      "text": "Poland entered the top ten in 2008."
+    },
+    {
+      "year": 2018,
+      "text": "Ireland climbed from sixteenth place in 1974 to fifth in 2020."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Germany imported about one point eight trillion dollars, ahead of the United Kingdom at about one point two trillion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Poland's imports are now about fifteen times what they were in 1995, its first year in the data."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-08T21:00:00Z",
+  "youtube": {
+    "title": "The Biggest Importers in Europe, 1974 to 2024 #shorts",
+    "description": "Which European countries import the most goods and services? From 1974 to 2024: Germany first every year, and a long fight for second between the United Kingdom and France.\n\nData: World Bank, imports of goods and services in current US dollars (NE.IMP.GNFS.CD). Not adjusted for inflation. The World Bank has no Soviet Union series; Russia's figures for 1989 to 1993 are left out because of exchange rate swings, so Russia appears from 1994. Poland's data starts in 1995. Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "imports",
+      "biggest importers in Europe",
+      "Germany imports",
+      "UK imports",
+      "Poland",
+      "trade",
+      "Europe",
+      "bar chart race"
+    ]
+  },
+  "drop": [
+    [
+      "RUS",
+      1989
+    ],
+    [
+      "RUS",
+      1990
+    ],
+    [
+      "RUS",
+      1991
+    ],
+    [
+      "RUS",
+      1992
+    ],
+    [
+      "RUS",
+      1993
+    ]
+  ]
+}

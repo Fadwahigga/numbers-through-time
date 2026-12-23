@@ -1181,11 +1181,11 @@
    "publish_at": "2027-02-10T15:00:00Z"
   },
   {
-   "slug": "098-tourists-europe",
+   "slug": "098-remit-europe",
    "format": "short",
-   "topic": "The Most Visited Countries in Europe",
-   "indicator": "ST.INT.ARVL",
-   "unit": "count",
+   "topic": "The Most Money Sent Home in Europe",
+   "indicator": "BX.TRF.PWKR.CD.DT",
+   "unit": "usd",
    "first_year": 1995,
    "last_year": 2019,
    "scope": "europe",

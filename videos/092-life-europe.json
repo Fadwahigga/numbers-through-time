@@ -1,0 +1,98 @@
+{
+  "slug": "092-life-europe",
+  "format": "short",
+  "title": "The Longest Lives in Europe, 1960 to 2024",
+  "subtitle": "Life expectancy at birth, in years",
+  "indicator": "SP.DYN.LE00.IN",
+  "unit": "years",
+  "first_year": 1960,
+  "last_year": 2024,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.DYN.LE00.IN). Countries with more than 5 million people. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among European countries with more than five million people, the longest lives were in the Netherlands, at about seventy three years."
+    },
+    {
+      "year": 1961,
+      "text": "Sweden took first place in 1962. Until 1999 it led most years, swapping with the Netherlands and Switzerland."
+    },
+    {
+      "year": 1999,
+      "text": "Italy led for one year, in 2000. Then Switzerland was first for twelve years in a row."
+    },
+    {
+      "year": 2012,
+      "text": "Spain was first in 2013 and 2014, at about eighty three years."
+    },
+    {
+      "year": 2019,
+      "text": "In 2020, lives got shorter in Switzerland, Spain and Italy, and Norway was first for one year."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Switzerland is first, at about eighty four point four years, ahead of Sweden and Italy."
+    },
+    {
+      "year": null,
+      "text": "In Russia, it is about seventy three and a half years, the lowest among these countries."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-07T21:00:00Z",
+  "youtube": {
+    "title": "The Longest Lives in Europe, 1960 to 2024 #shorts",
+    "description": "Which European countries have the longest lives? Life expectancy at birth from 1960 to 2024, for countries with more than 5 million people.\n\nData: World Bank, life expectancy at birth (SP.DYN.LE00.IN). Countries join the list in the year their population passes 5 million. Turkey not included. Countries counted: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Serbia and Belarus, once each has more than 5 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "life expectancy",
+      "longest life",
+      "Europe",
+      "Switzerland",
+      "Sweden",
+      "Spain",
+      "health",
+      "bar chart race"
+    ]
+  }
+}

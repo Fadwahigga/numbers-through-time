@@ -1,0 +1,97 @@
+{
+  "slug": "095-reserves-europe",
+  "format": "short",
+  "title": "The Biggest Reserves in Europe, 1970 to 2024",
+  "subtitle": "Foreign reserves including gold, US dollars",
+  "indicator": "FI.RES.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1970,
+  "last_year": 2024,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (FI.RES.TOTL.CD). Includes gold. No Soviet Union; Russia from 1993",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1970,
+      "text": "In 1970, Germany held Europe's biggest foreign reserves, about fourteen billion dollars, gold included."
+    },
+    {
+      "year": 1980,
+      "text": "Germany stayed first for thirty four years, through 2003."
+    },
+    {
+      "year": 1999,
+      "text": "Russia's figures start in 1993, at about ten billion dollars. In 2004, Russia took first place."
+    },
+    {
+      "year": 2009,
+      "text": "Then Switzerland's reserves rose fast. In 2013, it passed Russia for first place."
+    },
+    {
+      "year": 2018,
+      "text": "In 2020, Switzerland's reserves passed one trillion dollars."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, Switzerland holds about nine hundred billion dollars, Russia about six hundred billion, and Germany about three hundred and eighty billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Poland's reserves are now more than fifty times what they were in 1993."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-09T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Reserves in Europe, 1970 to 2024 #shorts",
+    "description": "Which European countries hold the most foreign currency and gold? Total reserves from 1970 to 2024: Germany's long lead, then Russia, then Switzerland.\n\nData: World Bank, total reserves including gold, current US dollars (FI.RES.TOTL.CD). Not adjusted for inflation. The World Bank has no Soviet Union series; Russia's data starts in 1993. The video ends in 2024 because there is no 2025 figure for Russia. Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "foreign reserves",
+      "Europe",
+      "Switzerland reserves",
+      "Swiss National Bank",
+      "Russia reserves",
+      "Germany reserves",
+      "gold reserves",
+      "bar chart race"
+    ]
+  }
+}

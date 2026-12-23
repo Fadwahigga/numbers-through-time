@@ -1,0 +1,97 @@
+{
+  "slug": "097-agri-europe",
+  "format": "short",
+  "title": "The Biggest Farm Economies in Europe, 1995 to 2025",
+  "subtitle": "Farming, forestry and fishing, in US dollars",
+  "indicator": "NV.AGR.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NV.AGR.TOTL.CD). Not adjusted for inflation. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, France had Europe's biggest farm economy. Farming, forestry and fishing there added about thirty seven billion dollars."
+    },
+    {
+      "year": 1996,
+      "text": "Italy took first place in 1996, and held it for ten years."
+    },
+    {
+      "year": 1997,
+      "text": "In dollars, Russia's figure halved between 1996 and 1999, as the ruble lost value."
+    },
+    {
+      "year": 2003,
+      "text": "Then it climbed fast, and in 2006 Russia took first place. It has stayed there every year since."
+    },
+    {
+      "year": 2012,
+      "text": "Behind it, Italy, France, Spain and Germany kept swapping places."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Russia's figure is about seventy eight billion dollars, ahead of Italy at about fifty three billion and Spain at about fifty one billion."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Poland's farm economy is now more than three times what it was in 1995."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-10T15:00:00Z",
+  "youtube": {
+    "title": "The Biggest Farm Economies in Europe, 1995 to 2025 #shorts",
+    "description": "Which European countries have the biggest farming, forestry and fishing sectors? Value added from 1995 to 2025: France, then Italy, then Russia.\n\nData: World Bank, agriculture, forestry and fishing value added in current US dollars (NV.AGR.TOTL.CD). Not adjusted for inflation, so changes include currency effects. Starts in 1995, the first year with data for most countries, including Germany, Spain and Poland. Turkey not included.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "agriculture",
+      "farming",
+      "Europe",
+      "Russia agriculture",
+      "France farming",
+      "Italy",
+      "Spain",
+      "bar chart race"
+    ]
+  }
+}

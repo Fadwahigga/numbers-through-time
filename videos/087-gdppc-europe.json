@@ -1,0 +1,102 @@
+{
+  "slug": "087-gdppc-europe",
+  "format": "short",
+  "title": "The Richest Countries Per Person in Europe, 1960 to 2025",
+  "subtitle": "GDP per person, US dollars of each year",
+  "indicator": "NY.GDP.PCAP.CD",
+  "unit": "usd_small",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (NY.GDP.PCAP.CD). Countries with more than 5 million people. Turkey not included. Not adjusted for inflation",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among European countries with more than five million people, Sweden was the richest per person, at about two thousand one hundred dollars."
+    },
+    {
+      "year": 1972,
+      "text": "In 1973, Switzerland took first place, and it held it for thirty nine years."
+    },
+    {
+      "year": 2011,
+      "text": "Norway joined the list in 2012, when its population passed five million, and went straight to first."
+    },
+    {
+      "year": 2014,
+      "text": "Switzerland took first place back in 2015."
+    },
+    {
+      "year": 2019,
+      "text": "Ireland joined in 2020, and in 2021 it was first, at about one hundred and four thousand dollars a person."
+    },
+    {
+      "year": 2021,
+      "text": "Norway led for one year, in 2022. Ireland was back on top in 2023."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Ireland is first, at about one hundred and twenty four thousand dollars a person, ahead of Switzerland and Norway."
+    },
+    {
+      "year": null,
+      "text": "Switzerland's figure, in dollars, is about fifty eight times what it was in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-05T15:00:00Z",
+  "youtube": {
+    "title": "The Richest Countries Per Person in Europe, 1960 to 2025 #shorts",
+    "description": "The richest countries per person in Europe from 1960 to 2025, for countries with more than 5 million people: Sweden, then Switzerland's long lead, then Norway and Ireland.\n\nData: World Bank, GDP per capita in current US dollars (NY.GDP.PCAP.CD). Not adjusted for inflation. Countries join the list in the year their population passes 5 million, so Denmark appears in 1973, Finland in 1991, Norway in 2012 and Ireland in 2020; Luxembourg and Iceland never do. Ireland's GDP includes large profits of foreign companies based there. Many Eastern European countries have data only from about 1990. Turkey not included. Countries counted: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Serbia and Belarus, once each has more than 5 million people and data.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "GDP per capita",
+      "richest countries in Europe",
+      "Switzerland",
+      "Ireland economy",
+      "Norway",
+      "Europe",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

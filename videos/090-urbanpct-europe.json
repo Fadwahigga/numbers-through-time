@@ -1,0 +1,98 @@
+{
+  "slug": "090-urbanpct-europe",
+  "format": "short",
+  "title": "The Most Urbanized Countries in Europe, 1960 to 2025",
+  "subtitle": "Share of people living in cities and towns",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.URB.TOTL.IN.ZS). Countries with more than 5 million people. Each country's own definition of urban",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among European countries with more than five million people, the United Kingdom was the most urbanized. About seventy nine percent of its people lived in cities and towns."
+    },
+    {
+      "year": 1964,
+      "text": "Germany took first place in 1965, and Sweden in 1968."
+    },
+    {
+      "year": 1972,
+      "text": "Denmark joined the list in 1973, when its population passed five million, and took first place in 1977."
+    },
+    {
+      "year": 1995,
+      "text": "The Netherlands was twelfth in 1977. It climbed steadily, and in 2010 it took first place."
+    },
+    {
+      "year": 2017,
+      "text": "Switzerland passed France, Spain, Germany and the United Kingdom between 2018 and 2021."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, the Netherlands is first. About ninety six percent of its people live in cities and towns."
+    },
+    {
+      "year": null,
+      "text": "In Romania, the share is about fifty two percent, the lowest among these countries."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-06T21:00:00Z",
+  "youtube": {
+    "title": "The Most Urbanized Countries in Europe, 1960 to 2025 #shorts",
+    "description": "Which European countries have the largest share of people living in cities and towns? From 1960 to 2025, for countries with more than 5 million people.\n\nData: World Bank, urban population (% of total population) (SP.URB.TOTL.IN.ZS). Each country uses its own definition of urban, so figures are not strictly comparable. Countries join the list in the year their population passes 5 million. Turkey not included. Countries counted: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Serbia and Belarus, once each has more than 5 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "urbanization",
+      "urban population",
+      "Europe",
+      "Netherlands",
+      "Denmark",
+      "Sweden",
+      "cities",
+      "bar chart race"
+    ]
+  }
+}

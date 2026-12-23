@@ -1,0 +1,98 @@
+{
+  "slug": "091-old-europe",
+  "format": "short",
+  "title": "The Oldest Populations in Europe, 1960 to 2025",
+  "subtitle": "Share of people aged 65 and over",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.POP.65UP.TO.ZS). Countries with more than 5 million people. Turkey not included",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, among European countries with more than five million people, Austria had the oldest population. About twelve percent of its people were sixty five or older."
+    },
+    {
+      "year": 1972,
+      "text": "Sweden took first place in 1973, and held it for twenty five years."
+    },
+    {
+      "year": 1997,
+      "text": "Italy took over in 1998, when about one in six Italians was sixty five or older."
+    },
+    {
+      "year": 2007,
+      "text": "Germany was first from 2008 to 2010. Italy took the lead back in 2011, and has kept it since."
+    },
+    {
+      "year": 2016,
+      "text": "Portugal climbed from tenth place in 1997 to second today, just behind Italy."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Italy is first. About one in four people there is sixty five or older."
+    },
+    {
+      "year": null,
+      "text": "Austria and Sweden, the early leaders, are now thirteenth and fifteenth."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-07T15:00:00Z",
+  "youtube": {
+    "title": "The Oldest Populations in Europe, 1960 to 2025 #shorts",
+    "description": "Which European countries have the largest share of people aged 65 and over? From 1960 to 2025, for countries with more than 5 million people.\n\nData: World Bank, population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS). Countries join the list in the year their population passes 5 million. Turkey not included. Countries counted: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czechia, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Serbia and Belarus, once each has more than 5 million people.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "aging population",
+      "oldest populations",
+      "Europe",
+      "Italy aging",
+      "Portugal",
+      "Germany aging",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}
