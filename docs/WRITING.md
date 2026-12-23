@@ -12,6 +12,8 @@ Every video is one JSON file in `videos/`. The pipeline renders and uploads it o
 
 It prints the top 10 every decade, every change of first place, every pass inside the top 10, and when each country entered. Only claim what it shows, or what you computed from `data/<indicator>.json` with the same filters. Round honestly ("about", "almost", "more than"), and say "by the World Bank's count" when the data differs from a figure most viewers know (for example India passing China: World Bank 2021, UN 2023).
 
+Never leave out a country that answers the video's own question (Bahrain in "most crowded in the Gulf", Nigeria in "Africa's biggest economies"): drop its bad years with `drop`, or start later, or choose another topic.
+
 Look at the facts output for artifacts before writing. Leave a period or a country out when its numbers are not real, and say so in `source`. Known ones:
 - No Soviet Union series anywhere; Russia starts in 1988 or later. Say so when Russia would matter. Watch Russia's first year: some series file the whole Soviet total under Russia for one year (air passengers 1991). Remove such a point with `"drop": [["RUS", 1991]]`.
 - Official exchange rates make some countries look huge or tiny in some years: Iraq around 1990, Myanmar 2003 to 2005, Poland in the 1960s and 1970s military data, Venezuela after 2015. Start later or `exclude` them.
