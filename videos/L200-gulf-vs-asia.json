@@ -1,0 +1,426 @@
+{
+  "slug": "L200-gulf-vs-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-22T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs Asia: Economies, 1990 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "UZB",
+        "VNM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars. No data for North Korea",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Six Gulf countries and twenty two Asian countries, from Japan to Kazakhstan, share one chart in this video, across four measures: economic size, income per person, children and carbon emissions."
+        },
+        {
+          "year": null,
+          "text": "The first race is economic size at purchasing power, which takes local prices into account. In 1990, Japan led at about two and a half trillion dollars, more than twice China's one point one trillion."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia was fifth, at about four hundred and ninety billion, and the UAE ninth: two Gulf economies in the top twelve, and ten Asian ones."
+        },
+        {
+          "year": null,
+          "text": "All six Gulf economies together came to about eight hundred billion dollars, less than China's, and about a ninth of the Asian economies with data."
+        },
+        {
+          "year": 1996,
+          "text": "South Korea passed Saudi Arabia for fifth place in 1996. In the Asian financial crisis, Saudi Arabia took it back in 1998."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, South Korea passed Saudi Arabia again, and China passed Japan for first place. Saudi Arabia has been sixth in every year since."
+        },
+        {
+          "year": 2009,
+          "text": "India passed Japan in 2009, for second place."
+        },
+        {
+          "year": 2012,
+          "text": "Malaysia passed the UAE in 2012."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, the UAE's figure fell by about a tenth, and it dropped out of the top twelve. Since then, Saudi Arabia has been the only Gulf economy there."
+        },
+        {
+          "year": 2017,
+          "text": "Vietnam and Bangladesh climbed fast. From 2017, both passed Malaysia and the Philippines."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, China's economy was more than nine times the whole Gulf's."
+        },
+        {
+          "year": 2023,
+          "text": "Bangladesh passed Pakistan in 2023, and Vietnam passed Bangladesh in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, China leads at about forty one trillion dollars, ahead of India at about seventeen trillion. Saudi Arabia is sixth, at about two point seven trillion."
+        },
+        {
+          "year": null,
+          "text": "The Asian economies here now add up to about nineteen times the Gulf's combined four point seven trillion dollars. In 1990, they were about nine times."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Asia: Highest Incomes, 1990 to 2024",
+      "subtitle": "Income per person at purchasing power",
+      "indicator": "NY.GNP.PCAP.PP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "UZB",
+        "VNM"
+      ],
+      "min_population": 400000,
+      "source": "Source: World Bank (NY.GNP.PCAP.PP.CD). GNI per person. Ends 2024: no 2025 figure for Kuwait. At least 400,000 people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Second, income per person, also at purchasing power. The six Gulf countries start in the top six places in 1990, with the UAE first at about ninety four thousand dollars per person."
+        },
+        {
+          "year": null,
+          "text": "Singapore, seventh at about twenty three and a half thousand, was the highest in Asia, ahead of Japan and Hong Kong."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about fifty one thousand dollars per person, more than twenty times the Asian average of about two thousand three hundred and fifty."
+        },
+        {
+          "year": 1994,
+          "text": "Singapore passed Oman in 1994, the first Asian economy to pass a Gulf country in this race."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar and the UAE traded first place from 1999 until 2006, when Qatar moved ahead."
+        },
+        {
+          "year": 2005,
+          "text": "By 2005, Singapore had also passed Bahrain and Saudi Arabia, for fourth place."
+        },
+        {
+          "year": 2012,
+          "text": "Qatar's figure peaked in 2012, at about one hundred and fifty nine thousand dollars per person, about twice Singapore's at the time."
+        },
+        {
+          "year": 2014,
+          "text": "Singapore passed Kuwait in 2014 and the UAE in 2015. As oil prices fell, the Gulf average dropped by almost a quarter from 2014 to 2016."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Singapore passed Qatar for first place, by about four hundred dollars. Qatar took it back in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, the Gulf average fell by almost a fifth. Singapore took first place again, and South Korea passed Saudi Arabia and Kuwait."
+        },
+        {
+          "year": 2021,
+          "text": "Hong Kong passed the UAE in 2021, and the UAE passed it back the next year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Singapore leads at about one hundred and twenty seven thousand dollars per person, ahead of Qatar at about one hundred and twelve thousand. The UAE is third, just ahead of Hong Kong."
+        },
+        {
+          "year": null,
+          "text": "All six Gulf countries are still in the top twelve, as in every year of this race. Kazakhstan passed Malaysia this year, for eleventh place."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is now about seventy three thousand dollars per person, almost four times Asia's nineteen thousand. In 1990, it was more than twenty times."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Asia: Share of Children, 1990 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "UZB",
+        "VNM"
+      ],
+      "min_population": 400000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. All residents. Countries with at least 400,000 people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Third, the share of each population that is under fifteen. In 1990, Pakistan led at about forty four percent, just ahead of Laos and Cambodia."
+        },
+        {
+          "year": null,
+          "text": "Oman and Saudi Arabia were fourth and fifth, both at about forty three percent. The other four Gulf countries were further down the chart."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf was younger: about forty percent of its people were under fifteen, against about thirty four percent across Asia."
+        },
+        {
+          "year": 1991,
+          "text": "Cambodia took first place in 1991 and held it until 1999, when Pakistan led again."
+        },
+        {
+          "year": 2002,
+          "text": "Through the 2000s, Saudi Arabia and Oman slid down the chart. By 2009, they were eleventh and twelfth."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, the Gulf average fell below Asia's, at about twenty six percent."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Oman and Saudi Arabia both dropped out of the top twelve. Until 2018, it was all Asian."
+        },
+        {
+          "year": 2013,
+          "text": "In the 2010s, the shares rose again in Mongolia, Uzbekistan and Kazakhstan. By 2020, Mongolia was second, at about thirty three percent."
+        },
+        {
+          "year": 2018,
+          "text": "Saudi Arabia came back into the top twelve in 2018. Oman replaced it in 2020, and climbed to tenth place in 2021."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Pakistan leads at about thirty six percent, ahead of Mongolia and Uzbekistan. Oman, tenth at about twenty four, is the only Gulf country in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "South Korea, Hong Kong and Japan have the lowest shares, at about ten or eleven percent, less than a third of Pakistan's."
+        },
+        {
+          "year": null,
+          "text": "The two averages are now almost level, at about twenty one and a half percent in both the Gulf and Asia. In 1990, the Gulf's was about six and a half points higher."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs Asia: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BGD",
+        "BHR",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KAZ",
+        "KHM",
+        "KOR",
+        "KWT",
+        "LAO",
+        "LKA",
+        "MMR",
+        "MNG",
+        "MYS",
+        "NPL",
+        "OMN",
+        "PAK",
+        "PHL",
+        "PRK",
+        "QAT",
+        "SAU",
+        "SGP",
+        "THA",
+        "UZB",
+        "VNM"
+      ],
+      "min_population": 400000,
+      "drop": [
+        [
+          "KWT",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. At least 400,000 people; Kuwait 1991 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Fourth and last, carbon dioxide per person from fuels and industry. In 1990, Gulf countries held the top five places, led by Qatar at about forty tonnes per person."
+        },
+        {
+          "year": null,
+          "text": "Kazakhstan, sixth at about fourteen and a half tonnes, was the highest in Asia, ahead of Singapore and Japan. Oman was ninth."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf averaged about eighteen tonnes per person, almost ten times Asia's one point nine."
+        },
+        {
+          "year": 1992,
+          "text": "After the Soviet Union broke up, Kazakhstan's figure fell by more than two fifths, to about eight and a half tonnes by 1999."
+        },
+        {
+          "year": 1994,
+          "text": "Singapore passed Kazakhstan in 1994, and Japan passed it in 1996."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Oman passed Singapore. From then on, the six Gulf countries held the top six places, and they still do."
+        },
+        {
+          "year": 2003,
+          "text": "South Korea kept climbing. It passed Singapore in 2003."
+        },
+        {
+          "year": 2004,
+          "text": "Kazakhstan's figure rose again in the 2000s, and in 2004 it passed South Korea and Singapore to lead Asia again."
+        },
+        {
+          "year": 2010,
+          "text": "China joined the top twelve in 2010, at about six point eight tonnes per person, more than three times its 1990 figure."
+        },
+        {
+          "year": 2015,
+          "text": "South Korea passed Kazakhstan in 2015, and was Asia's highest until 2022."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, China passed Japan."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Qatar leads at about forty three tonnes per person, more than three times Kazakhstan's twelve point six, the highest in Asia."
+        },
+        {
+          "year": null,
+          "text": "China, tenth at about nine point three tonnes, is ahead of Malaysia and Japan, which has dropped to twelfth."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about twenty tonnes per person, about four times Asia's four point eight. In 1990, it was almost ten times."
+        },
+        {
+          "year": null,
+          "text": "Asia's economies are about nineteen times the Gulf's, and its share of children has caught up with the Gulf's. But the Gulf still holds half the top twelve in income, and the top six places in emissions per person."
+        },
+        {
+          "year": null,
+          "text": "That ends this series of regional match-ups. Thank you for following it, all the way from the first race to this one."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs Asia: Economies, Incomes, Children and CO2 Per Person, 1990 to 2025",
+    "description": "The six Gulf countries and twenty two Asian countries in the same race since 1990: the biggest economies at purchasing power, the highest incomes per person, the share of children and carbon dioxide per person. China and India lead in size, Singapore overtakes Qatar in income, Asia catches up with the Gulf in children, and the Gulf keeps the top six places in emissions per person.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity (NY.GDP.MKTP.PP.CD), GNI per person at purchasing power parity (NY.GNP.PCAP.PP.CD), both in current international dollars and not adjusted for inflation, population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. Asia means China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos. There is no GDP or income data for North Korea, and Kazakhstan's income figures start in 1993. The income race ends in 2024, as Kuwait has no 2025 figure. Kuwait's 1991 CO2 figure is left out. The income, children and CO2 races show countries with at least 400,000 people, which includes all of them from 1990. Population counts everyone living in each country, including foreign residents. Regional averages are weighted by population; regional totals count the countries with data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Gulf vs Asia",
+      "Saudi Arabia vs China",
+      "Singapore vs Qatar",
+      "GDP PPP",
+      "GNI per capita PPP",
+      "richest countries per person",
+      "young population",
+      "CO2 per person",
+      "Kazakhstan CO2",
+      "bar chart race"
+    ]
+  }
+}

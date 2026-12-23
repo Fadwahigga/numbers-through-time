@@ -1,0 +1,419 @@
+{
+  "slug": "L196-mideast-vs-southeast-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-11-08T14:00:00Z",
+  "segments": [
+    {
+      "title": "Middle East vs Southeast Asia: Economies, 1998 to 2025",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1998,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "EGY",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KHM",
+        "KWT",
+        "LAO",
+        "LBN",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TLS",
+        "TUR",
+        "VNM",
+        "YEM"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars. From 1998 (Turkey's earlier series breaks)",
+      "lines": [
+        {
+          "year": 1998,
+          "text": "This video puts the Middle East and Southeast Asia on one chart, across four races: economic size, population, children and carbon emissions."
+        },
+        {
+          "year": null,
+          "text": "We begin with economic size at purchasing power, which allows for what money buys locally. In 1998, Indonesia led at about nine hundred and fifteen billion dollars, ahead of Saudi Arabia at about seven hundred and thirty billion."
+        },
+        {
+          "year": null,
+          "text": "Iran was third and Turkey fourth. Six of the top twelve were Middle Eastern and six Southeast Asian, a split that holds in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Together, the Middle Eastern economies with data came to about three point two trillion dollars, almost one and a half times Southeast Asia's two point two trillion."
+        },
+        {
+          "year": 2002,
+          "text": "Iran and Saudi Arabia traded second place through the 2000s: Iran took it in 2002, Saudi Arabia in 2004, Iran in 2007 and Saudi Arabia again in 2008."
+        },
+        {
+          "year": 2011,
+          "text": "Turkey grew faster than both. It passed Iran in 2011, and Saudi Arabia in 2014, for second place."
+        },
+        {
+          "year": 2013,
+          "text": "Iran's figure fell by about a fifth from 2011 to 2015."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Vietnam and the Philippines passed the UAE. In 2017, Vietnam passed Malaysia and the Philippines too."
+        },
+        {
+          "year": 2018,
+          "text": "Thailand passed Iran in 2018."
+        },
+        {
+          "year": 2019,
+          "text": "Egypt climbed fast. It passed Thailand and Iran in 2019, and Saudi Arabia in 2020, for third place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the Middle Eastern total was only about seven percent bigger than Southeast Asia's, the closest in this race until then."
+        },
+        {
+          "year": 2021,
+          "text": "Saudi Arabia took third place back in 2021, and Singapore passed the UAE."
+        },
+        {
+          "year": 2023,
+          "text": "Iran passed Thailand in 2023, and Thailand passed it back in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia leads at about five trillion dollars, as it has in every year of this race. Turkey follows at about three point nine trillion, with Saudi Arabia third at about two point seven."
+        },
+        {
+          "year": null,
+          "text": "Counting the countries with data, the Middle Eastern economies add up to about fourteen point three trillion dollars, and Southeast Asia's to about thirteen point three."
+        },
+        {
+          "year": null,
+          "text": "In 1998, the Middle East was almost half again as big. Now its lead is about seven percent."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Southeast Asia: Most Populated, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "EGY",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KHM",
+        "KWT",
+        "LAO",
+        "LBN",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TLS",
+        "TUR",
+        "VNM",
+        "YEM"
+      ],
+      "drop": [
+        [
+          "QAT",
+          2025
+        ]
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Everyone living in each country, including foreign residents. Qatar's 2025 figure left out",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, Indonesia led with about eighty eight million, ahead of Vietnam at about thirty two and a half million and Turkey at about twenty eight million."
+        },
+        {
+          "year": null,
+          "text": "Turkey, Egypt and Iran were the biggest in the Middle East. With Iraq and Yemen, five of the top twelve were Middle Eastern, and seven Southeast Asian."
+        },
+        {
+          "year": null,
+          "text": "All fifteen Middle Eastern countries together had about one hundred and two million people, less than half of Southeast Asia's two hundred and fifteen million."
+        },
+        {
+          "year": 1972,
+          "text": "From 1972, the top twelve were split six and six, and they still are."
+        },
+        {
+          "year": 1985,
+          "text": "Egypt passed Thailand and Turkey in 1985. Iran, which had more than doubled since 1960, passed Thailand in 1986 and Turkey in 1987."
+        },
+        {
+          "year": 1998,
+          "text": "The Philippines overtook Vietnam for second place in 1998."
+        },
+        {
+          "year": 2002,
+          "text": "Saudi Arabia joined the top twelve in 2002, passing Syria."
+        },
+        {
+          "year": 2005,
+          "text": "Egypt passed Vietnam in 2005, for third place."
+        },
+        {
+          "year": 2016,
+          "text": "Yemen passed Malaysia in 2016. By 2025, it had about seven and a half times as many people as in 1960."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt passed the Philippines for second place, the highest a Middle Eastern country reaches in this race."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Indonesia has about two hundred and eighty six million people, almost two and a half times Egypt's one hundred and eighteen million."
+        },
+        {
+          "year": null,
+          "text": "In 2024, the Middle Eastern countries had about four hundred and ninety three million people, about seven tenths of Southeast Asia's six hundred and ninety five million. In 1960, they had less than half."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Middle East has grown almost five times, and Southeast Asia about three and a quarter times."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Southeast Asia: Share of Children, 1990 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "EGY",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KHM",
+        "KWT",
+        "LAO",
+        "LBN",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TLS",
+        "TUR",
+        "VNM",
+        "YEM"
+      ],
+      "min_population": 250000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. All residents. Countries with at least 250,000 people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "The third race is about children, measured as the share of people under fifteen. In 1990, Yemen led at about fifty one percent, ahead of Syria at forty seven and Iraq at forty five."
+        },
+        {
+          "year": null,
+          "text": "Middle Eastern countries held eight of the top twelve places. Laos, sixth at about forty four percent, was the youngest in Southeast Asia, just ahead of Cambodia."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, about forty one and a half percent of people in the Middle East were under fifteen, against about thirty six and a half in Southeast Asia."
+        },
+        {
+          "year": 1992,
+          "text": "Iran's share fell fastest. From about forty four percent in 1990, it dropped to about twenty six by 2005, and Iran left the top twelve in 2000."
+        },
+        {
+          "year": 2003,
+          "text": "Timor-Leste passed Laos in 2003, and Iraq in 2007, for second place."
+        },
+        {
+          "year": 2009,
+          "text": "By 2009, the top twelve were split evenly, six and six."
+        },
+        {
+          "year": 2015,
+          "text": "Syria's share rose from about thirty six percent in 2010 to about forty and a half in 2015, and it passed Iraq and Timor-Leste for second place."
+        },
+        {
+          "year": 2017,
+          "text": "Iraq took second place back in 2017."
+        },
+        {
+          "year": 2021,
+          "text": "From 2021, eight of the top twelve are Middle Eastern again, as in 1990."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Yemen leads at about forty one percent, as it has in every year of this race. Iraq is second at thirty six. Timor-Leste, third at thirty three, is the youngest in Southeast Asia."
+        },
+        {
+          "year": null,
+          "text": "Singapore and Thailand now have the smallest shares of all twenty six countries, at about twelve and fourteen percent, below even Qatar and the UAE."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, the Middle Eastern average has fallen to about twenty seven and a half percent, and Southeast Asia's to about twenty three and a half. The Middle East is still about four points younger."
+        }
+      ]
+    },
+    {
+      "title": "Middle East vs Southeast Asia: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "ARE",
+        "BHR",
+        "BRN",
+        "EGY",
+        "IDN",
+        "IRN",
+        "IRQ",
+        "ISR",
+        "JOR",
+        "KHM",
+        "KWT",
+        "LAO",
+        "LBN",
+        "MMR",
+        "MYS",
+        "OMN",
+        "PHL",
+        "QAT",
+        "SAU",
+        "SGP",
+        "SYR",
+        "THA",
+        "TLS",
+        "TUR",
+        "VNM",
+        "YEM"
+      ],
+      "min_population": 250000,
+      "drop": [
+        [
+          "KWT",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. At least 250,000 people; Kuwait 1991 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "The last race is carbon dioxide per person, from fuels and industry. Qatar starts far ahead, at about forty tonnes per person in 1990, with the UAE second at about thirty."
+        },
+        {
+          "year": null,
+          "text": "Brunei, fifth at about seventeen tonnes, was the highest in Southeast Asia, just ahead of Saudi Arabia. Singapore was seventh and Malaysia eleventh."
+        },
+        {
+          "year": null,
+          "text": "Nine of the top twelve were Middle Eastern and three Southeast Asian, and that split holds in every year of this race."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Middle East averaged about three point eight tonnes per person, about four times Southeast Asia's one."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Qatar reached about fifty five tonnes per person, about three times Brunei's figure."
+        },
+        {
+          "year": 2002,
+          "text": "Brunei and Saudi Arabia swapped places five times between 2002 and 2010."
+        },
+        {
+          "year": 2008,
+          "text": "Israel passed Singapore in 2008, and the two traded places until 2013, when Singapore moved ahead."
+        },
+        {
+          "year": 2017,
+          "text": "Iran's figure kept rising. It passed Israel in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Brunei's figure jumped by almost a third, and it passed Kuwait, the UAE, Saudi Arabia and Oman for third place, the highest a Southeast Asian country reaches in this race."
+        },
+        {
+          "year": 2021,
+          "text": "Kuwait passed Brunei again in 2021."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Qatar leads at about forty three tonnes per person. Brunei, fourth at about twenty, is still the highest in Southeast Asia, and Singapore is eighth at about ten."
+        },
+        {
+          "year": null,
+          "text": "Iran is ninth, at about nine tonnes, two and a half times its 1990 figure. Israel's has fallen from about nine and a half in 2000 to under six."
+        },
+        {
+          "year": null,
+          "text": "The Middle Eastern average is now about six and a half tonnes per person, about twice Southeast Asia's three point one. In 1990, it was about four times."
+        },
+        {
+          "year": null,
+          "text": "The Middle East still has the bigger total economy, the younger population and the higher emissions per person. Southeast Asia has more people, and since 1998 it has closed most of the economic gap."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Middle East vs Southeast Asia: Economies, Population, Children and CO2 Per Person, 1960 to 2025",
+    "description": "Fifteen Middle Eastern and eleven Southeast Asian countries in the same race: the biggest economies at purchasing power, the most people, the share of children and carbon dioxide per person. Indonesia leads in size, Egypt and Turkey climb, Yemen stays the youngest, and Qatar emits the most per person, while Southeast Asia closes the economic gap.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity (NY.GDP.MKTP.PP.CD, current international dollars, not adjusted for inflation), total population (SP.POP.TOTL), population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). The Middle East here means Saudi Arabia, the UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen. Southeast Asia means Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste. The economy race starts in 1998 because Turkey's figures break that year; Syria and Yemen have no GDP data for many years, so regional totals count the countries with data. Qatar's 2025 population figure and Kuwait's 1991 CO2 figure are left out. The children and CO2 races show countries with at least 250,000 people, which includes all twenty six from 1990. Population counts everyone living in each country, including foreign residents. Regional averages are weighted by population.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Middle East vs Southeast Asia",
+      "Indonesia vs Turkey",
+      "Egypt population",
+      "GDP PPP",
+      "Southeast Asia economy",
+      "young population",
+      "Yemen population",
+      "CO2 per person",
+      "Brunei CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}

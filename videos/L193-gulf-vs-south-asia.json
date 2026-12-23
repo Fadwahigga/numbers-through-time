@@ -1,0 +1,377 @@
+{
+  "slug": "L193-gulf-vs-south-asia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-10-28T14:00:00Z",
+  "segments": [
+    {
+      "title": "The Gulf vs South Asia: Economies, 1990 to 2024",
+      "subtitle": "GDP at purchasing power, international dollars",
+      "indicator": "NY.GDP.MKTP.PP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "IND",
+        "KWT",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.PP.CD). Current international dollars. Afghanistan 2000 to 2024 only. Ends 2024",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Six Gulf countries and eight South Asian countries share one chart in this video, compared on four measures: economic size, population, children and carbon emissions."
+        },
+        {
+          "year": null,
+          "text": "First, the size of each economy at purchasing power, which adjusts for prices in each country. In 1990, India led at about one trillion dollars, about twice Saudi Arabia's four hundred and ninety billion."
+        },
+        {
+          "year": null,
+          "text": "Pakistan was third and the UAE fourth. All six Gulf economies were in the top twelve, along with six from South Asia."
+        },
+        {
+          "year": null,
+          "text": "Together, the Gulf economies came to about eight hundred billion dollars, and the South Asian ones with data to about one point four trillion. India alone was bigger than the whole Gulf."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, after the invasion by Iraq, Kuwait's economy fell by almost two fifths, and Oman and Sri Lanka passed it. Kuwait passed both back the next year."
+        },
+        {
+          "year": 2000,
+          "text": "Afghanistan's figures start in 2000, in twelfth place."
+        },
+        {
+          "year": 2006,
+          "text": "Qatar climbed fast in the 2000s. It passed Oman in 2006, Sri Lanka in 2007 and Kuwait in 2010, for sixth place."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as oil prices fell, the Gulf total dropped by about an eighth. Bangladesh passed the UAE for fourth place, and Sri Lanka passed Qatar and Kuwait."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic in 2020, Saudi Arabia's figure fell by about a sixth, and Pakistan came within about three hundred billion dollars of it."
+        },
+        {
+          "year": 2022,
+          "text": "Qatar passed Sri Lanka again in 2022, for sixth place."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Bangladesh passed Pakistan for third place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India leads at about fifteen point six trillion dollars, about six times Saudi Arabia's two and a half trillion. Bangladesh is third, at about one point seven trillion."
+        },
+        {
+          "year": null,
+          "text": "In every year of this race, six of the top twelve are from the Gulf and six from South Asia, but the gap in size has widened."
+        },
+        {
+          "year": null,
+          "text": "The six Gulf economies add up to about four point four trillion dollars, and South Asia's to about nineteen and a half trillion. In 1990, South Asia was not quite twice the Gulf's size. Now it is about four and a half times."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs South Asia: Most Populated, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "IND",
+        "KWT",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Everyone living in each country, including foreign residents. Ends 2024",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "Next, people. In 1960, India had about four hundred and thirty six million, ahead of Bangladesh at about fifty two million and Pakistan at about forty six million."
+        },
+        {
+          "year": null,
+          "text": "Saudi Arabia was seventh, with about two and a half million. All six Gulf countries together had about three point six million people, about a third as many as Nepal or Sri Lanka."
+        },
+        {
+          "year": null,
+          "text": "Five Gulf countries made the top twelve. Qatar, with about thirty six thousand people, was last of the fourteen."
+        },
+        {
+          "year": 1975,
+          "text": "Kuwait grew fast. By 1980, it had about one and a half million people, almost five times as many as in 1960."
+        },
+        {
+          "year": 1981,
+          "text": "Afghanistan's population fell during the war of the 1980s, from about thirteen million in 1980 to about eleven point four million in 1987."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Pakistan passed Bangladesh for second place."
+        },
+        {
+          "year": 1990,
+          "text": "During the Gulf War, Kuwait's population fell by about two fifths, from about two point two million in 1989 to one point three five million in 1991."
+        },
+        {
+          "year": 1997,
+          "text": "Afghanistan grew fast again in the 1990s, and passed Sri Lanka in 1997."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar joined the top twelve in 1999, passing Bhutan."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Saudi Arabia passed Sri Lanka, and Qatar passed Bahrain."
+        },
+        {
+          "year": 2009,
+          "text": "Afghanistan passed Nepal in 2009."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Saudi Arabia passed Nepal for fifth place, the highest a Gulf country reaches in this race."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India has about one point four five billion people, Pakistan about two hundred and fifty one million and Bangladesh about one hundred and seventy four million."
+        },
+        {
+          "year": null,
+          "text": "The UAE has about eleven million people, about eighty four times as many as in 1960, and Qatar has grown about eighty seven times."
+        },
+        {
+          "year": null,
+          "text": "Since 1960, the Gulf's population has grown about seventeen fold, to about sixty one million. South Asia's has grown about three and a half times, to almost two billion."
+        },
+        {
+          "year": null,
+          "text": "So South Asia now has about thirty two people for every one in the Gulf. In 1960, it had about one hundred and fifty six."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs South Asia: Share of Children, 1990 to 2025",
+      "subtitle": "Share of the population under 15",
+      "indicator": "SP.POP.0014.TO.ZS",
+      "unit": "percent",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "IND",
+        "KWT",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU"
+      ],
+      "min_population": 200000,
+      "source": "Source: World Bank (SP.POP.0014.TO.ZS), from UN estimates. All residents. Countries with at least 200,000 people",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Next, the share of people under fifteen. In 1990, Afghanistan led at about forty eight percent, ahead of the Maldives at forty seven and Pakistan at forty four."
+        },
+        {
+          "year": null,
+          "text": "Oman, fourth at about forty three percent, was the youngest in the Gulf, just ahead of Saudi Arabia. The UAE and Qatar, both under thirty percent, were the only two outside the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, the Gulf was slightly younger than South Asia: about forty percent of its people were under fifteen, against about thirty nine and a half."
+        },
+        {
+          "year": 1993,
+          "text": "By 1993, South Asia's average had passed the Gulf's, and it has stayed ahead every year since."
+        },
+        {
+          "year": 2002,
+          "text": "Afghanistan's share peaked at about fifty percent in the early 2000s. It leads in every year of this race."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, India passed Saudi Arabia, Bhutan and the Maldives."
+        },
+        {
+          "year": 2006,
+          "text": "The Maldives changed fastest. Its share fell from about forty seven percent in 1990 to about twenty six in 2010, and it dropped from second place to ninth."
+        },
+        {
+          "year": 2008,
+          "text": "As Qatar's population almost doubled from 2005 to 2010, its share of children fell from about twenty two and a half percent to fourteen."
+        },
+        {
+          "year": 2011,
+          "text": "Oman's share fell to about twenty two percent in 2013, as its population grew by about two fifths in three years."
+        },
+        {
+          "year": 2016,
+          "text": "Then Oman's share rose again, to almost twenty seven percent in 2021."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Oman passed India for fifth place, the highest a Gulf country had been since 2004."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Afghanistan leads at about forty three percent, ahead of Pakistan at thirty six. Oman is fifth, at about twenty four, just ahead of India."
+        },
+        {
+          "year": null,
+          "text": "Four of the top twelve are from the Gulf, as in every year of this race. The UAE and Qatar, at about sixteen and fifteen percent, are still the last two."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, the Gulf's average has fallen from about forty percent to twenty one, and South Asia's from about forty to twenty six and a half."
+        }
+      ]
+    },
+    {
+      "title": "The Gulf vs South Asia: CO2 Per Person, 1990 to 2024",
+      "subtitle": "Tonnes of CO2 per person, per year",
+      "indicator": "EN.GHG.CO2.PC.CE.AR5",
+      "unit": "decimal",
+      "first_year": 1990,
+      "last_year": 2024,
+      "countries": [
+        "AFG",
+        "ARE",
+        "BGD",
+        "BHR",
+        "BTN",
+        "IND",
+        "KWT",
+        "LKA",
+        "MDV",
+        "NPL",
+        "OMN",
+        "PAK",
+        "QAT",
+        "SAU"
+      ],
+      "min_population": 200000,
+      "drop": [
+        [
+          "KWT",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (EN.GHG.CO2.PC.CE.AR5). Fuels and industry, no land use. At least 200,000 people; Kuwait 1991 left out",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Finally, emissions: carbon dioxide per person from fuels and industry. In 1990, the six Gulf countries held the top six places, led by Qatar at about forty tonnes per person."
+        },
+        {
+          "year": null,
+          "text": "India was the highest in South Asia, seventh at about point seven tonnes, less than a tenth of Oman's nine point three."
+        },
+        {
+          "year": null,
+          "text": "Weighted by population, a person in the Gulf emitted about eighteen tonnes, about thirty times the South Asian average of point six."
+        },
+        {
+          "year": 1994,
+          "text": "The Maldives passed India in 1994, and it has been South Asia's highest every year since."
+        },
+        {
+          "year": 1999,
+          "text": "Qatar reached about fifty five tonnes per person in 1999, its peak and the highest figure on this chart."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Kuwait passed Bahrain and the UAE for second place. It held second place until 2018, except in 2014."
+        },
+        {
+          "year": 2003,
+          "text": "Oman climbed through the 2000s, from about eleven and a half tonnes per person in 2000 to almost nineteen by 2010."
+        },
+        {
+          "year": 2011,
+          "text": "Bhutan passed India in 2011, and again in 2015. India passed it back in 2022."
+        },
+        {
+          "year": 2019,
+          "text": "Bahrain took second place in 2019, and has held it since."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic in 2020, India's figure fell by almost a tenth."
+        },
+        {
+          "year": 2024,
+          "text": "Qatar is still first in 2024, at about forty three tonnes per person, and it has led in every year. The six Gulf countries still hold the top six places, all above eighteen tonnes."
+        },
+        {
+          "year": null,
+          "text": "India, eighth, is at about two point two tonnes, about three times its 1990 figure. The Maldives, at about three and a half, is still South Asia's highest."
+        },
+        {
+          "year": null,
+          "text": "The Gulf average is about twenty tonnes per person, about eleven times South Asia's one point eight. In 1990, it was about thirty times."
+        },
+        {
+          "year": null,
+          "text": "South Asia has about thirty two times the Gulf's people and four and a half times its economy, but the Gulf's share of children has fallen faster, and its emissions per person are still about eleven times higher."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Gulf vs South Asia: Economies, Population, Children and CO2 Per Person, 1960 to 2025",
+    "description": "The six Gulf countries and eight South Asian countries in the same race: the biggest economies at purchasing power, the most people, the share of children and carbon dioxide per person. India and its neighbours lead in size and in children, while the Gulf grows fastest in people and emits by far the most per person.\n\nChapters:\n{chapters}\n\nData: World Bank, GDP at purchasing power parity (NY.GDP.MKTP.PP.CD, current international dollars, not adjusted for inflation), total population (SP.POP.TOTL), population ages 0 to 14 as a share of the total (SP.POP.0014.TO.ZS, from UN estimates) and CO2 emissions per person from fuels and industry, not counting land use (EN.GHG.CO2.PC.CE.AR5). The Gulf here means Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. South Asia means India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives. Afghanistan's GDP data starts in 2000 and has no 2025 figure, so the economy race ends in 2024; the population race ends in 2024 because Qatar's 2025 figure is left out. Kuwait's 1991 CO2 figure is left out. The children and CO2 races show countries with at least 200,000 people, which includes all fourteen from 1990. Population counts everyone living in each country, including foreign residents. Regional averages are weighted by population; regional totals count the countries with data.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Gulf vs South Asia",
+      "India vs Saudi Arabia",
+      "GDP PPP",
+      "South Asia population",
+      "Gulf population growth",
+      "young population",
+      "Afghanistan population",
+      "CO2 per person",
+      "Qatar CO2 emissions",
+      "bar chart race"
+    ]
+  }
+}
