@@ -1,0 +1,118 @@
+{
+  "slug": "233-young-africa",
+  "format": "short",
+  "title": "The Youngest Populations in Africa, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "KEN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Rwanda had the youngest population in Africa. Almost half its people were under fifteen."
+    },
+    {
+      "year": 1965,
+      "text": "Kenya took first place in 1966. For more than twenty years, over half of all Kenyans were under fifteen."
+    },
+    {
+      "year": 1990,
+      "text": "Kenya lost first place in 1991, and left the top ten in 1998."
+    },
+    {
+      "year": 1997,
+      "text": "Uganda took the lead in 1998 and kept it until 2011, with about half its people under fifteen."
+    },
+    {
+      "year": 2016,
+      "text": "In 2017, the Central African Republic moved ahead of Niger into first place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, it is still first, at about forty nine percent. Somalia is second, at about forty seven."
+    },
+    {
+      "year": null,
+      "text": "Every country in this top ten has more than forty three percent of its people under fifteen."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-20T21:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in Africa, 1960 to 2025 #shorts",
+    "description": "Which African countries have the youngest populations? The share of people under 15 from 1960 to 2025.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). All 53 countries in the list below are included; the top 10 are shown. Countries: Angola, Burundi, Benin, Burkina Faso, Botswana, Central African Rep., Ivory Coast, Cameroon, DR Congo, Congo, Comoros, Cabo Verde, Algeria, Egypt, Eritrea, Ethiopia, Gabon, Ghana, Guinea, Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Mauritius, Malawi, Namibia, Niger, Nigeria, Rwanda, Sudan, Senegal, Sierra Leone, Somalia, South Sudan, Sao Tome and Principe, Eswatini, Seychelles, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa, Zambia, Zimbabwe.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Africa",
+      "Central African Republic",
+      "Kenya",
+      "Uganda",
+      "Niger",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

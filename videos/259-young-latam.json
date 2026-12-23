@@ -1,0 +1,65 @@
+{
+  "slug": "259-young-latam",
+  "format": "short",
+  "title": "The Youngest Populations in Latin America, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "region": "Latin America & Caribbean",
+  "min_population": 1000000,
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS). Countries with more than 1 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the Dominican Republic had the youngest population in Latin America, with almost half its people under fifteen."
+    },
+    {
+      "year": null,
+      "text": "This chart shows countries with more than a million people."
+    },
+    {
+      "year": 1970,
+      "text": "Honduras took first place in 1971, then Nicaragua in 1980, each with nearly half its people under fifteen."
+    },
+    {
+      "year": 1985,
+      "text": "Mexico, second in the early 1970s, was down to tenth by 1990."
+    },
+    {
+      "year": 1994,
+      "text": "Guatemala took first place in 1995, and it has kept it ever since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Guatemala is at about thirty one percent, just ahead of Haiti and Honduras."
+    },
+    {
+      "year": null,
+      "text": "That is a third lower than Guatemala's share in 1960, about forty seven percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-27T13:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in Latin America, 1960 to 2025 #shorts",
+    "description": "Which Latin American countries have the youngest populations? The share of people under 15 from 1960 to 2025, for countries with more than 1 million people.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). World Bank Latin America and Caribbean region, countries with more than 1 million people.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Latin America",
+      "Guatemala",
+      "Honduras",
+      "Nicaragua",
+      "Haiti",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

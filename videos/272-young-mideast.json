@@ -1,0 +1,80 @@
+{
+  "slug": "272-young-mideast",
+  "format": "short",
+  "title": "The Youngest Populations in the Middle East, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "SAU",
+    "ARE",
+    "ISR",
+    "TUR",
+    "IRN",
+    "IRQ",
+    "QAT",
+    "KWT",
+    "EGY",
+    "OMN",
+    "BHR",
+    "JOR",
+    "LBN",
+    "SYR",
+    "YEM"
+  ],
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Jordan had the youngest population in the Middle East, with about forty six percent of its people under fifteen."
+    },
+    {
+      "year": 1968,
+      "text": "From 1969 to 1978, more than half of all Jordanians were under fifteen."
+    },
+    {
+      "year": 1982,
+      "text": "Yemen took first place in 1983, and it has held it ever since."
+    },
+    {
+      "year": 1991,
+      "text": "In 1992, about fifty one percent of Yemen's people were under fifteen, the highest share on this chart."
+    },
+    {
+      "year": 2003,
+      "text": "Iran fell from about forty four percent in 1990 to about twenty seven in 2004, when it slipped to eleventh."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Yemen is still first, at about forty one percent, ahead of Iraq at thirty six."
+    },
+    {
+      "year": null,
+      "text": "Jordan, first for twenty three years, is now at about thirty percent."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-02T17:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in the Middle East, 1960 to 2025 #shorts",
+    "description": "Which Middle Eastern countries have the youngest populations? The share of people under 15 from 1960 to 2025.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). Countries: Saudi Arabia, UAE, Israel, Turkey, Iran, Iraq, Qatar, Kuwait, Egypt, Oman, Bahrain, Jordan, Lebanon, Syria and Yemen.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Middle East",
+      "Yemen",
+      "Jordan",
+      "Iraq",
+      "Iran",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

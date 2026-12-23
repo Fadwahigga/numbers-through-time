@@ -1,0 +1,128 @@
+{
+  "slug": "220-young-asia",
+  "format": "short",
+  "title": "The Youngest Populations in Asia, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "CHN",
+    "JPN",
+    "IND",
+    "KOR",
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "BGD",
+    "PAK",
+    "HKG",
+    "LKA",
+    "MMR",
+    "KAZ",
+    "UZB",
+    "NPL",
+    "KHM",
+    "MNG",
+    "PRK",
+    "LAO"
+  ],
+  "drop": [
+    [
+      "HKG",
+      1960
+    ],
+    [
+      "HKG",
+      1961
+    ],
+    [
+      "HKG",
+      1962
+    ],
+    [
+      "HKG",
+      1963
+    ],
+    [
+      "HKG",
+      1964
+    ],
+    [
+      "HKG",
+      1965
+    ],
+    [
+      "HKG",
+      1966
+    ],
+    [
+      "HKG",
+      1967
+    ],
+    [
+      "HKG",
+      1968
+    ],
+    [
+      "HKG",
+      1969
+    ]
+  ],
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS). Hong Kong from 1970: its 1960s figures jump from year to year",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the Philippines had the youngest population in Asia, with almost half its people under fifteen."
+    },
+    {
+      "year": 1965,
+      "text": "Singapore left the top ten in 1966 and South Korea in 1970. By 2025, fewer than twelve percent of their people are under fifteen."
+    },
+    {
+      "year": 1978,
+      "text": "In 1979, Bangladesh ended the Philippines' nineteen years in first place."
+    },
+    {
+      "year": 1986,
+      "text": "Laos, Pakistan and Cambodia then traded the lead, each with about forty four percent."
+    },
+    {
+      "year": 1998,
+      "text": "Pakistan took first place for good in 1999."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, about thirty six percent of Pakistan's people are under fifteen, ahead of Mongolia at about thirty two."
+    },
+    {
+      "year": null,
+      "text": "In the Philippines, the share fell from forty eight percent in 1960 to twenty seven."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-17T17:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in Asia, 1960 to 2025 #shorts",
+    "description": "Which Asian countries have the youngest populations? The share of people under 15 from 1960 to 2025.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). Hong Kong is shown from 1970: its 1960s figures jump between 38 and 49 percent from year to year. Countries: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Asia",
+      "Pakistan",
+      "Philippines",
+      "Mongolia",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "246-young-europe",
+  "format": "short",
+  "title": "The Youngest Populations in Europe, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "ESP",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "IRL",
+    "AUT",
+    "NOR",
+    "DNK",
+    "FIN",
+    "PRT",
+    "GRC",
+    "CZE",
+    "ROU",
+    "HUN",
+    "UKR",
+    "RUS",
+    "SVK",
+    "BGR",
+    "HRV",
+    "SRB",
+    "LUX",
+    "SVN",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR",
+    "ISL"
+  ],
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Iceland had the youngest population in Europe, with about thirty five percent of its people under fifteen."
+    },
+    {
+      "year": 1973,
+      "text": "Ireland took first place in 1974, and kept it for twenty one years."
+    },
+    {
+      "year": 1984,
+      "text": "Spain and Portugal, both above twenty seven percent in 1970, left the top ten in the 1980s."
+    },
+    {
+      "year": 1994,
+      "text": "Iceland was first again from 1995, until Ireland took the lead back in 2010."
+    },
+    {
+      "year": 2014,
+      "text": "Russia, twenty fourth in 2006, returned to the top ten in 2015. It has been third since 2022."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Ireland is first, with about eighteen percent of its people under fifteen. Iceland is just behind."
+    },
+    {
+      "year": null,
+      "text": "Iceland's share is now about half of what it was in 1960."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-24T09:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in Europe, 1960 to 2025 #shorts",
+    "description": "Which European countries have the youngest populations? The share of people under 15 from 1960 to 2025.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). Turkey is not included. Countries: Germany, United Kingdom, France, Italy, Spain, Netherlands, Switzerland, Poland, Sweden, Belgium, Ireland, Austria, Norway, Denmark, Finland, Portugal, Greece, Czech Republic, Romania, Hungary, Ukraine, Russia, Slovakia, Bulgaria, Croatia, Serbia, Luxembourg, Slovenia, Lithuania, Latvia, Estonia, Belarus and Iceland.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Europe",
+      "Ireland",
+      "Iceland",
+      "Russia",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

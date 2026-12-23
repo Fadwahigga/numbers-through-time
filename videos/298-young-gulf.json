@@ -1,0 +1,71 @@
+{
+  "slug": "298-young-gulf",
+  "format": "short",
+  "title": "The Youngest Populations in the Gulf, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 6,
+  "countries": [
+    "SAU",
+    "ARE",
+    "QAT",
+    "KWT",
+    "OMN",
+    "BHR"
+  ],
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, Qatar had the youngest population in the Gulf, with about forty four percent of its people under fifteen."
+    },
+    {
+      "year": 1961,
+      "text": "Saudi Arabia took the lead in 1961, then Bahrain in 1966."
+    },
+    {
+      "year": 1969,
+      "text": "Oman took first place in 1970 and kept it for twenty one years, reaching nearly forty eight percent."
+    },
+    {
+      "year": 1979,
+      "text": "Qatar, first in 1960, fell to last place in 1982."
+    },
+    {
+      "year": 1990,
+      "text": "Saudi Arabia led from 1991 to 2019, apart from 2010."
+    },
+    {
+      "year": 2019,
+      "text": "Oman moved back ahead in 2020. In 2025, Oman and Saudi Arabia both have about twenty four percent of their people under fifteen."
+    },
+    {
+      "year": null,
+      "text": "Qatar is last, at about fifteen percent. Many of its residents are adult workers from abroad."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-09T09:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in the Gulf, 1960 to 2025 #shorts",
+    "description": "Which Gulf countries have the youngest populations? The share of people under 15 from 1960 to 2025.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). Countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman and Bahrain.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Gulf",
+      "Oman",
+      "Saudi Arabia",
+      "Qatar",
+      "Bahrain",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "207-young-world",
+  "format": "short",
+  "title": "The Youngest Populations, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 20000000,
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS). Countries with more than 20 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the Philippines had the youngest population of any country with over twenty million people. Almost half were under fifteen."
+    },
+    {
+      "year": 1972,
+      "text": "Mexico moved into first place in 1973. Thailand, third in 1960, left the top ten in 1976."
+    },
+    {
+      "year": 1986,
+      "text": "Kenya passed twenty million people in 1987, and joined the list in first place."
+    },
+    {
+      "year": 1993,
+      "text": "From 1994, Uganda and Afghanistan took turns at the top, each at about half."
+    },
+    {
+      "year": 2015,
+      "text": "Niger passed twenty million people in 2016, and it has been first ever since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Niger, Chad, DR Congo and Mali are all at about forty six percent."
+    },
+    {
+      "year": null,
+      "text": "Worldwide, the share fell from about thirty seven percent in 1960 to about twenty four."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-14T13:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations, 1960 to 2025 #shorts",
+    "description": "Which large countries have the youngest populations? The share of people under 15 from 1960 to 2025, for countries with more than 20 million people.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). Countries appear once they pass 20 million people (Kenya in 1987, Niger in 2016, Chad in 2024). World figures are the World Bank world aggregate.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Niger",
+      "Kenya",
+      "Uganda",
+      "Philippines",
+      "demographics",
+      "bar chart race",
+      "data visualization"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "283-young-seasia",
+  "format": "short",
+  "title": "The Youngest Populations in Southeast Asia, 1960 to 2025",
+  "subtitle": "Share of people under 15",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "unit": "percent",
+  "first_year": 1960,
+  "last_year": 2025,
+  "top_n": 10,
+  "countries": [
+    "IDN",
+    "THA",
+    "MYS",
+    "SGP",
+    "PHL",
+    "VNM",
+    "MMR",
+    "KHM",
+    "LAO",
+    "BRN",
+    "TLS"
+  ],
+  "source": "Source: World Bank (SP.POP.0014.TO.ZS)",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1960,
+      "text": "In 1960, the Philippines had the youngest population in Southeast Asia, with almost half its people under fifteen."
+    },
+    {
+      "year": 1969,
+      "text": "Singapore, third in 1960, dropped out of the top ten in 1970."
+    },
+    {
+      "year": 1980,
+      "text": "In 1981, Laos ended the Philippines' twenty one years in first place."
+    },
+    {
+      "year": 1990,
+      "text": "Cambodia led from 1991, and Laos again from 2000."
+    },
+    {
+      "year": 2002,
+      "text": "Timor-Leste took first place in 2003, and it has kept it ever since."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, about a third of Timor-Leste's people are under fifteen. Laos and Cambodia follow, at about thirty percent."
+    },
+    {
+      "year": null,
+      "text": "In Thailand, the share fell from about forty four percent in 1960 to about fourteen."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-03-05T13:00:00Z",
+  "youtube": {
+    "title": "The Youngest Populations in Southeast Asia, 1960 to 2025 #shorts",
+    "description": "Which Southeast Asian countries have the youngest populations? The share of people under 15 from 1960 to 2025.\n\nData: World Bank, Population ages 0-14 (% of total population) (SP.POP.0014.TO.ZS). All 11 countries are included; the top 10 are shown. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Myanmar, Cambodia, Laos, Brunei and Timor-Leste.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "youngest populations",
+      "population under 15",
+      "Southeast Asia",
+      "Timor-Leste",
+      "Philippines",
+      "Laos",
+      "Cambodia",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}
