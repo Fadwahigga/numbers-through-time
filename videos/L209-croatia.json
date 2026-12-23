@@ -1,0 +1,418 @@
+{
+  "slug": "L209-croatia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-12-23T14:00:00Z",
+  "segments": [
+    {
+      "title": "Croatia and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BLR",
+        "CIV",
+        "CRI",
+        "GHA",
+        "HRV",
+        "LKA",
+        "LTU",
+        "OMN",
+        "SRB",
+        "TZA",
+        "VEN"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "drop": [
+        [
+          "SRB",
+          1995
+        ],
+        [
+          "SRB",
+          1996
+        ],
+        [
+          "SRB",
+          1997
+        ],
+        [
+          "SRB",
+          1998
+        ],
+        [
+          "SRB",
+          1999
+        ],
+        [
+          "SRB",
+          2000
+        ],
+        [
+          "CIV",
+          1995
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Serbia from 2001, Ivory Coast 1996. Ghana revised 2006, 2013. No Venezuela",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Croatia in four races: the size of its economy, income per person, population and life expectancy. In each one, Croatia runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Croatia's economy was about twenty two point eight billion dollars, first of the nine countries here with figures. Oman, second, was about fifteen point seven billion."
+        },
+        {
+          "year": null,
+          "text": "Croatia's figures begin in 1990, but they swing sharply in the years from 1991 to 1995, so this race starts in 1995. Serbia joins in 2001, and Venezuela is left out, as its figures rest on official rates."
+        },
+        {
+          "year": 1996,
+          "text": "Croatia led every year from 1995 to 1999, and in 1998 its economy reached about twenty six billion dollars."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999 and 2000, its economy shrank in dollars, and in 2000 Oman passed it, by about one hundred and twenty five million dollars."
+        },
+        {
+          "year": 2001,
+          "text": "Croatia took first place back in 2001, and in 2003 its economy grew by almost a third in dollars, to about thirty five billion."
+        },
+        {
+          "year": 2005,
+          "text": "It led for five more years in a row, until 2005, when it reached about forty five billion dollars."
+        },
+        {
+          "year": 2006,
+          "text": "Angola passed it in 2006, and Croatia was second."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, its economy reached about sixty eight and a half billion dollars, a level it would not pass again until 2021."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009 to 2015, Croatia's economy shrank in dollars in five of seven years, and one by one, Oman, Sri Lanka, Belarus, Ghana and Costa Rica moved ahead."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it fell by about a seventh in dollars, to about fifty one billion, its lowest since 2006."
+        },
+        {
+          "year": 2019,
+          "text": "Belarus and Tanzania passed it in 2019, and in 2020, during the pandemic, Ivory Coast and Lithuania did too. Croatia was tenth of eleven, its lowest place in this race."
+        },
+        {
+          "year": 2021,
+          "text": "Then it climbed. In 2021, its economy grew by about a fifth in dollars, and it passed Lithuania and Costa Rica."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, the year Croatia adopted the euro, its economy grew by about a fifth again, to about eighty six billion dollars, and it passed four countries, for fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, it passed one hundred billion dollars. Croatia's economy is about one hundred and six billion, fifth of eleven, behind Angola, Ghana, Oman and Sri Lanka."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, it has grown about four and two thirds times in dollars, the least of the nine countries here with figures for 1995. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Croatia's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BHR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "KWT",
+        "LTU",
+        "LVA",
+        "POL",
+        "PRT",
+        "ROU",
+        "SVK",
+        "URY"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, the first year with all twelve",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Croatia's income per person was about four thousand nine hundred and thirty dollars, sixth of these twelve, and less than a third of Kuwait's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: eight in Europe, Kuwait and Bahrain in the Gulf, and Uruguay."
+        },
+        {
+          "year": 1996,
+          "text": "Croatia was sixth every year from 1995 to 2005, and just ahead of Hungary until 2001."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Hungary passed it, but Uruguay's figure fell in its banking crisis, and Croatia stayed sixth."
+        },
+        {
+          "year": 2003,
+          "text": "From 2001 to 2008, Croatia's figure almost tripled in dollars, from about five thousand four hundred to about fifteen thousand nine hundred."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, it passed Hungary by about twenty dollars, for fifth, its best place in this race."
+        },
+        {
+          "year": 2007,
+          "text": "Slovakia and Hungary passed it in 2007, and Croatia passed Hungary back in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Then came a long slide. From 2008 to 2015, its figure fell by almost a quarter in dollars, and one by one, Uruguay, Lithuania, Latvia, Hungary and Poland moved ahead."
+        },
+        {
+          "year": 2014,
+          "text": "By 2014, Croatia was eleventh, ahead of only Romania, and it was eleventh in six of the seven years to 2020."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its figure was about twelve thousand two hundred and fifty dollars, its lowest since 2006."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it rose by about a fifth, to about seventeen thousand nine hundred dollars, above its 2008 figure for the first time."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it rose by about a fifth again, and Croatia passed Poland, for ninth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Uruguay and Latvia, for eighth, and in 2025 Greece, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Croatia's income per person is about twenty seven thousand four hundred dollars, seventh of twelve, its best place since 2011, and about five and a half times its 1995 figure."
+        },
+        {
+          "year": null,
+          "text": "Kuwait, first for thirty years in a row, has only doubled since 1995, and is now second."
+        },
+        {
+          "year": null,
+          "text": "Croatia is now less than six thousand dollars behind first place. In 1995, the gap was more than eleven thousand. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Croatia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ARM",
+        "BIH",
+        "CRI",
+        "ERI",
+        "GEO",
+        "HRV",
+        "KWT",
+        "MNG",
+        "NAM",
+        "PAN",
+        "PRI",
+        "URY"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Croatia had about four point one million people, first of these twelve, and more than thirteen times as many as Kuwait, last."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Georgia, Armenia and Bosnia and Herzegovina to Costa Rica, Panama, Kuwait and Namibia."
+        },
+        {
+          "year": 1962,
+          "text": "Croatia grew slowly, by well under one percent a year, while most of the others grew faster."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Georgia passed it, after Croatia had led for twenty seven years."
+        },
+        {
+          "year": 1990,
+          "text": "Croatia's population peaked in 1990, at about four point seven eight million."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991 and 1992, it fell by about two hundred thousand people."
+        },
+        {
+          "year": 1996,
+          "text": "In 1996, as Georgia's population fell faster, Croatia took first place back."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, its figure dropped by almost four percent, to about four point three million, and then barely moved for nine years."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Costa Rica, growing much faster, passed it, and Croatia was second."
+        },
+        {
+          "year": 2008,
+          "text": "From 2007 to 2022, Croatia's population fell every year, by more than one percent a year from 2015 to 2018. From 2016 on, it had fewer people than in 1960."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Kuwait and Panama passed it, and Croatia was fourth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it had about three point eight six million people, its lowest in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Georgia passed it too. But in 2023, 2024 and 2025, Croatia's population grew a little, its first rises since 2006."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Croatia has about three point eight seven million people, fifth of twelve, about six percent fewer than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Only Croatia and Bosnia and Herzegovina have fewer people here than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Kuwait, last in 1960, has grown more than fifteen times, and is now second. Costa Rica leads, with about five point one five million. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Croatia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ALB",
+        "ARM",
+        "CUB",
+        "EST",
+        "HRV",
+        "PAN",
+        "POL",
+        "SAU",
+        "SVK",
+        "URY",
+        "USA",
+        "XKX"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Croatia could expect about sixty five and three quarter years, sixth of these twelve. Slovakia led, at about seventy point three."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from the United States, Poland and Estonia to Albania, Panama and Saudi Arabia."
+        },
+        {
+          "year": 1961,
+          "text": "In the early 1960s, Croatia's figure rose fast, by about two and a half years from 1960 to 1965, and it passed Uruguay, for fifth."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, it passed Estonia and Slovakia, for third, its best place in this race. It was third again in 1977 and 1978."
+        },
+        {
+          "year": 1979,
+          "text": "Then it stalled. From 1977 to 1984, its figure fell by about half a year, and Croatia slipped to eighth."
+        },
+        {
+          "year": 1985,
+          "text": "In 1985, it rose by about two thirds of a year and passed three countries in a single year, back to fifth."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, its figure fell by almost a year, and Croatia dropped to seventh, and to eighth in 1993."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, it was ninth, its lowest place so far."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, by the World Bank's figures, it jumped by about one and seven tenths years, and Croatia passed four countries in a single year, for fifth."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, it passed Uruguay, for fourth, and stayed fourth until 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its figure fell by almost half a year, and five countries passed it. In 2016, Croatia passed five countries, for fourth again."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, Croatia's figure fell by almost two years in total, to about seventy six point four."
+        },
+        {
+          "year": 2022,
+          "text": "It recovered by more than a year in 2022, and by almost another year in 2023, to about seventy eight and a half."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Croatia can expect about seventy eight point nine years, fifth of twelve, just ahead of the United States, which was first in forty three years of this race."
+        },
+        {
+          "year": null,
+          "text": "Croatia has gained about thirteen years since 1960, more than the United States, Poland and Slovakia, but less than half as much as Saudi Arabia, now fourth."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Croatia went from first in 1995 to fifth in the economy, and from sixth to seventh in income per person. It fell from first to fifth in people, and rose from sixth to fifth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Croatia vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Croatia in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Croatia runs against the eleven countries closest to it on that measure today. How it led its economic peers for ten years, the long slide after 2008, the climb after 2021, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Croatia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 1995, as Croatia's dollar figures swing sharply from 1991 to 1995; Serbia is shown from 2001 and Ivory Coast from 1996, as their figures jump in 2000 to 2001 and 1996; Ghana's series was revised in 2006 and 2013; Venezuela is left out, as its figures rest on official exchange rates. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Croatia",
+      "Croatia economy",
+      "Croatia GDP",
+      "Croatia GDP per capita",
+      "Croatia population",
+      "Croatia life expectancy",
+      "Croatia euro",
+      "Balkans",
+      "Europe",
+      "bar chart race"
+    ]
+  }
+}

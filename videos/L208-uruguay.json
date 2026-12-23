@@ -1,0 +1,434 @@
+{
+  "slug": "L208-uruguay",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-12-20T14:00:00Z",
+  "segments": [
+    {
+      "title": "Uruguay and Its Closest Economies, 2001 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "AZE",
+        "BLR",
+        "CIV",
+        "COD",
+        "LTU",
+        "MMR",
+        "PAN",
+        "SRB",
+        "SVN",
+        "TZA",
+        "URY",
+        "VEN"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "drop": [
+        [
+          "MMR",
+          2001
+        ],
+        [
+          "MMR",
+          2002
+        ],
+        [
+          "MMR",
+          2003
+        ],
+        [
+          "MMR",
+          2004
+        ],
+        [
+          "MMR",
+          2005
+        ],
+        [
+          "MMR",
+          2006
+        ],
+        [
+          "MMR",
+          2007
+        ],
+        [
+          "MMR",
+          2008
+        ],
+        [
+          "MMR",
+          2009
+        ],
+        [
+          "MMR",
+          2010
+        ],
+        [
+          "MMR",
+          2011
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2001 (exchange rates). Myanmar from 2012. Venezuela left out (official rates)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "This is Uruguay in four races: the size of its economy, income per person, population and life expectancy. In each one, Uruguay runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 2001, Uruguay's economy was about twenty point nine billion dollars, first of the ten countries here with figures, about two hundred and thirty million dollars ahead of Slovenia."
+        },
+        {
+          "year": null,
+          "text": "This race starts in 2001, as several dollar figures here swing with exchange rates before then. Myanmar joins in 2012, the year it let its currency float, and Venezuela is left out, as its figures rest on official rates."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, a banking crisis spread from neighboring Argentina, and the Uruguayan peso lost much of its value. Uruguay's economy shrank by about a third in dollars, the only one here to shrink."
+        },
+        {
+          "year": null,
+          "text": "Six countries passed it in a single year, and Uruguay fell from first to seventh."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, it shrank again, to about twelve billion dollars, and Panama passed it too. From 2001 to 2003, Uruguay's economy lost more than two fifths of its size in dollars."
+        },
+        {
+          "year": 2005,
+          "text": "Then it recovered. In 2005, it grew by more than a quarter in dollars and passed Panama back, for seventh."
+        },
+        {
+          "year": 2008,
+          "text": "From 2003 to 2011, Uruguay's economy grew more than four times in dollars, to about fifty billion."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it passed Lithuania and Ivory Coast, for fifth, and in 2012 Slovenia and Serbia, for fourth."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Myanmar, for third, at about sixty one billion dollars."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, its economy shrank by about six percent in dollars, but Belarus and Azerbaijan shrank much more, and Uruguay was second, its best place since 2001, about two billion behind Myanmar."
+        },
+        {
+          "year": 2016,
+          "text": "Panama passed it in 2016. Uruguay passed Panama back in 2017, second again, at about sixty five billion dollars."
+        },
+        {
+          "year": 2019,
+          "text": "Then it slipped. Its economy shrank in dollars in 2019, and in 2020, during the pandemic, it fell by about a seventh. Uruguay dropped to eighth, and in 2021 to ninth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it grew by about a sixth in dollars and passed five countries in a single year, for fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Belarus and DR Congo passed it. Uruguay's economy is about eighty five point three billion dollars, eighth of eleven, about eight hundred and fifty million ahead of Myanmar."
+        },
+        {
+          "year": null,
+          "text": "Serbia leads, at about one hundred and one and a half billion. Since 2001, Uruguay's economy has grown about four times in dollars, less than all but Slovenia."
+        },
+        {
+          "year": null,
+          "text": "Azerbaijan, last in 2001, grew more than thirteen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "Uruguay's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "BHR",
+        "CRI",
+        "GRC",
+        "HRV",
+        "HUN",
+        "LVA",
+        "POL",
+        "PRT",
+        "ROU",
+        "SVK",
+        "URY"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, the first year with all twelve",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Uruguay's income per person was about six thousand and fifty dollars, fourth of these twelve, and less than half of Greece's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: Bahrain, Costa Rica, and nine countries in Europe. The race starts in 1995, the first year with figures for all twelve."
+        },
+        {
+          "year": 1996,
+          "text": "Uruguay was fourth every year until 2001, and in 1998 its figure reached about seven thousand eight hundred and forty dollars."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, in the banking crisis, its figure fell by more than a third in dollars, and Hungary, Croatia, Poland and Slovakia passed it in a single year."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, it fell again, to about three thousand six hundred and seventy dollars. Latvia and Costa Rica moved ahead, and Uruguay was tenth, ahead of only Bulgaria and Romania."
+        },
+        {
+          "year": 2005,
+          "text": "Then it climbed. From 2003 to 2013, Uruguay's figure grew five times in dollars, the fastest here."
+        },
+        {
+          "year": 2010,
+          "text": "It passed Poland and Latvia in 2010, and Croatia and Hungary in 2011, for fifth."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Slovakia by about twenty dollars, for fourth, at about eighteen thousand three hundred."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Greece, for third, its best place in this race."
+        },
+        {
+          "year": 2018,
+          "text": "Greece and Slovakia moved back ahead in 2018. In 2020, during the pandemic, Uruguay's figure fell by about a seventh, the biggest drop here, and three countries passed it."
+        },
+        {
+          "year": 2021,
+          "text": "Croatia passed it in 2021 by about thirty five dollars, and Uruguay was ninth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, its figure rose by more than a sixth, to about twenty one thousand dollars, and Uruguay passed five countries in a single year, for fourth."
+        },
+        {
+          "year": 2023,
+          "text": "Then others caught up. Uruguay slipped to fifth in 2023, seventh in 2024, and ninth in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, its income per person is about twenty five thousand two hundred dollars, ninth of twelve, and about seven hundred dollars behind Hungary."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, Uruguay's figure has grown a little more than four times in dollars. Romania, last in 1995, grew almost fourteen times, and is now tenth."
+        },
+        {
+          "year": null,
+          "text": "Portugal leads for the first time in this race, about twenty seven dollars ahead of Bahrain. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Uruguay's Population, 1960 to 2024",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARM",
+        "BIH",
+        "ERI",
+        "GEO",
+        "HRV",
+        "JAM",
+        "LTU",
+        "MNG",
+        "NAM",
+        "PRI",
+        "QAT",
+        "URY"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years. To 2024 (Qatar's 2025 figure is not reliable)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Uruguay had about two point five million people, fifth of these twelve. Croatia led, with about four point one million."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Croatia and Georgia to Mongolia, Namibia and Qatar. This race ends in 2024, as Qatar's 2025 figure is not reliable."
+        },
+        {
+          "year": 1962,
+          "text": "Even in the 1960s, Uruguay grew slowly, by about one percent a year, and by 1972 its growth had fallen to about half a percent."
+        },
+        {
+          "year": 1973,
+          "text": "Puerto Rico passed it in 1973 and Armenia in 1977, and Uruguay was seventh for twenty one years in a row, until 1997."
+        },
+        {
+          "year": 1984,
+          "text": "It passed three million people in 1984."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, it passed Armenia, whose population was shrinking."
+        },
+        {
+          "year": 2001,
+          "text": "From 2000 to 2006, Uruguay's own population grew by less than one percent in total."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, it passed Lithuania, also shrinking, for fifth."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Uruguay passed Bosnia and Herzegovina and Puerto Rico, for third, its best place in this race. Puerto Rico lost about one hundred and twenty thousand people that year."
+        },
+        {
+          "year": 2020,
+          "text": "Uruguay's population peaked in 2020, at almost three point four million, and has fallen a little every year since."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Mongolia and Eritrea, both still growing, passed it, and Uruguay was fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Uruguay has about three point three nine million people, fifth of twelve, its place in 1960, and about a third more than then."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now between about two point eight and three point nine million people. Georgia leads, ahead of Croatia."
+        },
+        {
+          "year": null,
+          "text": "Qatar, last in 1960 with about thirty six thousand people, now has more than three million, about eighty seven times as many."
+        },
+        {
+          "year": null,
+          "text": "Croatia and Bosnia and Herzegovina now have fewer people than in 1960. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Uruguay's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARM",
+        "BIH",
+        "CHN",
+        "COL",
+        "CUB",
+        "JOR",
+        "LBN",
+        "PER",
+        "POL",
+        "SVK",
+        "URY",
+        "XKX"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Uruguay could expect about sixty seven point seven years, second of these twelve, behind Slovakia, at about seventy point three."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from China, Colombia and Peru to Cuba, Jordan and Kosovo."
+        },
+        {
+          "year": 1963,
+          "text": "Through the 1960s, Uruguay gained only about one year in total, and Poland passed it in 1963."
+        },
+        {
+          "year": 1974,
+          "text": "Cuba passed it in 1974, and Uruguay was fourth until 1979."
+        },
+        {
+          "year": 1980,
+          "text": "In the early 1980s, its figure rose faster. In 1980, it passed Slovakia and Poland, for second, and from 1982 to 1997 it was second every year, behind Cuba."
+        },
+        {
+          "year": 1998,
+          "text": "Bosnia and Herzegovina passed it in 1998, and for twenty two years, until 2019, Uruguay stayed between third and fifth."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, its figure reached about seventy six point seven years."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Cuba, for third, at about seventy seven point six."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the first year of the pandemic, Uruguay's figure rose by almost nine tenths of a year, to about seventy eight point four, while most of its rivals fell."
+        },
+        {
+          "year": null,
+          "text": "It passed four countries and was first, for the only time in this race."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its figure fell by almost three years, to about seventy five point four, and China moved ahead."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it recovered by about a year, but nine countries passed it, and Uruguay was eleventh, its lowest place in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it rose by another year and two thirds, and passed nine countries in a single year, back to second."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Uruguay can expect about seventy eight point three years, fourth of twelve, about a tenth of a year behind Poland, first."
+        },
+        {
+          "year": null,
+          "text": "The whole chart now spans only about half a year, from Poland to Colombia, at about seventy seven point nine. Uruguay gained about ten and a half years since 1960, less than all but Slovakia."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Uruguay went from first in 2001 to eighth in the economy, and from fourth in 1995 to ninth in income per person. It is fifth in people, as in 1960, and fourth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Uruguay vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Uruguay in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Uruguay runs against the eleven countries closest to it on that measure today. How the 2002 banking crisis took it from first to seventh, how it climbed back, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Uruguay with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 2001 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 2001, as several dollar figures swing with exchange rates before then; Myanmar is shown from 2012, when it let the kyat float, and Venezuela is left out, as its figures rest on official exchange rates. Population (SP.POP.TOTL), 1960 to 2024, within today's borders; it ends in 2024, as Qatar's 2025 figure is not reliable. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Uruguay",
+      "Uruguay economy",
+      "Uruguay GDP",
+      "Uruguay GDP per capita",
+      "Uruguay population",
+      "Uruguay life expectancy",
+      "Uruguay 2002 crisis",
+      "South America",
+      "Latin America",
+      "bar chart race"
+    ]
+  }
+}

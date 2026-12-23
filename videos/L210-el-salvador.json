@@ -1,0 +1,411 @@
+{
+  "slug": "L210-el-salvador",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-12-27T14:00:00Z",
+  "segments": [
+    {
+      "title": "El Salvador and Its Closest Economies, 1990 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "BIH",
+        "CYP",
+        "GEO",
+        "GIN",
+        "HND",
+        "HTI",
+        "LBN",
+        "PNG",
+        "SEN",
+        "SLV",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1990, the first year with all twelve",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is El Salvador in four races: the size of its economy, income per person, population and life expectancy. In each one, El Salvador runs against the eleven countries closest to it on that measure today."
+        },
+        {
+          "year": null,
+          "text": "In 1990, the first year with figures for all twelve, El Salvador's economy was about four point eight billion dollars, fifth of twelve. Bosnia and Herzegovina led, at about seven point eight billion."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, El Salvador passed Bosnia and Herzegovina and Georgia, whose figures fell sharply in the early 1990s, for fourth."
+        },
+        {
+          "year": 1993,
+          "text": "From 1992 to 1995, its economy grew by more than ten percent a year in dollars. It passed Cyprus in 1993 and Senegal in 1994, for second."
+        },
+        {
+          "year": 1997,
+          "text": "Cyprus moved ahead in 1995, but El Salvador passed it back in 1997, and was second for six years in a row, until 2002, always behind Lebanon."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, El Salvador adopted the US dollar as its currency, so from then on its figures here no longer move with an exchange rate."
+        },
+        {
+          "year": 2003,
+          "text": "Cyprus passed it again in 2003, and Bosnia and Herzegovina in 2008, when El Salvador was fourth, at about eighteen billion dollars."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, during the global financial crisis, its economy shrank by about two percent, its only fall in dollars from 1990 to 2019."
+        },
+        {
+          "year": 2013,
+          "text": "Its growth slowed to about three percent a year, and in 2014 Senegal and Papua New Guinea passed it, leaving El Salvador sixth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, nine of its eleven rivals shrank in dollars, while El Salvador grew, and it passed four countries in a single year, for second."
+        },
+        {
+          "year": 2017,
+          "text": "Zambia passed it in 2017 and Senegal in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its economy shrank by about seven percent in dollars. In 2021, it grew by about a sixth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it passed Cyprus and Senegal, and El Salvador was first, for the only time in this race, at about thirty one point nine billion dollars, just ahead of Papua New Guinea."
+        },
+        {
+          "year": 2023,
+          "text": "It lasted one year. In 2023, Guinea, Cyprus, Senegal and Honduras passed it, and El Salvador was fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Georgia and Lebanon passed it too. El Salvador's economy is about thirty six point seven billion dollars, seventh of twelve, about one hundred and seventy million behind Lebanon."
+        },
+        {
+          "year": null,
+          "text": "Since 1990, El Salvador's economy has grown about seven and a half times in dollars. Albania, last in 1990, grew about fifteen times. Next, what this means per person."
+        }
+      ]
+    },
+    {
+      "title": "El Salvador's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "BOL",
+        "DZA",
+        "GNQ",
+        "GTM",
+        "IDN",
+        "JOR",
+        "LBN",
+        "LBY",
+        "SLV",
+        "TKM",
+        "UKR",
+        "VNM"
+      ],
+      "drop": [
+        [
+          "LBY",
+          1995
+        ],
+        [
+          "LBY",
+          1996
+        ],
+        [
+          "LBY",
+          1997
+        ],
+        [
+          "LBY",
+          1998
+        ],
+        [
+          "LBY",
+          1999
+        ],
+        [
+          "LBY",
+          2000
+        ],
+        [
+          "LBY",
+          2001
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995 (exchange rates). Libya from 2002. Vietnam revised up from 2010",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, El Salvador's income per person was about one thousand five hundred and fifty dollars, second of the eleven countries here with figures, behind Lebanon, at almost three thousand."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Guatemala and Bolivia to Ukraine, Vietnam and Indonesia. Libya is shown from 2002, when it unified its exchange rate."
+        },
+        {
+          "year": 1996,
+          "text": "El Salvador was second every year from 1995 to 2001, and its figure rose every year until 2008."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, it adopted the US dollar, and its figure kept rising steadily, by about three to nine percent a year."
+        },
+        {
+          "year": 2002,
+          "text": "But others rose faster. In 2002, Libya entered ahead of it and Equatorial Guinea passed it, and in 2003 Algeria did too."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Equatorial Guinea's figure, below El Salvador's until 2001, reached about eight thousand seven hundred dollars, as its oil output grew."
+        },
+        {
+          "year": 2007,
+          "text": "Ukraine passed El Salvador in 2007, and Jordan and Turkmenistan in 2008, leaving it eighth."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, its figure fell by only about two percent, while Ukraine's fell by more than a third, and El Salvador passed it back."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Ukraine moved ahead again, and El Salvador was ninth, its lowest place in this race."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Guatemala, its neighbor, passed it for the first time in this race."
+        },
+        {
+          "year": 2017,
+          "text": "Bolivia passed it in 2017. In 2020, during the pandemic, El Salvador's figure fell by about seven and a half percent, but Turkmenistan and Algeria fell more, and it passed both, for sixth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its figure jumped by about a sixth, to about four thousand six hundred and forty dollars, and El Salvador was fifth for three years in a row, passing five thousand dollars in 2022."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Turkmenistan moved ahead, and in 2025 Lebanon and Ukraine did too."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, El Salvador's income per person is about five thousand seven hundred and seventy dollars, eighth of twelve, about one hundred dollars behind Ukraine."
+        },
+        {
+          "year": null,
+          "text": "Since 1995, its figure has grown about three and three quarter times in dollars, less than all but Lebanon. But it fell in only two years, 2009 and 2020. Only Vietnam, which fell once, was steadier."
+        },
+        {
+          "year": null,
+          "text": "Equatorial Guinea leads, only about seventeen dollars ahead of Guatemala. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "El Salvador's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGR",
+        "COG",
+        "DNK",
+        "FIN",
+        "LBN",
+        "LBR",
+        "NIC",
+        "NOR",
+        "PRY",
+        "SGP",
+        "SLV",
+        "SRB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, El Salvador had about two point eight million people, sixth of these twelve. Bulgaria led, with about seven point nine million."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Denmark, Finland and Norway to Paraguay, Nicaragua, Singapore, Lebanon, Liberia and Congo."
+        },
+        {
+          "year": 1962,
+          "text": "In the 1960s, El Salvador grew fast, by almost three percent a year."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, it passed four million people, and Norway, for fifth."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980 and 1981, the first years of its civil war, which lasted until 1992, its growth slowed sharply, to less than one percent in 1981."
+        },
+        {
+          "year": 1986,
+          "text": "It passed Finland in 1986, five million people in 1987, and Denmark in 1988, for third, behind only Bulgaria and Serbia."
+        },
+        {
+          "year": 1993,
+          "text": "From the early 1990s, its growth slowed year after year, and by 2005 it had almost stopped, at about six million people."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, its population even fell slightly."
+        },
+        {
+          "year": 2013,
+          "text": "El Salvador was third for twenty six years in a row, from 1988 to 2013."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Lebanon's population jumped, and Lebanon passed it. In 2016, Paraguay and Nicaragua, both growing faster, passed it too, and El Salvador was sixth."
+        },
+        {
+          "year": 2017,
+          "text": "It passed Lebanon back in 2017, and was fifth for eight years, until 2024."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Congo passed it. El Salvador has about six point three seven million people, sixth of twelve, its place in 1960, and about two and a quarter times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "Its growth has picked up a little since 2020, to about half a percent a year."
+        },
+        {
+          "year": null,
+          "text": "Paraguay, seventh in 1960 with about a third fewer people than El Salvador, now leads, with about seven million. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "El Salvador's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "EGY",
+        "GTM",
+        "IND",
+        "IRQ",
+        "JAM",
+        "KGZ",
+        "MNG",
+        "SLV",
+        "SYR",
+        "TJK",
+        "UZB",
+        "VEN"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in El Salvador could expect about forty eight and a quarter years, eighth of these twelve. Jamaica led, at almost sixty four."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Guatemala, Venezuela and Jamaica to Egypt, Iraq, Syria, India, Mongolia and three countries of Central Asia."
+        },
+        {
+          "year": 1962,
+          "text": "Through the 1960s and 1970s, its figure rose by about a third of a year each year, and El Salvador slipped from eighth to eleventh by 1979."
+        },
+        {
+          "year": 1980,
+          "text": "In 1980, the first year of its civil war, which lasted until 1992, its figure fell by more than five years, to about forty eight and a half, and El Salvador was last."
+        },
+        {
+          "year": 1981,
+          "text": "It was last again in 1981 and 1983, but it recovered fast, and by 1984 it was back to about fifty six and a half, and tenth."
+        },
+        {
+          "year": 1990,
+          "text": "In 1990, it passed Guatemala and Tajikistan, for seventh, at about sixty two years. By 1992, it had gained more than fourteen years since 1980."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, it passed Iraq and Uzbekistan, for sixth, and in 1997 Egypt, for fifth."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, it passed Kyrgyzstan, for fourth, and stayed fourth for ten years, until 2011."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, as Syria's figure fell by about six years, El Salvador passed it, for third, its best place in this race, at about seventy one point four."
+        },
+        {
+          "year": 2013,
+          "text": "Then its figure fell slightly for four years in a row, from 2013 to 2016, and El Salvador slipped to sixth."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed Guatemala, Kyrgyzstan and Jamaica in a single year, back to third."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, its figure fell by almost two years in total, and El Salvador was seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by about two years, to about seventy two."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in El Salvador can expect about seventy two point three years, eighth of twelve, and less than half a year behind Guatemala, first."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Jamaica's figure was more than fifteen years higher than El Salvador's. Today, El Salvador is about seven tenths of a year ahead."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, El Salvador went from fifth to seventh in the economy, after a year in first place, and from second to eighth in income per person. In people and life expectancy, it holds its 1960 places."
+        },
+        {
+          "year": null,
+          "text": "That was the last video in our country series. Thank you for watching it."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Wednesday and Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "El Salvador vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "El Salvador in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, El Salvador runs against the eleven countries closest to it on that measure today. How its economy grew steadily after it adopted the US dollar in 2001, the year it led its peers, and where it stands now. The last video in our country series.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares El Salvador with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD), 1990 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation. The GDP race starts in 1990, the first year with figures for all twelve. In income per person, Libya is shown from 2002, when it unified its exchange rate, and Vietnam's figures were revised up from 2010. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "El Salvador",
+      "El Salvador economy",
+      "El Salvador GDP",
+      "El Salvador GDP per capita",
+      "El Salvador population",
+      "El Salvador life expectancy",
+      "El Salvador dollarization",
+      "Central America",
+      "Latin America",
+      "bar chart race"
+    ]
+  }
+}
