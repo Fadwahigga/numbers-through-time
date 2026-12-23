@@ -1,0 +1,437 @@
+{
+  "slug": "L111-kazakhstan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2029-02-03T14:00:00Z",
+  "segments": [
+    {
+      "title": "Kazakhstan and Its Closest Economies, 1995 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "CHL",
+        "CZE",
+        "DZA",
+        "EGY",
+        "FIN",
+        "GRC",
+        "HUN",
+        "KAZ",
+        "NGA",
+        "NZL",
+        "PER",
+        "PRT"
+      ],
+      "drop": [
+        [
+          "NGA",
+          1995
+        ],
+        [
+          "NGA",
+          1996
+        ],
+        [
+          "NGA",
+          1997
+        ],
+        [
+          "NGA",
+          1998
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 1995; Nigeria from 1999 (exchange rate). Nigeria revised up from 2019",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "This is Kazakhstan against its peers in four races: the economy, income per person, population and life expectancy. Each race has its own eleven rivals, the countries closest to Kazakhstan on that measure."
+        },
+        {
+          "year": null,
+          "text": "The economy race starts in 1995. Kazakhstan's earlier figures come from the Soviet years and the first years of its own currency, and Nigeria's bar starts in 1999, as its earlier figures use an official exchange rate."
+        },
+        {
+          "year": null,
+          "text": "In 1995, Kazakhstan's economy was about twenty billion dollars, last of the eleven countries with data, and less than a sixth the size of Greece's, first."
+        },
+        {
+          "year": 1996,
+          "text": "It was last on this chart every year from 1995 to 2006, twelve years in a row."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, as the tenge fell, its economy shrank by almost a quarter in dollars, to about seventeen billion."
+        },
+        {
+          "year": 2001,
+          "text": "Then, as oil prices rose, it grew fast. From 1999 to 2013, Kazakhstan's economy grew fourteen times in dollars."
+        },
+        {
+          "year": 2007,
+          "text": "It passed Peru in 2007, and New Zealand in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, as oil prices fell, it shrank by more than an eighth in dollars, and it was last again."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, it passed Peru, New Zealand and Hungary in a single year."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, it passed Greece, Algeria, Portugal and the Czech Republic, for fifth, at about two hundred and thirty seven billion dollars. That is its best place on this chart."
+        },
+        {
+          "year": 2014,
+          "text": "Then oil prices fell, and the tenge with them. From 2013 to 2016, its economy shrank by more than two fifths in dollars."
+        },
+        {
+          "year": 2016,
+          "text": "By 2016, Kazakhstan was eleventh, and it stayed eleventh every year until 2019."
+        },
+        {
+          "year": 2020,
+          "text": "It passed Algeria in 2020, and Greece in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, its economy passed its 2013 size in dollars for the first time, and Kazakhstan passed New Zealand and Algeria."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Nigeria, for seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kazakhstan's economy is about three hundred and six billion dollars, seventh of twelve, and fifteen times its 1995 size in dollars, by far the most growth here."
+        },
+        {
+          "year": null,
+          "text": "Greece, first in 1995 at more than six times Kazakhstan's size, is now about eight percent smaller. Next, what that means per person."
+        }
+      ]
+    },
+    {
+      "title": "Kazakhstan's Income Per Person, 1995 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1995,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "ARG",
+        "CHL",
+        "CHN",
+        "KAZ",
+        "MEX",
+        "MUS",
+        "MYS",
+        "RUS",
+        "SRB",
+        "TTO",
+        "TUR"
+      ],
+      "drop": [
+        [
+          "SRB",
+          1995
+        ],
+        [
+          "SRB",
+          1996
+        ],
+        [
+          "SRB",
+          1997
+        ],
+        [
+          "SRB",
+          1998
+        ],
+        [
+          "SRB",
+          1999
+        ],
+        [
+          "SRB",
+          2000
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1995, as above. Serbia from 2001 (exchange rate)",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, Kazakhstan's income per person was about one thousand two hundred dollars, ninth of the eleven countries with data, and less than half of Russia's."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Trinidad and Tobago and Turkey to Malaysia and Albania. Serbia appears from 2001, as its earlier figures use an official exchange rate."
+        },
+        {
+          "year": null,
+          "text": "Only Albania and China were behind Kazakhstan. Argentina, first, was about six times its figure."
+        },
+        {
+          "year": 1996,
+          "text": "Kazakhstan stayed ninth through the late 1990s. In 1999, as the tenge fell, its figure dropped by more than a fifth in dollars."
+        },
+        {
+          "year": 2001,
+          "text": "Serbia's bar appears in 2001, above Kazakhstan, which was tenth until 2005."
+        },
+        {
+          "year": 2003,
+          "text": "Then, as oil prices rose, its figure climbed fast. From 1999 to 2013, it grew more than twelve times in dollars."
+        },
+        {
+          "year": 2006,
+          "text": "Kazakhstan passed Serbia in 2006, Mauritius in 2010, and Mexico and Malaysia in 2011."
+        },
+        {
+          "year": 2012,
+          "text": "It passed Turkey in 2012, and Argentina in 2013, for fourth, at about thirteen thousand five hundred dollars. Fourth, in 2013 and 2014, is its highest place here."
+        },
+        {
+          "year": 2015,
+          "text": "Then oil prices fell, and so did the tenge. From 2013 to 2016, Kazakhstan's figure fell by more than two fifths in dollars."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016 alone, five countries passed it, and it fell to tenth, behind China."
+        },
+        {
+          "year": 2019,
+          "text": "From 2019 to 2021, Kazakhstan and Turkey traded places three times, twice by less than twenty dollars."
+        },
+        {
+          "year": 2022,
+          "text": "It passed Mauritius in 2022, and Malaysia in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Mexico, Argentina and China in a single year, for fifth, at about fourteen thousand two hundred dollars, above its 2013 figure for the first time."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Serbia and Argentina moved ahead. Kazakhstan's income per person is about fourteen thousand seven hundred dollars, seventh of twelve."
+        },
+        {
+          "year": null,
+          "text": "That is about twelve times its 1995 figure in dollars. Only China and Albania grew more here."
+        },
+        {
+          "year": null,
+          "text": "In 1995, it was less than half of Russia's. Today it is about five sixths. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Kazakhstan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHL",
+        "ECU",
+        "GTM",
+        "KAZ",
+        "LKA",
+        "MWI",
+        "NLD",
+        "ROU",
+        "SEN",
+        "SOM",
+        "TCD",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Kazakhstan had about nine point four million people, fourth of these twelve, behind Romania, the Netherlands and Sri Lanka."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from Malawi and Zambia to Ecuador and the Netherlands."
+        },
+        {
+          "year": 1961,
+          "text": "In 1961, its population grew by more than three percent, the fastest of the twelve."
+        },
+        {
+          "year": 1964,
+          "text": "It passed Sri Lanka in 1964, and the Netherlands in 1975, for second, behind Romania."
+        },
+        {
+          "year": 1980,
+          "text": "In the 1980s, its growth slowed to a little more than one percent a year."
+        },
+        {
+          "year": 1992,
+          "text": "Kazakhstan's population peaked in 1992, at about seventeen point three million."
+        },
+        {
+          "year": 1993,
+          "text": "Then, after the Soviet Union broke up, many people left. From 1992 to 1999, its population fell by almost one point nine million."
+        },
+        {
+          "year": 1994,
+          "text": "Sri Lanka passed it in 1994, the Netherlands in 1998, and Chile in 2000. Kazakhstan was fifth."
+        },
+        {
+          "year": 2001,
+          "text": "Growth returned in 2000, and from then until 2017, its growth rate rose every year."
+        },
+        {
+          "year": 2009,
+          "text": "Kazakhstan passed the Netherlands again in 2009, and Chile in 2015, for third."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Malawi passed it, but Kazakhstan passed Romania, and stayed third."
+        },
+        {
+          "year": 2022,
+          "text": "Zambia passed it in 2022, and Chad in 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kazakhstan has about twenty point eight million people, fifth of twelve, and about two and a fifth times its 1960 count."
+        },
+        {
+          "year": null,
+          "text": "Romania, first for forty eight years, has only about three percent more people than in 1960, and is now eighth."
+        },
+        {
+          "year": null,
+          "text": "Zambia, tenth in 1960 with about three million people, has grown almost seven times, and is now second."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Kazakhstan's Life Expectancy, 1960 to 2023",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2023,
+      "countries": [
+        "AZE",
+        "BGD",
+        "BLR",
+        "DOM",
+        "GEO",
+        "KAZ",
+        "MEX",
+        "MUS",
+        "NIC",
+        "PRY",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Kazakhstan could expect about fifty eight years, seventh of these twelve, and more than eleven years less than in Ukraine, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Mexico and Nicaragua to Paraguay and Mauritius."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, its figure rose by about two years, less than most countries here."
+        },
+        {
+          "year": 1962,
+          "text": "It passed Vietnam in 1962, and was sixth every year until 1973."
+        },
+        {
+          "year": 1974,
+          "text": "Mexico passed it in 1974, and Vietnam and the Dominican Republic in 1975. Kazakhstan was ninth every year from 1975 to 1993."
+        },
+        {
+          "year": 1980,
+          "text": "In the 1980s, its figure rose faster, to a peak of about sixty six in 1988."
+        },
+        {
+          "year": 1989,
+          "text": "Then it fell for nine years in a row, to about sixty three point three in 1997."
+        },
+        {
+          "year": 1994,
+          "text": "Nicaragua passed it in 1994, Azerbaijan in 1998, and Bangladesh in 2005."
+        },
+        {
+          "year": 2005,
+          "text": "From 2005 to 2009, Kazakhstan was last of the twelve."
+        },
+        {
+          "year": 2010,
+          "text": "Then it climbed fast. From 2009 to 2019, its figure rose by more than six years, the biggest gain here."
+        },
+        {
+          "year": 2017,
+          "text": "It passed Azerbaijan in 2017, and the Dominican Republic in 2019."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure fell by about two and a half years, and in 2021 by about one more, to about seventy point one."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it rose by more than three years, almost back to its 2019 level, and passed Ukraine."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it passed Belarus, the Dominican Republic and Mauritius, for seventh, its best place since 1974."
+        },
+        {
+          "year": null,
+          "text": "In 2023, a baby born in Kazakhstan could expect about seventy four and a half years, seventh of twelve, and less than a year less than in Mexico, first."
+        },
+        {
+          "year": null,
+          "text": "Kazakhstan has gained about sixteen and a half years since 1960. Belarus, more than eleven years ahead of it in 1960, is now behind it."
+        },
+        {
+          "year": null,
+          "text": "Across the four races, Kazakhstan started last in the economy and ninth in income per person. Today it is seventh in both, fifth in people and seventh in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Kazakhstan vs Its Peers: GDP, Income, Population and Life Expectancy, 1960 to 2025",
+    "description": "Kazakhstan in four bar chart races: the size of the economy, income per person, population and life expectancy. In each race, Kazakhstan runs against the eleven countries closest to it on that measure today. Where Kazakhstan started, how oil prices and the tenge moved it, and where it stands now.\n\nChapters:\n{chapters}\n\nData: World Bank. Each chapter compares Kazakhstan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1995 to 2025, in US dollars of each year, not adjusted for inflation; they start in 1995 because earlier Kazakh figures come from the Soviet years and the first years of the tenge. Nigeria is shown from 1999 and Serbia from 2001, as their earlier figures use official exchange rates; Nigeria's figures were revised upward from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2023.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Kazakhstan",
+      "Kazakhstan economy",
+      "Kazakhstan GDP history",
+      "Kazakhstan GDP per capita",
+      "Kazakhstan population",
+      "Kazakhstan life expectancy",
+      "tenge",
+      "Central Asia",
+      "data visualization",
+      "bar chart race"
+    ]
+  }
+}
