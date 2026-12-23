@@ -1,0 +1,445 @@
+{
+  "slug": "L063-ethiopia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-03-04T14:00:00Z",
+  "segments": [
+    {
+      "title": "Ethiopia and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BGR",
+        "DOM",
+        "ECU",
+        "ETH",
+        "GHA",
+        "GTM",
+        "HRV",
+        "KEN",
+        "LKA",
+        "OMN",
+        "PRI"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates)",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Ethiopia against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own rivals, the countries closest to Ethiopia on that measure."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000, after years when official exchange rates distort Ethiopia and others in dollars."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Ethiopia's economy was about eight billion dollars, eleventh of twelve, and less than a seventh of Puerto Rico's, first."
+        },
+        {
+          "year": 2001,
+          "text": "In the early 2000s, its figure barely moved, and in 2006, when Ghana's bar jumped, Ethiopia fell to last."
+        },
+        {
+          "year": 2007,
+          "text": "Then it took off. From 2005 to 2009, Ethiopia's economy grew more than two and a half times in dollars, to about thirty two billion."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009 to 2014, Ethiopia and Ghana swapped places five times."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Ethiopia passed Croatia and Bulgaria, and in 2016, Guatemala and Angola."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, it passed the Dominican Republic, Sri Lanka, Oman and Angola in a single year, for fourth."
+        },
+        {
+          "year": 2020,
+          "text": "It passed Ecuador in 2020, and Puerto Rico in 2021, for second."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Ethiopia passed Angola and led this group, at about one hundred and thirty six billion dollars. Twenty three years earlier, it was eleventh."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it reached about one hundred and fifty billion dollars, almost a fifth ahead of Puerto Rico, in second."
+        },
+        {
+          "year": 2025,
+          "text": "Then, after the birr was allowed to float in 2024, Ethiopia's economy fell by about a sixth in dollars in 2025, and five countries passed it."
+        },
+        {
+          "year": null,
+          "text": "Ethiopia is now sixth, at about one hundred and twenty six billion dollars, still more than fifteen times its 2000 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "This race is close: all twelve are between about one hundred and six and one hundred and thirty six billion dollars. Kenya leads, less than ten billion ahead of Ethiopia."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person, against a very different group of countries."
+        }
+      ]
+    },
+    {
+      "title": "Ethiopia's Income Per Person, 2001 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2001,
+      "last_year": 2025,
+      "countries": [
+        "BFA",
+        "CAF",
+        "COD",
+        "ETH",
+        "GMB",
+        "GNB",
+        "LBR",
+        "LSO",
+        "NER",
+        "RWA",
+        "SLE",
+        "TCD"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2001 (exchange rates in 2000)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In 2001, Ethiopia's income per person was about one hundred and twenty dollars, last of these twelve, and about a quarter of Gambia's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, all of them in Africa. The race starts in 2001, as some of their figures for 2000 are distorted by exchange rates."
+        },
+        {
+          "year": 2002,
+          "text": "Ethiopia stayed last every year until 2008."
+        },
+        {
+          "year": 2004,
+          "text": "But from 2004 to 2008, its figure more than doubled in dollars, to about three hundred and sixteen."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it passed DR Congo for the first time. DR Congo passed it back in 2010, and Ethiopia passed it again in 2012."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Ethiopia passed the Central African Republic and Niger, for ninth."
+        },
+        {
+          "year": 2017,
+          "text": "Then it kept climbing: past Gambia in 2017, Liberia in 2018, Burkina Faso and Guinea-Bissau in 2019, and Rwanda in 2020."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Guinea-Bissau and Burkina Faso passed it back, by a few dollars each."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Ethiopia passed Chad, Guinea-Bissau and Burkina Faso, for third, and in 2023 it passed Lesotho, for second."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Rwanda and led this group for the first time, at about one thousand one hundred and thirty dollars, more than nine and a half times its 2001 figure in dollars."
+        },
+        {
+          "year": 2025,
+          "text": "Then, with the birr floating, its figure fell by almost a fifth in dollars in 2025, and six countries passed it. Ethiopia is now seventh."
+        },
+        {
+          "year": null,
+          "text": "Its income per person is about nine hundred and thirty dollars, still almost eight times its 2001 figure, the biggest gain here."
+        },
+        {
+          "year": null,
+          "text": "Burkina Faso leads, at about one thousand one hundred and fifty dollars, and Ethiopia is about four fifths of it."
+        },
+        {
+          "year": null,
+          "text": "Next, population."
+        }
+      ]
+    },
+    {
+      "title": "Ethiopia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "COD",
+        "EGY",
+        "ETH",
+        "IRN",
+        "JPN",
+        "MEX",
+        "PHL",
+        "RUS",
+        "TUR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Ethiopia had about twenty one million people, eleventh of these twelve, and less than a fifth as many as Russia, first."
+        },
+        {
+          "year": null,
+          "text": "These figures use today's borders, so they leave out Eritrea, which was part of Ethiopia until 1993."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s and 1970s, Ethiopia added about six and a half million people each decade. Then its growth sped up."
+        },
+        {
+          "year": 1980,
+          "text": "In the 1980s, it added about thirteen million, twice as many as in the 1970s."
+        },
+        {
+          "year": 1990,
+          "text": "For thirty nine years, from 1960 to 1998, Ethiopia stayed eleventh."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, it passed Turkey, its first move up the chart, and in 2000, Iran."
+        },
+        {
+          "year": 2001,
+          "text": "In the 2000s, Ethiopia added about twenty three million people."
+        },
+        {
+          "year": 2008,
+          "text": "It passed Vietnam in 2008, and Egypt in 2009."
+        },
+        {
+          "year": 2011,
+          "text": "The 2010s were its biggest decade: Ethiopia added about twenty eight million people, more than any other country here."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed the Philippines."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Ethiopia passed Japan, which had more than four times as many people in 1960."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed Mexico, for fourth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Ethiopia has about one hundred and thirty five million people, fourth of twelve, and more than six times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "It grows by about two and a half percent a year, second here only to DR Congo. Russia, in third, is about eight million people ahead, and its population is shrinking slightly."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Ethiopia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ETH",
+        "GAB",
+        "MMR",
+        "MWI",
+        "NAM",
+        "PAK",
+        "RWA",
+        "SDN",
+        "TLS",
+        "TZA",
+        "UGA",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Ethiopia could expect about forty years, tenth of these twelve, and eleven years less than in Zambia, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: eight in Africa, and Pakistan, Myanmar and Timor-Leste."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Ethiopia's figure rose only slowly, by about two and a half years in the whole decade."
+        },
+        {
+          "year": 1974,
+          "text": "In 1974, during a famine, it fell by two years, and Ethiopia dropped to eleventh."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, as an even worse famine began, its figure fell by about seven years, to about thirty six."
+        },
+        {
+          "year": 1987,
+          "text": "It recovered in 1987, rising by about seven and a half years in a single year."
+        },
+        {
+          "year": 1991,
+          "text": "From 1991, Ethiopia climbed. It passed Rwanda and Timor-Leste in 1991, Zambia in 1992, and Uganda in 1994, for seventh."
+        },
+        {
+          "year": 2000,
+          "text": "From 2000 to 2019, Ethiopia's figure rose by more than three quarters of a year every year."
+        },
+        {
+          "year": 2005,
+          "text": "But its rivals rose too, and Ethiopia stayed between seventh and ninth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Ethiopia's figure kept rising, and it passed Pakistan and Sudan, for seventh."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it passed Tanzania and Myanmar for sixth, its best place so far."
+        },
+        {
+          "year": 2023,
+          "text": "Namibia and Malawi passed it in 2023, by about a tenth of a year, but Ethiopia passed both back the next year."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Ethiopia can expect about sixty seven and a half years, sixth of twelve, and about twenty eight years more than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Only Timor-Leste and Malawi, the two countries below Ethiopia in 1960, gained more."
+        },
+        {
+          "year": null,
+          "text": "Ethiopia is now less than a year behind Gabon, first. In 1984, it was more than twenty two years behind."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Ethiopia's Exports, 2016 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2016,
+      "last_year": 2024,
+      "countries": [
+        "ARM",
+        "BIH",
+        "ETH",
+        "GEO",
+        "GTM",
+        "HND",
+        "LKA",
+        "MNG",
+        "PRY",
+        "TZA",
+        "VEN",
+        "ZMB"
+      ],
+      "exclude": [
+        "VEN"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 2016, the first year for all. Venezuela left out (exchange rate)",
+      "lines": [
+        {
+          "year": 2016,
+          "text": "In 2016, Ethiopia sold about five billion dollars of goods and services abroad, tenth of these eleven, and less than a third as much as Sri Lanka, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the countries closest to it on this measure today. Venezuela is left out, as its figures after 2015 use an official exchange rate."
+        },
+        {
+          "year": null,
+          "text": "The race starts in 2016, the first year with figures for all eleven."
+        },
+        {
+          "year": 2017,
+          "text": "From 2016 to 2019, Ethiopia's exports grew by more than a third, to about seven billion dollars, but it stayed tenth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, exports fell in ten of these eleven countries. Ethiopia's fell by only about three and a half percent, and it passed Bosnia and Herzegovina and Georgia, for eighth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Bosnia and Herzegovina passed it back, and in 2022, Georgia did too, even as Ethiopia's exports passed ten billion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Ethiopia's exports fell by more than a tenth, Armenia passed it, and Ethiopia was last for two years."
+        },
+        {
+          "year": 2024,
+          "text": "Armenia, last in 2016 at about three and a half billion dollars, was second by 2024, at about nineteen billion."
+        },
+        {
+          "year": null,
+          "text": "In 2024, Ethiopia is last of these eleven, at about eight billion dollars, about one and a half times its 2016 figure."
+        },
+        {
+          "year": null,
+          "text": "Armenia grew fastest here, more than five times over. Sri Lanka still leads, at about twenty billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Ethiopia started near the bottom almost everywhere. It led its economic rivals for two years, and its income rivals for one."
+        },
+        {
+          "year": null,
+          "text": "Today it is fourth in population, sixth in the economy and in life expectancy, seventh in income per person, and last in exports."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Ethiopia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Ethiopia in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Ethiopia runs against the countries closest to it on that measure today. Where Ethiopia started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Ethiopia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter. In the exports chapter, Venezuela is left out because its figures after 2015 use an official exchange rate, so ten rivals remain.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, and GDP per capita (NY.GDP.PCAP.CD), 2001 to 2025, in US dollars of each year, not adjusted for inflation; earlier years are left out because official exchange rates distort several countries in dollars. Ethiopia's birr was allowed to float in 2024, so its 2025 figures fall in dollars. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so Ethiopia excludes Eritrea in every year. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 2016 to 2024, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Ethiopia",
+      "Ethiopia economy",
+      "Ethiopia GDP history",
+      "Ethiopia GDP per capita",
+      "Ethiopia population",
+      "Ethiopia life expectancy",
+      "Ethiopia exports",
+      "birr",
+      "Africa economy",
+      "bar chart race"
+    ]
+  }
+}

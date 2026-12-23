@@ -1,0 +1,450 @@
+{
+  "slug": "L061-pakistan",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-02-19T14:00:00Z",
+  "segments": [
+    {
+      "title": "Pakistan and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "CHL",
+        "COL",
+        "CZE",
+        "DNK",
+        "EGY",
+        "HKG",
+        "IRN",
+        "MYS",
+        "PAK",
+        "ROU",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000, where Pakistan's series has a break",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Pakistan against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Pakistan on that measure."
+        },
+        {
+          "year": null,
+          "text": "The two money races start in 2000. In the World Bank's figures, Pakistan's economy jumps by more than half from 1999 to 2000, a break in the series rather than real growth."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Pakistan's economy was about ninety nine billion dollars, seventh of twelve, and a little under three fifths of Hong Kong's, first."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, it passed Egypt by less than half a billion dollars, for sixth."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Pakistan passed Malaysia and Colombia, for fifth."
+        },
+        {
+          "year": 2007,
+          "text": "Then others grew faster. Colombia and the Czech Republic passed Pakistan in 2007, and Romania in 2008. By 2010, it was tenth."
+        },
+        {
+          "year": 2012,
+          "text": "It climbed back. Pakistan passed the Czech Republic in 2012, Chile in 2014, and Colombia in 2015."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, it passed Denmark and Malaysia in a single year, for fifth."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Pakistan reached fourth, its best place here, at about three hundred and thirty nine billion dollars, less than two billion behind Hong Kong."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, as the rupee fell, its economy shrank by about a tenth in dollars. Bangladesh, Denmark and Colombia passed it, and Bangladesh has stayed ahead ever since."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, it shrank by about a tenth again in dollars, and Pakistan fell to eleventh, its lowest place, just ahead of Chile."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, it passed the Czech Republic, for tenth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Pakistan's economy is about four hundred and nine billion dollars, ninth of twelve, a little more than four times its 2000 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "The race is now very close: all twelve are between about three hundred and fifty seven and four hundred and seventy three billion dollars. Malaysia leads, and Pakistan is about eighty six percent of it."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh, about half Pakistan's size in 2000, is now about a tenth bigger. Its economy grew about eight and a half times in dollars, Pakistan's about four."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person, against a very different group of countries."
+        }
+      ]
+    },
+    {
+      "title": "Pakistan's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BEN",
+        "CMR",
+        "MMR",
+        "NGA",
+        "NPL",
+        "PAK",
+        "TGO",
+        "TJK",
+        "TLS",
+        "TZA",
+        "UGA",
+        "ZMB"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 2000 (series break). Nigeria revised up from 2019",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Pakistan's income per person was about six hundred and forty dollars, second of these twelve, behind Cameroon at about seven hundred and ten."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, seven in Africa and four in Asia."
+        },
+        {
+          "year": 2001,
+          "text": "In 2002, Nigeria and Benin passed Pakistan, and it fell to fourth."
+        },
+        {
+          "year": 2003,
+          "text": "From 2002 to 2008, Pakistan's figure grew by about three quarters in dollars, to about one thousand and seventy."
+        },
+        {
+          "year": 2006,
+          "text": "Zambia passed it in 2006, and in 2009, Pakistan's figure fell by almost a tenth in dollars."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Myanmar passed Pakistan. Pakistan took the place back in 2012 by about a dollar, then lost it again in 2014."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Pakistan passed Zambia, Benin and Myanmar in a single year, and rose from sixth to third."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, it passed Cameroon for second, at about one thousand five hundred and twenty dollars, its best place since 2001."
+        },
+        {
+          "year": 2018,
+          "text": "Cameroon took second back in 2018. Then Pakistan's figure fell two years in a row, by almost a fifth in dollars, and by 2020 it was sixth."
+        },
+        {
+          "year": 2022,
+          "text": "It climbed back to fourth by 2022, then fell to sixth in 2023, as Benin and Nepal passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Pakistan passed Nepal, Timor-Leste and Nigeria in a single year, for third."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Pakistan's income per person is about one thousand six hundred dollars, fourth of twelve, two and a half times its 2000 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Tajikistan passed it this year. Last of the twelve in 2000, at about one hundred and forty dollars, Tajikistan's figure grew about twelve times."
+        },
+        {
+          "year": null,
+          "text": "Only Nigeria's figure grew less than Pakistan's here. Cameroon leads, at about one thousand nine hundred and eighty dollars, and Pakistan is about four fifths of it."
+        },
+        {
+          "year": null,
+          "text": "Next, population, where Pakistan races the biggest countries on Earth."
+        }
+      ]
+    },
+    {
+      "title": "Pakistan's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "EGY",
+        "ETH",
+        "IDN",
+        "JPN",
+        "MEX",
+        "NGA",
+        "PAK",
+        "PHL",
+        "RUS",
+        "USA"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Pakistan had about forty six million people, seventh of these twelve, and about half as many as Indonesia."
+        },
+        {
+          "year": null,
+          "text": "These figures use today's borders, so this is only the western part of the Pakistan of 1960. The eastern part became Bangladesh in 1971, and races here on its own."
+        },
+        {
+          "year": 1961,
+          "text": "In the 1960s, Pakistan added about fourteen and a half million people. Its gain grew every decade until the 2000s."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Pakistan passed Bangladesh, which had about six million more people in 1960."
+        },
+        {
+          "year": 1993,
+          "text": "It passed Japan in 1993, and Russia in 1999, for fourth."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, Pakistan had about one hundred and fifty five million people, more than three times its 1960 figure."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it passed Brazil for third, behind only the United States and Indonesia. In sixty six years, Pakistan has never moved down a place here."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Indonesia had about forty seven million more people than Pakistan. By 2025, the gap was a little over thirty million."
+        },
+        {
+          "year": 2020,
+          "text": "Since 2020, Pakistan has added about twenty million people, almost twice as many as Indonesia."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Pakistan has about two hundred and fifty five million people, third of twelve, and about five and a half times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "It has added about two hundred and ten million people since 1960, more than any other country here, even the United States and Indonesia."
+        },
+        {
+          "year": null,
+          "text": "Pakistan now has almost nine tenths as many people as Indonesia, up from about half in 1960, and about three quarters as many as the United States."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Pakistan's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "BOL",
+        "ETH",
+        "GAB",
+        "MMR",
+        "MRT",
+        "MWI",
+        "NAM",
+        "PAK",
+        "RWA",
+        "TLS",
+        "TZA",
+        "UGA"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Pakistan could expect about forty four years, fifth of these twelve, about a hundredth of a year ahead of Myanmar."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: eight in Africa, two in Asia, and Bolivia."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Pakistan's figure rose by almost a year every year, and by 1968 it was second, behind only Namibia."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, a year of war in which Bangladesh became independent, Pakistan's figure fell by almost four years, and it dropped to fifth."
+        },
+        {
+          "year": 1972,
+          "text": "It recovered the next year, back to second."
+        },
+        {
+          "year": 1980,
+          "text": "From 1980 to 1988, Pakistan was second every year, within about a year of Gabon, first."
+        },
+        {
+          "year": 1989,
+          "text": "Then its gains slowed. From 1989 to 1996, Pakistan's figure rose by less than one year in total."
+        },
+        {
+          "year": 1997,
+          "text": "Bolivia passed it in 1997. From 2000 to 2003, Pakistan was second again, this time behind Bolivia."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, the year of the Kashmir earthquake, its figure dipped by more than half a year, then recovered the next year."
+        },
+        {
+          "year": 2008,
+          "text": "From 2008 to 2019, Pakistan was fourth every year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, its figure fell by about a year, and six countries passed it in a single year. Pakistan dropped from fourth to ninth."
+        },
+        {
+          "year": 2022,
+          "text": "By 2022, it was back to sixth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Pakistan can expect almost sixty eight years, seventh of twelve, about twenty four more than in 1960."
+        },
+        {
+          "year": null,
+          "text": "All twelve are now within about one point seven years of each other. In 1960, first and last were about sixteen years apart."
+        },
+        {
+          "year": null,
+          "text": "Malawi, second to last in 1960 at about thirty five years, gained almost thirty three, about nine more than Pakistan. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Pakistan's Exports, 1994 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1994,
+      "last_year": 2024,
+      "countries": [
+        "BHR",
+        "COD",
+        "CRI",
+        "CYP",
+        "DZA",
+        "ECU",
+        "EST",
+        "GHA",
+        "KHM",
+        "LBY",
+        "PAK",
+        "PAN"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. 1994 to 2024, the years with data for all twelve",
+      "lines": [
+        {
+          "year": 1994,
+          "text": "In 1994, Pakistan sold about eight and a half billion dollars of goods and services abroad, second of these twelve, behind Algeria."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. The race starts in 1994, the first year with figures for all twelve."
+        },
+        {
+          "year": 1995,
+          "text": "From 1995 to 2002, Pakistan's exports barely moved, at about ten to eleven billion dollars a year."
+        },
+        {
+          "year": 2003,
+          "text": "From 2002 to 2008, they more than doubled, to about twenty four billion. But two oil exporters grew faster: Libya passed Pakistan in 2003, and Ecuador in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, as oil prices fell, Pakistan's exports dipped only slightly, and it passed Ecuador back."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, with Libya's exports cut by war, Pakistan rose to second."
+        },
+        {
+          "year": 2012,
+          "text": "The next year, Libya's exports came back, and Bahrain, Panama and Ecuador passed Pakistan too. It fell to sixth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as oil prices fell again, Pakistan passed Bahrain and Ecuador and returned to second."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Algeria's exports fell by more than a third, and Pakistan led this group for the only time, at about twenty eight billion dollars."
+        },
+        {
+          "year": 2021,
+          "text": "It lasted one year. In 2021, Algeria, Bahrain and Libya passed it, and Pakistan was fourth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Pakistan's exports reached about forty billion dollars, their highest here, then fell by about a tenth in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Pakistan sells about thirty nine billion dollars abroad, fourth of twelve, about four and a half times its 1994 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Only Libya's exports grew more slowly here. Cambodia, last in 1994 at about seven hundred million dollars, grew about forty two times, to about thirty billion."
+        },
+        {
+          "year": null,
+          "text": "The race is tight: Pakistan is about one and a half billion dollars behind Cyprus, and less than a hundred million ahead of Panama."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Pakistan climbed steadily only in population, from seventh to third. Today it is ninth in the economy, fourth in income per person and in exports, and seventh in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Pakistan vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Pakistan in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Pakistan runs against the eleven countries closest to it on that measure today. Where Pakistan started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Pakistan with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because the World Bank's series for Pakistan has a break between 1999 and 2000. Nigeria's figures were revised upward from 2019. Population (SP.POP.TOTL), 1960 to 2025, within today's borders, so Pakistan before 1971 excludes today's Bangladesh. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 1994 to 2024, the years with data for all twelve countries, not adjusted for inflation.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Pakistan",
+      "Pakistan economy",
+      "Pakistan GDP history",
+      "Pakistan GDP per capita",
+      "Pakistan population",
+      "Pakistan life expectancy",
+      "Pakistan exports",
+      "Pakistan vs Bangladesh",
+      "South Asia",
+      "bar chart race"
+    ]
+  }
+}

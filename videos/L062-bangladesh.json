@@ -1,0 +1,460 @@
+{
+  "slug": "L062-bangladesh",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-02-26T14:00:00Z",
+  "segments": [
+    {
+      "title": "Bangladesh and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COL",
+        "DNK",
+        "HKG",
+        "IRN",
+        "MYS",
+        "NOR",
+        "PAK",
+        "PHL",
+        "ROU",
+        "VNM",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates). Bangladesh's new series from 2016",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Bangladesh against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Bangladesh on that measure."
+        },
+        {
+          "year": null,
+          "text": "The money races start in 2000, after years when official exchange rates distort some of these countries in dollars."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Bangladesh's economy was about fifty three billion dollars, tenth of twelve, and less than a third of Hong Kong's, first."
+        },
+        {
+          "year": 2001,
+          "text": "Through the early 2000s, Bangladesh grew steadily, but others grew faster. Romania passed it in 2004, and Vietnam in 2008."
+        },
+        {
+          "year": 2008,
+          "text": "From 2008 to 2014, Bangladesh was last of the twelve every year, although its economy almost doubled in those years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Romania, and in 2016, Vietnam."
+        },
+        {
+          "year": 2016,
+          "text": "By the World Bank's count, Bangladesh's figures from 2016 on come from a newer, larger series, so its bar jumps by more than a third that year."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Bangladesh passed Iran, Denmark, Colombia and Pakistan in a single year, and rose from tenth to sixth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, as seven of the other eleven shrank in dollars, Bangladesh's economy grew by about six and a half percent, the most here, and it passed four more countries, for second."
+        },
+        {
+          "year": 2021,
+          "text": "South Africa passed it in 2021, but Bangladesh took second back in 2022, at about four hundred and sixty billion dollars, three quarters of Norway's."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, as the taka lost value, its economy fell by about five percent in dollars, and Iran passed it."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Vietnam and the Philippines passed Bangladesh. In 2025, Malaysia, Denmark and Colombia did too, Colombia by less than a billion dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Bangladesh's economy is about four hundred and fifty six billion dollars, seventh of twelve, and about eight and a half times its 2000 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Only Vietnam and Romania grew faster here. Vietnam, last in 2000 at about thirty one billion dollars, is now second."
+        },
+        {
+          "year": null,
+          "text": "Norway leads, at about five hundred and thirty one billion dollars, and Bangladesh is about six sevenths of it."
+        },
+        {
+          "year": null,
+          "text": "Next, income per person, against a very different group of countries."
+        }
+      ]
+    },
+    {
+      "title": "Bangladesh's Income Per Person, 2000 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "CIV",
+        "COG",
+        "GIN",
+        "HTI",
+        "IND",
+        "KEN",
+        "KHM",
+        "LAO",
+        "MRT",
+        "SEN",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "ZWE",
+          2017
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Bangladesh's new series from 2016. Zimbabwe 2017 left out",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "In 2000, Bangladesh's income per person was about four hundred dollars, tenth of these twelve, and less than two fifths of Congo's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: India and two more in Asia, seven in Africa, and Haiti."
+        },
+        {
+          "year": 2001,
+          "text": "In the early 2000s, Bangladesh's figure barely moved, and in 2005 and 2006, Cambodia and Laos passed it."
+        },
+        {
+          "year": 2009,
+          "text": "From 2009 to 2014, Bangladesh was last of the twelve, though its figure grew by about three fifths in those years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Guinea."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Bangladesh's newer series begins, and its bar jumps by more than a third. It passed five countries that year, for sixth."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Bangladesh came within about a dollar of India."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, by the World Bank's count, it passed India by about ninety dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, as India's figure fell, Bangladesh passed four more countries, for second."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it reached about two thousand seven hundred and twenty dollars and led this group for the only time, more than four hundred dollars ahead of India."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, as the taka lost value, its figure fell by about six percent in dollars, and Ivory Coast took first place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Cambodia and Guinea passed Bangladesh, and it stayed ahead of India by about two dollars."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Zimbabwe, Haiti and India passed it. Bangladesh's income per person is about two thousand six hundred dollars, seventh of twelve."
+        },
+        {
+          "year": null,
+          "text": "That is about six and a half times its 2000 figure in dollars. Only Cambodia and Laos grew faster here."
+        },
+        {
+          "year": null,
+          "text": "Ivory Coast leads, at about three thousand and fifty dollars, and the whole chart now spans only about eight hundred dollars."
+        },
+        {
+          "year": null,
+          "text": "Next, population, where Bangladesh's rivals are some of the most populous countries on Earth."
+        }
+      ]
+    },
+    {
+      "title": "Bangladesh's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "BRA",
+        "COD",
+        "EGY",
+        "ETH",
+        "IDN",
+        "JPN",
+        "MEX",
+        "NGA",
+        "PAK",
+        "PHL",
+        "RUS"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Bangladesh had about fifty two million people, fifth of these twelve, and about six million more than Pakistan."
+        },
+        {
+          "year": null,
+          "text": "These figures use today's borders. Until 1971, Bangladesh was the eastern part of Pakistan."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, Bangladesh stayed fifth, behind Russia, Japan, Indonesia and Brazil."
+        },
+        {
+          "year": 1980,
+          "text": "The 1980s were its biggest decade: Bangladesh added about twenty four million people."
+        },
+        {
+          "year": 1987,
+          "text": "But Pakistan grew faster, and passed Bangladesh in 1987. Bangladesh fell to sixth."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Bangladesh passed Japan, back to fifth."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, Nigeria passed Bangladesh, and in the same year, Bangladesh passed Russia, so it stayed fifth."
+        },
+        {
+          "year": 2010,
+          "text": "From 1960 to 2025, Bangladesh was fifth in every year but ten."
+        },
+        {
+          "year": 2011,
+          "text": "Its growth slowed as families became smaller. In the 2010s, Bangladesh added about fourteen million people, fewer than in the 1960s."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Bangladesh has about one hundred and seventy six million people, fifth of twelve, where it started, and almost three and a half times as many as in 1960."
+        },
+        {
+          "year": null,
+          "text": "Pakistan, about six million people behind Bangladesh in 1960, is now about eighty million ahead."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh now grows by about one point two percent a year, slower than Pakistan and the four African countries here, but faster than Indonesia, Brazil and Mexico."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Bangladesh's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AZE",
+        "BGD",
+        "BGR",
+        "BLR",
+        "GEO",
+        "KAZ",
+        "MAR",
+        "MEX",
+        "NIC",
+        "PRY",
+        "UKR",
+        "VNM"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Bangladesh could expect about forty four years, eleventh of these twelve, and about twenty five years less than in Ukraine, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Vietnam and Mexico to five former Soviet republics."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Bangladesh's figure rose by about half a year every year, to almost forty nine by 1969."
+        },
+        {
+          "year": 1970,
+          "text": "In 1970, the year of the Bhola cyclone, it fell by six years, and Bangladesh dropped to last."
+        },
+        {
+          "year": 1971,
+          "text": "In 1971, the year of its war of independence, it fell to about twenty six and a half years, the lowest figure anywhere in this race."
+        },
+        {
+          "year": 1972,
+          "text": "It recovered to about forty nine and a half the next year."
+        },
+        {
+          "year": 1980,
+          "text": "From 1980 to 2004, Bangladesh was last every year."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991, the year of another great cyclone, its figure dipped by two years, then recovered."
+        },
+        {
+          "year": 1992,
+          "text": "Then it rose fast. From 1990 to 2019, Bangladesh gained almost seventeen years, while Bulgaria, first, gained three and a half."
+        },
+        {
+          "year": 2005,
+          "text": "In 2005, it passed Kazakhstan, which took the place back in 2010."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, Bangladesh was about two and a half years behind Bulgaria, but still last."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Bangladesh's figure fell by about a year, but Mexico, Nicaragua, Azerbaijan and Kazakhstan fell further. It passed all four, and rose from last to eighth."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, it passed four more countries, for fourth, its best place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Bangladesh can expect about seventy five years, fifth of twelve, and about thirty one years more than in 1960."
+        },
+        {
+          "year": null,
+          "text": "Only Morocco, last in 1960, gained more. All twelve are now within about two years. In 1960, they were almost twenty eight years apart."
+        },
+        {
+          "year": null,
+          "text": "Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Bangladesh's Exports, 2001 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2024,
+      "countries": [
+        "BGD",
+        "BHR",
+        "BLR",
+        "CYP",
+        "DZA",
+        "ECU",
+        "HRV",
+        "PAK",
+        "PRI",
+        "SRB",
+        "SVN",
+        "UKR"
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. From 2001 (Serbia's exchange rate); ends 2024, the last year for all twelve",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In 2001, Bangladesh sold about seven billion dollars of goods and services abroad, eighth of these twelve, and less than a sixth as much as Puerto Rico, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. The race starts in 2001, because Serbia's figures before then are far too low."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Cyprus, Ecuador and Bahrain passed Bangladesh, and it fell to eleventh, its lowest place."
+        },
+        {
+          "year": 2005,
+          "text": "From 2004 to 2008, its exports more than doubled, to about sixteen billion dollars, most of them clothing."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Bangladesh's exports rose by about seven percent, while all eleven others fell, and it passed Bahrain."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, its exports grew by almost two fifths, to about twenty six billion dollars."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Bangladesh passed Ecuador, Bahrain and Pakistan in a single year, for sixth. In 2001, Pakistan had sold about two fifths more than Bangladesh."
+        },
+        {
+          "year": 2015,
+          "text": "It passed Slovenia and Belarus in 2015, and Algeria in 2016, for third."
+        },
+        {
+          "year": 2019,
+          "text": "Its exports reached about forty six billion dollars in 2019, third again, then fell by about fifteen percent in 2020, during the pandemic."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, they jumped by about a third, to about fifty nine billion dollars, their highest, and Bangladesh was third, less than half a billion behind Puerto Rico."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Bangladesh's exports fell by almost a fifth, and Ukraine, Belarus and Serbia passed it."
+        },
+        {
+          "year": null,
+          "text": "Bangladesh now sells about forty seven billion dollars abroad, seventh of twelve, and about six and a half times its 2001 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Only Serbia's exports grew faster here. Puerto Rico, first, sells about sixty five billion dollars, less than one and a half times its 2001 figure."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Bangladesh gained the most where it started lowest: last in life expectancy for decades, it is now fifth. Today it is seventh in the economy, in income per person and in exports, and fifth in population."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Bangladesh vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Bangladesh in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Bangladesh runs against the eleven countries closest to it on that measure today. Where Bangladesh started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Bangladesh with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 2000 to 2025, in US dollars of each year, not adjusted for inflation; they start in 2000 because earlier official exchange rates distort some countries in dollars. Bangladesh's figures from 2016 come from a newer, larger series, so its bars jump that year. Zimbabwe's 2017 income figure is left out. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024. Exports of goods and services (NE.EXP.GNFS.CD), 2001 to 2024, not adjusted for inflation; it starts in 2001 because Serbia's earlier figures are distorted by its exchange rate.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Bangladesh",
+      "Bangladesh economy",
+      "Bangladesh GDP history",
+      "Bangladesh GDP per capita",
+      "Bangladesh vs India",
+      "Bangladesh population",
+      "Bangladesh life expectancy",
+      "Bangladesh exports",
+      "South Asia",
+      "bar chart race"
+    ]
+  }
+}
