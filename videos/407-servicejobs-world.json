@@ -1,0 +1,65 @@
+{
+  "slug": "407-servicejobs-world",
+  "format": "short",
+  "title": "The Most Jobs in Services, 1991 to 2025",
+  "subtitle": "Share of workers in shops, offices, transport and other services",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "unit": "percent",
+  "first_year": 1991,
+  "last_year": 2025,
+  "top_n": 10,
+  "min_population": 5000000,
+  "source": "Source: World Bank (SL.SRV.EMPL.ZS). ILO modelled estimates. Countries with more than 5 million people",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1991,
+      "text": "In 1991, among countries of over five million people, the United States had the most workers in services, about seventy three percent by the ILO's estimate."
+    },
+    {
+      "year": 1992,
+      "text": "Canada led from 1992. Israel passed five million people that year, and joined in third."
+    },
+    {
+      "year": 1996,
+      "text": "In 1997, Jordan passed five million people and joined in second, as Hong Kong took first."
+    },
+    {
+      "year": 2001,
+      "text": "From 2002, more than eight in ten Hong Kong workers were in services."
+    },
+    {
+      "year": 2009,
+      "text": "Singapore passed five million people in 2010, and by 2014 it was second."
+    },
+    {
+      "year": 2022,
+      "text": "In 2023, it moved just ahead of Hong Kong into first, both at about eighty six percent."
+    },
+    {
+      "year": null,
+      "text": "Worldwide, about half of all workers are now in services, up from about thirty five percent in 1991."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-05T13:00:00Z",
+  "youtube": {
+    "title": "The Most Jobs in Services, 1991 to 2025 #shorts",
+    "description": "Which countries have the biggest share of workers in services, from shops and offices to transport? From 1991 to 2025, by the ILO's modelled estimates: the United States and Canada, then Hong Kong for twenty six years, and Singapore just ahead since 2023.\n\nData: World Bank, Employment in services (% of total employment) (modeled ILO estimate) (SL.SRV.EMPL.ZS). Modelled estimates from the International Labour Organization. Countries with more than 5 million people in each year, so smaller states are not shown: Israel appears in 1992, Jordan in 1997, Singapore in 2010 and Norway in 2012, when each passes 5 million (Jordan's share was the highest of all in some earlier years). The world share is the World Bank world aggregate.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "jobs in services",
+      "service sector employment",
+      "employment by sector",
+      "Hong Kong",
+      "Singapore",
+      "Canada",
+      "United States",
+      "ILO",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}
