@@ -1,0 +1,64 @@
+{
+  "slug": "265-invest-seasia",
+  "format": "short",
+  "title": "Southeast Asia's Biggest Investment, 1995 to 2025",
+  "subtitle": "Investment: new buildings, roads, machines",
+  "indicator": "NE.GDI.TOTL.CD",
+  "unit": "usd",
+  "first_year": 1995,
+  "last_year": 2025,
+  "top_n": 7,
+  "countries": ["IDN", "THA", "MYS", "SGP", "PHL", "VNM", "MMR", "KHM", "LAO", "BRN", "TLS"],
+  "source": "Source: World Bank (NE.GDI.TOTL.CD). Not adjusted for inflation. Starts 1995: no Vietnam data before. No data for Myanmar",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 1995,
+      "text": "In 1995, Thailand spent the most in Southeast Asia on investment: new buildings, roads, machines and stock."
+    },
+    {
+      "year": null,
+      "text": "About seventy three billion dollars, forty three percent of its whole economy."
+    },
+    {
+      "year": 1996,
+      "text": "In 1998, in the Asian financial crisis, investment in Indonesia, Thailand and Malaysia fell by more than half in dollars, and Singapore was first for a year."
+    },
+    {
+      "year": 1999,
+      "text": "Indonesia took first place back in 1999, and has led every year since."
+    },
+    {
+      "year": 2016,
+      "text": "Vietnam passed Singapore in 2018, and Thailand in 2023, to take second place."
+    },
+    {
+      "year": 2025,
+      "text": "In 2025, Indonesia invests about four hundred and forty billion dollars, almost three times Vietnam."
+    },
+    {
+      "year": null,
+      "text": "In dollars, Vietnam's investment is now about twenty eight times its 1995 figure."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-02-28T21:00:00Z",
+  "youtube": {
+    "title": "Southeast Asia's Biggest Investment, 1995 to 2025 #shorts",
+    "description": "Which Southeast Asian countries invest the most in new buildings, roads, machines and stock? From 1995 to 2025: the 1998 crisis, Indonesia's lead, and Vietnam's climb to second.\n\nData: World Bank, Gross capital formation (current US$) (NE.GDI.TOTL.CD). Not adjusted for inflation; changes in exchange rates move these figures. Starts in 1995, the first year with Vietnam figures. Countries: Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam, Cambodia, Laos (to 2016), Brunei, Timor-Leste (from 2000), Myanmar (no figures in this series).\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "Southeast Asia economy",
+      "investment",
+      "gross capital formation",
+      "Indonesia economy",
+      "Vietnam economy",
+      "Asian financial crisis",
+      "ASEAN",
+      "bar chart race",
+      "World Bank"
+    ]
+  }
+}

@@ -3049,14 +3049,14 @@
    "publish_at": "2027-02-26T13:00:00Z"
   },
   {
-   "slug": "256-consumers-africa",
+   "slug": "256-consumers-gulf",
    "format": "short",
-   "topic": "The Biggest Consumer Markets in Africa",
+   "topic": "The Biggest Consumer Markets in the Gulf",
    "indicator": "NE.CON.PRVT.CD",
    "unit": "usd",
    "first_year": 1970,
    "last_year": 2024,
-   "scope": "africa",
+   "scope": "gulf",
    "publish_at": "2027-02-26T17:00:00Z"
   },
   {
@@ -3148,14 +3148,14 @@
    "publish_at": "2027-02-28T17:00:00Z"
   },
   {
-   "slug": "265-invest-africa",
+   "slug": "265-invest-seasia",
    "format": "short",
-   "topic": "The Biggest Investment Spending in Africa",
+   "topic": "The Biggest Investment Spending in Southeast Asia",
    "indicator": "NE.GDI.TOTL.CD",
    "unit": "usd",
    "first_year": 1970,
    "last_year": 2024,
-   "scope": "africa",
+   "scope": "seasia",
    "publish_at": "2027-02-28T21:00:00Z"
   },
   {
