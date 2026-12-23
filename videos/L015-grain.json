@@ -1,0 +1,479 @@
+{
+  "slug": "L015-grain",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-04-03T14:00:00Z",
+  "segments": [
+    {
+      "title": "Biggest Grain Producers in the World, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. No Soviet Union data; Russia from 1992",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "This is the story of grain, wheat, rice, maize and other cereals, told in five races: the world, Asia, Africa, Europe and Latin America. In 1961, the United States harvested about one hundred and sixty four million tons, ahead of China and India."
+        },
+        {
+          "year": 1962,
+          "text": "There is no data for the Soviet Union, a giant grain grower, so Russia appears only in 1992."
+        },
+        {
+          "year": 1965,
+          "text": "In 1965 and 1966, India's harvest fell to about eighty million tons, below its harvest of 1961. Then came new high yield seeds, and by 1970 it reached about one hundred and fourteen million."
+        },
+        {
+          "year": 1970,
+          "text": "From 1970 to 1986, China and the United States swapped first place nine times."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, as a government program paid American farmers to leave fields empty, the US harvest fell by more than a third."
+        },
+        {
+          "year": 1986,
+          "text": "China took first place for good in 1986."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, a drought cut the US harvest by about a quarter, to about two hundred and seven million tons."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Russia appeared in fourth place, with about one hundred and four million tons, and Ukraine and Kazakhstan joined the top twelve."
+        },
+        {
+          "year": 1998,
+          "text": "By 1998, Russia's harvest had fallen to about forty seven million tons, and it dropped to seventh."
+        },
+        {
+          "year": 2000,
+          "text": "China's own harvest slipped, from about four hundred and fifty six million tons in 1998 to three hundred and seventy five million in 2003."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Brazil passed Russia, Indonesia and France for fourth place."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, drought cut the US harvest again, by about eight percent."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, the US harvest passed five hundred million tons for the first time."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China harvests about six hundred and fifty one million tons, the United States about four hundred and fifty five million, and India about three hundred and ninety one million."
+        },
+        {
+          "year": null,
+          "text": "In 1961, India grew about half as much grain as the United States. Now it grows more than four fifths as much."
+        },
+        {
+          "year": null,
+          "text": "China leads Asia too. Here is how the rest of that race changed."
+        }
+      ]
+    },
+    {
+      "title": "Biggest Grain Producers in Asia, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. Kazakhstan from 1992. Middle East not included",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "In Asia, China harvested about one hundred and seven million tons in 1961, at the end of a great famine. India was second, with about eighty seven million."
+        },
+        {
+          "year": 1962,
+          "text": "Bangladesh and Indonesia swapped places seven times from 1962 to 1968."
+        },
+        {
+          "year": 1965,
+          "text": "By 1965, China's harvest had grown by about half, to about one hundred and fifty nine million tons."
+        },
+        {
+          "year": 1970,
+          "text": "From 1970 to 1990, Indonesia's harvest more than doubled, to about fifty two million tons."
+        },
+        {
+          "year": 1986,
+          "text": "After Vietnam's economic reforms of 1986, its harvest more than doubled by 2004, to about forty million tons."
+        },
+        {
+          "year": 1992,
+          "text": "Kazakhstan appears in 1992 in fourth place, with about thirty million tons, but by 1995 its harvest had fallen by two thirds."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, a cold summer cut Japan's harvest to under eleven million tons."
+        },
+        {
+          "year": 1995,
+          "text": "In the mid 1990s, during a famine, North Korea's harvest fell from about nine million tons in 1993 to under three million in 1996."
+        },
+        {
+          "year": 2007,
+          "text": "Pakistan and Thailand swapped places five times from 2007 to 2014."
+        },
+        {
+          "year": 2015,
+          "text": "Indonesia's harvest peaked at about eighty one million tons in 2015, and by 2024 it had fallen to about sixty eight million, just ahead of Bangladesh."
+        },
+        {
+          "year": 2021,
+          "text": "Pakistan passed Vietnam in 2021 for fifth place."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China harvests about six hundred and fifty one million tons and India about three hundred and ninety one million. Together, that is more than two and a half times the other ten countries in the top twelve."
+        },
+        {
+          "year": null,
+          "text": "Japan, third in 1961, now harvests about eleven million tons, little more than half its harvest then, and it has just left the top twelve."
+        }
+      ]
+    },
+    {
+      "title": "Biggest Grain Producers in Africa, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "In Africa, Nigeria led in 1961 with about eight million tons, ahead of South Africa and Egypt."
+        },
+        {
+          "year": 1966,
+          "text": "From 1966 to 1974, first place changed hands seven times among those three."
+        },
+        {
+          "year": 1974,
+          "text": "South Africa then led for nine years, and in 1981 it harvested about eighteen million tons."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, drought cut its harvest to less than two fifths of that, and Nigeria took first place, holding it for twenty six years."
+        },
+        {
+          "year": 1984,
+          "text": "In 1984 and 1985, the years of Ethiopia's great famine, its harvest fell to about four million tons."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, a severe drought hit southern Africa. South Africa's harvest fell by more than half, and Zimbabwe's by three quarters."
+        },
+        {
+          "year": 2000,
+          "text": "Egypt's harvest more than doubled from 1985 to 2000, to about twenty million tons."
+        },
+        {
+          "year": 2009,
+          "text": "Egypt and Nigeria traded first place four times from 2009 to 2014."
+        },
+        {
+          "year": 2010,
+          "text": "Mali's harvest grew more than four times from 2000 to 2020, to about ten million tons."
+        },
+        {
+          "year": 2015,
+          "text": "Morocco's harvest swings with the rain: about twelve million tons in 2015, under four million in 2016."
+        },
+        {
+          "year": 2016,
+          "text": "Drought cut South Africa's harvest to about eleven million tons in 2016, and in 2017 it almost doubled."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Ethiopia took first place, the first leader in this race other than Nigeria, Egypt and South Africa."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Ethiopia harvests about thirty two million tons, Nigeria about twenty eight and a half million, and Egypt about twenty four million."
+        },
+        {
+          "year": null,
+          "text": "Tanzania passed South Africa for fourth place, with a harvest about fifteen times its harvest of 1961."
+        }
+      ]
+    },
+    {
+      "title": "Biggest Grain Producers in Europe, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO. No Soviet data: Russia, Ukraine from 1992. Czech Republic from 1993",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "In Europe, France led in 1961 with about twenty one million tons, ahead of Germany and Poland."
+        },
+        {
+          "year": 1962,
+          "text": "France pulled further ahead, and by 1991 its harvest had almost tripled, to about sixty million tons."
+        },
+        {
+          "year": 1977,
+          "text": "Britain passed Italy in 1977, and in 1984 it harvested about twenty seven million tons, almost three times its harvest of 1961."
+        },
+        {
+          "year": 1981,
+          "text": "From 1981 to 1993, Poland and Britain traded places seven times."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, with the Soviet Union gone, Russia entered at the top with about one hundred and four million tons, and Ukraine in third place."
+        },
+        {
+          "year": 1993,
+          "text": "Then Russia's harvest shrank. In 1998 it was about forty seven million tons, less than half of 1992, and France was first again from 1998 to 2000."
+        },
+        {
+          "year": 2001,
+          "text": "Russia took first place back in 2001."
+        },
+        {
+          "year": 2003,
+          "text": "Ukraine's harvest more than tripled from 2003 to 2021."
+        },
+        {
+          "year": 2010,
+          "text": "A drought in Russia in 2010 gave France one more year at the top."
+        },
+        {
+          "year": 2016,
+          "text": "Ukraine and France swapped second place five times from 2016 to 2024."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Ukraine harvested about eighty five million tons, its biggest harvest in this race."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, the first year of the war, Ukraine's harvest fell by more than a third, while Russia's reached about one hundred and fifty three million tons."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Russia harvests about one hundred and twenty million tons, Ukraine about fifty six million and France about fifty four million."
+        },
+        {
+          "year": null,
+          "text": "Germany's harvest is about the same as in 1991, and Italy's, fourth in 1961, about the same as in 1961."
+        }
+      ]
+    },
+    {
+      "title": "Biggest Grain Producers in Latin America, 1961 to 2024",
+      "subtitle": "Cereal production, tons per year",
+      "indicator": "AG.PRD.CREL.MT",
+      "unit": "tons",
+      "first_year": 1961,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (AG.PRD.CREL.MT), from FAO",
+      "lines": [
+        {
+          "year": 1961,
+          "text": "Last, Latin America. In 1961, Brazil and Argentina each harvested about fifteen million tons, with Mexico third."
+        },
+        {
+          "year": 1963,
+          "text": "Argentina took first place in 1963, the first of eight changes at the top before 1984."
+        },
+        {
+          "year": 1970,
+          "text": "Mexico's harvest grew by about three quarters from 1961 to 1970."
+        },
+        {
+          "year": 1984,
+          "text": "Brazil took the lead for good in 1984."
+        },
+        {
+          "year": 2003,
+          "text": "From 2000 to 2003, Brazil's harvest grew by almost half, to about sixty seven million tons."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, a drought cut Argentina's harvest by more than a quarter, and Mexico was second for one last year."
+        },
+        {
+          "year": 2010,
+          "text": "Since 2010, Argentina has been second every year."
+        },
+        {
+          "year": 2013,
+          "text": "Paraguay rose fast, from about one million tons in 2000 to about eight million in 2020, fourth in the region."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, Brazil's harvest fell by a fifth, then in 2017 it jumped by two fifths, to a new high."
+        },
+        {
+          "year": 2021,
+          "text": "Argentina's harvest passed ninety million tons in 2021."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Brazil harvested a record of about one hundred and fifty six million tons, while drought cut Argentina's by a fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Brazil harvests about one hundred and thirty nine million tons, and Argentina about eighty six million. Mexico's harvest has stayed between about twenty eight and thirty nine million tons since 2008."
+        },
+        {
+          "year": null,
+          "text": "Across five races, the leaders of 2024 are China, Ethiopia, Russia and Brazil. Only China in Asia has led its race in every year since 1961."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Biggest Grain Producers 1961 to 2024: World, Asia, Africa, Europe and Latin America",
+    "description": "Who grows the most grain? Five bar chart races of cereal production, from 1961 to 2024: the world, Asia, Africa, Europe and Latin America, with China's rise, India's new seeds, droughts and famines, Russia and Ukraine after 1992, Ethiopia's climb and Brazil's boom.\n\nChapters:\n{chapters}\n\nData: World Bank, Cereal production in metric tons (AG.PRD.CREL.MT), from FAO, used in all five chapters. Cereals include wheat, rice, maize, barley, sorghum and others. There is no data for the Soviet Union, so Russia, Ukraine and Kazakhstan appear from 1992, the Czech Republic from 1993 and Serbia from 2006. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "grain production by country",
+      "biggest grain producers",
+      "cereal production",
+      "wheat rice maize",
+      "China grain",
+      "India green revolution",
+      "Russia Ukraine grain",
+      "Ethiopia agriculture",
+      "Brazil agriculture",
+      "bar chart race"
+    ]
+  }
+}

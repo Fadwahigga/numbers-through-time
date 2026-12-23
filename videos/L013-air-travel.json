@@ -1,0 +1,536 @@
+{
+  "slug": "L013-air-travel",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-03-20T14:00:00Z",
+  "segments": [
+    {
+      "title": "Most Air Passengers in the World, 1970 to 2023",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "last_year": 2023,
+      "first_year": 1970,
+      "drop": [
+        [
+          "RUS",
+          1991
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010. Russia from 1992 (no Soviet data)",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "This is the story of air travel, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar counts the passengers carried by a country's own airlines. In 1970, American airlines carried about one hundred and sixty three million, more than half of all passengers in this data."
+        },
+        {
+          "year": 1971,
+          "text": "Japan and Britain were far behind, at about sixteen million each, and Mexico joined the top twelve in 1971."
+        },
+        {
+          "year": 1978,
+          "text": "In 1978, the United States opened its airline market to competition, and the next year its count grew by about forty million passengers."
+        },
+        {
+          "year": 1985,
+          "text": "India joined the top twelve in 1985, and China in 1988."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, after the Soviet Union broke up, Russia's airlines entered in third place, with about sixty two million passengers."
+        },
+        {
+          "year": 1993,
+          "text": "Then Russia's count collapsed. By 1998 it was about fifteen million, a quarter of 1992, and out of the top twelve."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, China passed Britain for third place. After the September eleventh attacks, the American count fell three years in a row."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, China passed Japan for second place, and Ireland joined the top twelve, its bar carried mostly by Ryanair."
+        },
+        {
+          "year": 2013,
+          "text": "Turkey joined the top twelve in 2013, and the UAE in 2014."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, India passed Japan, and in 2017 Ireland passed Britain for third place in the world."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, the countries in this data counted about four and a half billion passengers. American airlines carried about nine hundred and twenty seven million of them, Chinese airlines about six hundred and sixty million."
+        },
+        {
+          "year": 2020,
+          "text": "Then came the pandemic. In 2020, the total fell by about three fifths, and China passed the United States for first place, for one year only."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, under its pandemic rules, China's count fell to about two hundred and fifty million, less than in 2010."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, American airlines carried about nine hundred and forty two million passengers, more than ever before, and Chinese airlines about six hundred and nineteen million."
+        },
+        {
+          "year": null,
+          "text": "Ireland is third, with about one hundred and ninety three million, then India and Turkey."
+        },
+        {
+          "year": null,
+          "text": "In Asia, one country led for decades before China arrived. Here is that race."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Asia, 1980 to 2023",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "last_year": 2023,
+      "first_year": 1980,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "drop": [
+        [
+          "KAZ",
+          1992
+        ],
+        [
+          "UZB",
+          1992
+        ],
+        [
+          "HKG",
+          1997
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010. Hong Kong from 1998. Middle East not included",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "In Asia, Japan led in 1980 with about forty five million passengers, more than the next eleven countries combined."
+        },
+        {
+          "year": 1981,
+          "text": "China was only ninth, with about two and a half million."
+        },
+        {
+          "year": 1985,
+          "text": "But China climbed fast. In 1985, it passed Indonesia, South Korea and Malaysia for third place."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, it was second, with about seventeen million, just ahead of South Korea."
+        },
+        {
+          "year": 1997,
+          "text": "Then the Asian financial crisis hit. Indonesia's count fell from about seventeen million in 1996 to eight million in 1999, more than half gone."
+        },
+        {
+          "year": 1998,
+          "text": "Hong Kong's bar starts in 1998, the year after its return to China, already in ninth place."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, China passed Japan for first place in Asia, with about one hundred and twenty million passengers."
+        },
+        {
+          "year": 2006,
+          "text": "India passed South Korea in 2006 for third place."
+        },
+        {
+          "year": 2012,
+          "text": "Indonesia passed India in 2012, but India took third place back in 2015, and in 2016 it passed Japan for second."
+        },
+        {
+          "year": 2016,
+          "text": "Vietnam rose fastest of all, from about three million passengers in 2000 to fifty three million in 2019, passing Singapore, the Philippines and Hong Kong."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Chinese airlines carried about six hundred and sixty million passengers, and Indian airlines about one hundred and sixty seven million."
+        },
+        {
+          "year": 2020,
+          "text": "When borders closed in the pandemic, Hong Kong and Singapore emptied out. In 2021, Hong Kong's airlines carried fewer than one million people."
+        },
+        {
+          "year": 2021,
+          "text": "That year, China carried more passengers than the other eleven countries in the top twelve combined."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, China is back above six hundred million, and India is second with about one hundred and eighty million, half again as many as Japan."
+        },
+        {
+          "year": null,
+          "text": "Japan, the leader in 1980, now carries less than a fifth of China's count."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Africa, 1980 to 2023",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "last_year": 2023,
+      "first_year": 1980,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "drop": [
+        [
+          "LBY",
+          2005
+        ],
+        [
+          "CMR",
+          2010
+        ],
+        [
+          "SEN",
+          2010
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010. Three zero values removed",
+      "lines": [
+        {
+          "year": 1980,
+          "text": "In Africa, South Africa led in 1980 with about four million passengers, ahead of Algeria and Egypt."
+        },
+        {
+          "year": 1981,
+          "text": "In 1981, Nigeria passed Egypt for third place, but Egypt passed it back the next year."
+        },
+        {
+          "year": 1985,
+          "text": "Nigeria's count peaked at about two and a half million in 1985, then fell by more than nine tenths by 1996."
+        },
+        {
+          "year": 1992,
+          "text": "Egypt and Algeria traded second place in the early 1990s. From 1994, Egypt held it for twenty six years."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Ethiopia carried fewer than one million passengers, eighth in Africa."
+        },
+        {
+          "year": 2007,
+          "text": "Then it climbed. Ethiopia passed Tunisia in 2007, Nigeria and Kenya in 2012, and Morocco in 2015, for third place."
+        },
+        {
+          "year": 2018,
+          "text": "Rwanda joined the top twelve in 2018."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, South Africa reached about twenty six million passengers, about double Egypt in second place."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Ethiopia passed Egypt for second place."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Egypt passed both Ethiopia and South Africa, the first change at the top in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Egypt carries about seventeen million passengers. South Africa and Ethiopia are nearly level at about fifteen million each."
+        },
+        {
+          "year": null,
+          "text": "Ethiopia's count is sixteen times its count of 2000, while South Africa's is still about two fifths below 2019."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Europe, 1970 to 2023",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "last_year": 2023,
+      "first_year": 1970,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "exclude": [
+        "NOR",
+        "DNK",
+        "SWE"
+      ],
+      "drop": [
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "UKR",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010. Norway, Denmark, Sweden left out. Russia from 1992",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In Europe, Britain led in 1970 with about sixteen million passengers, almost twice France."
+        },
+        {
+          "year": 1971,
+          "text": "Spain passed Germany in 1971 and Italy in 1972, and by 1980 it was third."
+        },
+        {
+          "year": 1985,
+          "text": "Ireland's count doubled from 1985 to 1988, as a young airline called Ryanair grew."
+        },
+        {
+          "year": 1992,
+          "text": "In 1992, Russia's airlines entered at the top of Europe, with about sixty two million passengers."
+        },
+        {
+          "year": 1993,
+          "text": "Britain took first place back in 1993, and by 1998 Russia had fallen to seventh."
+        },
+        {
+          "year": 1997,
+          "text": "Germany passed France for second place in 1997."
+        },
+        {
+          "year": 2003,
+          "text": "From 2003, Ireland climbed fast, past Italy in 2005, and past France and Spain in 2008, for third place."
+        },
+        {
+          "year": 2006,
+          "text": "Germany led Europe from 2006 to 2009, and Britain took first place back in 2010."
+        },
+        {
+          "year": 2010,
+          "text": "Hungary joined the top twelve in 2010, its bar carried mostly by Wizz Air."
+        },
+        {
+          "year": 2012,
+          "text": "Russia passed Spain in 2012 and France in 2013, for fourth place."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Ireland passed Britain for first place, with about one hundred and fifty four million passengers, more than thirty times its count of 1990."
+        },
+        {
+          "year": 2018,
+          "text": "Hungary passed Switzerland and Italy in 2018."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Britain's count fell by almost four fifths, and Russia led Europe for two years."
+        },
+        {
+          "year": 2022,
+          "text": "Ireland took first place back in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Irish airlines carried about one hundred and ninety three million passengers, and British airlines about one hundred and nineteen million."
+        },
+        {
+          "year": null,
+          "text": "Italy, third in 1970, is now eleventh."
+        }
+      ]
+    },
+    {
+      "title": "Most Air Passengers in Latin America, 1970 to 2023",
+      "subtitle": "Passengers carried by a country's airlines",
+      "indicator": "IS.AIR.PSGR",
+      "unit": "count",
+      "last_year": 2023,
+      "first_year": 1970,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (IS.AIR.PSGR). Airlines registered in each country. Some counts jump in 2010",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "Last, Latin America. In 1970, Brazil, Colombia and Mexico were almost level, at about three million passengers each."
+        },
+        {
+          "year": 1971,
+          "text": "Mexico passed Colombia in 1971."
+        },
+        {
+          "year": 1981,
+          "text": "From 1981 to 1995, Mexico and Brazil swapped first place six times."
+        },
+        {
+          "year": 1989,
+          "text": "Venezuela reached about ten million passengers in 1989, third in the region, but fell below four million by 1998."
+        },
+        {
+          "year": 1995,
+          "text": "From 1995, Brazil has led every year."
+        },
+        {
+          "year": 2001,
+          "text": "In 2001, as Argentina's economy went into crisis, its count fell by about a third."
+        },
+        {
+          "year": 2007,
+          "text": "Chile passed Argentina in 2007, and Colombia's count more than tripled from 2007 to 2019, to about thirty seven million."
+        },
+        {
+          "year": 2013,
+          "text": "Panama, a country of about four million people, carried about twelve million passengers in 2013, ten times its count of 2001."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Brazil's airlines carried about one hundred and three million passengers, and Mexico's about seventy million. Venezuela left the top twelve that year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Argentina's count fell by more than four fifths, to under four million."
+        },
+        {
+          "year": 2022,
+          "text": "By 2022, Mexico, Colombia, Chile and Panama had all passed their counts of 2019, while Brazil and Argentina had not."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Brazil leads with about ninety five million, Mexico has about seventy nine million, and Colombia is third, with twice as many passengers as Chile."
+        },
+        {
+          "year": null,
+          "text": "Across five races, only the United States and Brazil led at both the start and the end. Asia, Africa and Europe all changed leaders, and in the world race, China held first place for one pandemic year."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Most Air Passengers by Country, 1970 to 2023: World, Asia, Africa, Europe and Latin America",
+    "description": "Which countries' airlines carry the most passengers? Five bar chart races: the world, Asia, Africa, Europe and Latin America, with China's climb, Ireland and Hungary's low cost airlines, Ethiopia's rise in Africa and the pandemic crash of 2020.\n\nChapters:\n{chapters}\n\nData: World Bank, Air transport, passengers carried (IS.AIR.PSGR), from ICAO, used in all five chapters. Each country's bar counts domestic and international passengers of the airlines registered there, not passengers at its airports. Some countries' counts jump in 2010. No Soviet data: Russia appears from 1992, and its 1991 figure (a Soviet total) is removed. Asia and Africa start in 1980 because of gaps before; Hong Kong starts in 1998. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa chapter: zero values for Libya 2005 and Cameroon and Senegal 2010 removed. Europe chapter: Norway, Denmark and Sweden left out because their shared airline SAS is counted inconsistently, with gaps. Latin America chapter: World Bank Latin America and Caribbean region.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "air passengers by country",
+      "airline passengers",
+      "air travel history",
+      "busiest airlines",
+      "China aviation",
+      "Ryanair Ireland",
+      "Ethiopian Airlines",
+      "Africa aviation",
+      "Latin America airlines",
+      "bar chart race"
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "slug": "L014-remittances",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-03-27T14:00:00Z",
+  "segments": [
+    {
+      "title": "Most Money Sent Home in the World, 2005 to 2024",
+      "subtitle": "Personal remittances received, US dollars",
+      "indicator": "BX.TRF.PWKR.CD.DT",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2024,
+      "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Includes cross-border workers' pay. Not adjusted for inflation. 2025 left out (incomplete)",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "This is the story of money sent home by people who work abroad, told in five races: the world, Asia, Africa, Latin America and Europe. In 2005, Mexico received the most, about twenty three billion dollars, just ahead of India."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, India took first place, and it has held it every year since."
+        },
+        {
+          "year": 2007,
+          "text": "China joined the top twelve in 2007, and Pakistan in 2009."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, India reached fifty billion dollars. Then, in the financial crisis, Mexico's total fell by about a sixth in 2009."
+        },
+        {
+          "year": 2012,
+          "text": "Egypt passed China and Germany in 2012."
+        },
+        {
+          "year": 2013,
+          "text": "France passed the Philippines and Mexico in 2013. Much of its total is the pay of people who live in France and work across the border, in places like Switzerland and Luxembourg."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, China jumped to second place, with about thirty billion dollars."
+        },
+        {
+          "year": 2016,
+          "text": "But by this count it slid back, and by 2019 it was eleventh."
+        },
+        {
+          "year": 2017,
+          "text": "Egypt passed Nigeria in 2017."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Pakistan's total still rose by about a sixth, and Bangladesh's by almost a fifth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Mexico's total rose by a quarter, to about fifty five billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, India became the first country in this data to receive more than one hundred billion dollars in a year."
+        },
+        {
+          "year": 2023,
+          "text": "Guatemala passed Nigeria and Egypt in 2023. Its total almost doubled from 2019 to 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India received about one hundred and thirty eight billion dollars, about twice Mexico in second place."
+        },
+        {
+          "year": null,
+          "text": "Uzbekistan joined the top twelve that year, with about seventeen billion dollars."
+        },
+        {
+          "year": null,
+          "text": "Half of this top twelve is in Asia. Here is that race."
+        }
+      ]
+    },
+    {
+      "title": "Most Money Sent Home in Asia, 2005 to 2024",
+      "subtitle": "Personal remittances received, US dollars",
+      "indicator": "BX.TRF.PWKR.CD.DT",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Includes cross-border workers' pay. Not adjusted for inflation. Middle East not included",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "In Asia, India led in 2005 with about twenty two billion dollars, and the Philippines was second with about fourteen billion."
+        },
+        {
+          "year": 2006,
+          "text": "Pakistan and Bangladesh passed South Korea in 2006."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, China passed four countries at once to reach third place."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Uzbekistan's total more than doubled, much of it sent by workers in Russia."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, China passed the Philippines for second place, with about thirty billion dollars, but the Philippines took it back in 2016."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, China's total dropped by about two fifths by this count, and Pakistan and Bangladesh passed it."
+        },
+        {
+          "year": 2020,
+          "text": "During the pandemic, the money sent to Pakistan and Bangladesh kept rising."
+        },
+        {
+          "year": 2021,
+          "text": "Uzbekistan passed Indonesia, Thailand, Nepal and South Korea in 2021, and in 2022 its total jumped by about two thirds."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, in its economic crisis, Sri Lanka received about three point eight billion dollars, about half its total of 2016."
+        },
+        {
+          "year": 2023,
+          "text": "China passed Bangladesh in 2023, but in 2024 Bangladesh's total rose by about a quarter, and it took fourth place back."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, India received about one hundred and thirty eight billion dollars, more than three times the Philippines in second place."
+        },
+        {
+          "year": null,
+          "text": "India's total has grown about six times since 2005."
+        }
+      ]
+    },
+    {
+      "title": "Most Money Sent Home in Africa, 2014 to 2023",
+      "subtitle": "Personal remittances received, US dollars",
+      "indicator": "BX.TRF.PWKR.CD.DT",
+      "unit": "usd",
+      "first_year": 2014,
+      "last_year": 2023,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "SSD"
+      ],
+      "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Includes cross-border workers' pay. Not adjusted for inflation. South Sudan left out",
+      "lines": [
+        {
+          "year": 2014,
+          "text": "In Africa, Nigeria received the most in 2014, about twenty one billion dollars, just ahead of Egypt."
+        },
+        {
+          "year": 2015,
+          "text": "Morocco was a distant third, and Ghana reached fourth place in 2015, with about five billion dollars."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, after Egypt let its pound float in late 2016, Egypt's total rose by a third, and it passed Nigeria for first place."
+        },
+        {
+          "year": 2018,
+          "text": "Kenya passed Senegal in 2018, and it has been fourth or fifth every year since."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Egypt received about twenty seven billion dollars, and Nigeria about twenty four billion."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Nigeria's total fell by more than a quarter, while Egypt's rose by about a tenth."
+        },
+        {
+          "year": 2021,
+          "text": "Morocco's total jumped by almost half in 2021, to about eleven billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "DR Congo passed five countries in 2022 to reach fifth place."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Egypt's total fell by almost a third, and Nigeria took first place back by a tiny margin."
+        },
+        {
+          "year": null,
+          "text": "Nigeria and Egypt each received about nineteen and a half billion dollars. Together, that is more than the other ten countries in the top twelve combined."
+        },
+        {
+          "year": null,
+          "text": "Kenya's total almost tripled from 2014 to 2023, and Zimbabwe's more than doubled from 2019 to 2023."
+        },
+        {
+          "year": null,
+          "text": "The next race has one leader far ahead of all the rest."
+        }
+      ]
+    },
+    {
+      "title": "Most Money Sent Home in Latin America, 2005 to 2024",
+      "subtitle": "Personal remittances received, US dollars",
+      "indicator": "BX.TRF.PWKR.CD.DT",
+      "unit": "usd",
+      "first_year": 2005,
+      "last_year": 2024,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Includes cross-border workers' pay. Not adjusted for inflation. 2025 left out (incomplete)",
+      "lines": [
+        {
+          "year": 2005,
+          "text": "In Latin America, Mexico received about twenty three billion dollars in 2005, almost seven times Colombia in second place."
+        },
+        {
+          "year": 2006,
+          "text": "Most of the top twelve are small countries in Central America and the Caribbean, where many families have relatives working in the United States."
+        },
+        {
+          "year": 2009,
+          "text": "When the US economy fell into recession, Mexico's total fell by about a sixth in 2009, and it stayed close to that level for five years."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Guatemala passed Colombia for second place, and it has held it every year since."
+        },
+        {
+          "year": 2011,
+          "text": "The Dominican Republic passed Colombia in 2011 for third place."
+        },
+        {
+          "year": 2018,
+          "text": "Venezuela joined the top twelve in 2018, as millions of its people had left the country, and in 2019 it passed Brazil, Haiti and Jamaica."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, Mexico's total still rose by about a tenth, to forty four billion dollars."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Mexico's total rose by another quarter, and Guatemala's by more than a third."
+        },
+        {
+          "year": 2022,
+          "text": "Honduras passed El Salvador in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "Nicaragua passed four countries in 2023. Its total in 2024 was more than eight times its total of 2005."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Mexico received about sixty eight billion dollars, three times its total of 2010."
+        },
+        {
+          "year": null,
+          "text": "Guatemala, with about eighteen million people, is second with about twenty two billion, more than Colombia and Brazil combined. Brazil, the region's biggest economy, is tenth."
+        }
+      ]
+    },
+    {
+      "title": "Most Money Sent Home in Europe, 2013 to 2024",
+      "subtitle": "Personal remittances received, US dollars",
+      "indicator": "BX.TRF.PWKR.CD.DT",
+      "unit": "usd",
+      "first_year": 2013,
+      "last_year": 2024,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (BX.TRF.PWKR.CD.DT). Includes cross-border workers' pay. Not adjusted for inflation. Starts 2013 (series breaks before)",
+      "lines": [
+        {
+          "year": 2013,
+          "text": "Last, Europe, where much of the money is pay earned across a border. In 2013, France led with about twenty seven billion dollars, ahead of Germany and Belgium."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, the year war began in eastern Ukraine, Ukraine's total fell by about a quarter, and it dropped from fourth place to seventh."
+        },
+        {
+          "year": 2016,
+          "text": "Croatia joined the top twelve in 2016."
+        },
+        {
+          "year": 2017,
+          "text": "Ukraine recovered fast, and in 2017 it passed Belgium and Italy for third place."
+        },
+        {
+          "year": 2018,
+          "text": "Serbia passed Hungary, Britain and Croatia in 2018."
+        },
+        {
+          "year": 2019,
+          "text": "Romania passed Poland in 2019. Its total about doubled from 2013 to 2024."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, the Czech Republic joined the top twelve, and Russia passed Italy for one year."
+        },
+        {
+          "year": 2022,
+          "text": "After Russia's full scale invasion of Ukraine in 2022, Russia's total fell by about two thirds, and it left the top twelve. Ukraine's total has fallen every year since 2021."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, France's total rose by about fifteen percent, to almost thirty eight billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Belgium and Italy passed Ukraine, and France received about forty one billion dollars, almost twice Germany."
+        },
+        {
+          "year": null,
+          "text": "Croatia, with fewer than four million people, receives more than Spain or Britain."
+        },
+        {
+          "year": null,
+          "text": "Across five races, India, France and Mexico led every year of their regional races, while Africa's first place changed hands twice. And India, which took the world lead in 2006, now receives more than any country ever has in this data."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Which Countries Receive the Most Money Sent Home? Remittances by Country, 2005 to 2024",
+    "description": "Which countries receive the most money from people working abroad? Five bar chart races of remittances: the world, Asia, Africa, Latin America and Europe, with India passing one hundred billion dollars, Mexico's growth, Egypt and Nigeria trading first place, and France's cross-border workers.\n\nChapters:\n{chapters}\n\nData: World Bank, Personal remittances, received (current US$) (BX.TRF.PWKR.CD.DT), used in all five chapters. Includes the pay of people who live in one country and work in another, which is why France, Germany and Belgium rank high. Not adjusted for inflation, so currency swings show up as rises and falls. 2025 is left out because many countries have no data for it yet; the Africa chapter ends in 2023 for the same reason. Several countries' series break in the 1990s and early 2000s, so the races start in 2005 (Africa in 2014, Europe in 2013). South Sudan is left out of the Africa chapter (erratic series). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). The planned Middle East chapter was replaced by Europe because too many Middle East series are missing or broken.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "remittances by country",
+      "money sent home",
+      "migrant remittances",
+      "India remittances",
+      "Mexico remittances",
+      "Egypt remittances",
+      "Nigeria remittances",
+      "Philippines remittances",
+      "World Bank data",
+      "bar chart race"
+    ]
+  }
+}
