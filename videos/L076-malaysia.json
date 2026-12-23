@@ -1,0 +1,546 @@
+{
+  "slug": "L076-malaysia",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-03T14:00:00Z",
+  "segments": [
+    {
+      "title": "Malaysia and Its Closest Economies, 1960 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "BGD",
+        "COL",
+        "DNK",
+        "HKG",
+        "IRN",
+        "MYS",
+        "NOR",
+        "PAK",
+        "PHL",
+        "ROU",
+        "VNM",
+        "ZAF"
+      ],
+      "drop": [
+        [
+          "IRN",
+          1980
+        ],
+        [
+          "IRN",
+          1981
+        ],
+        [
+          "IRN",
+          1982
+        ],
+        [
+          "IRN",
+          1983
+        ],
+        [
+          "IRN",
+          1984
+        ],
+        [
+          "IRN",
+          1985
+        ],
+        [
+          "IRN",
+          1986
+        ],
+        [
+          "IRN",
+          1987
+        ],
+        [
+          "IRN",
+          1988
+        ],
+        [
+          "IRN",
+          1989
+        ],
+        [
+          "IRN",
+          1990
+        ],
+        [
+          "IRN",
+          1991
+        ],
+        [
+          "IRN",
+          1992
+        ],
+        [
+          "IRN",
+          1993
+        ],
+        [
+          "IRN",
+          1994
+        ],
+        [
+          "VNM",
+          1985
+        ],
+        [
+          "VNM",
+          1986
+        ],
+        [
+          "VNM",
+          1987
+        ],
+        [
+          "VNM",
+          1988
+        ]
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. Iran 1980 to 1994 and Vietnam before 1989 left out (exchange rates)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is Malaysia against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Malaysia on that measure."
+        },
+        {
+          "year": null,
+          "text": "In 1960, Malaysia's economy was about one point nine billion dollars, ninth of the ten countries with data here, and a little more than a fifth of South Africa's, first."
+        },
+        {
+          "year": null,
+          "text": "Romania appears from 1987 and Vietnam from 1989. Iran is left out from 1980 to 1994, when its figures use official exchange rates."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s, Malaysia's economy almost doubled in dollars, but it stayed ninth."
+        },
+        {
+          "year": 1971,
+          "text": "Hong Kong passed it in 1971, and Malaysia was last for two years."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, its economy grew by about half in dollars, and it passed Pakistan. From 1972 to 1980, it grew almost five times."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Malaysia passed Hong Kong and Pakistan, for sixth of the nine countries then on the chart."
+        },
+        {
+          "year": 1985,
+          "text": "Then, in 1985 and 1986, its economy shrank by almost a fifth in dollars, and it fell to eighth."
+        },
+        {
+          "year": 1990,
+          "text": "It recovered fast. In 1990, Malaysia passed Pakistan and Romania, and in 1993 the Philippines, for fifth."
+        },
+        {
+          "year": 1998,
+          "text": "In the Asian financial crisis, it shrank by more than a quarter in dollars in 1998, and Malaysia fell to eighth."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, a break in Pakistan's series makes its figure jump by more than half, and Pakistan moved ahead."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Malaysia passed Hong Kong. From 2010 to 2014, it was sixth every year."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, as the ringgit fell, its economy shrank by more than a tenth in dollars, and by 2016 Malaysia was eighth."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, it passed Pakistan, Denmark and the Philippines in a single year, and in 2019 it reached fourth, at about three hundred and sixty five billion dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, its economy shrank by about seven and a half percent in dollars, and four countries passed it."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Malaysia passed Denmark, Bangladesh and Iran in a single year, and was fourth again, at about four hundred and seventy three billion dollars."
+        },
+        {
+          "year": null,
+          "text": "That is about two hundred and forty seven times its 1960 figure in dollars. Only Hong Kong, last in 1960, grew more."
+        },
+        {
+          "year": null,
+          "text": "Malaysia's economy is now about eighty nine percent of Norway's, first, and less than two billion dollars ahead of Denmark's. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Malaysia's Income Per Person, 1960 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "ALB",
+        "ARG",
+        "BIH",
+        "BRA",
+        "CHN",
+        "DOM",
+        "KAZ",
+        "MEX",
+        "MKD",
+        "MUS",
+        "MYS",
+        "SRB"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. Albania from 1980; Kazakhstan, North Macedonia, Bosnia 1990; Serbia 1995",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Malaysia's income per person was about two hundred and forty dollars, third of the seven countries with data, and less than a third of Argentina's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. Albania appears from 1980, Kazakhstan, North Macedonia and Bosnia from 1990, and Serbia from 1995."
+        },
+        {
+          "year": 1961,
+          "text": "Malaysia soon slipped, and it was fourth every year from 1967 to 1982, sixteen years in a row, behind Argentina, Mexico and Brazil."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, its figure was almost ten times China's."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Malaysia passed Brazil, for third."
+        },
+        {
+          "year": 1995,
+          "text": "In 1995, during Mexico's peso crisis, Malaysia passed Mexico, but Brazil moved ahead, and Malaysia stayed third."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, in the Asian financial crisis, its figure fell by almost thirty percent in dollars, and Malaysia dropped to fifth."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, as Argentina's figure collapsed, Malaysia passed it, for second, behind Mexico."
+        },
+        {
+          "year": 2007,
+          "text": "Brazil and Argentina moved back ahead in 2007."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Malaysia was second again, behind Mauritius, at about ten thousand nine hundred dollars."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, China passed Malaysia for the first time, and it has stayed ahead every year since."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Malaysia's figure fell by about three percent in dollars, while ten of the other eleven rose. Four countries passed it in one year, leaving it seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Malaysia's income per person is about thirteen thousand one hundred dollars, seventh of twelve, and about fifty five times its 1960 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "China, with about three eighths of Malaysia's figure in 1960, is now about five percent ahead."
+        },
+        {
+          "year": null,
+          "text": "Serbia leads, at about fifteen thousand five hundred dollars, and the whole chart spans less than five thousand. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Malaysia's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "CIV",
+        "GHA",
+        "MAR",
+        "MDG",
+        "MOZ",
+        "MYS",
+        "PER",
+        "POL",
+        "SAU",
+        "UKR",
+        "UZB"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Malaysia had about eight million people, sixth of these twelve, and less than a fifth as many as Ukraine, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today: six in Africa, plus Poland, Ukraine, Peru, Uzbekistan and Saudi Arabia."
+        },
+        {
+          "year": 1961,
+          "text": "Malaysia stayed sixth for forty eight years, from 1960 to 2007, just behind Uzbekistan."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, it had about eighteen million people, more than twice its 1960 figure."
+        },
+        {
+          "year": 2001,
+          "text": "In the 2000s, it added about five point seven million people, its biggest decade."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Malaysia passed Uzbekistan, and in 2012 Peru, for fourth."
+        },
+        {
+          "year": 2013,
+          "text": "It stayed fourth for nine years, from 2012 to 2020, behind Ukraine, Poland and Morocco."
+        },
+        {
+          "year": 2021,
+          "text": "Then faster-growing countries caught up. Angola passed Malaysia in 2021, and Uzbekistan in 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Saudi Arabia passed it too. Malaysia has about thirty six million people, seventh of twelve, and about four and a half times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "The race is now very close: all twelve countries have between about thirty two and a half and thirty nine million people."
+        },
+        {
+          "year": null,
+          "text": "Malaysia now grows by about one point two percent a year. Angola and Mozambique grow more than twice as fast, and Saudi Arabia about four times as fast."
+        },
+        {
+          "year": null,
+          "text": "Poland had more than three and a half times Malaysia's population in 1960. Today it has only about one percent more. Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Malaysia's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "ARG",
+        "DZA",
+        "ECU",
+        "HUN",
+        "LTU",
+        "LVA",
+        "MKD",
+        "MYS",
+        "ROU",
+        "THA",
+        "TUN",
+        "TUR"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Malaysia could expect about fifty seven years, seventh of these twelve, and almost thirteen years less than in Lithuania, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today, from Ecuador and Argentina to Thailand, Algeria and Latvia."
+        },
+        {
+          "year": 1961,
+          "text": "Malaysia's figure rose every year from 1960 to 2012, but it stayed seventh for twenty three years, until 1982."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, it passed Latvia and Hungary, for fifth."
+        },
+        {
+          "year": 1991,
+          "text": "In 1991 and 1992, as figures in Lithuania and North Macedonia dipped, Malaysia passed both, for second, behind Argentina."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, Malaysia passed Argentina and led this chart for a single year, at almost seventy five years."
+        },
+        {
+          "year": 2012,
+          "text": "Then its progress stopped. From 2012 to 2016, its figure stayed between about seventy five point three and seventy five point six years, and others moved ahead."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, Malaysia was eighth, almost two years behind Turkey, first."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, during the pandemic, ten of the other eleven saw their figures fall, while Malaysia's rose a little, and it jumped to third."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, its figure fell by more than two years, and Malaysia dropped to seventh."
+        },
+        {
+          "year": 2023,
+          "text": "It recovered quickly. In 2023, Malaysia passed Hungary, Tunisia and Algeria, for fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Malaysia can expect almost seventy seven years, fifth of twelve, and its highest figure yet."
+        },
+        {
+          "year": null,
+          "text": "Malaysia has gained almost twenty years since 1960. Algeria, last in 1960, gained more than thirty five, and is now about a third of a year behind it. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Malaysia's Exports, 1970 to 2025",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1970,
+      "last_year": 2025,
+      "countries": [
+        "AUS",
+        "AUT",
+        "BRA",
+        "CZE",
+        "DNK",
+        "IDN",
+        "MYS",
+        "RUS",
+        "SAU",
+        "SWE",
+        "THA",
+        "TUR"
+      ],
+      "drop": [
+        [
+          "RUS",
+          1989
+        ],
+        [
+          "RUS",
+          1990
+        ],
+        [
+          "RUS",
+          1991
+        ],
+        [
+          "RUS",
+          1992
+        ],
+        [
+          "RUS",
+          1993
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. No Soviet Union; Russia from 1994. Czech Republic from 1990",
+      "lines": [
+        {
+          "year": 1970,
+          "text": "In 1970, Malaysia sold about one point eight billion dollars of goods and services abroad, seventh of the ten countries with data, and about a fifth as much as Sweden, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. The Czech Republic appears from 1990, and Russia from 1994."
+        },
+        {
+          "year": null,
+          "text": "It sold more abroad than Indonesia, Thailand or Turkey, each with several times its population."
+        },
+        {
+          "year": 1971,
+          "text": "In 1972, Indonesia moved ahead, and it stayed ahead for fifteen years."
+        },
+        {
+          "year": 1987,
+          "text": "In 1987, Malaysia passed Indonesia back, for seventh."
+        },
+        {
+          "year": 1990,
+          "text": "Then its exports took off. From 1987 to 1997, they grew more than four and a half times in dollars."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Malaysia passed Denmark and Saudi Arabia, and in 1994 Austria and Australia, for third."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, it was second, behind only Sweden, selling about ninety six billion dollars abroad, its best place on this chart."
+        },
+        {
+          "year": 2000,
+          "text": "Russia moved back ahead in 2000, and Malaysia stayed third or fourth every year until 2007."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, Thailand passed Malaysia for the first time on this chart, and it has stayed ahead every year since."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Malaysia's exports fell by about a sixth in dollars, and Turkey passed it."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, they fell by about an eighth, and Malaysia dropped to eleventh, its lowest place, ahead of only the Czech Republic."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Malaysia passed Indonesia, for eighth, selling about three hundred and forty one billion dollars abroad, about one hundred and ninety four times its 1970 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Those sales equal about seventy two percent of Malaysia's GDP, the highest share of these twelve, just ahead of Thailand."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Malaysia rose from ninth to fourth in the economy and from seventh to fifth in life expectancy, but slipped in income per person, people and exports, as faster-growing rivals caught up."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Malaysia vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Malaysia in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Malaysia runs against the eleven countries closest to it on that measure today. Where Malaysia started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Malaysia with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD) and GDP per capita (NY.GDP.PCAP.CD), 1960 to 2025, and exports of goods and services (NE.EXP.GNFS.CD), 1970 to 2025, all in US dollars of each year, not adjusted for inflation. Iran's GDP is left out from 1980 to 1994 and Vietnam's before 1989, as those figures use official exchange rates; Pakistan's GDP series has a break in 2000. There is no Soviet Union series: Russia's exports are shown from 1994. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Malaysia",
+      "Malaysia economy",
+      "Malaysia GDP history",
+      "Malaysia GDP per capita",
+      "Malaysia population",
+      "Malaysia life expectancy",
+      "Malaysia exports",
+      "Southeast Asia economy",
+      "Malaysia vs Thailand",
+      "bar chart race"
+    ]
+  }
+}

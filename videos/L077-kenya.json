@@ -1,0 +1,516 @@
+{
+  "slug": "L077-kenya",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2028-06-10T14:00:00Z",
+  "segments": [
+    {
+      "title": "Kenya and Its Closest Economies, 2000 to 2025",
+      "subtitle": "GDP in US dollars of each year",
+      "indicator": "NY.GDP.MKTP.CD",
+      "unit": "usd",
+      "first_year": 2000,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BGR",
+        "DOM",
+        "ECU",
+        "ETH",
+        "GHA",
+        "GTM",
+        "KEN",
+        "KWT",
+        "OMN",
+        "PRI",
+        "SVK"
+      ],
+      "source": "Source: World Bank (NY.GDP.MKTP.CD). Not adjusted for inflation. From 2000 (exchange rates)",
+      "lines": [
+        {
+          "year": 2000,
+          "text": "This is Kenya against its closest rivals in five races: the economy, income per person, population, life expectancy and exports. Each race has its own eleven rivals, the countries closest to Kenya on that measure."
+        },
+        {
+          "year": null,
+          "text": "The economy race starts in 2000, after years when official exchange rates distort Ethiopia, Angola and Bulgaria in dollars."
+        },
+        {
+          "year": null,
+          "text": "In 2000, Kenya's economy was about twelve point seven billion dollars, ninth of twelve, and about a fifth of Puerto Rico's, first."
+        },
+        {
+          "year": 2001,
+          "text": "In the early 2000s, Kenya grew, but others grew faster. Angola passed it in 2002, and Kenya was tenth every year from 2002 to 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, it passed Guatemala, and in 2012 Bulgaria, and Guatemala again, for eighth."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Kenya passed the Dominican Republic and Ghana, for seventh."
+        },
+        {
+          "year": 2016,
+          "text": "It passed Angola in 2016, Oman and the Dominican Republic in 2017, and Angola again in 2018, for fifth."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Kenya's economy barely grew in dollars, while six of the other eleven shrank, and it passed Ecuador, for fourth."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, it passed Puerto Rico, for third, at about one hundred and ten billion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "Angola, Ethiopia and Ecuador moved ahead in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, as the shilling lost value, Kenya's economy shrank by about six percent in dollars, and it fell to seventh."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kenya passed four countries in a single year, Ecuador, Puerto Rico, the Dominican Republic and Ethiopia, and was third again, at about one hundred and thirty six billion dollars."
+        },
+        {
+          "year": null,
+          "text": "That is more than ten times its 2000 figure in dollars. Only Ghana, Ethiopia and Angola grew faster here."
+        },
+        {
+          "year": null,
+          "text": "Puerto Rico, first in 2000 with almost five times Kenya's economy, is now about five percent smaller."
+        },
+        {
+          "year": null,
+          "text": "Kuwait leads, at about one hundred and fifty seven billion dollars, and Kenya is about eighty six percent of it. Next, income per person."
+        }
+      ]
+    },
+    {
+      "title": "Kenya's Income Per Person, 1990 to 2025",
+      "subtitle": "GDP per person, US dollars of each year",
+      "indicator": "NY.GDP.PCAP.CD",
+      "unit": "usd_small",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "BEN",
+        "BGD",
+        "CMR",
+        "COG",
+        "GIN",
+        "HTI",
+        "IND",
+        "KEN",
+        "KHM",
+        "LAO",
+        "MRT",
+        "SEN"
+      ],
+      "source": "Source: World Bank (NY.GDP.PCAP.CD). Not adjusted for inflation. From 1990 (Guinea's and Laos's exchange rates). Bangladesh's new series from 2016",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In 1990, Kenya's income per person was about three hundred and seventy five dollars, seventh of these twelve, and less than a third of Congo's, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: six more in Africa, four in Asia, and Haiti. This race starts in 1990, as Guinea's and Laos's earlier figures use official exchange rates."
+        },
+        {
+          "year": 1991,
+          "text": "In the early 1990s, Kenya's figure fell, and in 1993, as the shilling lost value, it dropped to last, at about two hundred and thirty dollars."
+        },
+        {
+          "year": 1996,
+          "text": "It recovered quickly. In 1996, Kenya passed five countries in one year, Cambodia, Benin, Laos, Haiti and India, for sixth."
+        },
+        {
+          "year": 1999,
+          "text": "Benin, Haiti and India moved back ahead in 1999, and Kenya was ninth every year until 2004."
+        },
+        {
+          "year": 2005,
+          "text": "Cambodia passed it in 2005, leaving Kenya tenth. From 2005 to 2014, though, Kenya's figure almost tripled in dollars."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014 and 2015, it passed Haiti, Benin, Senegal and Cameroon, for sixth."
+        },
+        {
+          "year": 2016,
+          "text": "Bangladesh passed it in 2016, the first year of Bangladesh's newer, larger series."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Kenya passed India, for fifth, its best place in this race."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, as the shilling fell again, Kenya's figure dropped by about eight percent in dollars, and it fell to eighth."
+        },
+        {
+          "year": 2024,
+          "text": "It recovered in 2024, passing Laos and Mauritania."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Haiti moved ahead. Kenya's income per person is about two thousand three hundred and sixty dollars, seventh of twelve, the same place as in 1990."
+        },
+        {
+          "year": null,
+          "text": "That is a little more than six times its 1990 figure in dollars. Cambodia, last in 1990, grew about fifteen times, and now leads."
+        },
+        {
+          "year": null,
+          "text": "Congo, first in 1990 with more than three times Kenya's figure, is now only about six percent ahead of it. Next, people."
+        }
+      ]
+    },
+    {
+      "title": "Kenya's Population, 1960 to 2025",
+      "subtitle": "Total population",
+      "indicator": "SP.POP.TOTL",
+      "unit": "people",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "COL",
+        "DZA",
+        "ESP",
+        "FRA",
+        "GBR",
+        "ITA",
+        "KEN",
+        "KOR",
+        "MMR",
+        "SDN",
+        "UGA",
+        "ZAF"
+      ],
+      "source": "Source: World Bank (SP.POP.TOTL). Today's borders for all years",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Kenya had about seven point seven million people, eleventh of these twelve, and about a seventh as many as the United Kingdom, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it in population today, from the United Kingdom, France and Italy to Sudan and Uganda."
+        },
+        {
+          "year": 1961,
+          "text": "Kenya stayed eleventh for twenty eight years, from 1960 to 1987, just behind Sudan and just ahead of Uganda."
+        },
+        {
+          "year": 1988,
+          "text": "In 1988, it passed Sudan, and in 2001 Algeria."
+        },
+        {
+          "year": 2001,
+          "text": "In the 2000s, Kenya added almost eleven million people, its biggest decade."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, it passed Colombia and Spain in a single year, for seventh."
+        },
+        {
+          "year": 2020,
+          "text": "Kenya passed South Korea in 2020, and Myanmar in 2022, for fifth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Kenya has about fifty seven and a half million people, fifth of twelve, and about seven and a half times its 1960 figure."
+        },
+        {
+          "year": null,
+          "text": "That is the most growth on this chart. Uganda, almost level with Kenya in 1960, grew almost seven times, and Sudan a little more than six."
+        },
+        {
+          "year": null,
+          "text": "Kenya adds about one point one million people a year, a growth rate of almost two percent."
+        },
+        {
+          "year": null,
+          "text": "Italy, fourth, had six and a half times as many people as Kenya in 1960. Today it has about one point four million more, and its population has shrunk every year since 2014."
+        },
+        {
+          "year": null,
+          "text": "Next, how long people live."
+        }
+      ]
+    },
+    {
+      "title": "Kenya's Life Expectancy, 1960 to 2024",
+      "subtitle": "Life expectancy at birth, in years",
+      "indicator": "SP.DYN.LE00.IN",
+      "unit": "years",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "CMR",
+        "GNB",
+        "GNQ",
+        "HTI",
+        "KEN",
+        "MDG",
+        "MOZ",
+        "SWZ",
+        "TGO",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.DYN.LE00.IN)",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, a baby born in Kenya could expect about forty eight and a half years, second of these twelve, and five years less than in Zimbabwe, first."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today: ten in Africa, and Haiti."
+        },
+        {
+          "year": 1961,
+          "text": "Through the 1960s and 1970s, Kenya's figure rose by about half a year every year."
+        },
+        {
+          "year": 1977,
+          "text": "In 1977, it passed Zimbabwe, and Kenya led this chart for seven years, until 1983."
+        },
+        {
+          "year": 1984,
+          "text": "Zimbabwe moved back ahead in 1984, and Eswatini in 1985."
+        },
+        {
+          "year": 1986,
+          "text": "Then, as HIV and AIDS spread, Kenya's figure fell, from about sixty one years in 1985 to about fifty five and a half in 1997."
+        },
+        {
+          "year": 1995,
+          "text": "Zimbabwe's and Eswatini's figures fell even faster, and in 1995 Kenya led again, for a single year, at under fifty six."
+        },
+        {
+          "year": 1998,
+          "text": "From 1998 to 2019, Kenya's figure rose every year, by almost seven and a half years in total."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, the year of Haiti's earthquake, Kenya passed Haiti, for second, for a single year."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020 and 2021, during the pandemic, Kenya's figure fell by about one point seven years, and it dropped to eighth."
+        },
+        {
+          "year": 2022,
+          "text": "It recovered to fourth in 2022, but four countries passed it in 2023."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, a baby born in Kenya can expect almost sixty four years, eighth of twelve, and about one and a quarter years less than in Haiti, first."
+        },
+        {
+          "year": null,
+          "text": "Kenya has gained about fifteen years since 1960. Of the twelve, only Zimbabwe, the leader in 1960, gained less."
+        },
+        {
+          "year": null,
+          "text": "Cameroon, last in 1960, gained more than twenty nine years, and is now ahead of Kenya. Last, exports."
+        }
+      ]
+    },
+    {
+      "title": "Kenya's Exports, 1960 to 2024",
+      "subtitle": "Exports of goods and services, US dollars",
+      "indicator": "NE.EXP.GNFS.CD",
+      "unit": "usd",
+      "first_year": 1960,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "CIV",
+        "ETH",
+        "GEO",
+        "GTM",
+        "KEN",
+        "LKA",
+        "MNG",
+        "PRY",
+        "TUN",
+        "TZA",
+        "URY"
+      ],
+      "drop": [
+        [
+          "GEO",
+          1987
+        ],
+        [
+          "GEO",
+          1988
+        ],
+        [
+          "GEO",
+          1989
+        ],
+        [
+          "GEO",
+          1990
+        ],
+        [
+          "GEO",
+          1991
+        ],
+        [
+          "GEO",
+          1992
+        ],
+        [
+          "GEO",
+          1993
+        ],
+        [
+          "GEO",
+          1994
+        ],
+        [
+          "GEO",
+          1995
+        ],
+        [
+          "MNG",
+          1981
+        ],
+        [
+          "MNG",
+          1982
+        ],
+        [
+          "MNG",
+          1983
+        ],
+        [
+          "MNG",
+          1984
+        ],
+        [
+          "MNG",
+          1985
+        ],
+        [
+          "MNG",
+          1986
+        ],
+        [
+          "MNG",
+          1987
+        ],
+        [
+          "MNG",
+          1988
+        ],
+        [
+          "MNG",
+          1989
+        ],
+        [
+          "MNG",
+          1990
+        ],
+        [
+          "MNG",
+          1991
+        ],
+        [
+          "MNG",
+          1992
+        ]
+      ],
+      "source": "Source: World Bank (NE.EXP.GNFS.CD). Not adjusted for inflation. Mongolia from 1993, Georgia 1996 (exchange rates). No Sri Lanka data 2010 to 2014",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Kenya sold about a quarter of a billion dollars of goods and services abroad, second of the five countries with data, behind Sri Lanka."
+        },
+        {
+          "year": null,
+          "text": "Its rivals here are the eleven countries closest to it on this measure today. Many appear later: Mongolia from 1993, Georgia 1996, Angola 2002, Ethiopia 2011 and Tanzania 2016."
+        },
+        {
+          "year": 1961,
+          "text": "Kenya was first or second in eight of the ten years of the 1960s, and in 1964 it led this chart, for a single year."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, its exports were about two point one billion dollars, third of seven."
+        },
+        {
+          "year": 1981,
+          "text": "Then they stalled. From 1980 to 1993, Kenya's exports stayed between about one and a half and two and a quarter billion dollars."
+        },
+        {
+          "year": 1989,
+          "text": "Kenya slipped to sixth in 1989, and to seventh in 1997."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, it sold about two point seven billion dollars abroad, less than a third as much as Tunisia, first."
+        },
+        {
+          "year": 2005,
+          "text": "From 2002 to 2014, Kenya's exports more than tripled in dollars, but it stayed between sixth and eighth."
+        },
+        {
+          "year": 2010,
+          "text": "Sri Lanka's bar is missing from 2010 to 2014, years with no data."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, Kenya's exports grew by about a quarter, and in 2022 by more than a quarter again. It passed three countries, for fourth."
+        },
+        {
+          "year": 2023,
+          "text": "Paraguay and Ivory Coast moved ahead in 2023, and Kenya passed Paraguay back in 2024."
+        },
+        {
+          "year": null,
+          "text": "In 2024, Kenya sold about twenty billion dollars abroad, fifth of twelve, and more than eighty times its 1960 figure in dollars."
+        },
+        {
+          "year": null,
+          "text": "Sri Lanka, first in 1960 with more than one and a half times Kenya's exports, is now about three percent behind it."
+        },
+        {
+          "year": null,
+          "text": "Across the five races, Kenya climbed from eleventh to fifth in people and from ninth to third in the economy, but fell from second to eighth in life expectancy."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Kenya vs Its Peers: GDP, Income, Population, Life Expectancy and Exports, 1960 to 2025",
+    "description": "Kenya in five bar chart races: the size of the economy, income per person, population, life expectancy and exports. In each race, Kenya runs against the eleven countries closest to it on that measure today. Where Kenya started, whom it passed and when, and where it stands now.\n\nChapters:\n{chapters}\n\nEach chapter compares Kenya with the 11 countries (over one million people) closest to it on that chapter's measure, so the rivals change from chapter to chapter.\n\nData: World Bank. GDP (NY.GDP.MKTP.CD), 2000 to 2025, GDP per capita (NY.GDP.PCAP.CD), 1990 to 2025, and exports of goods and services (NE.EXP.GNFS.CD), 1960 to 2024, all in US dollars of each year, not adjusted for inflation. The GDP race starts in 2000 and the income race in 1990, because earlier official exchange rates distort Ethiopia, Angola, Bulgaria, Guinea and Laos in dollars. Bangladesh's figures come from a newer, larger series from 2016. Exports: Mongolia is shown from 1993 and Georgia from 1996, after their Soviet-era and transition figures; there is no Sri Lanka data for 2010 to 2014. Population (SP.POP.TOTL), 1960 to 2025, within today's borders. Life expectancy at birth (SP.DYN.LE00.IN), 1960 to 2024.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "Kenya",
+      "Kenya economy",
+      "Kenya GDP history",
+      "Kenya GDP per capita",
+      "Kenya population",
+      "Kenya life expectancy",
+      "Kenya exports",
+      "East Africa economy",
+      "Kenya vs Ethiopia",
+      "bar chart race"
+    ]
+  }
+}
