@@ -1,0 +1,73 @@
+{
+  "slug": "428-bband100-southasia",
+  "format": "short",
+  "title": "South Asia Broadband Per Person, 2008 to 2024",
+  "subtitle": "Home broadband lines per 100 people",
+  "indicator": "IT.NET.BBND.P2",
+  "unit": "decimal",
+  "first_year": 2008,
+  "last_year": 2024,
+  "top_n": 7,
+  "countries": [
+    "IND",
+    "PAK",
+    "BGD",
+    "LKA",
+    "NPL",
+    "AFG",
+    "BTN",
+    "MDV"
+  ],
+  "source": "Source: World Bank (IT.NET.BBND.P2). Starts 2008: earlier years miss most countries. Top 7: Afghanistan, always last, is not shown",
+  "voice": "af_heart",
+  "lines": [
+    {
+      "year": 2008,
+      "text": "In 2008, the Maldives led South Asia in home broadband, with about four and a half lines for every hundred people., about nine times Sri Lanka."
+    },
+    {
+      "year": 2009,
+      "text": "Bhutan moved up to second in 2010, and stayed there until 2015."
+    },
+    {
+      "year": 2013,
+      "text": "Bangladesh rose fast, from under one in 2013 to about four in 2016."
+    },
+    {
+      "year": 2021,
+      "text": "In 2022, Nepal's figure almost doubled. In 2023, it passed Sri Lanka for second place."
+    },
+    {
+      "year": 2024,
+      "text": "In 2024, the Maldives, first in every year, has almost twenty lines for every hundred people. Nepal has about ten."
+    },
+    {
+      "year": null,
+      "text": "One home line serves a whole household, so far more people are connected than these numbers suggest."
+    },
+    {
+      "year": null,
+      "text": "India, with by far the most people, has about three lines for every hundred."
+    },
+    {
+      "year": null,
+      "text": "Follow for more of the world, in numbers."
+    }
+  ],
+  "publish_at": "2027-04-10T17:00:00Z",
+  "youtube": {
+    "title": "South Asia Broadband Per Person, 2008 to 2024 #shorts",
+    "description": "Which South Asian countries have the most home broadband lines per person? From 2008 to 2024: the Maldives first every year, and Nepal's late jump to second.\n\nData: World Bank, Fixed broadband subscriptions (per 100 people) (IT.NET.BBND.P2), from the ITU. Counts fixed home and business lines, not mobile data. One line usually serves a whole household. Starts in 2008 because earlier years are missing Bhutan, Bangladesh, Nepal or Pakistan. The chart shows the top seven; Afghanistan, last in every year with figures below 0.1 and none for 2011 and 2024, is not shown. Countries: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan, Bhutan and the Maldives, where data exists.\n\nNew Shorts every day at 09:00, 13:00, 17:00 and 21:00 UTC, and a full story every Wednesday and Saturday.",
+    "tags": [
+      "broadband per person",
+      "South Asia internet",
+      "Maldives",
+      "Nepal",
+      "Sri Lanka",
+      "Bangladesh",
+      "India internet",
+      "fixed broadband",
+      "bar chart race"
+    ]
+  }
+}
