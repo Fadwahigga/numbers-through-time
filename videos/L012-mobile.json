@@ -1,0 +1,511 @@
+{
+  "slug": "L012-mobile",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-03-13T14:00:00Z",
+  "segments": [
+    {
+      "title": "Most Mobile Phones in the World, 1990 to 2023",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2023,
+      "source": "Source: World Bank (IT.CEL.SETS), from the ITU. Counts subscriptions, not people. Ends 2023: later years miss many countries",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "This is the story of mobile phones, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar counts subscriptions, not people. In 1990, the United States had about five point three million, more than the next eleven countries together."
+        },
+        {
+          "year": 1991,
+          "text": "Eight of those next eleven were in Europe, led by the United Kingdom."
+        },
+        {
+          "year": 1993,
+          "text": "China entered the top twelve in 1993, and passed Italy and Germany in 1996."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, China passed the United Kingdom for third place."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, it passed Japan, and in 2001 the United States, with about one hundred and forty five million subscriptions."
+        },
+        {
+          "year": 2003,
+          "text": "Russia and India entered the top twelve in 2003."
+        },
+        {
+          "year": 2004,
+          "text": "Russia's count doubled in 2004, and by 2005 it was third in the world, at about one hundred and twenty million."
+        },
+        {
+          "year": 2006,
+          "text": "India grew even faster. It passed Russia and Japan in 2006, and the United States in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Vietnam jumped straight into ninth place in 2009."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010 alone, India added more than two hundred million subscriptions."
+        },
+        {
+          "year": 2011,
+          "text": "Nigeria entered the top twelve in 2011, the first African country to do so."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, Indonesia passed the United States for third place."
+        },
+        {
+          "year": 2018,
+          "text": "Then, in 2018, Indonesia's count fell by more than one hundred million, and the United States was third again."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Nigeria passed Brazil and Japan."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, China has about one point eight billion subscriptions, and India about one point two billion."
+        },
+        {
+          "year": null,
+          "text": "The United States, the leader of 1990, is third, with about three hundred and eighty six million."
+        },
+        {
+          "year": null,
+          "text": "Next, Asia, where Japan led at the start."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Asia, 1990 to 2023",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2023,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2023: no 2024 figure for Japan. Middle East not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In Asia, Japan led in 1990, with about eight hundred and seventy thousand subscriptions. Hong Kong, a single city, was second."
+        },
+        {
+          "year": 1992,
+          "text": "In 1993, China moved up to second place."
+        },
+        {
+          "year": 1994,
+          "text": "Japan's count grew about six times in two years, from 1994 to 1996."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, China had passed Japan, and the Philippines was fourth, ahead of Hong Kong and Malaysia."
+        },
+        {
+          "year": 2003,
+          "text": "India climbed from tenth in 1995 to third in 2003, and passed Japan for second in 2006."
+        },
+        {
+          "year": 2005,
+          "text": "Indonesia was fourth by 2005, and it passed Japan for third in 2008."
+        },
+        {
+          "year": 2007,
+          "text": "Pakistan's count grew about seven times from 2005 to 2008, to about eighty eight million, fifth in Asia."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, Vietnam was fifth, with more subscriptions than people."
+        },
+        {
+          "year": 2013,
+          "text": "Bangladesh passed the Philippines in 2013."
+        },
+        {
+          "year": 2014,
+          "text": "When Myanmar opened its market to new operators, its count jumped from about seven million in 2013 to about twenty nine million in 2014."
+        },
+        {
+          "year": 2016,
+          "text": "In 2016, India passed one point one billion subscriptions."
+        },
+        {
+          "year": 2019,
+          "text": "By 2019, Myanmar was tenth, ahead of South Korea."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Japan had more than one and a half subscriptions for every person."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, China leads with about one point eight billion. Japan, the leader of 1990, is fourth, with about two hundred and twenty two million."
+        },
+        {
+          "year": null,
+          "text": "Per person, Japan now has the most of the top four: about one point eight for every person, against about one point three in China, and fewer than one in India."
+        },
+        {
+          "year": null,
+          "text": "Africa, next, started almost from zero."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Africa, 1995 to 2017",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1995,
+      "last_year": 2017,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2017: no 2018 figure for Ethiopia, and later gaps",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "In 1995, South Africa had about half a million subscriptions, more than four of every five in these fifty three countries."
+        },
+        {
+          "year": 1996,
+          "text": "Morocco was second for most of the next ten years."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Egypt's count grew more than five times, to about half a million."
+        },
+        {
+          "year": 2001,
+          "text": "Nigeria opened new mobile networks in 2001. Its count jumped from about thirty thousand in 2000 to about one and a half million in 2002."
+        },
+        {
+          "year": 2004,
+          "text": "Algeria grew just as fast, from about four hundred and fifty thousand in 2002 to about fourteen million in 2005."
+        },
+        {
+          "year": 2005,
+          "text": "By 2005, South Africa's share of all subscriptions here had fallen to about a quarter."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Nigeria passed South Africa for first place, with about sixty three million subscriptions."
+        },
+        {
+          "year": 2009,
+          "text": "Egypt passed South Africa in 2009, and became second."
+        },
+        {
+          "year": 2012,
+          "text": "Ethiopia entered the top twelve in 2012, and was fourth by 2016."
+        },
+        {
+          "year": 2013,
+          "text": "By 2013, Egypt had almost one hundred million subscriptions."
+        },
+        {
+          "year": 2015,
+          "text": "Nigeria passed one hundred and fifty million in 2015."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Nigeria leads with about one hundred and forty five million subscriptions, ahead of Egypt and South Africa."
+        },
+        {
+          "year": null,
+          "text": "Across these fifty three countries, subscriptions grew from about six hundred and fifty thousand in 1995 to almost one billion in 2017."
+        },
+        {
+          "year": null,
+          "text": "Europe, next, started much earlier."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Europe, 1990 to 2025",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Turkey not included",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "In Europe, the United Kingdom led in 1990, with about one point one million subscriptions. Sweden was second, and Finland sixth."
+        },
+        {
+          "year": 1991,
+          "text": "By 1995, Sweden and Finland had at least one subscription for every five people. Germany had one for every twenty."
+        },
+        {
+          "year": 1996,
+          "text": "Spain's count tripled in 1996, and it rose to fourth."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997, Italy took first place, and kept it for three years."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, Germany's count doubled, to about forty eight million, and it took first place."
+        },
+        {
+          "year": 2001,
+          "text": "Russia started late, but its count more than doubled every year from 2000 to 2004."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, it passed Germany for first place, with about seventy four million."
+        },
+        {
+          "year": 2005,
+          "text": "Ukraine rose just as fast, from ninth in 2004 to sixth in 2006."
+        },
+        {
+          "year": 2009,
+          "text": "Russia reached about two hundred and thirty eight million in 2010. Its count fell by about thirty four million the next year, but it stayed far ahead."
+        },
+        {
+          "year": 2010,
+          "text": "Italy passed Germany for second place in 2010, and Germany took it back in 2013."
+        },
+        {
+          "year": 2012,
+          "text": "Poland passed Spain in 2012."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, the United Kingdom passed Italy, whose count had fallen by almost a fifth since 2011."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Poland passed Ukraine."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Russia leads with about two hundred and seventy eight million subscriptions, more than Germany, the United Kingdom and Italy together."
+        },
+        {
+          "year": null,
+          "text": "That is almost two for every person in Russia."
+        },
+        {
+          "year": null,
+          "text": "Latin America, last, has had the same leader for almost thirty years."
+        }
+      ]
+    },
+    {
+      "title": "Most Mobile Phones in Latin America, 1990 to 2022",
+      "subtitle": "Mobile phone subscriptions",
+      "indicator": "IT.CEL.SETS",
+      "unit": "count",
+      "first_year": 1990,
+      "last_year": 2022,
+      "region": "Latin America & Caribbean",
+      "source": "Source: World Bank (IT.CEL.SETS). Subscriptions, not people. Ends 2022: later years miss Bolivia and others",
+      "lines": [
+        {
+          "year": 1990,
+          "text": "Last, Latin America. In 1990, Mexico led with about sixty four thousand subscriptions, three times Puerto Rico in second place."
+        },
+        {
+          "year": 1992,
+          "text": "Venezuela moved up to second in 1992."
+        },
+        {
+          "year": 1994,
+          "text": "In 1994, Brazil passed Mexico for first place, and it has led every year since."
+        },
+        {
+          "year": 1996,
+          "text": "Colombia went from no subscriptions in 1993 to fourth place in 1997, the year Argentina briefly passed Mexico for second."
+        },
+        {
+          "year": 1999,
+          "text": "Brazil's count tripled from 1998 to 2000, to about twenty three million."
+        },
+        {
+          "year": 2005,
+          "text": "Colombia's count doubled in 2005 alone."
+        },
+        {
+          "year": 2008,
+          "text": "Guatemala rose to seventh in 2008, ahead of Chile."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, Brazil had about one subscription for every person."
+        },
+        {
+          "year": 2014,
+          "text": "Brazil peaked in 2014, at about two hundred and eighty one million, about one point four for every person."
+        },
+        {
+          "year": 2015,
+          "text": "Then its count fell for five years in a row, to about two hundred and two million in 2019."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Colombia passed Argentina for third place."
+        },
+        {
+          "year": 2019,
+          "text": "Venezuela's count fell by almost half, from about thirty one million in 2013 to about sixteen and a half million in 2020."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Brazil leads with about two hundred and thirteen million subscriptions, ahead of Mexico at about one hundred and thirty six million."
+        },
+        {
+          "year": null,
+          "text": "Colombia, third, has the most per person of the top three: about one and a half for every resident."
+        },
+        {
+          "year": null,
+          "text": "In all five races, the first leader has been passed: the United States and Japan by China, South Africa by Nigeria, the United Kingdom by Russia, and Mexico by Brazil."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Most Mobile Phones by Country: World, Asia, Africa, Europe and Latin America Since 1990",
+    "description": "Which countries have the most mobile phones? Five bar chart races of mobile phone subscriptions: the world, Asia, Africa, Europe and Latin America, from the early lead of the United States, Japan and the United Kingdom to China and India passing a billion, Nigeria's rise in Africa, Russia's jump in Europe and Brazil's long lead in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Mobile cellular subscriptions (IT.CEL.SETS), from the International Telecommunication Union, used in all five chapters. It counts subscriptions, not people, so one person can count more than once. Each chapter ends at the last year with complete data for its leaders: the world in 2023 (later years miss many countries), Asia in 2023 (no 2024 figure for Japan), Africa in 2017 (no 2018 figure for Ethiopia, and gaps for Sudan and Mali after 2022), Europe in 2025, Latin America in 2022 (later years miss Bolivia, Paraguay and Chile). Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Europe chapter: Turkey not included. Per person figures use World Bank population totals.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "mobile phones by country",
+      "mobile subscriptions",
+      "cell phone history",
+      "China mobile phones",
+      "India mobile phones",
+      "Nigeria mobile",
+      "Russia mobile phones",
+      "Brazil mobile",
+      "telecom history",
+      "bar chart race"
+    ]
+  }
+}

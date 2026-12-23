@@ -1,0 +1,504 @@
+{
+  "slug": "L011-manufacturing",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-03-06T14:00:00Z",
+  "segments": [
+    {
+      "title": "The World's Biggest Manufacturers, 2004 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2004,
+      "last_year": 2024,
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. 2004 to 2024: no China data before, no US or Japan data after",
+      "lines": [
+        {
+          "year": 2004,
+          "text": "This is the story of the biggest manufacturers, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar is the value a country's factories add in a year, in US dollars. In 2004, the United States led, at about one point six trillion dollars, ahead of Japan at about one trillion."
+        },
+        {
+          "year": 2005,
+          "text": "China was third, and growing fast. In 2007, it passed Japan, at about one point one five trillion dollars."
+        },
+        {
+          "year": 2007,
+          "text": "India climbed too, from twelfth in 2004 to ninth in 2007."
+        },
+        {
+          "year": 2008,
+          "text": "In 2008, Russia passed Brazil, Mexico and India. Then, in the 2009 recession, its figure fell by more than a third."
+        },
+        {
+          "year": 2010,
+          "text": "In 2010, China passed the United States for first place, and it has led every year since."
+        },
+        {
+          "year": 2011,
+          "text": "Brazil reached seventh place in 2011, at about three hundred billion dollars."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, a weaker yen cut Japan's figure in dollars by almost a fifth."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Brazil's fell by a quarter in dollars, and Indonesia joined the top twelve."
+        },
+        {
+          "year": 2018,
+          "text": "India's figure more than tripled from 2004 to 2018, and it has been sixth every year since 2014."
+        },
+        {
+          "year": 2021,
+          "text": "In 2021, China's figure jumped by about a quarter, to about four point eight trillion dollars."
+        },
+        {
+          "year": 2022,
+          "text": "Mexico rose as well, from tenth in 2020 to seventh in 2023."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Germany passed Japan for third place, by about two billion dollars."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China leads at about four point seven trillion dollars, more than the United States, Germany and Japan together."
+        },
+        {
+          "year": null,
+          "text": "The United States is second, at about two point nine trillion, about eighty percent more than in 2004."
+        },
+        {
+          "year": null,
+          "text": "Four of the world's top six are in Asia. That race is next."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Biggest Manufacturers, 2004 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2004,
+      "last_year": 2024,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts 2004 (no China data before); Vietnam from 2005. Middle East not included",
+      "lines": [
+        {
+          "year": 2004,
+          "text": "In Asia, Japan led in 2004. Its factories added more value than China's and South Korea's together."
+        },
+        {
+          "year": 2005,
+          "text": "India was fourth, at about half of South Korea's figure."
+        },
+        {
+          "year": 2007,
+          "text": "In 2007, China passed Japan, and it has led every year since."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, China's manufacturing was more than one and a half times Japan's."
+        },
+        {
+          "year": 2011,
+          "text": "Vietnam climbed past Pakistan in 2011, and kept going."
+        },
+        {
+          "year": 2013,
+          "text": "In 2013, the weaker yen cut Japan's figure by almost a fifth in dollars, and the Philippines passed Singapore."
+        },
+        {
+          "year": 2014,
+          "text": "By 2014, China was more than three times the size of Japan."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Vietnam passed Malaysia and Singapore, and Bangladesh passed Singapore too."
+        },
+        {
+          "year": 2021,
+          "text": "Singapore jumped back ahead of all three in 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, as the yen weakened again, Japan's figure in dollars fell by almost a fifth."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Bangladesh passed Singapore again, and Vietnam was seventh, ahead of both."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, China leads at about four point seven trillion dollars, almost six times Japan."
+        },
+        {
+          "year": null,
+          "text": "South Korea and India are close behind Japan, at about five hundred billion each."
+        },
+        {
+          "year": null,
+          "text": "Vietnam's figure is more than ten times what it was in 2005."
+        },
+        {
+          "year": null,
+          "text": "Africa's leader, next, is only a little bigger than Asia's twelfth."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Biggest Manufacturers, 2001 to 2024",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2001,
+      "last_year": 2024,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "exclude": [
+        "ZWE",
+        "UGA",
+        "GHA"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. From 2001 (exchange rates). Uganda, Ghana, Zimbabwe left out (series breaks)",
+      "lines": [
+        {
+          "year": 2001,
+          "text": "In Africa, South Africa led in 2001, at about twenty six billion dollars, ahead of Egypt and Nigeria."
+        },
+        {
+          "year": 2002,
+          "text": "From 2002 to 2005, South Africa's figure about doubled in dollars, to about fifty billion."
+        },
+        {
+          "year": 2004,
+          "text": "In 2004, Nigeria passed Egypt for second place."
+        },
+        {
+          "year": 2008,
+          "text": "Equatorial Guinea, a small oil producer, jumped to eighth place in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "In 2009, Egypt took second place back from Nigeria."
+        },
+        {
+          "year": 2011,
+          "text": "South Africa reached about fifty nine billion dollars in 2011, its highest in this race."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Nigeria took first place, at about fifty five billion dollars. The lead then changed hands four more times by 2020."
+        },
+        {
+          "year": 2016,
+          "text": "After Egypt let its pound float in late 2016, its figure in dollars fell by about a quarter in 2017, and South Africa was first again."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Egypt took first place, and it has held it since."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Egypt reached about seventy six billion dollars."
+        },
+        {
+          "year": 2023,
+          "text": "Then, as the naira lost value, Nigeria's figure in dollars fell by more than half in 2024, and it dropped to fifth."
+        },
+        {
+          "year": 2024,
+          "text": "In 2024, Egypt leads at about fifty four billion dollars, just ahead of South Africa at about fifty."
+        },
+        {
+          "year": null,
+          "text": "Algeria and Morocco, at about twenty five billion each, are third and fourth."
+        },
+        {
+          "year": null,
+          "text": "Together, Africa's top twelve add about two hundred and thirty billion dollars, less than Indonesia alone, fifth in Asia."
+        },
+        {
+          "year": null,
+          "text": "Europe, next, has one clear leader."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Biggest Manufacturers, 2002 to 2025",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 2002,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Starts 2002, the first year with Russia data. Turkey not included",
+      "lines": [
+        {
+          "year": 2002,
+          "text": "In Europe, Germany led in 2002, at about four hundred and ten billion dollars, almost twice the United Kingdom, Italy or France."
+        },
+        {
+          "year": 2003,
+          "text": "Those three were almost level, at about two hundred billion each, and they kept trading places for years."
+        },
+        {
+          "year": 2004,
+          "text": "Russia, eighth in 2002, more than tripled its figure by 2007, and rose to fifth."
+        },
+        {
+          "year": 2008,
+          "text": "Germany reached about seven hundred and fifty billion dollars in 2008, then fell by about a fifth in the 2009 recession."
+        },
+        {
+          "year": 2009,
+          "text": "Russia's figure fell even more, by more than a third."
+        },
+        {
+          "year": 2014,
+          "text": "When the ruble fell in 2014 and 2015, Russia's figure in dollars dropped by about a third in two years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Ireland's figure doubled after large multinational companies moved assets there, and it jumped to eighth."
+        },
+        {
+          "year": 2021,
+          "text": "Ireland kept climbing, to sixth place by 2021."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Russia passed France and the United Kingdom for third place."
+        },
+        {
+          "year": 2023,
+          "text": "It fell back to fifth in 2023, and returned to third in 2025."
+        },
+        {
+          "year": 2024,
+          "text": "In dollars, Poland's manufacturing grew more than five times from 2002 to 2025."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Germany leads at about eight hundred and ninety billion dollars, more than twice Italy in second place."
+        },
+        {
+          "year": null,
+          "text": "Germany has been first in every year of this race, the only leader in this video that never lost first place."
+        },
+        {
+          "year": null,
+          "text": "Latin America, last, has been a race between two countries."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Biggest Manufacturers, 1995 to 2025",
+      "subtitle": "Manufacturing value added, US dollars",
+      "indicator": "NV.IND.MANF.CD",
+      "unit": "usd",
+      "first_year": 1995,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "exclude": [
+        "VEN",
+        "CUB"
+      ],
+      "source": "Source: World Bank (NV.IND.MANF.CD). Not adjusted for inflation. Venezuela (no data after 1990) and Cuba (official exchange rate) left out",
+      "lines": [
+        {
+          "year": 1995,
+          "text": "Last, Latin America. In 1995, Brazil led, with Mexico second, and Argentina third at less than half of Brazil's figure."
+        },
+        {
+          "year": 1996,
+          "text": "Mexico's figure grew fast after 1995, and in 1997 it passed Brazil."
+        },
+        {
+          "year": 1999,
+          "text": "When Brazil's currency fell in 1999, its figure in dollars dropped by about thirty percent."
+        },
+        {
+          "year": 2002,
+          "text": "In 2002, Argentina's peso collapsed, and its figure in dollars fell by more than half. Puerto Rico passed it for third place."
+        },
+        {
+          "year": 2005,
+          "text": "Argentina took third place back in 2005, and it has held it every year since."
+        },
+        {
+          "year": 2007,
+          "text": "Brazil's figure almost quadrupled from 2003 to 2011, to about three hundred and ten billion dollars, and it took first place in 2008."
+        },
+        {
+          "year": 2009,
+          "text": "Mexico's fell by more than a fifth in the 2009 recession."
+        },
+        {
+          "year": 2012,
+          "text": "In 2012, Colombia passed Puerto Rico for fourth place, and held it for two years."
+        },
+        {
+          "year": 2015,
+          "text": "In 2015, Brazil's real fell, its figure dropped by a quarter in dollars, and Mexico took first place again."
+        },
+        {
+          "year": 2020,
+          "text": "In 2020, Brazil's figure fell to about one hundred and fifty eight billion dollars, its lowest since 2006."
+        },
+        {
+          "year": 2022,
+          "text": "Argentina passed one hundred billion dollars for the first time in 2022."
+        },
+        {
+          "year": 2023,
+          "text": "In 2023, Mexico's figure grew by about a sixth, to a new high."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mexico leads at about three hundred and sixty seven billion dollars, ahead of Brazil at about two hundred and sixty eight."
+        },
+        {
+          "year": null,
+          "text": "Mexico's figure is about four and a half times what it was in 1995."
+        },
+        {
+          "year": null,
+          "text": "In four of the five races, today's leader was not first when the race began. Only Germany led from start to finish, and China now makes more than the next three countries together."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Biggest Manufacturers in the World, Asia, Africa, Europe and Latin America",
+    "description": "Which countries make the most? Five bar chart races of manufacturing value added: the world, Asia, Africa, Europe and Latin America, with China passing Japan and the United States, Egypt and Nigeria trading the lead in Africa, Germany's unbroken lead in Europe and the long contest between Mexico and Brazil.\n\nChapters:\n{chapters}\n\nData: World Bank, Manufacturing, value added (current US$) (NV.IND.MANF.CD), used in all five chapters. In US dollars of each year, not adjusted for inflation, so currency swings move the bars. World and Asia chapters: 2004 to 2024, because China's data starts in 2004 and there is no 2025 figure for the United States or Japan; Vietnam's data starts in 2005. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos, where data exists (Middle East not included). Africa chapter: 2001 to 2024, because earlier exchange rates distort Nigeria and Algeria and Algeria has no 2025 figure; Uganda, Ghana and Zimbabwe left out because of breaks in their series. Europe chapter: from 2002, the first year with data for Russia; Turkey not included. Latin America chapter: World Bank Latin America and Caribbean region; Venezuela (no data after 1990) and Cuba (official exchange rate) left out.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "biggest manufacturers",
+      "manufacturing by country",
+      "China manufacturing",
+      "world factory",
+      "Germany manufacturing",
+      "Mexico manufacturing",
+      "Africa manufacturing",
+      "Asia manufacturing",
+      "industrial output",
+      "bar chart race"
+    ]
+  }
+}

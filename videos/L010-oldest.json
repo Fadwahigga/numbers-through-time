@@ -1,0 +1,481 @@
+{
+  "slug": "L010-oldest",
+  "format": "long",
+  "top_n": 12,
+  "voice": "af_heart",
+  "publish_at": "2027-02-27T14:00:00Z",
+  "segments": [
+    {
+      "title": "The World's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "min_population": 20000000,
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Countries with more than 20 million people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "This is the story of the oldest populations, told in five races: the world, Asia, Africa, Europe and Latin America. Each bar is the share of people aged sixty five or older. In 1960, among countries with more than twenty million people, the United Kingdom led, at almost twelve percent."
+        },
+        {
+          "year": 1961,
+          "text": "France and Germany were close behind. Japan was only tenth, at under six percent."
+        },
+        {
+          "year": 1962,
+          "text": "In 1962, Germany took first place, and it held it for twenty years."
+        },
+        {
+          "year": 1974,
+          "text": "Ukraine climbed past Spain and the United States in 1974, and by 1980 it was fifth."
+        },
+        {
+          "year": 1982,
+          "text": "In 1982, the United Kingdom took first place back, at about fifteen percent."
+        },
+        {
+          "year": 1984,
+          "text": "Japan was now climbing faster than anyone. It was twelfth in 1982, and seventh by 1990."
+        },
+        {
+          "year": 1993,
+          "text": "In 1993, Italy took the lead, with about sixteen percent of its people aged sixty five or older."
+        },
+        {
+          "year": 1997,
+          "text": "In 1997 alone, Japan passed Spain, Germany and France."
+        },
+        {
+          "year": 2003,
+          "text": "In 2003, Japan passed Italy for first place, and it has led every year since."
+        },
+        {
+          "year": 2005,
+          "text": "Australia joined the top twelve in 2005."
+        },
+        {
+          "year": 2010,
+          "text": "By 2010, more than one in five people in Japan were sixty five or older."
+        },
+        {
+          "year": 2019,
+          "text": "South Korea entered the top twelve in 2019. Six years later, it was seventh, at about twenty percent."
+        },
+        {
+          "year": 2022,
+          "text": "In 2022, Poland passed the United Kingdom. In 1960, Poland's share had been about half of Britain's."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan leads at about thirty percent, almost one person in three, ahead of Italy at about twenty five."
+        },
+        {
+          "year": null,
+          "text": "The United States, fifth in 1960, is now eleventh, at about eighteen percent."
+        },
+        {
+          "year": null,
+          "text": "Next, Asia, where one country has been first in almost every year."
+        }
+      ]
+    },
+    {
+      "title": "Asia's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "CHN",
+        "JPN",
+        "IND",
+        "KOR",
+        "IDN",
+        "THA",
+        "MYS",
+        "SGP",
+        "PHL",
+        "VNM",
+        "BGD",
+        "PAK",
+        "HKG",
+        "LKA",
+        "MMR",
+        "KAZ",
+        "UZB",
+        "NPL",
+        "KHM",
+        "MNG",
+        "PRK",
+        "LAO"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Middle East not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Asia, Japan already had the oldest population in 1960, but only just: about five point seven percent, a hair ahead of Uzbekistan and Mongolia."
+        },
+        {
+          "year": 1961,
+          "text": "In 1961, Mongolia took first place, and it held it for three years."
+        },
+        {
+          "year": 1968,
+          "text": "Hong Kong entered the top twelve in 1968, and then climbed fast."
+        },
+        {
+          "year": 1980,
+          "text": "By 1980, Kazakhstan was second, while Mongolia's share had fallen below five percent."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Hong Kong took second place, and it has held it ever since."
+        },
+        {
+          "year": 1990,
+          "text": "Japan's share passed twelve percent in 1990, about double what it was in 1960."
+        },
+        {
+          "year": 2000,
+          "text": "By 2000, South Korea was third and China fourth."
+        },
+        {
+          "year": 2004,
+          "text": "From 2004 to 2016, North Korea was fourth."
+        },
+        {
+          "year": 2012,
+          "text": "Thailand aged even faster. It passed China in 2012, and North Korea in 2017."
+        },
+        {
+          "year": 2019,
+          "text": "In 2019, Singapore passed North Korea too."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, almost three in ten people in Japan were sixty five or older."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Japan leads at about thirty percent. Hong Kong is second at about twenty four, and South Korea third at about twenty."
+        },
+        {
+          "year": null,
+          "text": "Hong Kong's share is almost nine times what it was in 1960, the biggest rise on this list."
+        },
+        {
+          "year": null,
+          "text": "Africa, next, tells a very different story."
+        }
+      ]
+    },
+    {
+      "title": "Africa's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "AGO",
+        "BDI",
+        "BEN",
+        "BFA",
+        "BWA",
+        "CAF",
+        "CIV",
+        "CMR",
+        "COD",
+        "COG",
+        "COM",
+        "CPV",
+        "DZA",
+        "EGY",
+        "ERI",
+        "ETH",
+        "GAB",
+        "GHA",
+        "GIN",
+        "GMB",
+        "GNB",
+        "GNQ",
+        "KEN",
+        "LBR",
+        "LBY",
+        "LSO",
+        "MAR",
+        "MDG",
+        "MLI",
+        "MOZ",
+        "MRT",
+        "MUS",
+        "MWI",
+        "NAM",
+        "NER",
+        "NGA",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SLE",
+        "SOM",
+        "SSD",
+        "STP",
+        "SWZ",
+        "SYC",
+        "TCD",
+        "TGO",
+        "TUN",
+        "TZA",
+        "UGA",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Africa, the shares are far smaller. In 1960, Gabon had the oldest population, at almost eight percent, ahead of Seychelles and Benin."
+        },
+        {
+          "year": 1961,
+          "text": "Most countries here were under four percent: forty one of fifty three in 1960, and still thirty eight in 2025."
+        },
+        {
+          "year": 1970,
+          "text": "Gabon held first place for twenty three years, even as its share slowly fell."
+        },
+        {
+          "year": 1976,
+          "text": "Mauritius entered the top twelve in 1976. In 1960, it had been thirty fifth."
+        },
+        {
+          "year": 1983,
+          "text": "In 1983, Seychelles took first place, and held it until 2010."
+        },
+        {
+          "year": 1990,
+          "text": "Between 1988 and 1997, Tunisia, South Africa, Egypt, Algeria and Morocco all joined the top twelve."
+        },
+        {
+          "year": 1998,
+          "text": "By 1998, Mauritius was second and Tunisia third."
+        },
+        {
+          "year": 2000,
+          "text": "In 2000, only Seychelles and Mauritius had more than six percent."
+        },
+        {
+          "year": 2011,
+          "text": "In 2011, Mauritius took first place. Its share has almost doubled since then."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, Tunisia was second, and Gabon, the first leader, had slipped to twelfth."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Mauritius leads at about fourteen percent, ahead of Tunisia at about ten."
+        },
+        {
+          "year": null,
+          "text": "That is almost five times its share in 1960, the biggest rise in Africa."
+        },
+        {
+          "year": null,
+          "text": "Yet it is less than half the share in Japan. Europe, next, is where the top places are crowded."
+        }
+      ]
+    },
+    {
+      "title": "Europe's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "countries": [
+        "DEU",
+        "GBR",
+        "FRA",
+        "ITA",
+        "ESP",
+        "NLD",
+        "CHE",
+        "POL",
+        "SWE",
+        "BEL",
+        "IRL",
+        "AUT",
+        "NOR",
+        "DNK",
+        "FIN",
+        "PRT",
+        "GRC",
+        "CZE",
+        "ROU",
+        "HUN",
+        "UKR",
+        "RUS",
+        "SVK",
+        "BGR",
+        "HRV",
+        "SRB",
+        "LUX",
+        "SVN",
+        "LTU",
+        "LVA",
+        "EST",
+        "BLR",
+        "ISL"
+      ],
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Turkey not included",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In 1960, Austria had Europe's oldest population, at about twelve percent, just ahead of Belgium, Sweden and the United Kingdom."
+        },
+        {
+          "year": 1961,
+          "text": "Ireland was seventh. Today, it is the third youngest country on this list."
+        },
+        {
+          "year": 1973,
+          "text": "In 1973, Sweden took first place, and held it for twenty five years."
+        },
+        {
+          "year": 1990,
+          "text": "By 1990, almost eighteen percent of Swedes were sixty five or older."
+        },
+        {
+          "year": 1998,
+          "text": "In 1998, Italy took first place. In 1960, it had been only fourteenth."
+        },
+        {
+          "year": 2000,
+          "text": "Greece rose just as fast, from twenty eighth in 1960 to third in 2000."
+        },
+        {
+          "year": 2008,
+          "text": "Germany led for three years from 2008, and in 2011 Italy took first place back."
+        },
+        {
+          "year": 2011,
+          "text": "Finland entered the top twelve in 2011, and it was third by 2020."
+        },
+        {
+          "year": 2017,
+          "text": "In 2017, Portugal passed Germany, and in 2018 it passed Greece for second place."
+        },
+        {
+          "year": 2020,
+          "text": "By 2020, Portugal, Finland and Greece filled the three places behind Italy."
+        },
+        {
+          "year": 2021,
+          "text": "The south and east kept climbing. Croatia and Serbia passed Bulgaria in 2021, and Croatia passed Germany in 2022."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Italy leads at about twenty five percent, with Portugal only a fraction behind."
+        },
+        {
+          "year": null,
+          "text": "Every country in the top twelve now has more than one person in five aged sixty five or older."
+        },
+        {
+          "year": null,
+          "text": "Last, Latin America, which started much younger."
+        }
+      ]
+    },
+    {
+      "title": "Latin America's Oldest Populations, 1960 to 2025",
+      "subtitle": "Share of people aged 65 and over",
+      "indicator": "SP.POP.65UP.TO.ZS",
+      "unit": "percent",
+      "first_year": 1960,
+      "last_year": 2025,
+      "region": "Latin America & Caribbean",
+      "min_population": 500000,
+      "source": "Source: World Bank (SP.POP.65UP.TO.ZS), from UN estimates. Countries and territories with more than 500,000 people",
+      "lines": [
+        {
+          "year": 1960,
+          "text": "In Latin America, counting countries and territories with more than half a million people, Uruguay led in 1960, at about eight percent, well ahead of Argentina at about five."
+        },
+        {
+          "year": 1961,
+          "text": "In 1961, Puerto Rico moved up to third, and in 1967 it passed Argentina for second."
+        },
+        {
+          "year": 1967,
+          "text": "Cuba's share rose from under five percent in 1967 to seven and a half in 1981, fourth in the region."
+        },
+        {
+          "year": 1988,
+          "text": "Brazil entered the top twelve in 1988."
+        },
+        {
+          "year": 1999,
+          "text": "In 1999, Cuba passed Argentina for third place."
+        },
+        {
+          "year": 2006,
+          "text": "In 2006, Puerto Rico passed Uruguay, ending forty six years of Uruguay in first place."
+        },
+        {
+          "year": 2010,
+          "text": "Puerto Rico then aged faster than any other place here, from about sixteen percent in 2010 to about twenty five in 2025."
+        },
+        {
+          "year": 2014,
+          "text": "In 2014, Chile passed Argentina."
+        },
+        {
+          "year": 2018,
+          "text": "In 2018, Cuba passed Uruguay for second place."
+        },
+        {
+          "year": 2020,
+          "text": "Trinidad and Tobago and Costa Rica climbed too, and in 2025 both passed Argentina."
+        },
+        {
+          "year": 2025,
+          "text": "In 2025, Puerto Rico leads at about twenty five percent, ahead of Cuba at seventeen and Uruguay at sixteen."
+        },
+        {
+          "year": null,
+          "text": "That is a little more than Italy, the oldest country in Europe."
+        },
+        {
+          "year": null,
+          "text": "In four of the five races, the leader of 1960 is no longer first. Only Japan, first in Asia in 1960, still leads, and it now leads the world too."
+        },
+        {
+          "year": null,
+          "text": "Subscribe for a new full story every Saturday."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Oldest Populations in the World, Asia, Africa, Europe and Latin America, 1960 to 2025",
+    "description": "Which countries have the oldest populations? Five bar chart races of the share of people aged 65 and over: the world, Asia, Africa, Europe and Latin America, from Germany and the United Kingdom in the 1960s to Japan's lead, Hong Kong's rise, Mauritius in Africa, Italy and Portugal in Europe and Puerto Rico in Latin America.\n\nChapters:\n{chapters}\n\nData: World Bank, Population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS), based on UN population estimates, used in all five chapters. World chapter: countries with more than 20 million people. Asia chapter: China, Japan, India, South Korea, Indonesia, Thailand, Malaysia, Singapore, the Philippines, Vietnam, Bangladesh, Pakistan, Hong Kong, Sri Lanka, Myanmar, Kazakhstan, Uzbekistan, Nepal, Cambodia, Mongolia, North Korea and Laos (Middle East not included). Africa and Europe chapters: all countries in each list, of any size; Turkey not included in Europe. Latin America chapter: World Bank Latin America and Caribbean region, countries and territories with more than 500,000 people. Figures for 2025 are estimates.\n\nNew Shorts every day at 15:00 and 21:00 UTC, and a full story every Saturday.",
+    "tags": [
+      "oldest populations",
+      "aging population",
+      "population over 65",
+      "Japan aging",
+      "ageing countries",
+      "Italy population",
+      "Puerto Rico population",
+      "Africa population age",
+      "demographics",
+      "bar chart race"
+    ]
+  }
+}
