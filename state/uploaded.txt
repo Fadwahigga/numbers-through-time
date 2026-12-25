@@ -3,3 +3,8 @@
 003-africa-economies b7rP2JbWASk private
 004-life-expectancy rsl408iTyC4 private
 005-middle-east-economies efKwislYmuQ private
+006-internet-users DAQ0iYHCyns private
+007-military-spending eR4loVf0vXk private
+L001-world-economies OpjQV0Tl8mY private
+008-asia-economies HKXpa6ApqMo private
+009-richest-per-person zMi5zrCu-4A private
