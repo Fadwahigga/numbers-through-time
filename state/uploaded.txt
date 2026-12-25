@@ -5,3 +5,4 @@
 005-middle-east-economies efKwislYmuQ private
 006-internet-users DAQ0iYHCyns private
 007-military-spending eR4loVf0vXk private
+L001-world-economies OpjQV0Tl8mY private
