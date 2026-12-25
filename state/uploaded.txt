@@ -9,3 +9,4 @@ L001-world-economies OpjQV0Tl8mY private
 008-asia-economies HKXpa6ApqMo private
 009-richest-per-person zMi5zrCu-4A private
 010-africa-population isWM5uEdrVE private
+011-latin-america-economies lcbZd9HMfhA private
