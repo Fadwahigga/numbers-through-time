@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render a bar chart race with the voice lines from make_voice.py.
 
-Usage: render_race.py videos/001-biggest-economies.json
+Usage: render_race.py videos/001-biggest-economies.json [--subtitles-only]
 Needs data/<indicator>.json and data/countries.json (World Bank API), out/<slug>/voice/ and ffmpeg.
 Writes out/<slug>/<slug>.mp4.
 
@@ -17,7 +17,9 @@ Chapters: a config with "segments" (a list of partial configs) renders each segm
 with every key it does not set taken from the top level, and joins them into one video. Each segment
 needs at least title, subtitle, indicator, first_year, last_year, source and lines. The chapter start
 times go to out/<slug>/chapters.txt, which upload_youtube.py puts in place of "{chapters}".
-A long video also gets out/<slug>/<slug>_thumb.jpg (1280x720), which upload_youtube.py sets as the
+Every video also gets out/<slug>/<slug>.srt, its voice lines timed to the video, which
+scripts/extras.py uploads as English subtitles; --subtitles-only writes just that file (needs the
+voice from make_voice.py, renders nothing). A long video also gets out/<slug>/<slug>_thumb.jpg (1280x720), which upload_youtube.py sets as the
 custom thumbnail: the YouTube title's headline and years, and the first chapter's top bars.
 
 Music: when music/ holds .mp3 tracks (YouTube Audio Library, kept in a private repo that the publish
@@ -202,8 +204,12 @@ def parts(cfg):
 def main():
     cfg = json.load(open(sys.argv[1]))
     races = parts(cfg)
+    if "--subtitles-only" in sys.argv:
+        subtitles(cfg, races)
+        return
     for race in races:
         render(race)
+    subtitles(cfg, races)
     if len(races) > 1:
         os.makedirs(f"out/{cfg['slug']}", exist_ok=True)
         listing = f"out/{cfg['slug']}/parts.txt"
@@ -224,6 +230,24 @@ def main():
         print(f"wrote {video} ({len(races)} chapters)")
     if cfg.get("format") == "long":
         thumbnail(cfg, races)
+
+
+def subtitles(cfg, races):
+    """out/<slug>/<slug>.srt: each voice line from its start to its end, chapters placed one after
+    another at the length render() gives them (whole frames)."""
+    rows, offset = [], 0.0
+    stamp = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t * 1000 % 1000):03d}"
+    for race in races:
+        durations = json.load(open(f"out/{race['slug']}/voice/lines.json"))["durations"]
+        starts, _, total = timeline(race, durations)
+        for line, s, d in zip(race["lines"], starts, durations):
+            rows.append(f"{len(rows) + 1}\n{stamp(offset + s)} --> {stamp(offset + s + d)}\n{line['text']}\n")
+        offset += int(total * FPS) / FPS
+    os.makedirs(f"out/{cfg['slug']}", exist_ok=True)
+    path = f"out/{cfg['slug']}/{cfg['slug']}.srt"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(rows))
+    print(f"wrote {path}")
 
 
 def music(slug, voice, rate):

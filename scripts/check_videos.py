@@ -8,6 +8,7 @@ Exits 1 when any config fails.
 """
 import glob
 import json
+import os
 import re
 import sys
 
@@ -52,6 +53,15 @@ def check(path, slots):
         errors.append("long video description needs {chapters} (or real times starting at 0:00)")
     if "—" in json.dumps(top, ensure_ascii=False):
         errors.append("contains an em dash")
+    i18n = os.path.join(os.path.dirname(path), "i18n", os.path.basename(path))
+    if os.path.exists(i18n):  # Arabic and Spanish title and summary, used by scripts/extras.py
+        tr = json.load(open(i18n, encoding="utf-8"))
+        for lang in ("ar", "es"):
+            t = tr.get(lang) or {}
+            if not t.get("title") or not t.get("summary"):
+                errors.append(f"i18n {lang}: title and summary are both needed")
+            elif len(t["title"]) > 100 or any(c in t["title"] + t["summary"] for c in "<>—"):
+                errors.append(f"i18n {lang}: title over 100 characters, or an em dash or < > in it")
     if top.get("publish_at"):
         if top["publish_at"] in slots:
             errors.append(f"publish_at {top['publish_at']} also used by {slots[top['publish_at']]}")

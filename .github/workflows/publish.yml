@@ -6,7 +6,8 @@ name: Publish
 # make a missed run harmless; a run with nothing due ends in seconds. A publish_at already past
 # uploads public at once.
 # After the uploads, scripts/playlists.py puts every uploaded video in its playlist (also on runs
-# with nothing due, so it catches up); the state/ lists are committed at the end.
+# with nothing due, so it catches up), then scripts/extras.py adds English subtitles and the
+# Arabic and Spanish titles; the state/ lists and subtitle files are committed at the end.
 on:
   schedule:
     - cron: "17 */4 * * *"
@@ -107,6 +108,7 @@ jobs:
             python scripts/fetch_data.py "$cfg"
             python scripts/make_voice.py "$cfg"
             python scripts/render_race.py "$cfg"
+            mkdir -p state/captions && cp "out/$slug/$slug.srt" state/captions/
             python scripts/upload_youtube.py "$cfg" "out/$slug/$slug.mp4"
             echo "::endgroup::"
             if grep -q '^refused=true' "$GITHUB_OUTPUT" 2>/dev/null; then
@@ -122,6 +124,14 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 scripts/playlists.py
+
+      - name: Subtitles and translations
+        if: always()
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/extras.py
 
       - name: Commit the upload list
         if: always()
