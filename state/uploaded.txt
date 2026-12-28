@@ -18,3 +18,4 @@ L001-world-economies OpjQV0Tl8mY private
 017-old-world KKDlvRV6TQA private
 018-imports-world SAcKnH2NUg0 private
 019-reserves-world fC_tBOIBd6g private
+020-manuf-world 1zBVnA2EdJA private
