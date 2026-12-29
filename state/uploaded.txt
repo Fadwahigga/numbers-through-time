@@ -21,3 +21,5 @@ L001-world-economies OpjQV0Tl8mY private
 020-manuf-world 1zBVnA2EdJA private
 021-agri-world M36Msq5zsmA private
 022-remit-world bbPTUYa6FqU private
+023-internet-seasia CoS2HZb3Xyk private
+L002-world-population 2u57jfArHRE private
