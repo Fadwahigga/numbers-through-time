@@ -36,3 +36,4 @@ L002-world-population 2u57jfArHRE private
 034-labor-world JHnl1LHXTH4 private
 035-density-world bqFgXk_TCms private
 L003-life-expectancy hyiTzWC_8oo private
+036-gdppc-asia h1jW0erB5aE private
